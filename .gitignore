@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+.vite/
+
+# Local / OS
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+
+# Local audio fixtures (large binaries; not part of the published app)
+examples/
+
+# Generated probe reports
+test/examples-probe.log
+test/examples-report.json
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~

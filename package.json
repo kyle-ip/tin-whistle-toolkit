@@ -1,0 +1,38 @@
+{
+  "name": "tin-whistle-toolkit",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Browser toolkit for tin whistle sheet music, fingering charts, and audio transcription",
+  "type": "module",
+  "license": "MIT",
+  "author": "kyle-ip",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kyle-ip/tin-whistle-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kyle-ip/tin-whistle-toolkit/issues"
+  },
+  "homepage": "https://kyle-ip.github.io/tin-whistle-toolkit/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:pages": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/metrics.test.js test/lead.test.js test/ornament.test.js test/keyWhistle.test.js test/quantize.test.js test/rank.test.js test/evaluate.test.js test/apply.test.js test/audio.test.js",
+    "test:unit": "node --test test/metrics.test.js test/lead.test.js test/ornament.test.js test/keyWhistle.test.js test/quantize.test.js test/rank.test.js test/evaluate.test.js test/apply.test.js",
+    "test:audio": "node --test --test-timeout=400000 test/audio.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@audio/beat": "^3.2.0",
+    "@audio/pitch-pyin": "^2.1.0",
+    "@spotify/basic-pitch": "^1.0.1",
+    "@tensorflow/tfjs": "^4.22.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.19"
+  }
+}

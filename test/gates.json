@@ -1,0 +1,42 @@
+{
+  "dryScale": {
+    "noteF1": 0.85,
+    "noteF1OctaveInvariant": 0.9,
+    "requireMeter": false,
+    "requireKeyInList": true
+  },
+  "reverb": {
+    "noteF1": 0.7,
+    "noteF1OctaveInvariant": 0.85,
+    "requireMeter": false,
+    "requireKeyInList": true
+  },
+  "accompany": {
+    "noteF1": 0.7,
+    "noteF1OctaveInvariant": 0.85,
+    "requireMeter": false,
+    "requireKeyInList": true
+  },
+  "chords": {
+    "noteF1": 0.35,
+    "noteF1OctaveInvariant": 0.55,
+    "requireMeter": false,
+    "requireKeyInList": true
+  },
+  "jig": {
+    "noteF1": 0.8,
+    "noteF1OctaveInvariant": 0.85,
+    "requireMeter": true,
+    "requireKeyInList": true
+  },
+  "ornament": {
+    "noteF1": 0.7,
+    "noteF1OctaveInvariant": 0.8,
+    "requireMeter": false,
+    "requireKeyInList": true,
+    "requireOrnaments": true
+  },
+  "silent": {
+    "mustThrow": "silent"
+  }
+}

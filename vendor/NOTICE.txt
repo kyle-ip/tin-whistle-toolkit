@@ -1,0 +1,5 @@
+abcjs 6.7.2 — Copyright (c) 2009-2026 Paul Rosen and Gregory Dyke. MIT License.
+https://github.com/paulrosen/abcjs
+
+Fraunces — Copyright (c) 2020 The Fraunces Project Authors. SIL Open Font License 1.1.
+STIX Two Text — Copyright (c) 2001-2021 The STI Pub Companies and the authors. SIL Open Font License 1.1.
