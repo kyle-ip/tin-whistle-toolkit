@@ -18,6 +18,7 @@ export function buildCatalog() {
       audio,
       refNotes: notes.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
       meter: "4/4",
+      expectMeter: "4/4",
       keyIds: ["D", "Dmix", "Bm", "Edor"],
       whistleIds: ["high-d"],
       expectStrategy: "solo"
@@ -31,6 +32,7 @@ export function buildCatalog() {
       audio,
       refNotes: notes.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
       meter: "4/4",
+      expectMeter: "4/4",
       keyIds: ["D", "Dmix", "Bm", "Edor"],
       whistleIds: ["high-d"]
     };
@@ -43,6 +45,7 @@ export function buildCatalog() {
       audio,
       refNotes: notes.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
       meter: "4/4",
+      expectMeter: "4/4",
       keyIds: ["D", "Dmix", "Bm", "Edor"],
       whistleIds: ["high-d"]
     };
@@ -55,6 +58,7 @@ export function buildCatalog() {
       audio,
       refNotes: notes.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
       meter: "4/4",
+      expectMeter: "4/4",
       keyIds: ["D", "Dmix", "Bm", "Edor"],
       whistleIds: ["high-d"]
     };
@@ -72,6 +76,7 @@ export function buildCatalog() {
       audio,
       refNotes: notes.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
       meter: "4/4",
+      expectMeter: "4/4",
       keyIds: ["D", "G", "Bm", "Em", "Dmix", "Edor", "Ador"],
       whistleIds: ["high-d"]
     };
@@ -121,7 +126,8 @@ export function buildCatalog() {
       audio,
       refNotes: melody,
       meter: "4/4",
-      keyIds: ["D", "Dmix", "Bm", "Edor", "G"],
+      expectMeter: "4/4",
+      keyIds: ["D", "Dmix", "Bm", "Edor", "Em", "G"],
       whistleIds: ["high-d"],
       onsetTol: 0.1,
       expectOrnaments: true
@@ -140,7 +146,8 @@ export function buildCatalog() {
       audio,
       refNotes: melody.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
       meter: "4/4",
-      keyIds: ["D", "Dmix", "Bm", "Edor", "Ador", "G"],
+      expectMeter: "4/4",
+      keyIds: ["D", "Dmix", "Bm", "Em", "Edor", "Ador", "G"],
       whistleIds: ["high-d"],
       onsetTol: 0.1
     };
@@ -162,6 +169,7 @@ export function buildCatalog() {
       audio,
       refNotes: melody.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
       meter: "4/4",
+      expectMeter: "4/4",
       keyIds: ["D", "G", "Dmix", "Bm", "Edor", "Em"],
       whistleIds: ["high-d", "low-d", "mid-g"],
       onsetTol: 0.12,

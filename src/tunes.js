@@ -1,6 +1,9 @@
-/* Beginner settings of public-domain melodies, plus five simplified study
+/* Beginner settings of public-domain melodies, plus seven simplified study
    arrangements of copyrighted songs (marked publicDomain: false).
-   Rolls (~) sit on the long notes, and a few cuts are written as grace notes.
+   Ornament dialect, using only symbols abcjs keeps:
+   ~ long roll, !roll! short roll, !slide! slide, {/note} upper cut.
+   A grace from below with no "^@s" is a slide.
+   "^@t" tongue, "^@l" lower cut, "^@s" tap, "^@f" fall, "^@c" crann.
    These are not copies of a particular modern edition. */
 export const WHISTLE_TUNES = [
   // {
@@ -93,14 +96,14 @@ export const WHISTLE_TUNES = [
       keyLabel: "筒音作 1（随哨笛移调）",
       level: "入门",
       why: "筒音作一的音阶练习。全曲 32 小节，覆盖调内全部音级、三度与五度跳进、分解和弦、高低音的来回切换，以及高音区的长音；换哨时谱面会自动移调，指法关系保持不变。",
-      tip: "先慢速把每个音吹准，再用节拍器逐渐加速。第 3–8 小节是分解和弦，注意手指起落要同步；第 17–24 小节是高低音切换，低音到高音时气息立刻加快，高音回低音时不要停气；第 25–30 小节是长音，用腹部支撑气息，句尾不要掉音。"
+      tip: "先慢速把每个音吹准，再用节拍器逐渐加速。第 3–8 小节是分解和弦，注意手指起落要同步；第 17–24 小节是高低音切换，低音到高音时气息立刻加快，高音回低音时不要停气；第 25–30 小节是长音，用腹部支撑气息，句尾不要掉音。结尾几处长音标了吐音 T、上切、短滚、滑音、下落，低音 D 上的 cr 是克兰。"
     },
     en: {
       credit: "Original practice tune for the whistle's all-closed-is-1 system.",
       keyLabel: "All closed = 1 (transposes with the whistle)",
       level: "Beginner",
       why: "A scale study for the all-closed-is-1 system. The 32 bars cover every degree, third and fifth leaps, arpeggios, octave switching between the low and high registers, and long notes in the upper register; the score transposes with the whistle so the finger patterns stay the same.",
-      tip: "Start slowly and tune every note, then raise the metronome. Bars 3–8 are arpeggios: move the fingers together; bars 17–24 switch between low and high registers, so speed up the air on the way up and keep it moving on the way down; bars 25–30 are long tones, so support the air from the diaphragm and keep the pitch steady at phrase ends."
+      tip: "Start slowly and tune every note, then raise the metronome. Bars 3–8 are arpeggios: move the fingers together; bars 17–24 switch between low and high registers, so speed up the air on the way up and keep it moving on the way down; bars 25–30 are long tones, so support the air from the diaphragm and keep the pitch steady at phrase ends. A few of those long notes are marked: T for a tongue, an upper cut, a short roll, a slide, a fall, and cr for a crann on low D."
     },
     lines: [
       { label: "A", abc: "D E F G A B c d | d c B A G F E D |" },
@@ -114,10 +117,10 @@ export const WHISTLE_TUNES = [
       { label: "C", abc: "D d D d D d D d | E e E e E e E e |" },
       { label: "", abc: "F f F f F f F f | G g G g G g G g |" },
       { label: "", abc: "D E F G d e f g | g f e d G F E D |" },
-      { label: "", abc: "D4 d4 | G4 g4 |" },
+      { label: "", abc: "\"^@t\"{/E}D4 !roll!d4 | \"^@f\"G4 !slide!{f}g4 |" },
       { label: "D", abc: "G4 A4 | B4 c4 |" },
       { label: "", abc: "d6 D2 | A4 G4 |" },
-      { label: "", abc: "F4 E4 | D4 z4 |" },
+      { label: "", abc: "F4 E4 | \"^@c\"D4 z4 |" },
       { label: "", abc: "D E F G A B c d | d8 |]" }
     ]
   },
@@ -632,7 +635,7 @@ export const WHISTLE_TUNES = [
       keyLabel: "C 大调（C 调哨笛，全按作 1）",
       level: "进阶",
       why: "《巫师3：狂猎》酒馆场景里的鲁特琴小调。原曲是 C 大调，旋律几乎都落在 C4–A4 这段自然音里，正好用 C 调哨笛、全按作 1 来吹。这一版按原曲结构整理为前奏、A 段、B 段（含反复）、C 段固定音型、D 段和尾声，共 48 小节；前奏保留了原曲的低音 D 动机，尾声保留了断奏式的音型。",
-      tip: "用 C 调哨笛：六个孔全部按住就是 1（do）。这支笛子的自然音阶正好覆盖全曲，不需要半孔，也没有变化音。4/4 拍按八分音符数拍，长音处换气；~ 是滚音，花括号里的小音符是切音。C 段是 D A F 的固定音型，反复时气息要稳；尾声的 D-D、E-E 音型要断开来吹，更像原曲的鲁特琴。结尾停在 D（2）。",
+      tip: "用 C 调哨笛：六个孔全部按住就是 1（do）。这支笛子的自然音阶正好覆盖全曲，不需要半孔，也没有变化音。4/4 拍按八分音符数拍，长音处换气；~ 是滚音。C 段是 D A F 的固定音型，反复时气息要稳；尾声的 D-D、E-E 音型要断开来吹，更像原曲的鲁特琴。结尾停在 D（2）。",
       warn: "指法已按这支哨笛重算。这首曲子用 C 调哨笛、全按作 1 最顺手，换哨之后会出现半孔或超出音域。"
     },
     en: {
@@ -640,7 +643,7 @@ export const WHISTLE_TUNES = [
       keyLabel: "C major (C whistle, all holes closed = 1)",
       level: "Intermediate",
       why: "A lute tune heard in the taverns of The Witcher 3: Wild Hunt. The original is in C major and the melody stays almost entirely on the naturals between C4 and A4, which fits a C whistle with all holes closed as 1. This 48-bar study version follows the original form: intro, A, B with its repeat, the C ostinato, D, and an outro. The intro keeps the low D pedal, and the outro keeps the staccato figures.",
-      tip: "Use a C whistle: all six holes closed give 1 (do). Its natural scale covers the whole tune, so there are no half-holes or accidentals. Count 4/4 in eighths and breathe on the long notes; ~ is a roll and the small notes in braces are cuts. The C section is a D-A-F ostinato, so keep the air steady; play the D-D and E-E figures in the outro detached, like a lute. The piece ends on D (2).",
+      tip: "Use a C whistle: all six holes closed give 1 (do). Its natural scale covers the whole tune, so there are no half-holes or accidentals. Count 4/4 in eighths and breathe on the long notes; ~ is a roll. The C section is a D-A-F ostinato, so keep the air steady; play the D-D and E-E figures in the outro detached, like a lute. The piece ends on D (2).",
       warn: "Fingerings follow this whistle. The tune is written for a C whistle with all holes closed as 1; another whistle brings in half-holes or notes outside the range."
     },
     lines: [
@@ -668,6 +671,338 @@ export const WHISTLE_TUNES = [
       { label: "", abc: "A F G F E D C D | E F G F E C D z |" },
       { label: "", abc: "D z D z E z E z | F z F z G z G z |" },
       { label: "", abc: "A F G F E C D E | F G F E D C D2 |]" }
+    ]
+  },
+  {
+    id: "my-heart-will-go-on",
+    title: "My Heart Will Go On",
+    titleZh: "我心永恒",
+    meter: "4/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=76",
+    meterLabel: "4/4",
+    quarterBpm: 76,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "James Horner 作曲，Will Jennings 作词，Celine Dion 演唱，出自《泰坦尼克号》（1997）。本页为哨笛简化改编，供个人学习。",
+      keyLabel: "G 大调",
+      level: "进阶",
+      why: "《泰坦尼克号》的主题曲，4/4 慢板。音域 D4–E5，正好落在 D 调哨笛最舒服的一段；除 G 大调音阶外，只有 C 自然音（简谱 4）要用交叉指法。全曲 42 小节，保留了原曲的弱起、句尾长音和段落之间的呼吸。",
+      tip: "先慢速把旋律唱顺再吹。C 自然音（简谱 4）用交叉指法：最上面第一孔打开，第二、三孔按住。开头是三个空拍后的弱起，数满四拍再进；长音用腹部支撑气息，句尾不要掉音；高音 E5（第 8、32 小节）气要收细、送快。"
+    },
+    en: {
+      credit: "Music by James Horner, lyrics by Will Jennings, performed by Celine Dion, from Titanic (1997). Copyrighted; this is a simplified whistle arrangement for personal study.",
+      keyLabel: "G major",
+      level: "Intermediate",
+      why: "The love theme from Titanic, a slow 4/4 ballad. Its range, D4 to E5, sits in the comfortable part of a D whistle; apart from the G-major scale only C natural needs a cross-fingering. The 42-bar setting keeps the pickup, the long phrase-end notes and the breaths between sections of the original.",
+      tip: "Sing the line slowly first, then play. For C natural (number 4), open the top hole and keep the next two closed. The tune opens with three beats of rest and a two-note pickup, so count the full bar before entering. Support the long notes from the diaphragm and keep the pitch steady at phrase ends; for the high E5 in bars 8 and 32 use a thin, fast airstream."
+    },
+    lines: [
+      { label: "A", abc: "z6 G A | B6 A G |" },
+      { label: "", abc: "A d- d4 c B | G2 E6 |" },
+      { label: "A2", abc: "D6 G A | B6 A G |" },
+      { label: "", abc: "A d- d4 B d | e4 d4 |" },
+      { label: "B", abc: "A8 | G3 G G2 G2 |" },
+      { label: "", abc: "F2 G4 G2 | F2 G4 z A |" },
+      { label: "", abc: "B3 c/2 B/2 A4 | G3 G G2 G2 |" },
+      { label: "C", abc: "F2 G4 G2 | D8 |" },
+      { label: "", abc: "D6 z2 | G3 G G2 G2 |" },
+      { label: "", abc: "F2 G4 z G | F2 G4 A B |" },
+      { label: "", abc: "B3 c/2 B/2 A4 | G3 G G2 G2 |" },
+      { label: "D", abc: "F2 G4 z G | D8 |" },
+      { label: "", abc: "D8 | G8 |" },
+      { label: "E", abc: "A6 D2 | d4 c2 B A |" },
+      { label: "", abc: "A4 B3 c/2 B/2 | B4 A3 G |" },
+      { label: "", abc: "F2 G4 G F | E6 E F/2 E/2 |" },
+      { label: "F", abc: "D8 | G8 |" },
+      { label: "", abc: "A6 D2 | d4 c2 B A |" },
+      { label: "", abc: "A4 B2 c2 | B4 A2 G2 |" },
+      { label: "Coda", abc: "F2 G2- G3 F | F2 G4 A2 |" },
+      { label: "", abc: "B2 c B/2 A/2 A2 G2 | G8 |]" }
+    ]
+  },
+  {
+    id: "blind-mary",
+    title: "Blind Mary",
+    titleZh: "盲玛丽",
+    meter: "2/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=72",
+    meterLabel: "2/4",
+    quarterBpm: 72,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰作曲家 Turlough O'Carolan（1670–1738）所作。本页为 G 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "G 大调",
+      level: "入门",
+      why: "一首悠扬的爱尔兰抒情小曲（air），G 大调，2/4 拍。D 调哨笛上没有变化音，音域 A4–E6。A、B 两段都以弱起开头，附点八分（如 5.）和十六分音符（如 34）营造摇曳的律动感；B 段移到高音区，指法谱管子下方会出现 +。",
+      tip: "按八分音符数拍。每段开头是弱起，先把前面的空拍数满再进。附点节奏 5. 6 要吹出前长后短；十六分 34 要快而清楚。B 段高音区气要收细、送快，高音 E6 要稳住不要掉。"
+    },
+    en: {
+      credit: "By Turlough O'Carolan (1670–1738). This simplified G-major setting is in the public domain.",
+      keyLabel: "G major",
+      level: "Beginner",
+      why: "A lyrical Irish air in G major, 2/4. On a D whistle it uses no accidentals, with a range of A4 to E6. Both the A and B sections begin with a pickup; dotted eighths (e.g. 5.) and sixteenths (34) give a lilting lift. The B section moves into the upper octave, shown by a + under the tube.",
+      tip: "Count in eighths. Each section opens with a pickup, so count the preceding rest fully before entering. Play dotted figures like 5. 6 long-short and keep the sixteenths 34 clean and even. In the upper octave use a thinner, faster airstream and keep the high E6 steady."
+    },
+    lines: [
+      { label: "A", abc: "|: d | g2 g3/2 f/2 | e2 d B/2 c/2 | d3/2 e d B/2 | A2 B c | d B B3/2 A/2 | g e d G/2 A/2 | B3/2 c/2 A3/2 G/2 | G3 :|" },
+      { label: "B", abc: "|: g/2 a/2 | b3/2 c'/2 b e' | a3/2 f/2 d e/2 f/2 | g3/2 g/2 g a/2 b/2 | a3 d'/2 c'/2 | b3/2 c'/2 d' g | b3/2 a/2 g g/2 a/2 | b3/2 c'/2 a3/2 g/2 | g3 :|" }
+    ]
+  },
+  {
+    id: "john-ryans-polka",
+    title: "John Ryan's Polka",
+    titleZh: "约翰·瑞安的波尔卡",
+    meter: "2/4",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "1/4=116",
+    meterLabel: "2/4",
+    quarterBpm: 116,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统波尔卡舞曲，佚名。本页为 D 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "D 大调",
+      level: "入门",
+      why: "一首欢快的 2/4 波尔卡，D 大调，正好是 D 调哨笛最自然的调，没有变化音，音域 D4–A5。节奏型很典型：两个八分加四个十六分（i i 6716），以及三个八分加两个十六分（5 3 5 i 2），弹跳感强。",
+      tip: "按八分音符数拍，每个四分音符数两拍。十六分音符要吹得快而匀，i i 6716 里 6716 四个音不能拖；句尾的 i i 是两个四分音符，要吹满。A、B 段各自反复一遍，注意反复时从段首第一个音直接进。"
+    },
+    en: {
+      credit: "Traditional Irish polka, anonymous. This simplified D-major setting is in the public domain.",
+      keyLabel: "D major",
+      level: "Beginner",
+      why: "A lively 2/4 polka in D major — the D whistle's home key, with no accidentals and a range of D4 to A5. The rhythm is classic: two eighths plus four sixteenths (i i 6716), and three eighths plus two sixteenths (5 3 5 i 2), giving a bouncy lift.",
+      tip: "Count in eighths; a quarter note gets two beats. Keep the sixteenths fast and even — the four notes 6716 must not drag. The phrase-ending i i are two quarter notes, held full. Each section repeats once; on the repeat come straight in on the first note."
+    },
+    lines: [
+      { label: "A", abc: "|: d d B/2 c/2 d/2 B/2 | A F A F | d d B/2 c/2 d/2 B/2 | A F E D | d d B/2 c/2 d/2 B/2 | A F A d/2 e/2 | f d e c | d2 d2 :|" },
+      { label: "B", abc: "|: f d d e/2 f/2 | G F E d/2 e/2 | f d A d | f g a3/2 g/2 | f d d e/2 f/2 | G F E d/2 e/2 | f d e c | d2 d2 :|" }
+    ]
+  },
+  {
+    id: "rolling-in-the-ryegrass",
+    title: "Rolling in the Ryegrass",
+    titleZh: "黑麦草中翻滚",
+    meter: "2/2",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "1/4=110",
+    meterLabel: "2/2",
+    quarterBpm: 110,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统曲调，佚名。本页为 D 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "D 大调",
+      level: "入门",
+      why: "一首 2/2（cut time）的爱尔兰舞曲，D 大调，D 调哨笛上没有变化音，音域 D4–F#5。每小节 8 个八分音符，多为两两成组的八分（5 6），偶尔出现四分音符（4）拉长，律动感强。B 段移到高音区，指法谱管子下方带 +。",
+      tip: "2/2 拍按八分音符数拍，每小节数 8 个。注意四分音符 4 要数两拍、吹满，不要跟着前面的八分越吹越快。B 段高音区用更细更快的气流，高音 f 要站稳。结尾的 i 是全音符，数满 8 拍再收。"
+    },
+    en: {
+      credit: "Traditional Irish tune, anonymous. This simplified D-major setting is in the public domain.",
+      keyLabel: "D major",
+      level: "Beginner",
+      why: "An Irish dance tune in cut time (2/2), D major — no accidentals on a D whistle, range D4 to F#5. Each bar holds eight eighths, mostly in beamed pairs (5 6) with the occasional quarter note (4) held longer, giving a strong lift. The B section moves to the upper octave, marked with a + under the tube.",
+      tip: "In 2/2 count in eighths — eight to the bar. Hold the quarter-note 4 for two full beats and don't let the surrounding eighths pull you faster. In the upper octave use a thinner, faster airstream and keep the high f steady. The final i is a whole note; hold all eight beats before releasing."
+    },
+    lines: [
+      { label: "A", abc: "|: A B A F D F A F | G2 B G d G B G | A B A F D F A F | G B A F E F D F :|" },
+      { label: "B", abc: "|: A B d e f2 f d | G2 G E F E d B | A B d e f2 d f | A f d f e f d B :| d8 |]" }
+    ]
+  },
+  {
+    id: "the-britches-full-of-stitches",
+    title: "The Britches Full of Stitches",
+    titleZh: "满是补丁的裤子",
+    meter: "2/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=100",
+    meterLabel: "2/4",
+    quarterBpm: 100,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统舞曲，佚名。本页为 G 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "G 大调",
+      level: "入门",
+      why: "一首欢快的 G 大调 2/4 舞曲，D 调哨笛上没有变化音，音域 D4–E5。节奏型很有特点：附点八分加十六分（1· 2）接两个八分（3 1），像小跑一样弹跳；B 段移到高音区（5 6 带 +），和低八度的 A 段形成呼应。",
+      tip: "按八分音符数拍，每小节数 4 个。1· 2 要吹出前长后短（附点八分 + 十六分），3 1 两个八分要均匀。B 段的 5 6 是高音区 D5、E5，指法谱管子下方带 +，气要收细、送快。反复记号 :| 表示 A、B 两段各自反复一遍。"
+    },
+    en: {
+      credit: "Traditional Irish tune, anonymous. This simplified G-major setting is in the public domain.",
+      keyLabel: "G major",
+      level: "Beginner",
+      why: "A lively G-major 2/4 dance tune with no accidentals on a D whistle, range D4 to E5. The signature rhythm is a dotted eighth plus sixteenth (1· 2) followed by two eighths (3 1), giving a bouncy, trotting feel. The B section moves into the upper octave (5 6 marked +), answering the low-octave A section.",
+      tip: "Count in eighths — four to the bar. Play 1· 2 long-short (dotted eighth + sixteenth) and keep 3 1 even. In the B section, 5 and 6 are the upper-octave D5 and E5 (a + under the tube); use a thinner, faster airstream. The :| marks mean each section repeats once."
+    },
+    lines: [
+      { label: "A", abc: "|: G3/2 A/2 B G | A G B G | G3/2 A/2 B G | A G E2 | G3/2 A/2 B G | A G B d | G3/2 A/2 G E | E D D2 :|" },
+      { label: "B", abc: "|: d3/2 e/2 d B | A G A B | d3/2 e/2 d B | A G E2 | d3/2 e/2 d B | A G A B | G3/2 A/2 G E | E D D2 :|" }
+    ]
+  },
+  {
+    id: "the-irish-washer-woman",
+    title: "The Irish Washerwoman",
+    titleZh: "爱尔兰洗衣妇",
+    meter: "6/8",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "3/8=100",
+    meterLabel: "6/8",
+    quarterBpm: 150,
+    beatFactor: 1.5,
+    publicDomain: true,
+    zh: {
+      credit: "传统爱尔兰吉格舞曲，作者佚名，公有领域。",
+      keyLabel: "G 大调",
+      level: "进阶",
+      why: "一首经典的 6/8 拍吉格舞曲，G 大调。A 段在中低音区跑动，B 段跃到高音区（指法带 +），最后接一段 To Finish 收尾。每小节两组三连音律动，是练习 6/8 摇摆感的好曲子。",
+      tip: "按 6/8 的“哒-哒-哒、哒-哒-哒”数拍，每小节两大拍。注意 A、B 两段结尾的一房子（1.）和二房子（2.）：一房子反复，二房子接下一段；B 段二房子写着 Back to [A]，吹完回到 A，最后接 To Finish 收尾。"
+    },
+    en: {
+      credit: "Traditional Irish jig, anonymous. Public domain.",
+      keyLabel: "G major",
+      level: "Intermediate",
+      why: "A classic 6/8 jig in G major. The A section runs in the mid-low register, the B section leaps into the upper octave (fingerings marked +), then settles into a To Finish coda. Each bar has two groups of three eighths — good practice for the lilting 6/8 feel.",
+      tip: "Count 6/8 as two beats of three eighths each. Watch the first (1.) and second (2.) endings at the end of A and B: the first ending repeats, the second leads on. The B section's second ending says Back to [A]; after that pass, jump to To Finish to end."
+    },
+    lines: [
+      { label: "A", abc: "|: B G G D G G | B G B d c B | c A A E A A | c A c e d c | B G G D G G | B G B d c B | c B c A d c | |1 B G F G A2 :|2 B G F G d2 |" },
+      { label: "B", abc: "|: g d g g d g | g d g b a g | f d f f d f | f d f a g f | e g g d g g | c g g B g g | c B c A d c | |1 B G F G d2 :|2 B G F G A2 |" },
+      { label: "Coda", abc: "B G F G3 |]" }
+    ]
+  },
+  {
+    id: "the-last-rose-of-summer",
+    title: "The Last Rose of Summer",
+    titleZh: "夏日最后的玫瑰",
+    meter: "3/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=66",
+    meterLabel: "3/4",
+    quarterBpm: 66,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统曲调，托马斯·摩尔（Thomas Moore，1779–1852）填词。本页为 G 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "G 大调",
+      level: "入门",
+      why: "一首著名的 3/4 拍抒情曲（air），G 大调，D 调哨笛上只有 B 段一个升五级 #5（D#）是变化音，音域 G4–G5。A 段从弱起 1·2 开始，反复出现“3 加 i·7 6·5”的下行音型；B 段先停在长音 1—（G4），再逐句爬高，最后收在 1——（G6）。",
+      tip: "3/4 拍按“强—弱—弱”数拍，第一拍稍重。全曲要吹得连贯绵长，长音（1—、1——）数满不要提前收。B 段第 4 小节的 #5 是升五级 D#5，用半孔或交叉指法吹出；如果觉得难，可先跳过这个音只听、只练节奏。"
+    },
+    en: {
+      credit: "Traditional Irish air, words by Thomas Moore (1779–1852). This simplified G-major setting is in the public domain.",
+      keyLabel: "G major",
+      level: "Beginner",
+      why: "A famous 3/4 air (song) in G major. On a D whistle the only accidental is the raised fifth #5 (D#) in the B section; the range is G4 to G5. The A section opens on the pickup 1·2 and keeps returning to a falling 3 followed by i·7 6·5; the B section holds a long 1— (G4), climbs phrase by phrase, and closes on 1—— (G6).",
+      tip: "Count 3/4 as strong-weak-weak and lean slightly on beat one. Play the whole tune smoothly and let the long notes (1—, 1——) ring for their full value. The #5 in bar 4 of the B section is D#5 — reach it with a half-hole or cross-fingering; if that is hard at first, skip the note and practise the rhythm."
+    },
+    lines: [
+      { label: "A", abc: "G3/2 A/2 | B2 g3/2 f/2 e3/2 d/2 | d2 B2 G3/2 A/2 | B2 d B A3/2 G/2 | G4 G3/2 A/2 | B2 g3/2 f/2 e3/2 d/2 | d2 B2 G3/2 A/2 | B2 d B A3/2 G/2 | G4 |" },
+      { label: "B", abc: "G4 d3/2 B/2 | g3 f e3/2 d/2 | d2 B2 d3/2 B/2 | g3 f e3/2 ^d/2 | e3/2 f/2 g2 G3/2 A/2 | B2 g3/2 f/2 e3/2 d/2 | d2 B2 G3/2 A/2 | B2 d B A3/2 G/2 | G6 |]" }
+    ]
+  },
+  {
+    id: "the-leg-of-duck",
+    title: "The Leg of Duck",
+    titleZh: "鸭腿",
+    meter: "6/8",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "3/8=100",
+    meterLabel: "6/8",
+    quarterBpm: 150,
+    beatFactor: 1.5,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统吉格舞曲，佚名。本页为 D 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "D 大调",
+      level: "进阶",
+      why: "一首 6/8 拍的吉格舞曲，D 大调——正好是 D 调哨笛的本调，全曲没有变化音，音域 B4–A5。绝大多数音都在高音区（指法谱管子下方带 +），每小节六组八分音符，按“两拍三连音”的律动走。B 段整体比 A 段再高一层，最高到 A5。",
+      tip: "6/8 按“哒-哒-哒、哒-哒-哒”数两大拍，每三音一组。全曲都在高音区，气流要细、要快，音色才不破；高音 A5 尤其要稳住，宁可弱一点也不要吹爆。B 段结束反复后接 End 小节的 6 1̇ 7 1̇· 收尾，最后的长音要吹满。"
+    },
+    en: {
+      credit: "Traditional Irish jig, anonymous. This simplified D-major setting is in the public domain.",
+      keyLabel: "D major",
+      level: "Intermediate",
+      why: "A 6/8 jig in D major — the D whistle's home key, with no accidentals anywhere and a range of B4 to A5. Almost every note sits in the upper octave (shown by a + under the tube), six eighths to the bar in the usual two-beat jig pulse. The B section sits a step higher still, topping out on A5.",
+      tip: "Feel 6/8 as two beats of three eighths. The whole tune lives in the second octave, so keep a thin, fast airstream or the tone will break; the high A5 especially needs to stay steady — softer is better than overblown. After the B repeat, finish with the End bar 6 1̇ 7 1̇· and hold the last note full."
+    },
+    lines: [
+      { label: "A", abc: "|: f d d e d d | f e f d B A | B e e e d A | B e e e f g | f d d e d d | f e f d B A | B d d d B A | B d c d e2 :|" },
+      { label: "B", abc: "|: f g a e f g | f e f d B A | B e e e d A | B e e e f g | f g a e f g | f e f d B A | B d d d B A | B d c d e2 :|" },
+      { label: "End", abc: "B d c d3 |]" }
+    ]
+  },
+  {
+    id: "the-south-wind",
+    title: "The South Wind",
+    titleZh: "南风",
+    meter: "3/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=92",
+    meterLabel: "3/4",
+    quarterBpm: 92,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统华尔兹，又名 An Ghaoth Aneas，作者佚名。本页为 G 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "G 大调",
+      level: "入门",
+      why: "一首温柔的爱尔兰 3/4 华尔兹，G 大调，D 调哨笛上没有变化音，音域 G4–A5。旋律以附点四分（3·、2·）加两个短音（如 2 1）为核心音型，一句一顿，很像歌唱。B 段整体上移一个八度，指法谱管子下方出现 +。",
+      tip: "3/4 按“强—弱—弱”数拍，第一拍稍重，附点四分要吹足三拍时值。A、B 两段都以两拍的弱起进入，先把空拍数满再进。B 段在高音区，气流收细；高音 A5 不要吹爆。原谱跨两页，B 段从第一页第三行一直连到第二页结束。"
+    },
+    en: {
+      credit: "Traditional Irish waltz, also known as An Ghaoth Aneas, anonymous. This simplified G-major setting is in the public domain.",
+      keyLabel: "G major",
+      level: "Beginner",
+      why: "A gentle Irish 3/4 waltz in G major with no accidentals on a D whistle, range G4 to A5. The melody turns on a dotted quarter (3·, 2·) answered by two short notes (such as 2 1) — very song-like, one phrase at a time. The B section moves up an octave, marked with a + under the tube.",
+      tip: "Count 3/4 as strong-weak-weak, leaning slightly on beat one, and give every dotted quarter its full three beats. Both sections enter on a two-beat pickup, so count the empty beats before coming in. The B section sits high: keep the airstream thin and don't overblow the high A5. The printed tune runs across two pages — the B section continues from row 3 of page one to the end of page two."
+    },
+    lines: [
+      { label: "A", abc: "c2 | B3 A2 G | B3 c2 d | A3 B2 A | A4 c2 | B3 A2 G | e3 d2 e | G3 A2 G | G4 |" },
+      { label: "B", abc: "d2 | g3 a2 g | g3 f2 e | d3 e2 d | d4 c2 | B3 A2 G | B3 c2 d | A3 B2 A | A4 d2 | g3 a2 g | g3 f2 e | d3 e2 d | d4 c2 | B3 A2 G | A B c f3 | G3 A2 G | G4 |]" }
+    ]
+  },
+  {
+    id: "toss-the-feathers",
+    title: "Toss the Feathers",
+    titleZh: "抛羽毛",
+    meter: "4/4",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "1/4=104",
+    meterLabel: "4/4",
+    quarterBpm: 104,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统里尔舞曲，佚名。本页为 D 大调教学简化版，曲谱属公有领域。",
+      keyLabel: "D 大调",
+      level: "进阶",
+      why: "一首 4/4 拍的里尔（reel），D 大调，D 调哨笛上没有变化音。全曲以一串串八分音符组成，A 段围绕主音 D 上下跳进，B 段先在中高音区来回，最后一小节冲到最高音 B5 再落回 D5。音域 E4–B5，是这本教材里音域最宽的一首。",
+      tip: "里尔按“两拍一组、每组四个十六分音符”的感觉走，速度快但每个音都要清楚。A 段第一小节 E B B B 的跳进要先慢练，把低音 E 和 B 的手指切换练顺。B 段的三个高音 B5（指法谱带 + 的那三个）要用最细最急的气流，吹不上去就先降八度练熟再冲高。"
+    },
+    en: {
+      credit: "Traditional Irish reel, anonymous. This simplified D-major setting is in the public domain.",
+      keyLabel: "D major",
+      level: "Intermediate",
+      why: "A 4/4 reel in D major with no accidentals on a D whistle. It runs on long strings of eighth notes: the A section leaps around the tonic D, the B section circles in the upper middle register, and the last bar climbs to the whistle's top note B5 before dropping back to D5. Range E4 to B5 — the widest in this book.",
+      tip: "Feel the reel in pairs of beats, four sixteenths to a beat: quick, but every note clean. Learn the E to B leap at the start of the A section slowly until the finger change is smooth. The three high B5s in the B section (the ones marked + under the tube) need the thinnest, fastest airstream; if they will not sound, practise the passage an octave down first."
+    },
+    lines: [
+      { label: "A", abc: "|: E B B B d B B B | E B B A F D F A | B E E E B A B c |1 d e f e d B A F :|2 d e f e d B A d |" },
+      { label: "B", abc: "B e e d e d2 e | f e d e f e e e | f e B e f e B e | f e d e f e e e | B e e d e d2 e | f e d e f a a a | b b b f a a a f | d e f e d B A F |" },
+      { label: "To Finish", abc: "e8 |]" }
     ]
   }
 ];

@@ -2,6 +2,7 @@
    tube drawn under it. A + under the tube means the upper octave. */
 import { fingeringFor, tubeSvg, holesLabel } from "./fingering.js";
 import { glyph } from "./numbered.js";
+import { appendHighMarks, appendBeforeMarks, appendAfterMarks, ornamentCellClass } from "./ornaments.js";
 
 function dots(count) {
   if (count <= 0) return "";
@@ -21,23 +22,11 @@ function infoFor(note, bell, keyInfo) {
     box.className = "hnum";
     const high = document.createElement("div");
     high.className = "hidots";
-    if (note && note.roll) {
-      const roll = document.createElement("span");
-      roll.className = "roll";
-      roll.textContent = "~";
-      high.appendChild(roll);
-    }
+    if (note) appendHighMarks(high, note);
     high.appendChild(document.createTextNode(dots(note ? note.oct : 0)));
     const fig = document.createElement("div");
     fig.className = "fig";
-    if (note && note.graces) {
-      note.graces.forEach(function (g) {
-        const grace = document.createElement("span");
-        grace.className = "grace";
-        grace.textContent = (g.acc || "") + g.num;
-        fig.appendChild(grace);
-      });
-    }
+    if (note) appendBeforeMarks(fig, note);
     if (note && note.acc) {
       const acc = document.createElement("span");
       acc.className = "acc";
@@ -48,6 +37,7 @@ function infoFor(note, bell, keyInfo) {
     num.className = "num" + (note ? "" : " dash-mark");
     num.textContent = note ? note.num : "—";
     fig.appendChild(num);
+    if (note) appendAfterMarks(fig, note);
     if (note && note.aug) {
       const aug = document.createElement("span");
       aug.className = "aug";
@@ -65,9 +55,7 @@ function infoFor(note, bell, keyInfo) {
 
   function cellFor(note, bell, keyInfo, lang) {
     const cell = document.createElement("div");
-    cell.className = "hcell " + (note.kind || "q") + (note.rest ? " rest" : "");
-    if (note.graces && note.graces.length) cell.classList.add("has-grace");
-    if (note.roll) cell.classList.add("has-roll");
+    cell.className = "hcell " + (note.kind || "q") + (note.rest ? " rest" : "") + ornamentCellClass(note);
     cell.dataset.i = String(note.i);
     cell.appendChild(numBox(note));
     const tube = document.createElement("div");

@@ -1,3 +1,5 @@
+import { classifyOrnaments, applyDerived, appendHighMarks, appendBeforeMarks, appendAfterMarks, ornamentCellClass } from "./ornaments.js";
+
 /* Movable-do numbered notation from an abcjs tune object.
    The unmarked octave is the one whose tonic sits between C4 and B4.
    A dot above is an octave higher; a dot below is an octave lower. */
@@ -167,12 +169,18 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
     const shape = shapeOf(duration || 0);
     if (pitch) el._midi = midi;
     const scratch = new Map(memory);
-    const graces = (el.gracenotes || []).map(function (g) {
+    const gracePitches = (el.gracenotes || []).map(function (g) {
       const gMidi = midiOf({ pitch: g.pitch, accidental: g.accidental }, keyInfo, scratch);
       const gJp = jianpuOf(gMidi, keyInfo);
       return { midi: gMidi, num: gJp.num, acc: gJp.acc, oct: gJp.oct };
     });
-    return {
+    const ornaments = classifyOrnaments({
+      midi: midi,
+      decorations: el.decoration || [],
+      chords: el.chord || [],
+      graces: gracePitches
+    });
+    const note = {
       el: el,
       rest: rest,
       midi: midi,
@@ -184,8 +192,9 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
       aug: shape.aug,
       under: shape.under,
       kind: shape.kind,
-      graces: graces,
-      roll: Array.isArray(el.decoration) && el.decoration.indexOf("irishroll") >= 0,
+      ornaments: ornaments,
+      graces: [],
+      roll: false,
       tieFrom: !!(pitch && pitch.endTie),
       tieTo: !!(pitch && pitch.startTie),
       slurFrom: !!(pitch && pitch.endSlur),
@@ -194,6 +203,7 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
       i: -1,
       bar: 0
     };
+    return applyDerived(note);
   }
 
   function parseLine(tune, keyInfo) {
@@ -251,30 +261,18 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
   function renderCell(note, options) {
     options = options || {};
     const cell = document.createElement("div");
-    cell.className = "cell " + note.kind + (note.rest ? " rest" : "");
-    if (note.graces && note.graces.length) cell.classList.add("has-grace");
-    if (note.roll) cell.classList.add("has-roll");
+    cell.className = "cell " + note.kind + (note.rest ? " rest" : "") + ornamentCellClass(note);
     cell.dataset.i = String(note.i);
 
     const stack = document.createElement("div");
     stack.className = "stack";
     const high = document.createElement("div");
     high.className = "hidots";
-    if (note.roll) {
-      const roll = document.createElement("span");
-      roll.className = "roll";
-      roll.textContent = "~";
-      high.appendChild(roll);
-    }
+    appendHighMarks(high, note);
     high.appendChild(document.createTextNode(dotString(note.oct)));
     const fig = document.createElement("div");
     fig.className = "fig";
-    (note.graces || []).forEach(function (g) {
-      const grace = document.createElement("span");
-      grace.className = "grace";
-      grace.textContent = (g.acc || "") + g.num;
-      fig.appendChild(grace);
-    });
+    appendBeforeMarks(fig, note);
     if (note.acc) {
       const acc = document.createElement("span");
       acc.className = "acc";
@@ -285,6 +283,7 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
     num.className = "num";
     num.textContent = note.num;
     fig.appendChild(num);
+    appendAfterMarks(fig, note);
     if (note.aug) {
       const aug = document.createElement("span");
       aug.className = "aug";
@@ -528,6 +527,7 @@ export {
   parseLine,
   renderBars,
   degreeOf,
+  jianpuOf,
   glyph,
   slurSpans,
   drawSlurs

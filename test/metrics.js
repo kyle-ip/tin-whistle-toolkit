@@ -182,6 +182,26 @@ export function beatMetricsTempoOctave(refBeats, estBeats, opts = {}) {
   return [plain, half, double].sort((a, b) => b.f1 - a.f1)[0];
 }
 
+/** Drop notes shorter than half an eighth so ornaments are not scored as melody. */
+export function skeletonNotes(notes, eighthSec = 0.2) {
+  const minDur = Math.max(0.05, eighthSec * 0.5);
+  return notes.filter((note) => note.end - note.start >= minDur);
+}
+
+function eighthOf(notes) {
+  const gaps = [];
+  for (let i = 1; i < notes.length; i++) {
+    const g = notes[i].start - notes[i - 1].start;
+    if (g > 0.05 && g < 1) gaps.push(g);
+  }
+  if (!gaps.length) return 0.2;
+  gaps.sort((a, b) => a - b);
+  const med = gaps[Math.floor(gaps.length / 2)];
+  return med < 0.28 ? med : med / 2;
+}
+
+export { eighthOf };
+
 /** Pitch-class sequence edit similarity after dropping rests. */
 export function pitchSequenceAccuracy(refMidis, estMidis) {
   const a = refMidis.map((m) => chroma(m));

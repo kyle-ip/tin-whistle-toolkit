@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { buildCatalog } from "./catalog.js";
-import { noteMetrics, pitchSequenceAccuracy } from "./metrics.js";
+import { noteMetrics, pitchSequenceAccuracy, skeletonNotes, eighthOf } from "./metrics.js";
 import { transcribeSamples } from "../src/transcribe.js";
 
 const root = dirname(fileURLToPath(import.meta.url));
@@ -50,6 +50,10 @@ describe("audio catalog", () => {
       const onsetTol = built.onsetTol || 0.05;
       const plain = noteMetrics(built.refNotes, soundingEst, { onsetTol });
       const oct = noteMetrics(built.refNotes, soundingEst, { octaveInvariant: true, onsetTol });
+      const eighth = eighthOf(built.refNotes);
+      const sk = noteMetrics(skeletonNotes(built.refNotes, eighth), skeletonNotes(soundingEst, eighth), {
+        onsetTol: Math.max(onsetTol, 0.08)
+      });
 
       assert.ok(
         plain.f1 >= (gate.noteF1 || 0) || oct.f1 >= (gate.noteF1OctaveInvariant || gate.noteF1 || 0),
@@ -61,6 +65,12 @@ describe("audio catalog", () => {
       }
       if ((gate.requireMeter || built.expectMeter) && (built.expectMeter || built.meter)) {
         assert.equal(tune.meter, built.expectMeter || built.meter, `${entry.id} meter ${tune.meter}`);
+      }
+      if (built.refNotes.length >= 4 && skeletonNotes(built.refNotes, eighth).length) {
+        assert.ok(
+          sk.f1 >= (gate.skeletonF1 == null ? Math.max(0, (gate.noteF1 || 0) - 0.05) : gate.skeletonF1),
+          `${entry.id} skeleton F1 ${sk.f1.toFixed(3)}`
+        );
       }
       assert.ok(tune.draft.review && tune.draft.review.axes.length === 6, `${entry.id} review`);
       assert.ok(

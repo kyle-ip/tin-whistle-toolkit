@@ -1,4 +1,4 @@
-/* Beat-aware note quantization via dynamic programming. */
+/* Beat-aware note quantization. Placement is greedy; meter and downbeat are scored separately. */
 
 function meterInfo(meter) {
   const match = String(meter || "4/4").match(/^(\d+)\/(\d+)$/);
@@ -83,7 +83,16 @@ export function quantizeNotes(notes, beats, options = {}) {
     const start = slotOfTime(note.start, beats, slotsPerBeat, swing) + phase;
     let stop = slotOfTime(note.end, beats, slotsPerBeat, swing) + phase;
     if (stop <= start) stop = start + 1;
-    return { midi: Math.round(note.midi), a: start, b: stop, start: note.start, end: note.end };
+    return {
+      midi: Math.round(note.midi),
+      a: start,
+      b: stop,
+      start: note.start,
+      end: note.end,
+      roll: !!note.roll,
+      graces: note.graces || [],
+      slideFrom: note.slideFrom == null ? null : note.slideFrom
+    };
   });
 
   const placed = [];
@@ -110,7 +119,15 @@ export function quantizeNotes(notes, beats, options = {}) {
       b = Math.min(b, nextA);
       if (b <= a) b = a + 1;
     }
-    placed.push({ midi: note.midi, a, b, note: index });
+    placed.push({
+      midi: note.midi,
+      a,
+      b,
+      note: index,
+      roll: note.roll,
+      graces: note.graces,
+      slideFrom: note.slideFrom
+    });
     cursor = b;
   });
 
@@ -127,7 +144,8 @@ export function quantizeNotes(notes, beats, options = {}) {
     phase: phase / 2,
     anacrusisSlots: phase,
     events: placed,
-    swing
+    swing,
+    triplet: !info.compound && !!options.allowTriplet
   };
 }
 
@@ -139,6 +157,38 @@ function medianDiff(beats) {
   return gaps[Math.floor(gaps.length / 2)];
 }
 
+/**
+ * How far duration mass on the chosen downbeat sits above a uniform 1/group share.
+ * Phase is searched, so the first note does not have to land on beat 1.
+ */
+function bestGroupScore(notes, unit, group) {
+  if (!notes.length || !(unit > 0) || group < 2) return 0;
+  let best = 0;
+  for (let phase = 0; phase < group; phase++) {
+    let strong = 0;
+    let total = 0;
+    notes.forEach((note) => {
+      const dur = Math.max(0.05, (note.end || note.start) - note.start);
+      const raw = note.start / unit;
+      if (Math.abs(raw - Math.round(raw)) > 0.28) return;
+      const bar = ((Math.round(raw) - phase) % group + group) % group;
+      total += dur;
+      if (bar === 0) strong += dur;
+    });
+    if (!total) continue;
+    const score = strong / total - 1 / group;
+    if (score > best) best = score;
+  }
+  return best;
+}
+
+function slipOrJig(notes, eighth) {
+  const jig = bestGroupScore(notes, eighth, 6);
+  const slip = bestGroupScore(notes, eighth, 9);
+  if (slip > jig + 0.08) return "9/8";
+  return "6/8";
+}
+
 export function guessMeter(notes, beats) {
   const gaps = [];
   for (let i = 1; i < notes.length; i++) {
@@ -148,40 +198,38 @@ export function guessMeter(notes, beats) {
   gaps.sort((a, b) => a - b);
   const med = gaps[Math.floor(gaps.length / 2)] || 0.5;
   const beat = medianDiff(beats) || med;
-  const ratio = med / beat;
-  if (Math.abs(ratio - 1 / 3) < 0.12 || Math.abs(ratio - 2 / 3) < 0.1) return "6/8";
-  // Detected beat may be the eighth. Prefer 6/8 when note runs group in threes.
-  if (Math.abs(ratio - 0.5) < 0.12) {
-    if (notes.length >= 6 && notes.length % 3 === 0 && notes.length % 4 !== 0) return "6/8";
-    if (compoundGroupingScore(notes, med) > simpleGroupingScore(notes, med) + 0.02) return "6/8";
+  const ratio = med / Math.max(0.05, beat);
+  // Small excesses are just an odd note-count, not an accent.
+  const heard = (score) => (score < 0.12 ? 0 : score);
+  const g2 = heard(bestGroupScore(notes, med, 2));
+  const g3 = heard(bestGroupScore(notes, med, 3));
+  const g4 = heard(bestGroupScore(notes, med, 4));
+
+  if (Math.abs(ratio - 1 / 3) < 0.12 || Math.abs(ratio - 2 / 3) < 0.1) {
+    return slipOrJig(notes, med);
+  }
+
+  // One note per detected beat: waltz, march, or common time from accents.
+  if (Math.abs(ratio - 1) < 0.15) {
+    if (g3 > g2 + 0.05 && g3 > g4 + 0.04) return "3/4";
+    if (g2 > g4 + 0.04 && g2 > g3 + 0.04) return "2/4";
+    if (g4 > g2 + 0.02 && g4 >= g3) return "4/4";
     return "4/4";
   }
-  if (compoundGroupingScore(notes, med) > 0.55 && compoundGroupingScore(notes, med) > simpleGroupingScore(notes, med) + 0.08) {
-    return "6/8";
+
+  // Two notes per detected beat. Accents pick jig vs reel; a tied even stream
+  // of notes that only completes in threes (not twos or fours) stays a jig.
+  if (Math.abs(ratio - 0.5) < 0.12) {
+    if (g3 > g2 + 0.06 && g3 > g4 + 0.04) return "6/8";
+    const accentTied = Math.abs(g3 - g2) < 0.04 && Math.abs(g3 - g4) < 0.04;
+    const n = notes.length;
+    if (accentTied && n >= 6 && n % 3 === 0 && n % 2 !== 0 && n % 4 !== 0) return "6/8";
+    return "4/4";
   }
+
+  if (g3 > 0.08 && g3 > g2 + 0.06 && g3 > g4 + 0.04) return slipOrJig(notes, med);
+  if (g2 > g4 + 0.05 && g2 > g3 + 0.05) return "2/4";
   return "4/4";
-}
-
-function groupingScore(notes, unit, group) {
-  if (!notes.length || !(unit > 0)) return 0;
-  let hits = 0;
-  notes.forEach((note) => {
-    const slot = note.start / unit;
-    const within = Math.abs(slot - Math.round(slot));
-    const bar = ((Math.round(slot) % group) + group) % group;
-    // Prefer notes near the grid; reward landing on group starts a bit more.
-    const weight = within < 0.18 ? 1 : within < 0.3 ? 0.4 : 0;
-    hits += weight * (bar === 0 ? 1.15 : 1);
-  });
-  return hits / notes.length;
-}
-
-function compoundGroupingScore(notes, eighth) {
-  return groupingScore(notes, eighth, 3);
-}
-
-function simpleGroupingScore(notes, eighth) {
-  return groupingScore(notes, eighth, 2);
 }
 
 /** Estimate swing 0..1 from consecutive short/long IOI pairs. */
@@ -232,33 +280,72 @@ export function quantError(notes, beats, grid) {
  * How well bar-strong beats land on energetic beats.
  * Tries every bar-phase shift for this meter (does not assume 4/4).
  */
+/**
+ * Score this bar phase only. anacrusisBeats is the candidate's own pickup,
+ * measured in beats. Callers rotate the grid first; this does not search other phases.
+ */
 export function downbeatFit(beats, energies, meter, anacrusisBeats = 0) {
   if (!beats || beats.length < 4 || !energies || energies.length !== beats.length) return 0;
   const info = meterInfo(meter);
   const bar = Math.max(1, Math.round(info.beats));
-  let best = -Infinity;
-  for (let shift = 0; shift < bar; shift++) {
-    let strong = 0;
-    let weak = 0;
-    let nStrong = 0;
-    let nWeak = 0;
-    for (let i = 0; i < beats.length; i++) {
-      const pos = ((i - anacrusisBeats - shift) % bar + bar) % bar;
-      if (pos === 0) {
-        strong += energies[i];
-        nStrong += 1;
-      } else {
-        weak += energies[i];
-        nWeak += 1;
-      }
+  let strong = 0;
+  let weak = 0;
+  let nStrong = 0;
+  let nWeak = 0;
+  for (let i = 0; i < beats.length; i++) {
+    const pos = ((i - anacrusisBeats) % bar + bar) % bar;
+    if (Math.abs(pos) < 1e-6 || Math.abs(pos - bar) < 1e-6) {
+      strong += energies[i];
+      nStrong += 1;
+    } else {
+      weak += energies[i];
+      nWeak += 1;
     }
-    if (!nStrong || !nWeak) continue;
-    const s = strong / nStrong;
-    const w = weak / nWeak;
-    const score = w <= 1e-8 ? (s > 0 ? 0.2 : 0) : Math.max(-0.15, Math.min(0.35, (s / w - 1) * 0.15));
-    if (score > best) best = score;
   }
-  return best === -Infinity ? 0 : best;
+  if (!nStrong || !nWeak) return 0;
+  const s = strong / nStrong;
+  const w = weak / nWeak;
+  if (w <= 1e-8) return s > 0 ? 0.06 : 0;
+  // Kept small so a noisy accent cannot outvote the meter guess when the grids fit equally.
+  return Math.max(-0.06, Math.min(0.06, (s / w - 1) * 0.05));
+}
+
+/** Bar-phase shift, in beats, that puts the strongest beats on beat 1. */
+export function bestDownbeatShift(beats, energies, meter) {
+  const info = meterInfo(meter);
+  const bar = Math.max(1, Math.round(info.beats));
+  let best = { shift: 0, score: -Infinity };
+  for (let shift = 0; shift < bar; shift++) {
+    const score = downbeatFit(beats, energies, meter, shift);
+    if (score > best.score) best = { shift, score };
+  }
+  return best.score === -Infinity ? { shift: 0, score: 0 } : best;
+}
+
+export function rotateBeatGrid(beats, energies, shift) {
+  const n = shift | 0;
+  if (!n || !beats || beats.length <= n + 1) return { beats, energies, shift: 0 };
+  return {
+    beats: beats.slice(n),
+    energies: energies ? energies.slice(n) : energies,
+    shift: n
+  };
+}
+
+/** Share of short gaps that land near a triplet subdivision of the beat. */
+export function tripletShare(notes, beats) {
+  if (!notes || notes.length < 4 || !beats || beats.length < 2) return 0;
+  const beat = medianDiff(beats) || 0.5;
+  const third = beat / 3;
+  let hits = 0;
+  let n = 0;
+  for (let i = 0; i < notes.length - 1; i++) {
+    const g = notes[i + 1].start - notes[i].start;
+    if (g < beat * 0.18 || g > beat * 0.7) continue;
+    n += 1;
+    if (Math.abs(g - third) < third * 0.22) hits += 1;
+  }
+  return n >= 3 ? hits / n : 0;
 }
 
 /** Preferred beat period (seconds) from note IOIs for a meter. */
@@ -306,15 +393,14 @@ export function chooseMeter(notes, beats, forced) {
   return best ? best.meter : "4/4";
 }
 
-/** Anacrusis candidates in slots for a meter. */
+/** Anacrusis candidates in slots. Simple meters try every beat of the bar, plus a half-beat pickup. */
 export function anacrusisCandidates(meter) {
   const info = meterInfo(meter);
   const slotsPerBeat = info.compound ? 6 : 4;
-  const out = [0, slotsPerBeat];
-  // Half-beat pickup for simple meters; one-beat already included.
-  if (!info.compound) out.push(Math.round(slotsPerBeat / 2));
-  // Compound: also try a half dotted-quarter (three eighths / 2).
-  else out.push(Math.round(slotsPerBeat / 2));
+  const barBeats = Math.max(1, Math.round(info.beats));
+  const out = [];
+  for (let beat = 0; beat < barBeats; beat++) out.push(beat * slotsPerBeat);
+  out.push(Math.round(slotsPerBeat / 2));
   return [...new Set(out)];
 }
 

@@ -6,6 +6,9 @@
 import { analyzeCandidates } from "./analyze/pipeline.js";
 import { evaluateRanked } from "./analyze/evaluate.js";
 import { strategyLabel } from "./analyze/rank.js";
+import { snapPitch, keyOf as analysisKey } from "./analyze/keyWhistle.js";
+import { quantizeNotes, timeOfSlot as gridTimeOfSlot } from "./analyze/quantize.js";
+import { prefixForFlags } from "./ornaments.js";
 
 const MIN_NOTES = 4;
 export const TRANSCRIBE_METERS = ["2/4", "3/4", "4/4", "5/4", "6/8", "9/8", "12/8"];
@@ -424,20 +427,9 @@ function detectKey(notes, slots, slotsPerBar, whistle, forcedId) {
   return { key: ranked[0].key, confident: nextMargin >= 0.035, margin: nextMargin };
 }
 
-function snapPitch(pitch, key, confident) {
-  const semi = Math.round(pitch);
-  const centsSemi = Math.abs(pitch - semi) * 100;
-  if (!confident) return semi;
-  let best = null;
-  for (let midi = semi - 2; midi <= semi + 2; midi++) {
-    if (!scaleHas(key, midi)) continue;
-    const cents = Math.abs(pitch - midi) * 100;
-    if (!best || cents < best.cents) best = { midi: midi, cents: cents };
-  }
-  const scaleCents = best ? best.cents : 999;
-  if (centsSemi <= 25 && scaleCents > centsSemi + 5) return semi;
-  if (best && scaleCents <= 60) return best.midi;
-  return semi;
+function snapKey(key) {
+  if (key && key.steps) return key;
+  return analysisKey(key && key.id ? key.id : "D");
 }
 
 function stepPitch(pitch, key, dir) {
@@ -479,16 +471,9 @@ function abcToken(token, key) {
   const dur = token.slots === 1 ? "" : String(token.slots);
   const tie = token.tie ? "-" : "";
   if (token.midi === null) return "z" + dur + tie;
-  let prefix = "";
-  if (token.head) {
-    const bits = [];
-    if (token.slideFrom != null) bits.push(abcPitch(writtenNear(token.slideFrom, token.midi), key));
-    (token.graces || []).forEach(function (grace) {
-      bits.push(abcPitch(writtenNear(grace.midi, token.midi), key));
-    });
-    if (bits.length) prefix += "{" + bits.join("") + "}";
-    if (token.roll) prefix += "~";
-  }
+  const prefix = token.head ? prefixForFlags(token, function (midi) {
+    return abcPitch(writtenNear(midi, token.midi), key);
+  }) : "";
   return prefix + abcPitch(token.midi, key) + dur + tie;
 }
 
@@ -504,21 +489,7 @@ function placedTime(slot, grid, phase) {
   return timeOfSlot(slot - phase * 2 + grid.offsetBeats * grid.slotsPerBeat, grid.beats, grid.slotsPerBeat);
 }
 
-function buildEvents(notes, grid, phase) {
-  const items = notes.map(function (note, index) {
-    const start = placedSlot(note.start, grid, phase);
-    let stop = placedSlot(note.end, grid, phase);
-    if (stop <= start) stop = start + 1;
-    return {
-      midi: note.midi,
-      a: start,
-      b: stop,
-      note: index,
-      roll: !!note.roll,
-      graces: note.graces || [],
-      slideFrom: note.slideFrom == null ? null : note.slideFrom
-    };
-  });
+function packItems(items) {
   items.sort(function (a, b) { return a.a - b.a; });
   const events = [];
   let cursor = Math.min(0, items[0].a);
@@ -537,6 +508,40 @@ function buildEvents(notes, grid, phase) {
     cursor = stop;
   });
   return { events: events, start: Math.min(0, items[0].a) };
+}
+
+function buildEvents(notes, grid, phase) {
+  const items = notes.map(function (note, index) {
+    const start = placedSlot(note.start, grid, phase);
+    let stop = placedSlot(note.end, grid, phase);
+    if (stop <= start) stop = start + 1;
+    return {
+      midi: note.midi,
+      a: start,
+      b: stop,
+      note: index,
+      roll: !!note.roll,
+      graces: note.graces || [],
+      slideFrom: note.slideFrom == null ? null : note.slideFrom
+    };
+  });
+  return packItems(items);
+}
+
+function eventsFromGrid(notes, grid) {
+  const items = grid.events.map(function (ev) {
+    const src = notes[ev.note] || {};
+    return {
+      midi: src.midi != null ? src.midi : ev.midi,
+      a: ev.a,
+      b: ev.b,
+      note: ev.note,
+      roll: !!src.roll,
+      graces: src.graces || [],
+      slideFrom: src.slideFrom == null ? null : src.slideFrom
+    };
+  });
+  return packItems(items);
 }
 
 function layout(events, slotsPerBar, startSlot) {
@@ -619,7 +624,9 @@ function packageTune(sourceNotes, grid, keyInfo, whistle, phase, octave, id, con
   const sure = confident !== undefined ? confident : !!keyInfo.confident;
   const notes = sourceNotes.map(function (note) {
     const pitch = note.pitch + octave * 12;
-    const midi = note.locked ? Math.round(pitch) : snapPitch(pitch, key, sure);
+    const midi = note.locked
+      ? Math.round(pitch)
+      : (octave === 0 && Number.isFinite(note.midi) ? Math.round(note.midi) : snapPitch(pitch, snapKey(key), sure));
     const cents = Math.abs(midi - pitch) * 100;
     return {
       pitch: note.pitch,
@@ -638,11 +645,18 @@ function packageTune(sourceNotes, grid, keyInfo, whistle, phase, octave, id, con
       slideFrom: note.slideFrom == null ? null : note.slideFrom
     };
   });
-  const built = buildEvents(notes, grid, phase);
+  const useGrid = !!(grid.events && grid.events.length);
+  const built = useGrid ? eventsFromGrid(notes, grid) : buildEvents(notes, grid, phase);
   const laid = layout(built.events, grid.slotsPerBar, built.start);
   laid.tokens.forEach(function (token) {
-    token.start = placedTime(token.slot, grid, phase);
-    token.end = placedTime(token.slot + token.slots, grid, phase);
+    if (useGrid) {
+      const slot = token.slot - (grid.anacrusisSlots || 0);
+      token.start = gridTimeOfSlot(slot, grid.beats, grid.slotsPerBeat, grid.swing || 0);
+      token.end = gridTimeOfSlot(slot + token.slots, grid.beats, grid.slotsPerBeat, grid.swing || 0);
+    } else {
+      token.start = placedTime(token.slot, grid, phase);
+      token.end = placedTime(token.slot + token.slots, grid, phase);
+    }
   });
   if (!laid.bars.length) throw fail("silent");
   const info = grid.info;
@@ -652,13 +666,18 @@ function packageTune(sourceNotes, grid, keyInfo, whistle, phase, octave, id, con
   const quarter = Math.max(40, Math.min(220, Math.round(beatBpm * beatFactor)));
   const label = modeName(key, false);
   const labelEn = modeName(key, true);
-  const slots = notes.map(function (note) { return placedSlot(note.start, grid, phase); });
+  const slots = useGrid
+    ? notes.map(function (note, index) {
+      const ev = grid.events.find(function (item) { return item.note === index; });
+      return ev ? ev.a : placedSlot(note.start, grid, phase);
+    })
+    : notes.map(function (note) { return placedSlot(note.start, grid, phase); });
   return {
     id: id || ("draft-" + Date.now()),
     title: "From a recording",
     titleZh: "录音记谱",
     meter: info.meter,
-    unit: "1/16",
+    unit: grid.triplet ? "1/24" : "1/16",
     key: key.id,
     tempoQ: (info.compound ? "3/8=" : "1/4=") + beatBpm,
     meterLabel: info.meter,
@@ -809,18 +828,27 @@ export function reviseDraft(tune, change) {
     }
   }
   if (!notes.length) throw fail("silent");
-  if (edit.meter) {
-    const rhythm = chooseRhythm(legato(notes), edit.meter);
-    if (!rhythm) throw fail("silent");
-    grid = {
-      beats: rhythm.beats,
-      slotsPerBeat: rhythm.slotsPerBeat,
-      slotsPerBar: rhythm.slotsPerBar,
-      offsetBeats: rhythm.offsetBeats,
-      period: rhythm.period,
-      info: rhythm.info
-    };
+  const structural = !!(
+    edit.note || edit.meter || edit.tempoScale ||
+    typeof edit.phaseDelta === "number" || edit.dropSuspects || edit.notes
+  );
+  if (edit.meter && grid && grid.beats && grid.beats.length >= 2) {
+    const fresh = quantizeNotes(notes.map(function (note) {
+      return {
+        start: note.start,
+        end: note.end,
+        midi: note.pitch,
+        roll: note.roll,
+        graces: note.graces,
+        slideFrom: note.slideFrom
+      };
+    }), grid.beats, { meter: edit.meter });
+    if (!fresh) throw fail("silent");
+    grid = fresh;
     phase = 0;
+  } else if (structural) {
+    grid = Object.assign({}, grid);
+    delete grid.events;
   }
   const next = packageTune(
     notes,
@@ -846,7 +874,9 @@ function gridOf(result) {
     info: result.grid.info,
     phase: result.grid.phase || 0,
     anacrusisSlots: result.grid.anacrusisSlots || 0,
-    swing: result.grid.swing || 0
+    swing: result.grid.swing || 0,
+    triplet: !!result.grid.triplet,
+    events: result.grid.events || null
   };
 }
 

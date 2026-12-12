@@ -76,6 +76,39 @@ function fingeringCost(writtenMidi, whistle) {
   return cost;
 }
 
+const MAJOR_PROFILE = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88];
+const MINOR_PROFILE = [6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17];
+const MIX_PROFILE = [6.35, 2.23, 3.48, 2.33, 4.38, 3.7, 2.2, 5.19, 2.39, 3.66, 4.5, 1.7];
+const DOR_PROFILE = [6.35, 2.2, 3.5, 4.7, 2.4, 3.5, 2.2, 5.19, 2.2, 4.1, 3.4, 1.8];
+
+function profileOf(key) {
+  if (key.mode === "mix") return MIX_PROFILE;
+  if (key.mode === "dor") return DOR_PROFILE;
+  if (key.mode === "minor" || key.minor) return MINOR_PROFILE;
+  return MAJOR_PROFILE;
+}
+
+function pearson(hist, profile, tonic) {
+  let sumX = 0;
+  let sumY = 0;
+  let sumXX = 0;
+  let sumYY = 0;
+  let sumXY = 0;
+  for (let i = 0; i < 12; i++) {
+    const x = hist[(tonic + i) % 12];
+    const y = profile[i];
+    sumX += x;
+    sumY += y;
+    sumXX += x * x;
+    sumYY += y * y;
+    sumXY += x * y;
+  }
+  const num = 12 * sumXY - sumX * sumY;
+  const den = Math.sqrt((12 * sumXX - sumX * sumX) * (12 * sumYY - sumY * sumY));
+  if (!den) return 0;
+  return num / den;
+}
+
 function histOf(notes) {
   const hist = new Array(12).fill(0);
   notes.forEach((note) => {
@@ -95,7 +128,7 @@ export function chooseWhistleAndKey(notes, opts = {}) {
   const hist = histOf(notes);
   const last = notes[notes.length - 1];
   const lastPc = pitchClass(last.midi);
-  let best = null;
+  const ranked = [];
 
   WHISTLES.forEach((whistle) => {
     if (opts.whistleId && whistle.id !== opts.whistleId) return;
@@ -104,6 +137,7 @@ export function chooseWhistleAndKey(notes, opts = {}) {
     let inside = 0;
     let finger = 0;
     let total = 0;
+    let outsideDur = 0;
     notes.forEach((note) => {
       const dur = Math.max(0.05, note.end - note.start);
       total += dur;
@@ -122,39 +156,28 @@ export function chooseWhistleAndKey(notes, opts = {}) {
         weight += w;
         if (key.steps.indexOf((pc - tonic + 12) % 12) >= 0) inScale += w;
       });
-      let score = coverage * 1.4 + (weight ? inScale / weight : 0) - fingerMean * 0.35;
+      outsideDur = weight ? 1 - inScale / weight : 1;
+      let score = coverage * 1.05 + pearson(hist, profileOf(key), tonic) * 1.2 - fingerMean * 0.35 - outsideDur * 0.55;
       if (lastPc === tonic) score += 0.08;
-      if (whistle.prior.indexOf(key.id) >= 0) score += 0.05;
-      // Prefer natural whistle keys slightly for Irish repertoire.
+      if (whistle.prior.indexOf(key.id) >= 0) score += 0.04;
       if (key.mode === "mix" || key.mode === "dor") score += 0.02;
-      if (!best || score > best.score) {
-        best = { whistle, key, score, coverage, inScale: weight ? inScale / weight : 0 };
-      }
+      ranked.push({
+        whistle,
+        key,
+        score,
+        coverage,
+        inScale: weight ? inScale / weight : 0
+      });
     });
   });
 
-  // Second-best margin for confidence.
-  const ranked = [];
-  WHISTLES.forEach((whistle) => {
-    KEYS.forEach((key) => {
-      if (best && best.whistle.id === whistle.id && best.key.id === key.id) return;
-      // cheap score for margin only
-      const tonic = tonicOf(key);
-      let inScale = 0;
-      let weight = 0;
-      hist.forEach((w, pc) => {
-        weight += w;
-        if (key.steps.indexOf((pc - tonic + 12) % 12) >= 0) inScale += w;
-      });
-      ranked.push((weight ? inScale / weight : 0) + (whistle.prior.indexOf(key.id) >= 0 ? 0.05 : 0));
-    });
-  });
-  ranked.sort((a, b) => b - a);
-  const margin = best ? best.score - (ranked[0] || 0) : 0;
+  ranked.sort((a, b) => b.score - a.score);
+  const best = ranked[0] || null;
+  const margin = best && ranked[1] ? best.score - ranked[1].score : (best ? 1 : 0);
   return {
     whistle: best ? best.whistle : WHISTLES[0],
     key: best ? best.key : KEYS[2],
-    confident: margin >= 0.04,
+    confident: margin >= 0.06,
     margin
   };
 }

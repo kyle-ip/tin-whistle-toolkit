@@ -5,9 +5,12 @@ import {
   runPyin,
   runPyinTrack,
   runBasicPitchPacks,
-  runBeats
+  runBeats,
+  beatEnergies,
+  fminForWhistle,
+  likelyAccompanied
 } from "./front.js";
-import { pickLead, leadHypotheses, overlapShare, chromaAgreement, jumpCost } from "./lead.js";
+import { pickLead, leadHypotheses, overlapShare, chromaAgreement, jumpCost, OVERLAP_SHARE } from "./lead.js";
 import { extractOrnaments, applyOrnamentFlags, splitGracesFromTrack } from "./ornament.js";
 import { chooseWhistleAndKey, writeNotes } from "./keyWhistle.js";
 import {
@@ -18,9 +21,13 @@ import {
   anacrusisCandidates,
   guessMeter,
   meterInfo,
-  tempoFit
+  tempoFit,
+  bestDownbeatShift,
+  rotateBeatGrid,
+  tripletShare,
+  medianDiff
 } from "./quantize.js";
-import { rankCandidates, pickVariants } from "./rank.js";
+import { rankCandidates, pickVariants, preferNaturalScale } from "./rank.js";
 import { fingeringFor } from "../fingering.js";
 
 const MIN_NOTES = 4;
@@ -49,33 +56,72 @@ function fingerCost(notes, bell) {
   return sum / notes.length;
 }
 
-function beatSets(beats) {
-  if (!beats || beats.length < 2) return [];
-  const origin = beats[0];
-  function scale(factor) {
-    return beats.map((t) => origin + (t - origin) * factor);
+/**
+ * Tempo octaves stay on the original beat times.
+ * Half tempo keeps every other beat. Double tempo inserts the midpoint.
+ */
+function tempoHypotheses(beats, energies) {
+  const energyAt = (i) => (energies && energies[i]) || 0;
+  const out = [{ scale: 1, beats, energies: energies || [] }];
+  if (beats.length >= 6) {
+    const halfBeats = [];
+    const halfEnergy = [];
+    for (let i = 0; i < beats.length; i += 2) {
+      halfBeats.push(beats[i]);
+      halfEnergy.push(energyAt(i));
+    }
+    if (halfBeats.length >= 2) out.push({ scale: 2, beats: halfBeats, energies: halfEnergy });
   }
-  return [
-    { scale: 1, beats },
-    { scale: 1.5, beats: scale(1.5) },
-    { scale: 2, beats: scale(2) },
-    { scale: 0.5, beats: scale(0.5) }
-  ];
-}
-
-function scaleEnergies(energies, factor, length) {
-  if (!energies || !energies.length) return null;
-  // beatSets keeps the same number of beats and only stretches times — copy by index.
-  const out = new Array(length).fill(0);
-  for (let i = 0; i < length; i++) {
-    out[i] = energies[Math.min(energies.length - 1, i)] || 0;
+  if (beats.length >= 3) {
+    const fast = [beats[0]];
+    const fastE = [energyAt(0)];
+    for (let i = 0; i < beats.length - 1; i++) {
+      fast.push((beats[i] + beats[i + 1]) / 2);
+      fastE.push((energyAt(i) + energyAt(i + 1)) / 2);
+      fast.push(beats[i + 1]);
+      fastE.push(energyAt(i + 1));
+    }
+    out.push({ scale: 0.5, beats: fast, energies: fastE });
   }
   return out;
 }
 
-function materialize(rawNotes, options, track) {
-  const split = track ? splitGracesFromTrack(rawNotes, track) : rawNotes;
-  const { melody, ornaments } = extractOrnaments(split);
+/** Isochronous grid at the note rate, used when the beat tracker locks onto a slower pulse. */
+function ioiBeats(notes) {
+  const gaps = [];
+  for (let i = 1; i < notes.length; i++) {
+    const g = notes[i].start - notes[i - 1].start;
+    if (g > 0.12 && g < 1.2) gaps.push(g);
+  }
+  if (gaps.length < 3) return null;
+  gaps.sort((a, b) => a - b);
+  const med = gaps[Math.floor(gaps.length / 2)];
+  const bpm = 60 / med;
+  if (bpm < 40 || bpm > 220) return null;
+  const spread = gaps[Math.floor(gaps.length * 0.75)] - gaps[Math.floor(gaps.length * 0.25)];
+  if (spread / med > 0.45) return null;
+  const beats = [];
+  const end = notes[notes.length - 1].end + med;
+  for (let t = notes[0].start; t <= end + 1e-6; t += med) beats.push(t);
+  return beats.length >= 4 ? beats : null;
+}
+
+function ornamentLimits(beats) {
+  const period = medianDiff(beats) || 0.5;
+  const eighth = period / 2;
+  const cutMax = Math.min(0.06, Math.max(0.028, eighth * 0.34));
+  const graceMax = Math.min(0.075, Math.max(0.04, eighth * 0.45));
+  return {
+    cutMax,
+    graceMax,
+    frameGraceMin: Math.min(0.03, cutMax * 0.7),
+    frameGraceMax: graceMax
+  };
+}
+
+function materialize(rawNotes, options, track, limits) {
+  const split = track ? splitGracesFromTrack(rawNotes, track, limits || {}) : rawNotes;
+  const { melody, ornaments } = extractOrnaments(split, limits || {});
   const flagged = applyOrnamentFlags(melody, ornaments);
   if (!flagged.length) return null;
   const sounding = flagged.map((n) => ({ midi: n.pitch, start: n.start, end: n.end }));
@@ -170,15 +216,23 @@ export async function analyzeCandidates(samples, sampleRate, options = {}) {
   const wantSolo = !opts.strategy || opts.strategy === "solo";
   const wantLead = !opts.strategy || opts.strategy === "lead";
 
-  const soloRaw = wantSolo ? runPyin(prepared.samples, prepared.sampleRate) : [];
+  const minFreq = fminForWhistle(opts.whistleId);
+  const soloRaw = wantSolo ? runPyin(prepared.samples, prepared.sampleRate, minFreq) : [];
   // Frame track is optional and expensive; use it when we expect ornaments to be buried.
   const track = wantSolo && !opts.region && soloRaw.length >= MIN_NOTES
-    ? runPyinTrack(prepared.samples, prepared.sampleRate)
+    ? runPyinTrack(prepared.samples, prepared.sampleRate, minFreq)
     : null;
   if (opts.onProgress) opts.onProgress(0.3);
 
+  const needLead = wantLead && (
+    opts.strategy === "lead" ||
+    opts.forceBasicPitch ||
+    opts.preferBasicPitch ||
+    opts.requireBasicPitch ||
+    likelyAccompanied(prepared.samples, prepared.sampleRate, soloRaw)
+  );
   let packs = { strict: [], sensitive: [] };
-  if (wantLead) {
+  if (needLead) {
     try {
       packs = await runBasicPitchPacks(prepared.samples, (p) => {
         if (opts.onProgress) opts.onProgress(0.3 + 0.4 * p);
@@ -194,16 +248,17 @@ export async function analyzeCandidates(samples, sampleRate, options = {}) {
   const overlap = overlapShare(polyForOverlap);
   const rhythm = runBeats(prepared.samples, prepared.sampleRate);
   if (!rhythm.beats || rhythm.beats.length < 2) throw fail("silent");
+  const limits = ornamentLimits(rhythm.beats);
 
   const paths = [];
   if (wantSolo && soloRaw.length) {
     paths.push({ strategy: "solo", notes: soloRaw, leadMode: "mono", track });
   }
   if (wantLead) {
-    const polyLists = overlap >= 0.12 ? uniquePoly(packs) : [{ notes: polyForOverlap, tag: "strict", key: "strict" }];
+    const polyLists = overlap >= OVERLAP_SHARE ? uniquePoly(packs) : [{ notes: polyForOverlap, tag: "strict", key: "strict" }];
     polyLists.forEach((pack) => {
       if (!pack.notes || !pack.notes.length) return;
-      const hyps = overlap >= 0.12
+      const hyps = overlap >= OVERLAP_SHARE
         ? leadHypotheses(pack.notes, soloRaw)
         : [{ mode: "highest", notes: pickLead(pack.notes) }];
       hyps.forEach((hyp) => {
@@ -232,64 +287,90 @@ export async function analyzeCandidates(samples, sampleRate, options = {}) {
   });
 
   const meters = opts.meter ? [opts.meter] : METERS;
-  const sets = opts.meter ? [{ scale: 1, beats: rhythm.beats }] : beatSets(rhythm.beats);
+  const sets = opts.meter
+    ? [{ scale: 1, beats: rhythm.beats, energies: rhythm.energies || [] }]
+    : tempoHypotheses(rhythm.beats, rhythm.energies);
   const pool = [];
   const leadPath = uniquePaths.find((path) => path.strategy === "lead");
   const leadStream = leadPath ? leadPath.notes : [];
 
   uniquePaths.forEach((path) => {
-    const made = materialize(path.notes, opts, path.track);
+    const made = materialize(path.notes, opts, path.track, limits);
     if (!made || made.notes.length < minNotes) return;
     const otherStream = path.strategy === "lead" ? soloRaw : leadStream;
     const agreement = otherStream && otherStream.length
       ? chromaAgreement(made.notes, otherStream)
       : 0;
     const leaps = jumpCost(made.notes);
-    // Meter prior from the original beat grid only — scaled beats must not rewrite the guess.
+    // Meter prior from the original beat grid only — doubled or halved beats must not rewrite the guess.
     const guessed = guessMeter(made.notes, rhythm.beats);
+    const notePayload = made.notes.map((n) => ({
+      start: n.start,
+      end: n.end,
+      midi: n.midi,
+      roll: n.roll,
+      graces: n.graces,
+      slideFrom: n.slideFrom
+    }));
+    const pathSets = sets.slice();
+    if (!opts.meter) {
+      const ioi = ioiBeats(made.notes);
+      if (ioi) {
+        pathSets.push({
+          scale: 1,
+          beats: ioi,
+          energies: beatEnergies(prepared.samples, prepared.sampleRate, ioi)
+        });
+      }
+    }
 
-    sets.forEach((set) => {
-      const energies = scaleEnergies(rhythm.energies, set.scale, set.beats.length);
+    pathSets.forEach((set) => {
       const swingEst = opts.meter ? 0 : estimateSwing(made.notes, set.beats);
       const swings = opts.meter ? [0] : (swingEst > 0.25 ? [0, swingEst] : [0]);
       const period = set.beats.length > 1
         ? (set.beats[set.beats.length - 1] - set.beats[0]) / (set.beats.length - 1)
         : 0.5;
+      const useTriplet = !opts.meter && tripletShare(made.notes, set.beats) >= 0.45;
 
       meters.forEach((meter) => {
+        const info = meterInfo(meter);
+        const aligned = bestDownbeatShift(set.beats, set.energies, meter);
+        const rotated = rotateBeatGrid(set.beats, set.energies, aligned.shift);
         const phases = opts.meter ? [0] : anacrusisCandidates(meter);
         let prior = meter === guessed
-          ? 0.16
-          : (meterInfo(meter).compound === meterInfo(guessed).compound ? 0.03 : 0);
-        // Short even-eighth phrases are jigs (6/8), not slip jigs (9/8).
-        if (guessed === "6/8" && meter === "9/8") prior -= 0.1;
-        if (guessed === "6/8" && meter === "6/8") prior += 0.04;
+          ? 0.1
+          : (info.compound === meterInfo(guessed).compound ? 0.02 : 0);
+        if (guessed === "6/8" && meter === "9/8") prior -= 0.08;
+        const tripletFlags = info.compound || !useTriplet ? [false] : [false, true];
         phases.forEach((phase) => {
           swings.forEach((swing) => {
-            const grid = quantizeNotes(
-              made.notes.map((n) => ({ start: n.start, end: n.end, midi: n.midi })),
-              set.beats,
-              { meter, swing, anacrusisSlots: phase }
-            );
-            if (!grid) return;
-            const anacrusisBeats = phase / (grid.slotsPerBeat || 4);
-            pool.push({
-              ...made,
-              strategy: path.strategy,
-              leadMode: path.leadMode,
-              meter,
-              beatScale: set.scale,
-              swing,
-              anacrusisSlots: phase,
-              quantError: quantError(made.notes, set.beats, grid),
-              downbeatFit: downbeatFit(set.beats, energies, meter, anacrusisBeats),
-              tempoFit: tempoFit(period, made.notes, meter),
-              meterPrior: prior,
-              agreement,
-              jumpCost: leaps,
-              grid,
-              overlap,
-              backend: path.strategy === "lead" ? "basic-pitch" : "pyin"
+            tripletFlags.forEach((allowTriplet) => {
+              const grid = quantizeNotes(notePayload, rotated.beats, {
+                meter,
+                swing,
+                anacrusisSlots: phase,
+                allowTriplet
+              });
+              if (!grid) return;
+              const anacrusisBeats = phase / (grid.slotsPerBeat || 4);
+              pool.push({
+                ...made,
+                strategy: path.strategy,
+                leadMode: path.leadMode,
+                meter,
+                beatScale: set.scale,
+                swing,
+                anacrusisSlots: phase,
+                quantError: quantError(made.notes, rotated.beats, grid),
+                downbeatFit: downbeatFit(rotated.beats, rotated.energies, meter, anacrusisBeats),
+                tempoFit: tempoFit(period, made.notes, meter),
+                meterPrior: prior,
+                agreement,
+                jumpCost: leaps,
+                grid,
+                overlap,
+                backend: path.strategy === "lead" ? "basic-pitch" : "pyin"
+              });
             });
           });
         });
@@ -297,7 +378,7 @@ export async function analyzeCandidates(samples, sampleRate, options = {}) {
     });
   });
 
-  const ranked = pickVariants(rankCandidates(pool, overlap), opts.limit || 4);
+  const ranked = pickVariants(preferNaturalScale(rankCandidates(pool, overlap)), opts.limit || 4);
   if (!ranked.length) throw fail("silent");
   if (opts.onProgress) opts.onProgress(1);
   return ranked;

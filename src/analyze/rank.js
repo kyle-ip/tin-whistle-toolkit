@@ -57,11 +57,36 @@ export function rankCandidates(candidates, overlap) {
     .sort((a, b) => b.quality - a.quality);
 }
 
-/** Keep the best overall, the best of the other pitch strategy, then other meters. */
+function pitchKey(item) {
+  const notes = item.notes || [];
+  if (!notes.length) return "";
+  return notes.map((n) => ((Math.round(n.midi) % 12) + 12) % 12).join(",");
+}
+
+/**
+ * If the winner is a stretched beat grid and a natural-tempo twin is almost as good, use the natural one.
+ */
+export function preferNaturalScale(ranked) {
+  if (!ranked.length || ranked[0].beatScale === 1 || !ranked[0].notes || !ranked[0].notes.length) return ranked;
+  const best = ranked[0];
+  const alt = ranked.find((item) =>
+    item !== best &&
+    (item.beatScale || 1) === 1 &&
+    item.meter === best.meter &&
+    item.strategy === best.strategy &&
+    pitchKey(item) === pitchKey(best) &&
+    (best.quality || 0) - (item.quality || 0) < 0.08
+  );
+  if (!alt) return ranked;
+  return [alt].concat(ranked.filter((item) => item !== alt));
+}
+
+/** Keep the best overall, the best of the other pitch strategy, then other meters. Drop same-sounding twins. */
 export function pickVariants(ranked, limit = 4) {
   const out = [];
   const seen = new Set();
-  function add(item) {
+  const heard = new Set();
+  function add(item, allowSamePitches) {
     if (!item) return;
     const key = [
       item.strategy,
@@ -71,15 +96,18 @@ export function pickVariants(ranked, limit = 4) {
       item.swing ? 1 : 0,
       item.anacrusisSlots || 0
     ].join("|");
+    const heardKey = pitchKey(item) ? pitchKey(item) + "|" + item.meter + "|" + item.strategy : "";
     if (seen.has(key)) return;
+    if (!allowSamePitches && heardKey && heard.has(heardKey)) return;
     seen.add(key);
+    if (heardKey) heard.add(heardKey);
     out.push(item);
   }
   if (!ranked.length) return out;
-  add(ranked[0]);
-  add(ranked.find((item) => item.strategy !== ranked[0].strategy));
+  add(ranked[0], true);
+  add(ranked.find((item) => item.strategy !== ranked[0].strategy), true);
   ranked.forEach((item) => {
-    if (out.length < limit) add(item);
+    if (out.length < limit) add(item, false);
   });
   return out;
 }

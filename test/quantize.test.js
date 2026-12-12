@@ -7,7 +7,9 @@ import {
   estimateSwing,
   quantError,
   tempoFit,
-  preferredBeatPeriod
+  preferredBeatPeriod,
+  downbeatFit,
+  bestDownbeatShift
 } from "../src/analyze/quantize.js";
 
 describe("quantizeNotes", () => {
@@ -40,6 +42,36 @@ describe("quantizeNotes", () => {
       notes.push({ start: 0.2 + i * 0.2, end: 0.2 + i * 0.2 + 0.15, midi: 74 });
     }
     assert.equal(guessMeter(notes, beats), "6/8");
+  });
+
+  it("guesses 4/4 for an even eight-note reel", () => {
+    const beats = [0, 0.4, 0.8, 1.2, 1.6];
+    const notes = [];
+    for (let i = 0; i < 8; i++) {
+      notes.push({ start: i * 0.2, end: i * 0.2 + 0.15, midi: 74 });
+    }
+    assert.equal(guessMeter(notes, beats), "4/4");
+  });
+
+  it("guesses 3/4 when long notes land every three beats", () => {
+    const beats = [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5];
+    const durs = [0.45, 0.18, 0.18];
+    const notes = [];
+    for (let i = 0; i < 9; i++) {
+      const start = i * 0.5;
+      notes.push({ start, end: start + durs[i % 3], midi: 74 });
+    }
+    assert.equal(guessMeter(notes, beats), "3/4");
+  });
+
+  it("guesses 2/4 when accents alternate strong-weak", () => {
+    const beats = [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5];
+    const notes = [];
+    for (let i = 0; i < 8; i++) {
+      const start = i * 0.5;
+      notes.push({ start, end: start + (i % 2 === 0 ? 0.42 : 0.16), midi: 74 });
+    }
+    assert.equal(guessMeter(notes, beats), "2/4");
   });
 });
 
@@ -86,6 +118,23 @@ describe("quantError", () => {
     const grid = quantizeNotes(notes, beats, { meter: "4/4" });
     const err = quantError(notes, beats, grid);
     assert.ok(err < 0.15);
+  });
+});
+
+describe("downbeatFit", () => {
+  it("scores only the phase it is given", () => {
+    const beats = [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5];
+    const energies = [1, 0.2, 0.2, 0.2, 1, 0.2, 0.2, 0.2];
+    const onBeat = downbeatFit(beats, energies, "4/4", 0);
+    const offBeat = downbeatFit(beats, energies, "4/4", 1);
+    assert.ok(onBeat > offBeat);
+    assert.equal(bestDownbeatShift(beats, energies, "4/4").shift, 0);
+  });
+
+  it("rotates the search onto a later strong beat", () => {
+    const beats = [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5];
+    const energies = [0.2, 1, 0.2, 0.2, 0.2, 1, 0.2, 0.2];
+    assert.equal(bestDownbeatShift(beats, energies, "4/4").shift, 1);
   });
 });
 

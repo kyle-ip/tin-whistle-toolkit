@@ -12,6 +12,7 @@ const FRAME_GRACE_MAX = 0.06;
  */
 export function extractOrnaments(notes, opts = {}) {
   const cutMax = opts.cutMax == null ? CUT_MAX : opts.cutMax;
+  const graceMax = opts.graceMax == null ? GRACE_MAX : opts.graceMax;
   const list = notes.slice().sort((a, b) => a.start - b.start).map((n) => ({
     start: n.start,
     end: n.end,
@@ -45,8 +46,8 @@ export function extractOrnaments(notes, opts = {}) {
     // Roll: long (or previous) + short upper + short lower + same pitch continues.
     if (
       next && next2 &&
-      dur <= GRACE_MAX &&
-      (next.end - next.start) <= GRACE_MAX &&
+      dur <= graceMax &&
+      (next.end - next.start) <= graceMax &&
       prev &&
       Math.round(prev.midi) === Math.round(next2.midi) &&
       (Math.round(note.midi) - Math.round(prev.midi) === 2 || Math.round(note.midi) - Math.round(prev.midi) === 1) &&
@@ -65,6 +66,35 @@ export function extractOrnaments(notes, opts = {}) {
       continue;
     }
 
+    // Cut/tap interrupting a held pitch, before the leading-grace rule,
+    // so the two halves of the held note are joined back together.
+    const neighborScale = Math.max(
+      prev ? prev.end - prev.start : 0,
+      next ? next.end - next.start : 0
+    );
+    const smearedGrace = neighborScale > 0 && dur <= Math.min(0.22, neighborScale * 0.45) && dur >= 0.03;
+    const nextDur = next ? next.end - next.start : 0;
+    const graceBeforeReturn = !!(
+      next2 && next &&
+      Math.round(next2.midi) === Math.round(note.midi) &&
+      nextDur <= Math.max(graceMax, 0.05)
+    );
+    if (!graceBeforeReturn && (dur <= graceMax || smearedGrace) && prev && next && Math.round(prev.midi) === Math.round(next.midi)) {
+      const interval = Math.round(note.midi) - Math.round(prev.midi);
+      if (interval === 2 || interval === 1) {
+        ornaments.push({ type: "cut", at: melody.length - 1, midi: Math.round(note.midi), start: note.start, end: note.end });
+        prev.end = Math.max(prev.end, next.end);
+        i += 2;
+        continue;
+      }
+      if (interval === -2 || interval === -1) {
+        ornaments.push({ type: "tap", at: melody.length - 1, midi: Math.round(note.midi), start: note.start, end: note.end });
+        prev.end = Math.max(prev.end, next.end);
+        i += 2;
+        continue;
+      }
+    }
+
     if (dur <= cutMax && next) {
       const self = Math.round(note.midi);
       const nextMidi = Math.round(next.midi);
@@ -81,24 +111,17 @@ export function extractOrnaments(notes, opts = {}) {
       }
     }
 
-    // Cut/tap interrupting a held pitch: short neighbor between two same-pitch notes.
-    if (dur <= GRACE_MAX && prev && next && Math.round(prev.midi) === Math.round(next.midi)) {
-      const interval = Math.round(note.midi) - Math.round(prev.midi);
-      if (interval === 2 || interval === 1) {
-        ornaments.push({ type: "cut", at: melody.length - 1, midi: Math.round(note.midi), start: note.start, end: note.end });
-        prev.end = Math.max(prev.end, next.end);
-        i += 2;
-        continue;
-      }
-      if (interval === -2 || interval === -1) {
-        ornaments.push({ type: "tap", at: melody.length - 1, midi: Math.round(note.midi), start: note.start, end: note.end });
-        prev.end = Math.max(prev.end, next.end);
-        i += 2;
-        continue;
-      }
-    }
-
     if (dur < 0.03) {
+      i += 1;
+      continue;
+    }
+    if (
+      prev &&
+      Math.round(prev.midi) === Math.round(note.midi) &&
+      note.start - prev.end < 0.075 &&
+      note.start >= prev.end - 0.02
+    ) {
+      prev.end = Math.max(prev.end, note.end);
       i += 1;
       continue;
     }
@@ -119,20 +142,20 @@ export function extractOrnaments(notes, opts = {}) {
  * track: { times, f0, voiced } from pYIN track().
  * Returns notes with short neighbors split out so extractOrnaments can mark them.
  */
-export function splitGracesFromTrack(notes, track) {
+export function splitGracesFromTrack(notes, track, opts = {}) {
   if (!notes.length || !track || !track.times || !track.times.length) {
     return notes.map((n) => ({ ...n }));
   }
   const hop = track.times.length > 1 ? track.times[1] - track.times[0] : 0.01;
   const out = [];
   notes.forEach((note) => {
-    const pieces = splitOneNote(note, track, hop);
+    const pieces = splitOneNote(note, track, hop, opts);
     pieces.forEach((p) => out.push(p));
   });
   return out;
 }
 
-function splitOneNote(note, track, hop) {
+function splitOneNote(note, track, hop, opts) {
   const i0 = frameIndex(track.times, note.start);
   const i1 = frameIndex(track.times, note.end);
   if (i1 - i0 < 4) return [{ ...note }];
@@ -152,7 +175,7 @@ function splitOneNote(note, track, hop) {
     const m = midis[k];
     if (!Number.isFinite(m)) {
       if (runStart >= 0) {
-        maybePushBlip(blips, runStart, k - 1, runMidi, main, hop, note.start + runStart * hop);
+        maybePushBlip(blips, runStart, k - 1, runMidi, main, hop, note.start + runStart * hop, opts);
         runStart = -1;
         runMidi = null;
       }
@@ -165,25 +188,24 @@ function splitOneNote(note, track, hop) {
         runStart = k;
         runMidi = rounded;
       } else if (runMidi !== rounded) {
-        maybePushBlip(blips, runStart, k - 1, runMidi, main, hop, note.start + runStart * hop);
+        maybePushBlip(blips, runStart, k - 1, runMidi, main, hop, note.start + runStart * hop, opts);
         runStart = k;
         runMidi = rounded;
       }
     } else if (runStart >= 0) {
-      maybePushBlip(blips, runStart, k - 1, runMidi, main, hop, note.start + runStart * hop);
+      maybePushBlip(blips, runStart, k - 1, runMidi, main, hop, note.start + runStart * hop, opts);
       runStart = -1;
       runMidi = null;
     }
   }
   if (runStart >= 0) {
-    maybePushBlip(blips, runStart, midis.length - 1, runMidi, main, hop, note.start + runStart * hop);
+    maybePushBlip(blips, runStart, midis.length - 1, runMidi, main, hop, note.start + runStart * hop, opts);
   }
 
   if (!blips.length) return [{ ...note }];
 
-  // Prefer a cut+tap pair (roll) near the middle; else first clear blip.
-  const roll = findRollPair(blips);
-  const use = roll || [blips[0]];
+  // Keep every short neighbor. extractOrnaments decides cut, tap, or roll.
+  const use = blips;
   const parts = [];
   let cursor = note.start;
   use.forEach((blip) => {
@@ -217,23 +239,16 @@ function splitOneNote(note, track, hop) {
   return parts.length ? parts : [{ ...note }];
 }
 
-function maybePushBlip(blips, k0, k1, midi, main, hop, start) {
+function maybePushBlip(blips, k0, k1, midi, main, hop, start, opts = {}) {
   const dur = (k1 - k0 + 1) * hop;
-  if (dur < FRAME_GRACE_MIN || dur > FRAME_GRACE_MAX) return;
+  const minDur = opts.frameGraceMin == null ? FRAME_GRACE_MIN : opts.frameGraceMin;
+  const maxDur = opts.frameGraceMax == null ? FRAME_GRACE_MAX : opts.frameGraceMax;
+  if (dur < minDur || dur > maxDur) return;
   // Skip only the first frame (attack noise); onset cuts of a few frames are kept.
   if (k0 < 1) return;
   const interval = midi - main;
   if (Math.abs(interval) < 1 || Math.abs(interval) > 2) return;
   blips.push({ start, end: start + dur, midi, interval });
-}
-
-function findRollPair(blips) {
-  for (let i = 0; i < blips.length - 1; i++) {
-    const a = blips[i];
-    const b = blips[i + 1];
-    if (a.interval > 0 && b.interval < 0 && b.start - a.end < 0.04) return [a, b];
-  }
-  return null;
 }
 
 function frameIndex(times, t) {

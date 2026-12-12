@@ -19,8 +19,8 @@
     "build": "vite build",
     "build:pages": "vite build",
     "preview": "vite preview",
-    "test": "node --test test/metrics.test.js test/lead.test.js test/ornament.test.js test/keyWhistle.test.js test/quantize.test.js test/rank.test.js test/evaluate.test.js test/apply.test.js test/audio.test.js",
-    "test:unit": "node --test test/metrics.test.js test/lead.test.js test/ornament.test.js test/keyWhistle.test.js test/quantize.test.js test/rank.test.js test/evaluate.test.js test/apply.test.js",
+    "test": "node --test test/metrics.test.js test/lead.test.js test/ornament.test.js test/ornaments.test.js test/melody.test.js test/keyWhistle.test.js test/quantize.test.js test/rank.test.js test/evaluate.test.js test/apply.test.js test/audio.test.js",
+    "test:unit": "node --test test/metrics.test.js test/lead.test.js test/ornament.test.js test/ornaments.test.js test/melody.test.js test/keyWhistle.test.js test/quantize.test.js test/rank.test.js test/evaluate.test.js test/apply.test.js",
     "test:audio": "node --test --test-timeout=400000 test/audio.test.js"
   },
   "engines": {

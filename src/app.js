@@ -1,6 +1,7 @@
 import { WhistleI18n } from "./i18n.js";
 import { WHISTLE_TUNES } from "./tunes.js";
 import { WhistleAudio } from "./audio.js";
+import { perform, takePass } from "./melody.js";
 import {
   fingeringFor,
   holesLabel,
@@ -12,10 +13,26 @@ import {
   parseLine,
   renderBars,
   degreeOf,
+  jianpuOf,
   slurSpans,
   drawSlurs
 } from "./numbered.js";
 import { renderHoleLine, paintTubes } from "./holesheet.js";
+import {
+  cloneOrnaments,
+  emptyOrnaments,
+  toggleOrnament,
+  neighborMidi,
+  formatScore,
+  collectMarks,
+  appendHighMarks,
+  appendBeforeMarks,
+  appendAfterMarks,
+  appendPrivateMarks,
+  hasPrivateMark,
+  ornamentCellClass,
+  applyDerived
+} from "./ornaments.js";
 import { transcribeAudioBuffer, reviseDraft, retranscribeSpan, TRANSCRIBE_KEYS } from "./transcribe.js";
 import { buildLlmMessages, parseLlmResponse } from "./llm/prompt.js";
 import { preparePlan, applyPrepared } from "./llm/apply.js";
@@ -85,7 +102,6 @@ const Whistle = {
     renderedTune: "",
     bpm: 90,
     meter: "4/4",
-    playMelody: localStorage.getItem("whistle-melody") !== "0",
     countIn: true,
     autoScroll: false,
     playing: false,
@@ -108,14 +124,22 @@ const Whistle = {
     draftRate: 0,
     folderNote: "",
     views: loadViews(),
-    metroTimer: 0,
+    playTimer: 0,
+    clicking: false,
+    clickTimer: 0,
+    clickToken: 0,
+    clickStart: 0,
     metroTuneId: "",
     metroOpen: false,
     draftTempoScale: 1,
     printing: false,
     llmOpen: false,
     llm: null,
-    undoTune: null
+    undoTune: null,
+    bars: [],
+    ornamentEdits: new Map(),
+    ornamentUndo: [],
+    ornamentRedo: []
   };
 
   // A4 content (~210mm − 24mm margins) minus paper padding; keep a little slack
@@ -123,6 +147,8 @@ const Whistle = {
   const PRINT_STAFF_WIDTH = 640;
 
   let draftPlay = null;
+  let noteMenuState = null;
+  let menuLock = 0;
 
   const $ = function (id) { return document.getElementById(id); };
 
@@ -186,10 +212,6 @@ const Whistle = {
       select.appendChild(opt);
     }
     select.value = meter;
-  }
-
-  function quarterBpm() {
-    return state.bpm * (metroInfo().beatLen / 0.25);
   }
 
   function feltBpm() {
@@ -280,39 +302,45 @@ const Whistle = {
               '<option value="69"></option>' +
             "</select></label>" +
           '<div class="end-actions">' +
-            '<button type="button" id="llm-settings" class="ghost"></button>' +
-            '<button type="button" id="pdf" class="ghost"></button>' +
+            '<div class="menu-pop align-end">' +
+              '<button type="button" id="file-menu" class="ghost" aria-haspopup="true" aria-expanded="false" aria-controls="file-menu-list"></button>' +
+              '<div id="file-menu-list" class="menu-list" hidden role="menu">' +
+                '<button type="button" id="pdf" role="menuitem"></button>' +
+                '<button type="button" id="abc" role="menuitem"></button>' +
+                '<button type="button" id="llm-settings" role="menuitem"></button>' +
+              "</div>" +
+            "</div>" +
             '<button type="button" id="lang" class="ghost" hidden></button>' +
           "</div>" +
         "</div>" +
         '<div class="metro-panel" id="metro-panel" hidden>' +
           '<div class="metro" id="metro">' +
-            '<label class="field"><span id="meter-name"></span>' +
-              '<select id="metro-meter"></select></label>' +
-            '<label class="field"><span id="tempo-name"></span>' +
-              '<input id="tempo" type="number" min="30" max="220" step="1">' +
-              '<span id="tempo-read"></span></label>' +
-            '<label class="check"><input id="play-melody" type="checkbox"> <span id="melody-name"></span></label>' +
-            '<label class="check"><input id="count-in" type="checkbox" checked> <span id="count-name"></span></label>' +
-            '<label class="check"><input id="auto-scroll" type="checkbox"> <span id="auto-scroll-name"></span></label>' +
-            '<button type="button" id="play" class="primary" aria-pressed="false"></button>' +
-            '<button type="button" id="draft-play" hidden></button>' +
-            '<button type="button" id="loop" aria-pressed="false"></button>' +
-            '<span id="loop-label"></span>' +
+            '<div class="metro-group" id="beat-group" role="group">' +
+              '<label class="field"><span id="meter-name"></span>' +
+                '<select id="metro-meter"></select></label>' +
+              '<label class="field"><span id="tempo-name"></span>' +
+                '<input id="tempo" type="number" min="30" max="220" step="1">' +
+                '<span id="tempo-read"></span></label>' +
+              '<button type="button" id="click" aria-pressed="false"></button>' +
+            "</div>" +
+            '<div class="metro-group" id="melody-group" role="group">' +
+              '<button type="button" id="play" class="primary" aria-pressed="false"></button>' +
+              '<button type="button" id="draft-play" hidden></button>' +
+              '<button type="button" id="loop" aria-pressed="false"></button>' +
+              '<span id="loop-label"></span>' +
+              '<div class="menu-pop">' +
+                '<button type="button" id="play-options" aria-haspopup="true" aria-expanded="false" aria-controls="play-options-list"></button>' +
+                '<div id="play-options-list" class="menu-list" hidden role="menu">' +
+                  '<button type="button" id="count-in" role="menuitemcheckbox" aria-checked="true"></button>' +
+                  '<button type="button" id="auto-scroll" role="menuitemcheckbox" aria-checked="false"></button>' +
+                "</div>" +
+              "</div>" +
+            "</div>" +
           "</div>" +
         "</div>" +
         '<div class="now" id="now">' +
           '<div id="now-holes"></div>' +
-          '<div class="now-copy"><p id="now-kicker"></p><p id="now-name"></p><p id="now-sub"></p>' +
-            '<div id="now-edit" class="now-edit" hidden>' +
-              '<button type="button" id="note-up"></button>' +
-              '<button type="button" id="note-down"></button>' +
-              '<button type="button" id="note-octave-up"></button>' +
-              '<button type="button" id="note-octave-down"></button>' +
-              '<button type="button" id="note-delete"></button>' +
-              '<button type="button" id="note-merge"></button>' +
-              '<button type="button" id="note-alt" hidden></button>' +
-            "</div></div>" +
+          '<div class="now-copy"><p id="now-kicker"></p><p id="now-name"></p><p id="now-sub"></p></div>' +
         "</div>" +
       "</header>" +
       '<main id="main"></main>' +
@@ -359,7 +387,9 @@ const Whistle = {
           "</div>" +
           '<button type="button" class="transcribe-cancel" id="llm-close"></button>' +
         "</div>" +
-      "</div>";
+      "</div>" +
+      '<div id="note-menu" class="menu-list note-menu" hidden role="menu"></div>' +
+      '<div id="note-submenu" class="menu-list note-menu" hidden role="menu"></div>';
     $("home").href = homeHref;
     const meterSelect = $("metro-meter");
     METERS.forEach(function (meter) {
@@ -390,9 +420,8 @@ const Whistle = {
     });
     $("tempo").value = String(state.bpm);
     $("bell").value = String(state.bell);
-    $("play-melody").checked = state.playMelody;
-    $("count-in").checked = state.countIn;
-    $("auto-scroll").checked = state.autoScroll;
+    $("count-in").setAttribute("aria-checked", state.countIn ? "true" : "false");
+    $("auto-scroll").setAttribute("aria-checked", state.autoScroll ? "true" : "false");
     syncTuneChrome();
   }
 
@@ -403,6 +432,7 @@ const Whistle = {
     $("metro-toggle").hidden = !open;
     $("now").hidden = !open;
     $("pdf").hidden = !open;
+    $("abc").hidden = !open;
     $("brand-sub").hidden = !open;
     $("metro-panel").hidden = !open || !state.metroOpen;
     document.body.classList.toggle("is-index", pageKind === "index" && !state.draft);
@@ -455,27 +485,21 @@ const Whistle = {
     options[3].textContent = strings.whistleG;
     options[4].textContent = strings.whistleF;
     options[5].textContent = strings.whistleA;
-    ["note-up", "note-down", "note-octave-up", "note-octave-down", "note-delete", "note-merge", "note-alt"].forEach(function (id) {
-      const button = $(id);
-      const key = id === "note-up" ? "noteUp"
-        : id === "note-down" ? "noteDown"
-        : id === "note-octave-up" ? "noteOctaveUp"
-        : id === "note-octave-down" ? "noteOctaveDown"
-        : id === "note-delete" ? "noteDelete"
-        : id === "note-alt" ? "noteAlt"
-        : "noteMerge";
-      if (button) button.textContent = strings[key];
-    });
     $("metro-toggle").textContent = strings.metro;
     $("metro-toggle").setAttribute("aria-expanded", state.metroOpen ? "true" : "false");
     $("metro-toggle").setAttribute("aria-pressed", state.metroOpen ? "true" : "false");
     $("meter-name").textContent = strings.metroMeter;
     $("tempo-name").textContent = strings.tempo;
-    $("melody-name").textContent = strings.playMelody;
-    $("count-name").textContent = strings.countIn;
+    $("beat-group").setAttribute("aria-label", strings.beatGroup);
+    $("melody-group").setAttribute("aria-label", strings.melodyGroup);
     $("metro-panel").hidden = !sheetOpen() || !state.metroOpen;
     $("loop").textContent = strings.loop;
-    $("auto-scroll-name").textContent = strings.autoScroll;
+    $("file-menu").textContent = strings.moreMenu;
+    $("play-options").textContent = strings.playOptions;
+    $("count-in").textContent = strings.countIn;
+    $("count-in").setAttribute("aria-checked", state.countIn ? "true" : "false");
+    $("auto-scroll").textContent = strings.autoScroll;
+    $("auto-scroll").setAttribute("aria-checked", state.autoScroll ? "true" : "false");
     const draftPlayBtn = $("draft-play");
     if (draftPlayBtn) {
       draftPlayBtn.hidden = !sheetOpen() || !state.draft || !state.draftAudio;
@@ -504,8 +528,10 @@ const Whistle = {
       $("home").setAttribute("aria-label", state.libraryOpen ? strings.heroClose : strings.brand);
     }
     if (sheetOpen() && tune()) {
+      $("abc").textContent = strings.exportAbc;
       $("pdf").textContent = strings.export + (viewsLabel() ? " · " + viewsLabel() : "");
       updatePlay();
+      updateClick();
       updateTempo();
       paintLoop();
     }
@@ -574,27 +600,15 @@ const Whistle = {
 
   function buildStaffNumEl(note) {
     const el = document.createElement("div");
-    el.className = "staff-num" + (note.rest ? " rest" : "") + (note.graces && note.graces.length ? " has-grace" : "") + (note.unsure && !note.rest ? " is-unsure" : "") + (note.suspect && !note.rest ? " is-suspect" : "");
+    el.className = "staff-num" + (note.rest ? " rest" : "") + ornamentCellClass(note) + (note.unsure && !note.rest ? " is-unsure" : "") + (note.suspect && !note.rest ? " is-suspect" : "");
     el.dataset.i = String(note.i);
     const high = document.createElement("div");
     high.className = "staff-num-high";
-    if (note.roll) {
-      const roll = document.createElement("span");
-      roll.className = "roll";
-      roll.textContent = "~";
-      high.appendChild(roll);
-    }
+    appendHighMarks(high, note);
     if (note.oct > 0) high.appendChild(document.createTextNode(new Array(note.oct + 1).join("·")));
     const fig = document.createElement("div");
     fig.className = "staff-num-fig";
-    if (note.graces && note.graces.length) {
-      note.graces.forEach(function (g) {
-        const grace = document.createElement("span");
-        grace.className = "grace";
-        grace.textContent = (g.acc || "") + g.num;
-        fig.appendChild(grace);
-      });
-    }
+    appendBeforeMarks(fig, note);
     if (note.acc) {
       const acc = document.createElement("span");
       acc.className = "acc";
@@ -605,6 +619,7 @@ const Whistle = {
     num.className = "num";
     num.textContent = note.num;
     fig.appendChild(num);
+    appendAfterMarks(fig, note);
     if (note.aug) {
       const aug = document.createElement("span");
       aug.className = "aug";
@@ -665,6 +680,7 @@ const Whistle = {
       return;
     }
     paintStaffNumbersIn(host, ensureStaffNumLayer(host));
+    markSelection();
   }
 
   // Print cannot break a single tall SVG mid-page. Split each abcjs system into its
@@ -719,16 +735,66 @@ const Whistle = {
     staff.appendChild(fragment);
   }
 
+  function hidePrivateAnnotations(root) {
+    if (!root) return;
+    root.querySelectorAll(".abcjs-annotation").forEach(function (node) {
+      if ((node.textContent || "").indexOf("@") >= 0) node.style.display = "none";
+    });
+  }
+
+  function clearStaffMarks() {
+    document.querySelectorAll(".staff-orn-layer").forEach(function (layer) { layer.remove(); });
+  }
+
+  function paintStaffMarksIn(host, layer) {
+    layer.replaceChildren();
+    const hr = host.getBoundingClientRect();
+    state.notes.forEach(function (note) {
+      if (!hasPrivateMark(note) || !note.svg || !host.contains(note.svg)) return;
+      const head = note.svg.querySelector(".abcjs-notehead") || note.svg;
+      const r = head.getBoundingClientRect();
+      if (r.width === 0 && r.height === 0) return;
+      const el = document.createElement("div");
+      el.className = "staff-orn";
+      appendPrivateMarks(el, note);
+      const x = r.left + r.width / 2 - hr.left + host.scrollLeft;
+      const y = r.top - hr.top + host.scrollTop - 2;
+      el.style.left = (hr.width ? (x / hr.width) * 100 : 0) + "%";
+      el.style.top = (hr.height ? (y / hr.height) * 100 : 0) + "%";
+      layer.appendChild(el);
+    });
+  }
+
+  function paintStaffMarks() {
+    clearStaffMarks();
+    if (!sheetOpen() || !state.views.staff || isCombinedStaffJianpu()) return;
+    const host = $("staff");
+    if (!host) return;
+    const systems = host.querySelectorAll(".staff-system");
+    const targets = systems.length ? Array.prototype.slice.call(systems) : [host];
+    targets.forEach(function (sys) {
+      const layer = document.createElement("div");
+      layer.className = "staff-orn-layer";
+      sys.appendChild(layer);
+      paintStaffMarksIn(sys, layer);
+    });
+  }
+
   function scheduleStaffNumbers() {
     if (state.printing) {
       paintStaffNumbers();
+      paintStaffMarks();
       return;
     }
     window.requestAnimationFrame(function () {
       paintStaffNumbers();
+      paintStaffMarks();
       if (document.fonts && document.fonts.ready) {
         document.fonts.ready.then(function () {
-          if (!state.printing) paintStaffNumbers();
+          if (!state.printing) {
+            paintStaffNumbers();
+            paintStaffMarks();
+          }
         });
       }
     });
@@ -937,6 +1003,304 @@ const Whistle = {
     return button;
   }
 
+  function closePopMenus() {
+    document.querySelectorAll(".menu-pop .menu-list").forEach(function (list) {
+      list.hidden = true;
+      const button = list.parentElement && list.parentElement.querySelector(":scope > button");
+      if (button) button.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  function holdMenus() {
+    menuLock += 1;
+    window.requestAnimationFrame(function () { menuLock -= 1; });
+  }
+
+  function closeNoteMenu() {
+    if (menuLock) return;
+    noteMenuState = null;
+    const menu = $("note-menu");
+    const sub = $("note-submenu");
+    if (menu) {
+      menu.hidden = true;
+      menu.replaceChildren();
+    }
+    if (sub) {
+      sub.hidden = true;
+      sub.replaceChildren();
+    }
+  }
+
+  function closeMenus() {
+    closePopMenus();
+    closeNoteMenu();
+  }
+
+  function togglePop(buttonId, listId) {
+    const list = $(listId);
+    const button = $(buttonId);
+    if (!list || !button) return;
+    const willOpen = list.hidden;
+    closePopMenus();
+    closeNoteMenu();
+    if (!willOpen) return;
+    list.hidden = false;
+    button.setAttribute("aria-expanded", "true");
+  }
+
+  function menuSep() {
+    const sep = document.createElement("div");
+    sep.className = "menu-sep";
+    sep.setAttribute("role", "separator");
+    return sep;
+  }
+
+  function menuButton(label, onClick, opts) {
+    const options = opts || {};
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    if (options.id) button.id = options.id;
+    if (options.title) button.title = options.title;
+    if (options.sub) {
+      button.classList.add("has-sub");
+      button.setAttribute("aria-haspopup", "true");
+    }
+    if (options.check) {
+      button.setAttribute("role", "menuitemcheckbox");
+      button.setAttribute("aria-checked", options.checked ? "true" : "false");
+    } else {
+      button.setAttribute("role", "menuitem");
+    }
+    if (options.disabled) button.disabled = true;
+    button.addEventListener("click", function (event) {
+      event.stopPropagation();
+      if (!options.keep) closeMenus();
+      onClick();
+    });
+    return button;
+  }
+
+  function placeFixed(el, x, y) {
+    el.hidden = false;
+    el.style.visibility = "hidden";
+    el.style.left = "0px";
+    el.style.top = "0px";
+    const rect = el.getBoundingClientRect();
+    let left = x;
+    let top = y;
+    if (left + rect.width > window.innerWidth - 8) left = Math.max(8, window.innerWidth - rect.width - 8);
+    if (top + rect.height > window.innerHeight - 8) top = Math.max(8, window.innerHeight - rect.height - 8);
+    el.style.left = Math.round(left) + "px";
+    el.style.top = Math.round(top) + "px";
+    el.style.visibility = "";
+  }
+
+  function placeSubmenu(el, anchor) {
+    el.hidden = false;
+    el.style.visibility = "hidden";
+    el.style.left = "0px";
+    el.style.top = "0px";
+    const rect = el.getBoundingClientRect();
+    const host = anchor.getBoundingClientRect();
+    let left = host.right - 4;
+    if (left + rect.width > window.innerWidth - 8) left = host.left - rect.width + 4;
+    if (left < 8) left = 8;
+    let top = host.top;
+    if (top + rect.height > window.innerHeight - 8) top = Math.max(8, window.innerHeight - rect.height - 8);
+    el.style.left = Math.round(left) + "px";
+    el.style.top = Math.round(top) + "px";
+    el.style.visibility = "";
+  }
+
+  function hideSubmenu() {
+    if (!noteMenuState) return;
+    noteMenuState.submenu = false;
+    const sub = $("note-submenu");
+    if (sub) sub.hidden = true;
+  }
+
+  function ornamentItems(note) {
+    const strings = t();
+    const marks = note.ornaments || emptyOrnaments();
+    const spans = slurSpans(state.notes).filter(function (span) { return span.type === "slur"; });
+    const inSlur = spans.some(function (span) { return note.i >= span.from && note.i <= span.to; });
+    const shortNote = note.duration < 0.375;
+    let lowBell = false;
+    if (note.midi != null && state.keyInfo) {
+      const info = Whistle.fingeringFor(note.midi, state.bell, {
+        flats: state.keyInfo.flats,
+        sameHoles: true
+      });
+      lowBell = info.playable && info.interval === 0;
+    }
+    let next = note.i + 1;
+    while (next < state.notes.length && state.notes[next].rest) next += 1;
+    return [
+      { kind: "tongue", label: strings.ornTongue, checked: !!marks.tongue },
+      { kind: "slur", label: strings.ornSlur, checked: inSlur, disabled: next >= state.notes.length && !inSlur },
+      { kind: "upperCut", label: strings.ornUpper, checked: !!marks.upperCut },
+      { kind: "lowerCut", label: strings.ornLower, checked: !!marks.lowerCut },
+      { kind: "tap", label: strings.ornTap, checked: !!marks.tap },
+      { kind: "long", label: strings.ornRoll, title: shortNote ? strings.ornRollHint : "", checked: marks.roll === "long" },
+      { kind: "short", label: strings.ornShort, title: shortNote ? strings.ornRollHint : "", checked: marks.roll === "short" },
+      { kind: "slide", label: strings.ornSlide, checked: !!marks.slide },
+      { kind: "fall", label: strings.ornFall, checked: !!marks.fall },
+      { kind: "crann", label: strings.ornCrann, title: lowBell ? "" : strings.ornCrannHint, checked: !!marks.crann },
+      { sep: true },
+      { kind: "reset", label: strings.ornReset, check: false, disabled: state.ornamentEdits.size === 0 }
+    ];
+  }
+
+  function fillOrnamentMenu(host, note) {
+    host.replaceChildren();
+    ornamentItems(note).forEach(function (item) {
+      if (item.sep) {
+        host.appendChild(menuSep());
+        return;
+      }
+      host.appendChild(menuButton(item.label, function () {
+        onOrnament(item.kind);
+      }, {
+        title: item.title,
+        check: item.check !== false,
+        checked: !!item.checked,
+        disabled: !!item.disabled,
+        keep: true
+      }));
+    });
+  }
+
+  function openSubmenu(anchor) {
+    const sub = $("note-submenu");
+    const note = noteMenuState && state.notes[noteMenuState.index];
+    if (!sub || !note) return;
+    fillOrnamentMenu(sub, note);
+    placeSubmenu(sub, anchor);
+  }
+
+  function paintNoteMenu() {
+    const menu = $("note-menu");
+    const sub = $("note-submenu");
+    if (!noteMenuState || !menu || !sub) return;
+    const note = state.notes[noteMenuState.index];
+    if (!note) {
+      noteMenuState = null;
+      menu.hidden = true;
+      sub.hidden = true;
+      return;
+    }
+    const strings = t();
+    const index = note.i;
+    const editable = !!(state.draft && note.src >= 0);
+    menu.replaceChildren();
+    if (note.rest) {
+      sub.hidden = true;
+      if (!editable) {
+        noteMenuState = null;
+        menu.hidden = true;
+        return;
+      }
+      menu.appendChild(menuButton(strings.noteDelete, function () { editSelected("delete", 1, index); }));
+      menu.appendChild(menuButton(strings.noteMerge, function () { editSelected("merge", 1, index); }));
+      placeFixed(menu, noteMenuState.x, noteMenuState.y);
+      return;
+    }
+    if (!editable) {
+      sub.hidden = true;
+      fillOrnamentMenu(menu, note);
+      placeFixed(menu, noteMenuState.x, noteMenuState.y);
+      return;
+    }
+    [
+      [strings.noteUp, "step", 1],
+      [strings.noteDown, "step", -1],
+      [strings.noteOctaveUp, "octave", 1],
+      [strings.noteOctaveDown, "octave", -1]
+    ].forEach(function (item) {
+      const button = menuButton(item[0], function () { editSelected(item[1], item[2], index); });
+      button.addEventListener("mouseenter", hideSubmenu);
+      menu.appendChild(button);
+    });
+    const source = state.draft.draft && note.src >= 0 ? state.draft.draft.notes[note.src] : null;
+    if (source && source.alt != null) {
+      const alt = menuButton(strings.noteAlt, function () { editSelected("alt", 1, index); });
+      alt.addEventListener("mouseenter", hideSubmenu);
+      menu.appendChild(alt);
+    }
+    const del = menuButton(strings.noteDelete, function () { editSelected("delete", 1, index); });
+    const merge = menuButton(strings.noteMerge, function () { editSelected("merge", 1, index); });
+    del.addEventListener("mouseenter", hideSubmenu);
+    merge.addEventListener("mouseenter", hideSubmenu);
+    menu.appendChild(del);
+    menu.appendChild(merge);
+    const sep = menuSep();
+    sep.addEventListener("mouseenter", hideSubmenu);
+    menu.appendChild(sep);
+    const parent = menuButton(strings.ornMenu, function () {
+      if (!noteMenuState) return;
+      noteMenuState.submenu = true;
+      const again = menu.querySelector(".has-sub");
+      if (again) openSubmenu(again);
+    }, { sub: true, keep: true });
+    parent.addEventListener("mouseenter", function () {
+      if (!noteMenuState) return;
+      noteMenuState.submenu = true;
+      openSubmenu(parent);
+    });
+    menu.appendChild(parent);
+    placeFixed(menu, noteMenuState.x, noteMenuState.y);
+    if (noteMenuState.submenu) openSubmenu(parent);
+    else sub.hidden = true;
+  }
+
+  function noteFromPointer(event) {
+    const target = event.target && event.target.nodeType === 1
+      ? event.target
+      : event.target && event.target.parentElement;
+    if (!target || !target.closest) return null;
+    const cell = target.closest(".cell[data-i], .hcell[data-i], .staff-num[data-i]");
+    if (cell) return state.notes[Number(cell.dataset.i)] || null;
+    if (!target.closest("#staff")) return null;
+    let found = null;
+    state.notes.forEach(function (note) {
+      if (note.svg && (note.svg === target || note.svg.contains(target))) found = note;
+    });
+    return found;
+  }
+
+  function openNoteMenu(note, x, y) {
+    closePopMenus();
+    noteMenuState = { index: note.i, x: x, y: y, submenu: false };
+    state.index = note.i;
+    holdMenus();
+    highlight(note);
+    paintNoteMenu();
+  }
+
+  function onContextMenu(event) {
+    const target = event.target && event.target.nodeType === 1
+      ? event.target
+      : event.target && event.target.parentElement;
+    if (target && target.closest(".menu-list, .menu-pop")) {
+      event.preventDefault();
+      return;
+    }
+    if (!sheetOpen() || !state.notes.length) {
+      closeMenus();
+      return;
+    }
+    const note = noteFromPointer(event);
+    if (!note) {
+      closeMenus();
+      return;
+    }
+    const editable = !!(state.draft && note.src >= 0);
+    if (note.rest && !editable) return;
+    event.preventDefault();
+    openNoteMenu(note, event.clientX, event.clientY);
+  }
+
   function draftMarkCount() {
     const notes = state.draft && state.draft.draft ? state.draft.draft.notes : [];
     return notes.filter(function (note) { return note.unsure || note.suspect; }).length;
@@ -1015,59 +1379,6 @@ const Whistle = {
       bar.appendChild(versions);
     }
 
-    const align = document.createElement("div");
-    align.className = "draft-group";
-    const barline = document.createElement("div");
-    barline.className = "draft-seg";
-    barline.setAttribute("role", "group");
-    barline.setAttribute("aria-label", strings.draftBarline);
-    const barName = document.createElement("span");
-    barName.className = "draft-seg-label";
-    barName.textContent = strings.draftBarline;
-    barline.appendChild(barName);
-    barline.appendChild(draftButton("draft-bar-back", "◀", function () {
-      forgetModelPlan();
-      applyDraft(reviseDraft(state.draft, { phaseDelta: 1 }));
-    }, strings.draftBarBack));
-    barline.appendChild(draftButton("draft-bar-forward", "▶", function () {
-      forgetModelPlan();
-      applyDraft(reviseDraft(state.draft, { phaseDelta: -1 }));
-    }, strings.draftBarForward));
-    align.appendChild(barline);
-
-    const tempo = document.createElement("div");
-    tempo.className = "draft-seg";
-    tempo.setAttribute("role", "group");
-    tempo.setAttribute("aria-label", strings.speed);
-    [
-      { id: "draft-slower", label: strings.draftTempoHalf, title: strings.draftSlower, value: 2 },
-      { id: "draft-tempo-one", label: strings.draftTempoOne, title: strings.draftTempoReset, value: 1 },
-      { id: "draft-faster", label: strings.draftTempoDouble, title: strings.draftFaster, value: 0.5 }
-    ].forEach(function (item) {
-      const button = draftButton(item.id, item.label, function () {
-        setDraftTempoScale(item.value);
-      }, item.title);
-      button.setAttribute("aria-pressed", scale === item.value ? "true" : "false");
-      if (scale === item.value) button.classList.add("is-active");
-      tempo.appendChild(button);
-    });
-    align.appendChild(tempo);
-
-    const octave = document.createElement("div");
-    octave.className = "draft-seg";
-    octave.setAttribute("role", "group");
-    octave.setAttribute("aria-label", strings.draftOctave);
-    octave.appendChild(draftButton("draft-octave-down", strings.draftOctaveDownShort, function () {
-      forgetModelPlan();
-      applyDraft(reviseDraft(state.draft, { octaveDelta: -1 }));
-    }, strings.draftOctaveDown));
-    octave.appendChild(draftButton("draft-octave-up", strings.draftOctaveUpShort, function () {
-      forgetModelPlan();
-      applyDraft(reviseDraft(state.draft, { octaveDelta: 1 }));
-    }, strings.draftOctaveUp));
-    align.appendChild(octave);
-    bar.appendChild(align);
-
     const review = document.createElement("div");
     review.className = "draft-group draft-review";
     const marked = draftMarkCount();
@@ -1076,35 +1387,57 @@ const Whistle = {
       : strings.draftNext;
     review.appendChild(draftButton("draft-next", nextLabel, nextUnsure));
 
-    const fix = document.createElement("div");
-    fix.className = "draft-fix";
-    const fixMenu = document.createElement("div");
-    fixMenu.className = "draft-fix-menu";
-    fixMenu.id = "draft-fix-menu";
-    fixMenu.hidden = true;
-    const fixToggle = draftButton("draft-fix-toggle", strings.draftFix, function () {
-      const open = fixMenu.hidden;
-      fixMenu.hidden = !open;
-      fixToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    const adjust = document.createElement("div");
+    adjust.className = "menu-pop align-end";
+    const adjustToggle = draftButton("draft-adjust", strings.draftAdjust, function () {
+      togglePop("draft-adjust", "draft-adjust-menu");
     });
-    fixToggle.setAttribute("aria-expanded", "false");
-    fixToggle.setAttribute("aria-haspopup", "true");
-    fixToggle.setAttribute("aria-controls", "draft-fix-menu");
-    fixMenu.appendChild(draftButton("draft-noise", strings.draftNoise, function () {
-      fixMenu.hidden = true;
-      fixToggle.setAttribute("aria-expanded", "false");
-      dropSuspects();
+    adjustToggle.setAttribute("aria-haspopup", "true");
+    adjustToggle.setAttribute("aria-expanded", "false");
+    adjustToggle.setAttribute("aria-controls", "draft-adjust-menu");
+    const adjustMenu = document.createElement("div");
+    adjustMenu.id = "draft-adjust-menu";
+    adjustMenu.className = "menu-list";
+    adjustMenu.hidden = true;
+    adjustMenu.setAttribute("role", "menu");
+    adjustMenu.appendChild(menuButton(strings.draftBarBack, function () {
+      forgetModelPlan();
+      applyDraft(reviseDraft(state.draft, { phaseDelta: 1 }));
     }));
-    const region = draftButton("draft-region", strings.draftRegion, function () {
-      fixMenu.hidden = true;
-      fixToggle.setAttribute("aria-expanded", "false");
-      retranscribeLoop();
-    }, strings.draftRegionHint);
-    region.disabled = !loopSpan();
-    fixMenu.appendChild(region);
-    fix.appendChild(fixToggle);
-    fix.appendChild(fixMenu);
-    review.appendChild(fix);
+    adjustMenu.appendChild(menuButton(strings.draftBarForward, function () {
+      forgetModelPlan();
+      applyDraft(reviseDraft(state.draft, { phaseDelta: -1 }));
+    }));
+    adjustMenu.appendChild(menuSep());
+    [
+      { label: strings.draftSlower, title: strings.draftTempoHalf, value: 2 },
+      { label: strings.draftTempoReset, title: strings.draftTempoOne, value: 1 },
+      { label: strings.draftFaster, title: strings.draftTempoDouble, value: 0.5 }
+    ].forEach(function (item) {
+      adjustMenu.appendChild(menuButton(item.label, function () {
+        setDraftTempoScale(item.value);
+      }, { title: item.title, check: true, checked: scale === item.value }));
+    });
+    adjustMenu.appendChild(menuSep());
+    adjustMenu.appendChild(menuButton(strings.draftOctaveDown, function () {
+      forgetModelPlan();
+      applyDraft(reviseDraft(state.draft, { octaveDelta: -1 }));
+    }));
+    adjustMenu.appendChild(menuButton(strings.draftOctaveUp, function () {
+      forgetModelPlan();
+      applyDraft(reviseDraft(state.draft, { octaveDelta: 1 }));
+    }));
+    adjustMenu.appendChild(menuSep());
+    adjustMenu.appendChild(menuButton(strings.draftNoise, dropSuspects));
+    const regionReady = !!loopSpan();
+    adjustMenu.appendChild(menuButton(strings.draftRegion, retranscribeLoop, {
+      id: "draft-region",
+      title: regionReady ? "" : strings.draftRegionHint,
+      disabled: !regionReady
+    }));
+    adjust.appendChild(adjustToggle);
+    adjust.appendChild(adjustMenu);
+    review.appendChild(adjust);
     bar.appendChild(review);
 
     const status = document.createElement("p");
@@ -1336,7 +1669,260 @@ const Whistle = {
     applyDraft(previous);
   }
 
+  function mountStaff(staff, abc, transpose) {
+    const paper = staff.parentElement && staff.parentElement.parentElement;
+    const width = staffRenderWidth(paper || staff);
+    const options = renderOptions(width);
+    options.visualTranspose = transpose;
+    const rendered = window.ABCJS.renderAbc(staff, abc, options);
+    staff.style.overflow = "visible";
+    staff.querySelectorAll("svg").forEach(function (svg) {
+      const w = Number(svg.getAttribute("width"));
+      const h = Number(svg.getAttribute("height"));
+      if (w > 0 && h > 0 && !svg.getAttribute("viewBox")) {
+        svg.setAttribute("viewBox", "0 0 " + w + " " + h);
+      }
+      svg.style.transform = "none";
+    });
+    hidePrivateAnnotations(staff);
+    return rendered[0];
+  }
+
+  function scoreKey(keyInfo) {
+    const sig = (keyInfo && keyInfo.raw) || {};
+    let acc = "";
+    if (sig.acc === "sharp" || sig.acc === "#") acc = "#";
+    else if (sig.acc === "flat" || sig.acc === "b") acc = "b";
+    let mode = String(sig.mode || "");
+    if (!mode || mode === "major") mode = "";
+    return (sig.root || "C") + acc + mode;
+  }
+
+  function editedScoreAbc(item) {
+    return formatScore({
+      title: item.title,
+      meter: item.meter,
+      unit: item.unit,
+      tempo: item.tempoQ,
+      key: scoreKey(state.keyInfo),
+      keyInfo: state.keyInfo,
+      bars: state.bars
+    });
+  }
+
+  function clearOrnamentSession() {
+    state.ornamentEdits = new Map();
+    state.ornamentUndo = [];
+    state.ornamentRedo = [];
+  }
+
+  function captureOrnamentBase() {
+    state.notes.forEach(function (note) {
+      note.baseOrnaments = cloneOrnaments(note.ornaments || emptyOrnaments());
+      note.baseSlurTo = !!note.slurTo;
+      note.baseSlurFrom = !!note.slurFrom;
+    });
+  }
+
+  function placePitch(pitch, shift) {
+    if (!pitch) return null;
+    if (pitch.midi == null || !shift) return Object.assign({}, pitch);
+    const midi = pitch.midi + shift;
+    const jp = jianpuOf(midi, state.keyInfo);
+    return { midi: midi, num: jp.num, acc: jp.acc, oct: jp.oct };
+  }
+
+  function ornamentsAt(edit, note) {
+    const shift = edit.anchor == null ? 0 : note.midi - edit.anchor;
+    const source = cloneOrnaments(edit.ornaments);
+    if (!shift) return source;
+    source.upperCut = placePitch(source.upperCut, shift);
+    source.tap = placePitch(source.tap, shift);
+    source.slide = placePitch(source.slide, shift);
+    return source;
+  }
+
+  function applyOrnamentEdits() {
+    state.notes.forEach(function (note, index) {
+      const edit = state.ornamentEdits.get(index);
+      note.ornaments = edit && edit.ornaments ? ornamentsAt(edit, note) : cloneOrnaments(note.baseOrnaments);
+      note.slurTo = edit && edit.slurTo != null ? edit.slurTo : !!note.baseSlurTo;
+      note.slurFrom = edit && edit.slurFrom != null ? edit.slurFrom : !!note.baseSlurFrom;
+      applyDerived(note);
+    });
+  }
+
+  function serializeOrnamentEdits() {
+    const rows = [];
+    state.ornamentEdits.forEach(function (value, key) {
+      rows.push([key, JSON.parse(JSON.stringify(value))]);
+    });
+    return rows;
+  }
+
+  function restoreOrnamentEdits(rows) {
+    state.ornamentEdits = new Map(rows.map(function (row) {
+      return [row[0], JSON.parse(JSON.stringify(row[1]))];
+    }));
+  }
+
+  function pushOrnamentUndo() {
+    state.ornamentUndo.push(serializeOrnamentEdits());
+    if (state.ornamentUndo.length > 50) state.ornamentUndo.shift();
+    state.ornamentRedo = [];
+  }
+
+  function ornamentEdit(index) {
+    let edit = state.ornamentEdits.get(index);
+    if (!edit) {
+      edit = {};
+      state.ornamentEdits.set(index, edit);
+    }
+    return edit;
+  }
+
+  function paintCustomViews(item) {
+    const jianpuHost = $("jianpu");
+    const holesHost = $("holes");
+    if (!jianpuHost || !holesHost || !item) return;
+    jianpuHost.replaceChildren();
+    holesHost.replaceChildren();
+    const labels = { pickup: t().pickup };
+    const options = { fingers: false, pickupLabel: t().pickup };
+    chunkBars(item, state.bars).forEach(function (chunk) {
+      if (chunk.label && chunk.bars[0]) chunk.bars[0].part = chunk.label;
+      if (!chunk.bars.length) return;
+      if (chunk.label) {
+        const partJ = document.createElement("div");
+        partJ.className = "part";
+        partJ.textContent = chunk.label;
+        jianpuHost.appendChild(partJ);
+        const partH = document.createElement("div");
+        partH.className = "part";
+        partH.textContent = chunk.label;
+        holesHost.appendChild(partH);
+      }
+      jianpuHost.appendChild(Whistle.renderBars(chunk.bars, state.beatLen, options));
+      holesHost.appendChild(Whistle.renderHoleLine(
+        chunk.bars, state.beatLen, state.bell, state.keyInfo, lang(), labels
+      ));
+    });
+    scheduleSlurs();
+  }
+
+  function repaintScore() {
+    const item = tune();
+    const staff = $("staff");
+    if (!item || !staff || !state.keyInfo) return;
+    paintCustomViews(item);
+    const transpose = item.degreeMode ? transposeOffset(item) : 0;
+    mountStaff(staff, state.ornamentEdits.size ? editedScoreAbc(item) : fullAbc(item), state.ornamentEdits.size ? 0 : transpose);
+    sliceStaffSystems(staff);
+    bindSvg(staff, state.notes);
+    hidePrivateAnnotations(staff);
+    paintUnsure();
+    paintLoop();
+    paintFootnote(item);
+    scheduleStaffNumbers();
+  }
+
+  function refreshOrnamentNote() {
+    applyOrnamentEdits();
+    repaintScore();
+    const index = noteMenuState ? noteMenuState.index : state.index;
+    const note = state.notes[index];
+    holdMenus();
+    if (note) highlight(note);
+    if (noteMenuState) paintNoteMenu();
+  }
+
+  function undoOrnament() {
+    if (!state.ornamentUndo.length || !sheetOpen()) return;
+    state.ornamentRedo.push(serializeOrnamentEdits());
+    restoreOrnamentEdits(state.ornamentUndo.pop());
+    refreshOrnamentNote();
+  }
+
+  function redoOrnament() {
+    if (!state.ornamentRedo.length || !sheetOpen()) return;
+    state.ornamentUndo.push(serializeOrnamentEdits());
+    restoreOrnamentEdits(state.ornamentRedo.pop());
+    refreshOrnamentNote();
+  }
+
+  function toggleSlurEdit(index) {
+    const spans = slurSpans(state.notes).filter(function (span) { return span.type === "slur"; });
+    const span = spans.find(function (item) { return index >= item.from && index <= item.to; });
+    if (span) {
+      ornamentEdit(span.from).slurTo = false;
+      ornamentEdit(span.to).slurFrom = false;
+      return;
+    }
+    let next = index + 1;
+    while (next < state.notes.length && state.notes[next].rest) next += 1;
+    if (next >= state.notes.length) return;
+    ornamentEdit(index).slurTo = true;
+    ornamentEdit(next).slurFrom = true;
+  }
+
+  function pitchForNeighbor(note, dir) {
+    const midi = neighborMidi(note.midi, state.keyInfo, dir);
+    const jp = jianpuOf(midi, state.keyInfo);
+    return { midi: midi, num: jp.num, acc: jp.acc, oct: jp.oct };
+  }
+
+  function onOrnament(kind) {
+    const index = noteMenuState ? noteMenuState.index : state.index;
+    const note = state.notes[index];
+    if (!note || note.rest || !state.keyInfo) return;
+    pushOrnamentUndo();
+    if (kind === "reset") {
+      state.ornamentEdits = new Map();
+    } else if (kind === "slur") {
+      toggleSlurEdit(index);
+    } else {
+      const edit = ornamentEdit(index);
+      edit.anchor = note.midi;
+      edit.ornaments = toggleOrnament(note.ornaments, kind, function (dir) {
+        return pitchForNeighbor(note, dir);
+      });
+    }
+    refreshOrnamentNote();
+  }
+
+  function ornamentLegend() {
+    const found = collectMarks(state.notes);
+    const strings = t();
+    const bits = [];
+    if (found.tongue) bits.push(strings.ornLegTongue);
+    if (found.upperCut) bits.push(strings.ornLegUpper);
+    if (found.lowerCut) bits.push(strings.ornLegLower);
+    if (found.tap) bits.push(strings.ornLegTap);
+    if (found.longRoll) bits.push(strings.ornLegRoll);
+    if (found.shortRoll) bits.push(strings.ornLegShort);
+    if (found.slide) bits.push(strings.ornLegSlide);
+    if (found.fall) bits.push(strings.ornLegFall);
+    if (found.crann) bits.push(strings.ornLegCrann);
+    if (found.slur) bits.push(strings.ornLegSlur);
+    return bits.length ? bits.join("; ") + "." : "";
+  }
+
+  function downloadAbc() {
+    const item = tune();
+    if (!item || !state.bars.length || !state.keyInfo) return;
+    const text = editedScoreAbc(item);
+    const blob = new Blob([text], { type: "text/vnd.abc" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = (item.id || "tune") + ".abc";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(link.href);
+  }
+
   function renderTune() {
+    closeMenus();
     stop();
     const item = tune();
     const main = $("main");
@@ -1357,6 +1943,7 @@ const Whistle = {
     const tuneKey = item.id || "draft";
     if (state.renderedTune !== tuneKey) {
       state.renderedTune = tuneKey;
+      clearOrnamentSession();
       state.tuneBell = item.bell || 62;
       state.bell = state.tuneBell;
       $("bell").value = String(state.bell);
@@ -1461,19 +2048,7 @@ const Whistle = {
     main.appendChild(paper);
 
     staffView.hidden = false;
-    const width = staffRenderWidth(paper);
-    const rendered = window.ABCJS.renderAbc(staff, fullAbc(item), renderOptions(width));
-    // abcjs sets inline overflow:hidden and often omits viewBox; both break print/PDF scaling.
-    staff.style.overflow = "visible";
-    staff.querySelectorAll("svg").forEach(function (svg) {
-      const w = Number(svg.getAttribute("width"));
-      const h = Number(svg.getAttribute("height"));
-      if (w > 0 && h > 0 && !svg.getAttribute("viewBox")) {
-        svg.setAttribute("viewBox", "0 0 " + w + " " + h);
-      }
-      svg.style.transform = "none";
-    });
-    const visual = rendered[0];
+    const visual = mountStaff(staff, fullAbc(item), item.degreeMode ? transposeOffset(item) : 0);
     state.keyInfo = Whistle.keyInfoFrom(visual);
     state.beatLen = visual.getBeatLength();
     state.barLen = visual.getBarLength();
@@ -1507,13 +2082,19 @@ const Whistle = {
         note.suspect = !!item.draft.tokens[index].suspect;
       });
     }
+    state.bars = bars;
+    captureOrnamentBase();
+    applyOrnamentEdits();
+    if (state.ornamentEdits.size) mountStaff(staff, editedScoreAbc(item), 0);
     // Slice before bindSvg so note.svg points at the print-time clones.
     sliceStaffSystems(staff);
     bindSvg(staff, state.notes);
+    hidePrivateAnnotations(staff);
 
     const labels = { pickup: t().pickup };
     const options = { fingers: false, pickupLabel: t().pickup };
     chunkBars(item, bars).forEach(function (chunk) {
+      if (chunk.label && chunk.bars[0]) chunk.bars[0].part = chunk.label;
       if (!chunk.bars.length) return;
       if (chunk.label) {
         const partJ = document.createElement("div");
@@ -1560,22 +2141,17 @@ const Whistle = {
     });
   }
 
-  function hasPrintOrnaments() {
-    return state.notes.some(function (note) {
-      return !!(note.roll || (note.graces && note.graces.length));
-    });
-  }
-
   function paintFootnote(item) {
     const foot = $("sheet-footnote");
     if (!foot || !item) return;
+    const legend = ornamentLegend();
     if (state.printing) {
       if (item.publicDomain === false) {
         foot.hidden = false;
-        foot.textContent = t().footStudyPrint;
-      } else if (hasPrintOrnaments()) {
+        foot.textContent = t().footStudyPrint + (legend ? " " + legend : "");
+      } else if (legend) {
         foot.hidden = false;
-        foot.textContent = t().footPublicPrint;
+        foot.textContent = legend;
       } else {
         foot.hidden = true;
         foot.textContent = "";
@@ -1583,7 +2159,8 @@ const Whistle = {
       return;
     }
     foot.hidden = false;
-    foot.textContent = item.publicDomain === false ? t().footStudy : t().footPublic;
+    if (item.publicDomain === false) foot.textContent = t().footStudy;
+    else foot.textContent = (legend ? legend + " " : "") + t().footPublic;
   }
 
   function fillFacts(item, text) {
@@ -1757,26 +2334,22 @@ const Whistle = {
     const sub = $("now-sub");
     if (!holes) return;
     holes.replaceChildren();
-    const edit = $("now-edit");
     if (countText) {
       kicker.textContent = t().countKicker;
       name.textContent = countText;
       sub.textContent = t().countHint;
-      if (edit) edit.hidden = true;
       return;
     }
     if (!note) {
       kicker.textContent = t().now;
       name.textContent = t().nowEmpty;
       sub.textContent = t().nowHint;
-      if (edit) edit.hidden = true;
       return;
     }
     kicker.textContent = note.bar === 0 ? t().pickup : fmt(t().bar, { n: note.bar });
     if (note.rest) {
       name.textContent = t().rest;
       sub.textContent = "0";
-      if (edit) edit.hidden = true;
       return;
     }
     const info = Whistle.fingeringFor(note.midi, state.bell, {
@@ -1798,10 +2371,6 @@ const Whistle = {
     if (!info.playable) bits.push(info.interval < 0 ? t().outLow : t().outHigh);
     sub.textContent = bits.join(" · ");
     holes.title = Whistle.holesLabel(info, lang());
-    if (edit) edit.hidden = !(state.draft && note.src >= 0);
-    const alt = $("note-alt");
-    const source = state.draft && state.draft.draft && note.src >= 0 ? state.draft.draft.notes[note.src] : null;
-    if (alt) alt.hidden = !(source && source.alt != null);
     placeNow();
   }
 
@@ -1843,12 +2412,24 @@ const Whistle = {
   }
 
   function clearHighlight() {
+    state.noteChosen = false;
     document.querySelectorAll(".is-on").forEach(function (el) { el.classList.remove("is-on"); });
+  }
+
+  function markSelection() {
+    if (!state.noteChosen) return;
+    const note = state.notes[state.index];
+    if (!note) return;
+    document.querySelectorAll(
+      '.cell[data-i="' + note.i + '"], .hcell[data-i="' + note.i + '"], .staff-num[data-i="' + note.i + '"]'
+    ).forEach(function (el) { el.classList.add("is-on"); });
+    if (note.svg) note.svg.classList.add("is-on");
   }
 
   function highlight(note) {
     clearHighlight();
     if (!note) return;
+    state.noteChosen = true;
     const cells = document.querySelectorAll(
       '.cell[data-i="' + note.i + '"], .hcell[data-i="' + note.i + '"], .staff-num[data-i="' + note.i + '"]'
     );
@@ -1894,103 +2475,43 @@ const Whistle = {
     }
   }
 
-  const graceTimers = [];
-
-  function clearGraces() {
-    while (graceTimers.length) window.clearTimeout(graceTimers.pop());
+  function beatSeconds() {
+    return 60 / Math.max(40, state.bpm);
   }
 
-  function stopMetro() {
-    if (state.metroTimer) {
-      window.clearTimeout(state.metroTimer);
-      state.metroTimer = 0;
-    }
-  }
-
-  function startMetro(token) {
-    stopMetro();
-    const info = metroInfo();
-    const beatMs = 60000 / Math.max(40, state.bpm);
-    let beat = 0;
-    const run = function () {
-      if (token !== state.token) return;
-      WhistleAudio.tick(beat % info.beats === 0);
-      beat += 1;
-      state.metroTimer = window.setTimeout(run, beatMs);
+  function melodyOptions() {
+    return {
+      bpm: state.bpm,
+      beatLen: metroInfo().beatLen,
+      loop: state.loop
     };
-    run();
   }
 
   function halt() {
     state.token += 1;
-    clearGraces();
-    stopMetro();
-    WhistleAudio.stopAll();
+    if (state.playTimer) {
+      window.clearTimeout(state.playTimer);
+      state.playTimer = 0;
+    }
+    WhistleAudio.stopVoices();
+    if (!state.clicking) WhistleAudio.stopTicks();
   }
 
-  function playNote(note, seconds) {
-    const graces = note.graces || [];
-    graces.forEach(function (g, i) {
-      graceTimers.push(window.setTimeout(function () {
-        WhistleAudio.whistle(g.midi, 0.07);
-      }, i * 60));
+  function preview(note, index) {
+    const pass = takePass(state.notes, index, {
+      bpm: state.bpm,
+      beatLen: metroInfo().beatLen,
+      loop: null
     });
-    graceTimers.push(window.setTimeout(function () {
-      WhistleAudio.whistle(note.midi, seconds);
-    }, graces.length * 60));
+    const ev = pass.events[0];
+    if (!ev || !ev.sound) return;
+    const seconds = Math.min(0.7, Math.max(0.05, ev.hold * 0.9));
+    WhistleAudio.stopVoices();
+    WhistleAudio.voice(perform(note, seconds, state.keyInfo), WhistleAudio.now() + 0.02);
   }
 
-  function msOf(duration) {
-    return duration / 0.25 * (60000 / quarterBpm());
-  }
-
-  function soundLength(note, index) {
-    let ms = msOf(note.duration);
-    if (note.tieTo) {
-      let j = index + 1;
-      while (j < state.notes.length && state.notes[j].tieFrom && state.notes[j].midi === note.midi) {
-        ms += msOf(state.notes[j].duration);
-        j += 1;
-      }
-    }
-    return Math.max(0.07, ms / 1000 * 0.9);
-  }
-
-  function step(index, token) {
+  function finishMelody(token) {
     if (token !== state.token) return;
-    const notes = state.notes;
-    if (index >= notes.length) {
-      finish(token);
-      return;
-    }
-    const note = notes[index];
-    if (state.loop && note.bar > state.loop.end) {
-      const jump = notes.findIndex(function (item) {
-        return item.bar >= state.loop.start && item.bar <= state.loop.end;
-      });
-      step(jump < 0 ? 0 : jump, token);
-      return;
-    }
-    state.index = index;
-    state.playing = true;
-    highlight(note);
-    updatePlay();
-    if (state.playMelody && !note.rest && !note.tieFrom && note.midi !== null) {
-      playNote(note, soundLength(note, index));
-    }
-    window.setTimeout(function () { step(index + 1, token); }, msOf(note.duration));
-  }
-
-  function finish(token) {
-    if (token !== state.token) return;
-    if (state.loop) {
-      const jump = state.notes.findIndex(function (item) {
-        return item.bar >= state.loop.start && item.bar <= state.loop.end;
-      });
-      step(jump < 0 ? 0 : jump, token);
-      return;
-    }
-    stopMetro();
     state.playing = false;
     state.index = 0;
     clearHighlight();
@@ -1998,22 +2519,118 @@ const Whistle = {
     updatePlay();
   }
 
-  function countIn(token, done) {
-    const info = metroInfo();
-    const beatMs = 60000 / Math.max(40, state.bpm);
-    let beat = 0;
-    const run = function () {
+  function runMelody(index, token, origin) {
+    const notes = state.notes;
+    let cursor = index;
+    let builtUntil = origin;
+    let more = true;
+    const queue = [];
+    let shown = -1;
+
+    function enqueue() {
+      let guard = 0;
+      while (more && builtUntil < WhistleAudio.now() + 0.35 && guard < 6) {
+        guard += 1;
+        const pass = takePass(notes, cursor, melodyOptions());
+        if (!pass.events.length) {
+          if (pass.next == null) {
+            more = false;
+            return;
+          }
+          cursor = pass.next;
+          continue;
+        }
+        pass.events.forEach(function (ev) {
+          queue.push({
+            when: builtUntil + ev.at,
+            index: ev.index,
+            grid: ev.grid,
+            sound: ev.sound,
+            hold: ev.hold,
+            sent: false
+          });
+        });
+        const last = pass.events[pass.events.length - 1];
+        const endAt = builtUntil + last.at + last.grid;
+        if (endAt <= builtUntil) {
+          more = false;
+          return;
+        }
+        builtUntil = endAt;
+        if (pass.next == null) {
+          more = false;
+          cursor = notes.length;
+        } else {
+          cursor = pass.next;
+        }
+      }
+    }
+
+    function pump() {
       if (token !== state.token) return;
-      if (beat >= info.beats) {
-        done();
+      const now = WhistleAudio.now();
+      enqueue();
+      const horizon = now + 0.3;
+      queue.forEach(function (ev) {
+        if (ev.sent || !ev.sound) return;
+        if (ev.when > horizon) return;
+        const note = notes[ev.index];
+        if (!note) return;
+        WhistleAudio.voice(perform(note, Math.max(0.05, ev.hold * 0.9), state.keyInfo), ev.when);
+        ev.sent = true;
+      });
+      let current = null;
+      queue.forEach(function (ev) {
+        if (ev.when <= now + 0.02) current = ev;
+      });
+      if (current && current.index !== shown) {
+        shown = current.index;
+        state.index = current.index;
+        highlight(notes[current.index]);
+      }
+      while (queue.length && queue[0].when + queue[0].grid < now - 1) queue.shift();
+      const ended = !more && queue.every(function (ev) { return ev.when + ev.grid <= now + 0.03; });
+      if (ended) {
+        finishMelody(token);
         return;
       }
-      WhistleAudio.tick(beat === 0);
+      state.playTimer = window.setTimeout(pump, 50);
+    }
+
+    if (notes[index]) {
+      state.index = index;
+      highlight(notes[index]);
+    }
+    pump();
+  }
+
+  function nextDownbeat(after) {
+    if (!state.clicking) return after;
+    const beatSec = beatSeconds();
+    const barSec = beatSec * Math.max(1, metroInfo().beats);
+    const elapsed = after - state.clickStart;
+    if (elapsed <= 0.02) return Math.max(after, state.clickStart);
+    return state.clickStart + Math.ceil((elapsed - 0.02) / barSec) * barSec;
+  }
+
+  function countIn(token, done) {
+    const beats = Math.max(1, metroInfo().beats);
+    const beatSec = beatSeconds();
+    const start = WhistleAudio.now() + 0.05;
+    for (let i = 0; i < beats; i++) WhistleAudio.tick(i === 0, start + i * beatSec);
+    const when = start + beats * beatSec;
+    let beat = 0;
+    const show = function () {
+      if (token !== state.token) return;
+      if (beat >= beats) {
+        done(when);
+        return;
+      }
       showNow(null, String(beat + 1));
       beat += 1;
-      state.metroTimer = window.setTimeout(run, beatMs);
+      state.playTimer = window.setTimeout(show, beatSec * 1000);
     };
-    run();
+    show();
   }
 
   function playFrom(index, withCount) {
@@ -2022,12 +2639,57 @@ const Whistle = {
     state.index = index;
     updatePlay();
     const token = state.token;
-    const begin = function () {
-      startMetro(token);
-      step(index, token);
+    const begin = function (when) {
+      if (token !== state.token) return;
+      runMelody(index, token, Math.max(when, WhistleAudio.now() + 0.02));
     };
-    if (withCount && state.countIn) countIn(token, begin);
-    else begin();
+    if (state.clicking) begin(nextDownbeat(WhistleAudio.now() + 0.05));
+    else if (withCount && state.countIn) countIn(token, begin);
+    else begin(WhistleAudio.now() + 0.05);
+  }
+
+  function stopClick() {
+    state.clickToken += 1;
+    state.clicking = false;
+    if (state.clickTimer) {
+      window.clearTimeout(state.clickTimer);
+      state.clickTimer = 0;
+    }
+    WhistleAudio.stopTicks();
+    updateClick();
+  }
+
+  function startClick() {
+    if (state.clickTimer) {
+      window.clearTimeout(state.clickTimer);
+      state.clickTimer = 0;
+    }
+    WhistleAudio.stopTicks();
+    state.clicking = true;
+    const token = ++state.clickToken;
+    let next = WhistleAudio.now() + 0.05;
+    state.clickStart = next;
+    let beat = 0;
+    const pump = function () {
+      if (token !== state.clickToken) return;
+      const info = metroInfo();
+      const beatSec = beatSeconds();
+      const horizon = WhistleAudio.now() + 0.28;
+      while (next < horizon) {
+        WhistleAudio.tick(beat % info.beats === 0, next);
+        beat += 1;
+        next += beatSec;
+      }
+      state.clickTimer = window.setTimeout(pump, 70);
+    };
+    pump();
+    updateClick();
+  }
+
+  function retimedClick() {
+    if (!state.clicking) return;
+    stopClick();
+    startClick();
   }
 
   function toggle() {
@@ -2046,6 +2708,7 @@ const Whistle = {
 
   function stop() {
     halt();
+    stopClick();
     stopDraftPlayback();
     state.playing = false;
     state.index = 0;
@@ -2067,9 +2730,7 @@ const Whistle = {
     }
     state.index = index;
     highlight(note);
-    if (!note.rest && note.midi !== null) {
-      playNote(note, Math.min(0.7, soundLength(note, index)));
-    }
+    if (!note.rest && note.midi !== null) preview(note, index);
   }
 
   function chooseBar(barNumber) {
@@ -2094,6 +2755,13 @@ const Whistle = {
     if (!button) return;
     button.textContent = state.playing ? t().stop : t().play;
     button.setAttribute("aria-pressed", state.playing ? "true" : "false");
+  }
+
+  function updateClick() {
+    const button = $("click");
+    if (!button) return;
+    button.textContent = state.clicking ? t().clickStop : t().click;
+    button.setAttribute("aria-pressed", state.clicking ? "true" : "false");
   }
 
   function updateTempo() {
@@ -2278,6 +2946,7 @@ const Whistle = {
   }
 
   function applyDraft(tune) {
+    clearOrnamentSession();
     state.draft = tune;
     state.meter = tune.meter || "4/4";
     state.bpm = tune.quarterBpm;
@@ -2495,9 +3164,10 @@ const Whistle = {
     }
   }
 
-  function editSelected(op, dir) {
-    const note = state.notes[state.index];
+  function editSelected(op, dir, index) {
+    const note = state.notes[index == null ? state.index : index];
     if (!state.draft || !state.draft.draft || !note || !(note.src >= 0)) return;
+    closeNoteMenu();
     try {
       forgetModelPlan();
       applyDraft(reviseDraft(state.draft, { note: { index: note.src, op: op, dir: dir } }));
@@ -2849,13 +3519,6 @@ const Whistle = {
       const picking = recordingDir ? null : pickRecordingDir();
       stopRecording(true, picking);
     });
-    ["note-up", "note-down", "note-octave-up", "note-octave-down", "note-delete", "note-merge", "note-alt"].forEach(function (id) {
-      $(id).addEventListener("click", function () {
-        const op = id === "note-alt" ? "alt" : id.indexOf("octave") >= 0 ? "octave" : id === "note-delete" ? "delete" : id === "note-merge" ? "merge" : "step";
-        const dir = id.indexOf("down") >= 0 ? -1 : 1;
-        editSelected(op, dir);
-      });
-    });
     $("transcribe-cancel").addEventListener("click", function () { closeTranscribe(true); });
     $("transcribe-dialog").addEventListener("click", function (event) {
       if (event.target === $("transcribe-dialog")) closeTranscribe(true);
@@ -2881,6 +3544,7 @@ const Whistle = {
     $("metro-meter").addEventListener("change", function (event) {
       state.meter = event.target.value;
       updateTempo();
+      retimedClick();
     });
     $("tempo").addEventListener("change", function (event) {
       const value = Number(event.target.value);
@@ -2888,27 +3552,36 @@ const Whistle = {
       state.bpm = Math.max(40, Math.min(220, Math.round(value)));
       event.target.value = String(state.bpm);
       updateTempo();
+      retimedClick();
     });
-    $("play-melody").addEventListener("change", function (event) {
-      state.playMelody = event.target.checked;
-      localStorage.setItem("whistle-melody", state.playMelody ? "1" : "0");
+    $("click").addEventListener("click", function () {
+      if (state.clicking) stopClick();
+      else startClick();
     });
-    $("count-in").addEventListener("change", function (event) {
-      state.countIn = event.target.checked;
+    $("count-in").addEventListener("click", function () {
+      state.countIn = !state.countIn;
+      $("count-in").setAttribute("aria-checked", state.countIn ? "true" : "false");
     });
-    $("auto-scroll").addEventListener("change", function (event) {
-      state.autoScroll = event.target.checked;
+    $("auto-scroll").addEventListener("click", function () {
+      state.autoScroll = !state.autoScroll;
+      $("auto-scroll").setAttribute("aria-checked", state.autoScroll ? "true" : "false");
     });
     $("play").addEventListener("click", toggle);
     $("draft-play").addEventListener("click", playRecording);
-    document.addEventListener("click", function (event) {
-      const menu = $("draft-fix-menu");
-      const toggleBtn = $("draft-fix-toggle");
-      if (!menu || menu.hidden) return;
-      if (event.target.closest("#draft-fix-menu, #draft-fix-toggle")) return;
-      menu.hidden = true;
-      if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "false");
+    $("file-menu").addEventListener("click", function () {
+      togglePop("file-menu", "file-menu-list");
     });
+    $("play-options").addEventListener("click", function () {
+      togglePop("play-options", "play-options-list");
+    });
+    document.addEventListener("click", function (event) {
+      const target = event.target && event.target.nodeType === 1
+        ? event.target
+        : event.target && event.target.parentElement;
+      if (target && target.closest(".menu-list, .menu-pop")) return;
+      closeMenus();
+    });
+    document.addEventListener("contextmenu", onContextMenu);
     $("loop").addEventListener("click", function () {
       state.selecting = !state.selecting;
       state.anchor = null;
@@ -2916,8 +3589,18 @@ const Whistle = {
       $("loop").setAttribute("aria-pressed", state.selecting ? "true" : "false");
       paintLoop();
     });
-    $("pdf").addEventListener("click", function () { window.print(); });
-    $("llm-settings").addEventListener("click", openLlmSettings);
+    $("pdf").addEventListener("click", function () {
+      closeMenus();
+      window.print();
+    });
+    $("abc").addEventListener("click", function () {
+      closeMenus();
+      downloadAbc();
+    });
+    $("llm-settings").addEventListener("click", function () {
+      closeMenus();
+      openLlmSettings();
+    });
     $("llm-close").addEventListener("click", closeLlmSettings);
     $("llm-dialog").addEventListener("click", function (event) {
       if (event.target === $("llm-dialog")) closeLlmSettings();
@@ -2947,6 +3630,7 @@ const Whistle = {
       $("llm-test").disabled = false;
     });
     window.addEventListener("beforeprint", function () {
+      closeMenus();
       if (!sheetOpen() || state.printing) return;
       state.printing = true;
       render();
@@ -2999,6 +3683,20 @@ const Whistle = {
         closeLlmSettings();
         return;
       }
+      if (event.key === "Escape" && (noteMenuState || document.querySelector(".menu-pop .menu-list:not([hidden])"))) {
+        event.preventDefault();
+        closeMenus();
+        return;
+      }
+      if ((event.ctrlKey || event.metaKey) && !event.altKey && (event.key === "z" || event.key === "Z" || event.key === "y" || event.key === "Y")) {
+        if (event.target.closest("input, textarea, select")) return;
+        if (!sheetOpen()) return;
+        event.preventDefault();
+        const redo = event.key === "y" || event.key === "Y" || (event.shiftKey && (event.key === "z" || event.key === "Z"));
+        if (redo) redoOrnament();
+        else undoOrnament();
+        return;
+      }
       if (event.code !== "Space") return;
       if (isTranscribeOpen()) return;
       if ($("llm-dialog") && !$("llm-dialog").hidden) return;
@@ -3008,12 +3706,14 @@ const Whistle = {
     });
     let resizeTimer = 0;
     window.addEventListener("resize", function () {
+      closeMenus();
       if (!sheetOpen()) return;
       placeNow();
       window.clearTimeout(resizeTimer);
       resizeTimer = window.setTimeout(render, 180);
     });
     window.addEventListener("scroll", function () {
+      closeMenus();
       if (sheetOpen()) placeNow();
     }, { passive: true });
 
@@ -3046,6 +3746,7 @@ const Whistle = {
   }
 
   function render() {
+    closeMenus();
     paintChrome();
     syncTuneChrome();
     if (sheetOpen()) renderTune();

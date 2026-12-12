@@ -206,7 +206,6 @@ function mergeSamePitch(notes) {
 export function chromaAgreement(a, b) {
   if (!a.length || !b.length) return 0;
   let hits = 0;
-  let octHits = 0;
   let n = 0;
   a.forEach((note) => {
     const mid = (note.start + note.end) / 2;
@@ -215,14 +214,12 @@ export function chromaAgreement(a, b) {
     n += 1;
     const pa = ((Math.round(note.midi) % 12) + 12) % 12;
     const pb = ((Math.round(peer.midi) % 12) + 12) % 12;
-    if (pa === pb) {
-      hits += 1;
-      if (Math.abs(Math.round(note.midi) - Math.round(peer.midi)) <= 1) octHits += 1;
-    }
+    const oct = Math.abs(Math.round(note.midi) - Math.round(peer.midi));
+    if (pa === pb && oct <= 1) hits += 1;
+    else if (pa === pb) hits += 0.35;
   });
   if (!n) return 0;
-  // Prefer same chroma; bonus when octave also matches.
-  return hits / n * 0.7 + octHits / n * 0.3;
+  return hits / n;
 }
 
 /** Mean leap penalty — large jumps look like mixed voices. */
