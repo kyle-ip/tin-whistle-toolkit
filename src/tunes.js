@@ -492,7 +492,7 @@ export const WHISTLE_TUNES = [
       { label: "", abc: "B2 {B}A/2 A/2 G E2 G B | A2 G A2 B3- |" },
       { label: "", abc: "B z B d e4- | e b2 {g}a/2 a3/2 d3- |" },
       { label: "", abc: "d2 c B d4- | d c B G2 {B}A/2 A5/2- |" },
-      { label: "", abc: "A8- | A7/2 z9/2 |" },
+      { label: "", abc: "A8- | A4 z4 |" },
       { label: "A3", abc: "G2 A2 B2 d B- | B7 z |" },
       { label: "", abc: "A B G3 z E G | {G}A7 D |" },
       { label: "", abc: "G2 A2 B2 d {e}f- | f7 f |" },
@@ -501,22 +501,22 @@ export const WHISTLE_TUNES = [
       { label: "", abc: "e3 e e d G B- | B A6 z |" },
       { label: "", abc: "G2 A3 B c d- | d4 z d c G |" },
       { label: "", abc: "B5 z A2 | G8 |" },
-      { label: "B2", abc: "G3/2 G3/2 B d3/2 f5/2- | f/2 e {f}e13/2- |" },
-      { label: "", abc: "e/2 e2 f3/2 g3/2 e5/2- | e/2 d15/2- |" },
-      { label: "", abc: "d3/2 z B c/2 d z/2 d5/2- | d/2 c {^c}c13/2- |" },
-      { label: "", abc: "c/2 c c3/2 d e3/2 e5/2- | e/2 d {e}d6 z/2 |" },
-      { label: "", abc: "z/2 G2 B3/2 d3/2 f5/2- | f/2 e {f}e13/2- |" },
-      { label: "", abc: "e/2 c e f3/2 g3/2 f2 d/2- | d3/2 B2 f e7/2- |" },
-      { label: "", abc: "e9/2 d d c g/2- | g/2 c2 z G {A}B7/2- |" },
-      { label: "", abc: "B5/2 A2 G7/2- | G11/2 z5/2 |" },
-      { label: "B3", abc: "G3/2 G B3/2 d3/2 f5/2- | f/2 e {f}e13/2- |" },
-      { label: "", abc: "e/2 e2 f3/2 g3/2 e5/2- | e/2 d15/2- |" },
-      { label: "", abc: "d3/2 z B c/2 d z/2 d5/2- | d/2 c {^c}c13/2- |" },
-      { label: "", abc: "c/2 c c3/2 d e3/2 e5/2- | e/2 d {e}d6 z/2 |" },
-      { label: "", abc: "z/2 G2 B3/2 d3/2 f5/2- | f/2 e {f}e13/2- |" },
-      { label: "", abc: "e/2 c e f3/2 g3/2 f2 d/2- | d3/2 B2 f e7/2- |" },
-      { label: "", abc: "e9/2 d d c g/2- | g/2 c2 z G {A}B7/2- |" },
-      { label: "", abc: "B5/2 z11/2 |" },
+      { label: "B2", abc: "G2 B d f3 e | {f}e7 e- |" },
+      { label: "", abc: "e2 f g e3 d- | d8 |" },
+      { label: "", abc: "z B c d d3 c | {^c}c7 c |" },
+      { label: "", abc: "c3/2 d e3/2 e3 d | {e}d7 G- |" },
+      { label: "", abc: "G z/2 B d3/2 f3 e | {f}e7 c |" },
+      { label: "", abc: "e3/2 f g3/2 f2 d2 | B2 f e5- |" },
+      { label: "", abc: "e3 d d c g c- | c2 z B5- |" },
+      { label: "", abc: "B A2 G5- | G8 |" },
+      { label: "B3", abc: "G2 B d f3 e | {f}e7 e- |" },
+      { label: "", abc: "e2 f g e3 d- | d8 |" },
+      { label: "", abc: "z B c d d3 c | {^c}c7 c |" },
+      { label: "", abc: "c3/2 d e3/2 e3 d | {e}d7 G- |" },
+      { label: "", abc: "G z/2 B d3/2 f3 e | {f}e7 c |" },
+      { label: "", abc: "e3/2 f g3/2 f2 d2 | B2 f e5- |" },
+      { label: "", abc: "e3 d d c g c- | c2 z B5- |" },
+      { label: "", abc: "B2 z6 |" },
       { label: "Coda", abc: "A G F A5- | A3 G5- |" },
       { label: "", abc: "G8 |" },
     ]
@@ -739,19 +739,19 @@ export const WHISTLE_TUNES = [
       credit: "爱尔兰作曲家 Turlough O'Carolan（1670–1738）所作。本页为 G 大调教学简化版，曲谱属公有领域。",
       keyLabel: "G 大调",
       level: "入门",
-      why: "一首悠扬的爱尔兰抒情小曲（air），G 大调，2/4 拍。D 调哨笛上没有变化音，音域 A4–E6。A、B 两段都以弱起开头，附点八分（如 5.）和十六分音符（如 34）营造摇曳的律动感；B 段移到高音区，指法谱管子下方会出现 +。",
-      tip: "按八分音符数拍。每段开头是弱起，先把前面的空拍数满再进。附点节奏 5. 6 要吹出前长后短；十六分 34 要快而清楚。B 段高音区气要收细、送快，高音 E6 要稳住不要掉。"
+      why: "一首悠扬的爱尔兰抒情小曲（air），G 大调，2/4 拍。D 调哨笛上没有变化音，音域 G4–B5。A、B 两段都以弱起开头，附点八分（如 5.）和十六分音符（如 34）营造摇曳的律动感；B 段按 O'Carolan 的旋律写在哨笛能吹的音区里，最高到 B5，指法谱管子下方会出现 +。",
+      tip: "按八分音符数拍。每段开头是弱起，先把前面的空拍数满再进。附点节奏 5. 6 要吹出前长后短；十六分 34 要快而清楚。B 段碰到 B5 时气要收细、送快，高音要稳住不要掉。"
     },
     en: {
       credit: "By Turlough O'Carolan (1670–1738). This simplified G-major setting is in the public domain.",
       keyLabel: "G major",
       level: "Beginner",
-      why: "A lyrical Irish air in G major, 2/4. On a D whistle it uses no accidentals, with a range of A4 to E6. Both the A and B sections begin with a pickup; dotted eighths (e.g. 5.) and sixteenths (34) give a lilting lift. The B section moves into the upper octave, shown by a + under the tube.",
-      tip: "Count in eighths. Each section opens with a pickup, so count the preceding rest fully before entering. Play dotted figures like 5. 6 long-short and keep the sixteenths 34 clean and even. In the upper octave use a thinner, faster airstream and keep the high E6 steady."
+      why: "A lyrical Irish air in G major, 2/4. On a D whistle it uses no accidentals, with a range of G4 to B5. Both the A and B sections begin with a pickup; dotted eighths (e.g. 5.) and sixteenths (34) give a lilting lift. The B section follows O'Carolan's melody in the whistle's playable range and reaches B5, shown by a + under the tube.",
+      tip: "Count in eighths. Each section opens with a pickup, so count the preceding rest fully before entering. Play dotted figures like 5. 6 long-short and keep the sixteenths 34 clean and even. When the B section reaches B5, use a thinner, faster airstream and keep that high note steady."
     },
     lines: [
       { label: "A", abc: "|: d | g2 g3/2 f/2 | e2 d B/2 c/2 | d3/2 e d B/2 | A2 B c | d B B3/2 A/2 | g e d G/2 A/2 | B3/2 c/2 A3/2 G/2 | G3 :|" },
-      { label: "B", abc: "|: g/2 a/2 | b3/2 c'/2 b e' | a3/2 f/2 d e/2 f/2 | g3/2 g/2 g a/2 b/2 | a3 d'/2 c'/2 | b3/2 c'/2 d' g | b3/2 a/2 g g/2 a/2 | b3/2 c'/2 a3/2 g/2 | g3 :|" }
+      { label: "B", abc: "|: g/2 a/2 | b3/2 c/2 b e | a3/2 f/2 d e/2 f/2 | g3/2 G/2 G A/2 B/2 | A3 d/2 c/2 | B3/2 c/2 d g | b3/2 a/2 g G/2 A/2 | B3/2 c/2 A3/2 G/2 | G3 :|" }
     ]
   },
   {
@@ -813,7 +813,7 @@ export const WHISTLE_TUNES = [
     },
     lines: [
       { label: "A", abc: "|: A B A F D F A F | G2 B G d G B G | A B A F D F A F | G B A F E F D F :|" },
-      { label: "B", abc: "|: A B d e f2 f d | G2 G E F E d B | A B d e f2 d f | A f d f e f d B :| d8 |]" }
+      { label: "B", abc: "|: A B d e f2 f d | g2 g e f e d B | A B d e f2 d f | A f d f e f d B :| d8 |]" }
     ]
   },
   {
@@ -843,8 +843,8 @@ export const WHISTLE_TUNES = [
       tip: "Count in eighths — four to the bar. Play 1· 2 long-short (dotted eighth + sixteenth) and keep 3 1 even. In the B section, 5 and 6 are the upper-octave D5 and E5 (a + under the tube); use a thinner, faster airstream. The :| marks mean each section repeats once."
     },
     lines: [
-      { label: "A", abc: "|: G3/2 A/2 B G | A G B G | G3/2 A/2 B G | A G E2 | G3/2 A/2 B G | A G B d | G3/2 A/2 G E | E D D2 :|" },
-      { label: "B", abc: "|: d3/2 e/2 d B | A G A B | d3/2 e/2 d B | A G E2 | d3/2 e/2 d B | A G A B | G3/2 A/2 G E | E D D2 :|" }
+      { label: "A", abc: "|: G3/2 A/2 B G | A G B G | G3/2 A/2 B G | A G E2 | G3/2 A/2 B G | A G B d | G3/2 A/2 G E | D2 D2 :|" },
+      { label: "B", abc: "|: d3/2 e/2 d B | A G A B | d3/2 e/2 d B | A G E2 | d3/2 e/2 d B | A G A B | G3/2 A/2 G E | D2 D2 :|" }
     ]
   },
   {
@@ -895,14 +895,14 @@ export const WHISTLE_TUNES = [
       credit: "爱尔兰传统曲调，托马斯·摩尔（Thomas Moore，1779–1852）填词。本页为 G 大调教学简化版，曲谱属公有领域。",
       keyLabel: "G 大调",
       level: "入门",
-      why: "一首著名的 3/4 拍抒情曲（air），G 大调，D 调哨笛上只有 B 段一个升五级 #5（D#）是变化音，音域 G4–G5。A 段从弱起 1·2 开始，反复出现“3 加 i·7 6·5”的下行音型；B 段先停在长音 1—（G4），再逐句爬高，最后收在 1——（G6）。",
+      why: "一首著名的 3/4 拍抒情曲（air），G 大调，D 调哨笛上只有 B 段一个升五级 #5（D#）是变化音，音域 G4–G5。A 段从弱起 1·2 开始，反复出现“3 加 i·7 6·5”的下行音型；B 段先停在长音 1—（G4），再逐句爬高，最后收在 1——（G4）。",
       tip: "3/4 拍按“强—弱—弱”数拍，第一拍稍重。全曲要吹得连贯绵长，长音（1—、1——）数满不要提前收。B 段第 4 小节的 #5 是升五级 D#5，用半孔或交叉指法吹出；如果觉得难，可先跳过这个音只听、只练节奏。"
     },
     en: {
       credit: "Traditional Irish air, words by Thomas Moore (1779–1852). This simplified G-major setting is in the public domain.",
       keyLabel: "G major",
       level: "Beginner",
-      why: "A famous 3/4 air (song) in G major. On a D whistle the only accidental is the raised fifth #5 (D#) in the B section; the range is G4 to G5. The A section opens on the pickup 1·2 and keeps returning to a falling 3 followed by i·7 6·5; the B section holds a long 1— (G4), climbs phrase by phrase, and closes on 1—— (G6).",
+      why: "A famous 3/4 air (song) in G major. On a D whistle the only accidental is the raised fifth #5 (D#) in the B section; the range is G4 to G5. The A section opens on the pickup 1·2 and keeps returning to a falling 3 followed by i·7 6·5; the B section holds a long 1— (G4), climbs phrase by phrase, and closes on 1—— (G4).",
       tip: "Count 3/4 as strong-weak-weak and lean slightly on beat one. Play the whole tune smoothly and let the long notes (1—, 1——) ring for their full value. The #5 in bar 4 of the B section is D#5 — reach it with a half-hole or cross-fingering; if that is hard at first, skip the note and practise the rhythm."
     },
     lines: [
@@ -937,8 +937,8 @@ export const WHISTLE_TUNES = [
       tip: "Feel 6/8 as two beats of three eighths. The whole tune lives in the second octave, so keep a thin, fast airstream or the tone will break; the high A5 especially needs to stay steady — softer is better than overblown. After the B repeat, finish with the End bar 6 1̇ 7 1̇· and hold the last note full."
     },
     lines: [
-      { label: "A", abc: "|: f d d e d d | f e f d B A | B e e e d A | B e e e f g | f d d e d d | f e f d B A | B d d d B A | B d c d e2 :|" },
-      { label: "B", abc: "|: f g a e f g | f e f d B A | B e e e d A | B e e e f g | f g a e f g | f e f d B A | B d d d B A | B d c d e2 :|" },
+      { label: "A", abc: "|: f d d e d d | f e f d B A | B e e e2 d | B e e e f g | f d d e d d | f e f d B A | B d d d2 A | B d d d3 :|" },
+      { label: "B", abc: "|: f g a e f g | f e f d B A | B e e e2 d | B e e e f g | f g a e f g | f e f d B A | B d d d2 A | B d d d3 :|" },
       { label: "End", abc: "B d c d3 |]" }
     ]
   },
@@ -970,7 +970,7 @@ export const WHISTLE_TUNES = [
     },
     lines: [
       { label: "A", abc: "c2 | B3 A2 G | B3 c2 d | A3 B2 A | A4 c2 | B3 A2 G | e3 d2 e | G3 A2 G | G4 |" },
-      { label: "B", abc: "d2 | g3 a2 g | g3 f2 e | d3 e2 d | d4 c2 | B3 A2 G | B3 c2 d | A3 B2 A | A4 d2 | g3 a2 g | g3 f2 e | d3 e2 d | d4 c2 | B3 A2 G | A B c f3 | G3 A2 G | G4 |]" }
+      { label: "B", abc: "d2 | g3 a2 g | g3 f2 e | d3 e2 d | d4 c2 | B3 A2 G | B3 c2 d | A3 B2 A | A4 d2 | g3 a2 g | g3 f2 e | d3 e2 d | d4 c2 | B3 A2 G | A B c d3 | G3 A2 G | G4 |]" }
     ]
   },
   {
@@ -979,29 +979,29 @@ export const WHISTLE_TUNES = [
     titleZh: "抛羽毛",
     meter: "4/4",
     unit: "1/8",
-    key: "D",
+    key: "Edor",
     tempoQ: "1/4=104",
     meterLabel: "4/4",
     quarterBpm: 104,
     beatFactor: 1,
     publicDomain: true,
     zh: {
-      credit: "爱尔兰传统里尔舞曲，佚名。本页为 D 大调教学简化版，曲谱属公有领域。",
-      keyLabel: "D 大调",
+      credit: "爱尔兰传统里尔舞曲，佚名。本页为 E 多利亚教学简化版，曲谱属公有领域。",
+      keyLabel: "E 多利亚",
       level: "进阶",
-      why: "一首 4/4 拍的里尔（reel），D 大调，D 调哨笛上没有变化音。全曲以一串串八分音符组成，A 段围绕主音 D 上下跳进，B 段先在中高音区来回，最后一小节冲到最高音 B5 再落回 D5。音域 E4–B5，是这本教材里音域最宽的一首。",
-      tip: "里尔按“两拍一组、每组四个十六分音符”的感觉走，速度快但每个音都要清楚。A 段第一小节 E B B B 的跳进要先慢练，把低音 E 和 B 的手指切换练顺。B 段的三个高音 B5（指法谱带 + 的那三个）要用最细最急的气流，吹不上去就先降八度练熟再冲高。"
+      why: "一首 4/4 拍的里尔（reel），E 多利亚，用的就是 D 调哨笛的自然音，没有额外变化音。A 段从低音 E 起句，绕着主音 E 走；B 段在中高音区来回，冲到高音 B5 之后收回主音 E。音域 E4–B5。",
+      tip: "里尔按“两拍一组、每组四个十六分音符”的感觉走，速度快但每个音都要清楚。A 段第一小节 E B B B 的跳进要先慢练，把低音 E 和 B 的手指切换练顺。B 段的三个高音 B5（指法谱带 + 的那三个）要用最细最急的气流，吹不上去就先降八度练熟再冲高。全曲收在主音 E。"
     },
     en: {
-      credit: "Traditional Irish reel, anonymous. This simplified D-major setting is in the public domain.",
-      keyLabel: "D major",
+      credit: "Traditional Irish reel, anonymous. This simplified E-dorian setting is in the public domain.",
+      keyLabel: "E dorian",
       level: "Intermediate",
-      why: "A 4/4 reel in D major with no accidentals on a D whistle. It runs on long strings of eighth notes: the A section leaps around the tonic D, the B section circles in the upper middle register, and the last bar climbs to the whistle's top note B5 before dropping back to D5. Range E4 to B5 — the widest in this book.",
-      tip: "Feel the reel in pairs of beats, four sixteenths to a beat: quick, but every note clean. Learn the E to B leap at the start of the A section slowly until the finger change is smooth. The three high B5s in the B section (the ones marked + under the tube) need the thinnest, fastest airstream; if they will not sound, practise the passage an octave down first."
+      why: "A 4/4 reel in E dorian, using only the D whistle's natural notes. The A section opens on low E and circles the tonic; the B section runs in the upper middle register, touches high B5, and the tune settles on E. Range E4 to B5.",
+      tip: "Feel the reel in pairs of beats, four sixteenths to a beat: quick, but every note clean. Learn the E to B leap at the start of the A section slowly until the finger change is smooth. The three high B5s in the B section (the ones marked + under the tube) need the thinnest, fastest airstream; if they will not sound, practise the passage an octave down first. The tune ends on the tonic E."
     },
     lines: [
-      { label: "A", abc: "|: E B B B d B B B | E B B A F D F A | B E E E B A B c |1 d e f e d B A F :|2 d e f e d B A d |" },
-      { label: "B", abc: "B e e d e d2 e | f e d e f e e e | f e B e f e B e | f e d e f e e e | B e e d e d2 e | f e d e f a a a | b b b f a a a f | d e f e d B A F |" },
+      { label: "A", abc: "|: E B B B d B B B | E B B A F D F A | B E E E B A B c |1 d2 f e d B A F :|2 d2 f e d B A d |" },
+      { label: "B", abc: "B e e d e2 d e | f e d e f e e e | f e B e f e B e | f e d e f e e e | B e e d e2 d e | f e d e f a a a | b b b f a a a f | e g f e d B A F |" },
       { label: "To Finish", abc: "e8 |]" }
     ]
   },
@@ -1059,24 +1059,24 @@ export const WHISTLE_TUNES = [
       keyLabel: "A 小调（1=C，全按作 2）",
       level: "进阶",
       why: "这首 6/8 拍的英国古谣用 1=C 记谱、D 调哨笛全按作 2，实际落在 A 小调上，音域 E4–G5。旋律里有 F# 与 G# 两个变化音，还有 1̇· #4̇ 3̇ 这种“附点八分 + 十六分 + 八分”的装饰音型，是练半孔和气息的好材料。A 段（前两行）与 B 段（后两行）的开头几乎一样，结尾一句才分开。",
-      tip: "6/8 拍按“两拍、每拍三个八分”数。附点八分（3̇·、5̇·、#5·）后面的十六分要贴着吹，像一个小装饰。G#（#5）和 F#（#4）是变化音：G# 用半孔，F# 是 D 调哨笛的天然音孔（第六孔下方那个交叉指法），先把这两处单独慢练。B 段整体高一个八度（5̇ = G5，指法谱管子下方有 +），气流收细。"
+      tip: "6/8 拍按“两拍、每拍三个八分”数。附点八分（3̇·、5̇·、#5·）后面的十六分要贴着吹，像一个小装饰。G#（#5）和 F#（#4）是变化音：G# 用半孔，F# 是 D 调哨笛的天然音孔（第六孔下方那个交叉指法），先把这两处单独慢练。B 段只在每句开头的 5̇（G5，指法谱管子下方有 +）走到高音，随后回到和 A 段一样的音区，高音处气流收细。结尾是两个分开的 6·，不要连成一个长音。"
     },
     en: {
       credit: "Traditional English tune, first found in late 16th-century sources (around 1580), composer unknown. The tune is in the public domain.",
       keyLabel: "A minor (1=C, all closed = 2)",
       level: "Intermediate",
       why: "This old English tune in 6/8 is written in 1=C for a D whistle with all closed = 2, so it sounds in A minor across E4–G5. It carries two accidentals, F# and G#, and the dotted-eighth-plus-sixteenth figure (1̇· #4̇ 3̇) that makes a good study for half-holing and breath control. The A section (first two lines) and the B section (last two lines) open almost alike and only part at the final phrase.",
-      tip: "Count 6/8 as two beats of three eighths. A dotted eighth (3̇·, 5̇·, #5·) is followed by a sixteenth tucked right against it, like a small ornament. G# (#5) and F# (#4) are the accidentals: G# takes a half-hole, while F# is at home on a D whistle, so practise those two spots slowly on their own. The B section sits an octave higher (5̇ = G5, with a + under the tube), so thin the airstream."
+      tip: "Count 6/8 as two beats of three eighths. A dotted eighth (3̇·, 5̇·, #5·) is followed by a sixteenth tucked right against it, like a small ornament. G# (#5) and F# (#4) are the accidentals: G# takes a half-hole, while F# is at home on a D whistle, so practise those two spots slowly on their own. Only the opening 5̇ of each B phrase (G5, with a + under the tube) sits in the upper octave; the rest of the phrase returns to the same register as the A section, so thin the air just for that high note. The ending is two separate dotted 6s, not one long note."
     },
     lines: [
       { label: "A", abc: "A | c2 d e3/2 ^f/2 e | d2 B G3/2 A/2 B |" },
       { label: "", abc: "c2 A A3/2 ^G/2 A | B2 ^G E2 A |" },
       { label: "", abc: "c2 d e3/2 ^f/2 e | d2 B G3/2 A/2 B |" },
-      { label: "", abc: "c3/2 B/2 A ^G3/2 ^F/2 G | A6 |" },
-      { label: "B", abc: "g3 g3/2 f/2 e | d2 B g3/2 A/2 B |" },
+      { label: "", abc: "c3/2 B/2 A ^G3/2 ^F/2 G | A3 A3 |" },
+      { label: "B", abc: "g3 g3/2 ^f/2 e | d2 B G3/2 A/2 B |" },
       { label: "", abc: "c2 A A3/2 ^G/2 A | B2 ^G E3 |" },
-      { label: "", abc: "g3 g3/2 f/2 e | d2 B G3/2 A/2 B |" },
-      { label: "", abc: "c3/2 B/2 A ^G3/2 ^F/2 G | A6 |]" }
+      { label: "", abc: "g3 g3/2 ^f/2 e | d2 B G3/2 A/2 B |" },
+      { label: "", abc: "c3/2 B/2 A ^G3/2 ^F/2 G | A3 A3 |]" }
     ]
   },
   {
@@ -1143,7 +1143,8 @@ export const WHISTLE_TUNES = [
       { label: "", abc: "e6 | z2 z B e f | g4 a g | f2 b2 f2 |" },
       { label: "", abc: "e2 e f/2 e/2 d2 | B4 A B | c2 c d e2 | f2 g2 a2 |" },
       { label: "", abc: "B2 b c'/2 b/2 a2 | B2 b ^d e f | g2 g a b2 | d'2 b2 f2 |" },
-      { label: "B", abc: "A2 A B/2 A/2 G2 | z2 z E A B | c4 d c | B2 e2 B2 |" },
+      { label: "", abc: "e2 e f/2 e/2 d2 | B4 A B | c B c d e2 | f2 g2 f2 |" },
+      { label: "B", abc: "A2 A B/2 A/2 G2 | A2 z E A B | c4 d c | B2 e2 B2 |" },
       { label: "", abc: "A2 A B/2 A/2 G2 | E6 | =F E =F G A2 | E2 A2 c2 |" },
       { label: "", abc: "B2 B A/2 ^G/2 A2 | B2 B E A B | c6 | B6 |" },
       { label: "", abc: "A6 | G6 | =F E =F G A2 | E2 A2 c2 |" },
@@ -1180,8 +1181,8 @@ export const WHISTLE_TUNES = [
     lines: [
       { label: "A", abc: "e3 b a2 f2 | g3 a e4 | e8 | e4 z2 z d |" },
       { label: "", abc: "e3 b a2 f2 | g2 f e d4 | e8 | e4 z2 e/2 f/2 g/2 a/2 |" },
-      { label: "B", abc: "b3 a/2 b/2 f2 d2 | g2 f e d2 B2 | e8 | e4 z2 e/2 f/2 g/2 a/2 |" },
-      { label: "", abc: "b3 a/2 b/2 f2 d2 | g2 f e d2 B2 | e8 | e8 |]" }
+      { label: "B", abc: "b3 a/2 g/2 ~f2 d2 | g2 ~f e d2 B2 | e8 | e4 z2 e/2 f/2 g/2 a/2 |" },
+      { label: "", abc: "b3 a/2 g/2 ~f2 d2 | g2 ~f e d2 B2 | e8 | e8 |]" }
     ]
   },
   {
@@ -1304,21 +1305,21 @@ export const WHISTLE_TUNES = [
       credit: "游戏及同名动画《AIR》的主题曲《鸟之诗》，作曲折户伸治。原谱 1=Bb，C 调哨笛全按作 2；此处按同一套指法移到 D 调哨笛（全按作 2），实际音高比原谱高一个大二度。依教材简谱整理，仅供个人学习。",
       keyLabel: "C 大调（全按作 2）",
       level: "进阶",
-      why: "4/4 拍。旋律以「0 0 6 7 1̇ 5̇」这个动机贯穿全曲：低音停在 6 上，然后跳进到 1̇ 5̇，再落到 3̇ 与 2̇ 3̇ 构成的回音。第二、四句把动机移到 2̇ 3̇ 5̇ 上，句尾用高音 7̇。最后两小节是 7̇ 与 6 的两个全音符，把整首收干净。",
-      tip: "全按作 2 时主音 1̇ 在高音区，指法谱里带 + 的音要收细气流。开头的两个 0 是休止，第一个占半拍、第二个占四分之一拍，数准再进 6。第 2 小节的「3̇ 2̇3̇」是十六分回音，贴键轻点。高音 7̇（6̇ 上的 7）是全曲最高音，别用力顶，用细而快的气。"
+      why: "4/4 拍。旋律以「0 0 6 7 1̇ 5̇」这个动机贯穿全曲：低音停在 6 上，然后跳进到 1̇ 5̇，再落到 3̇ 与 2̇ 3̇ 构成的回音。第二、四句把动机移到 2̇ 3̇ 5̇ 上，句尾用高音 7̇。最后两小节是 7̇ 与 6̇ 的两个全音符，把整首收干净。",
+      tip: "全按作 2 时主音 1̇ 在高音区，指法谱里带 + 的音要收细气流。开头的两个 0 是休止，第一个占一拍、第二个占半拍，数准再进 6。第 2 小节的「3̇ 2̇3̇」是十六分回音，贴键轻点。高音 7̇（6̇ 上的 7）是全曲最高音，别用力顶，用细而快的气。"
     },
     en: {
       credit: "Tori no Uta, the theme of the game and anime AIR, composed by Shinji Orito. The book writes it in Bb for a C whistle with all closed = 2; here the same fingerings are used on a D whistle (all closed = 2), a major second higher. Transcribed from the book's numbered score for personal study only.",
       keyLabel: "C major (all closed = 2)",
       level: "Intermediate",
-      why: "4/4. One motive, 0 0 6 7 1̇ 5̇, runs through the whole piece: it rests low on 6, leaps to 1̇ and 5̇, then settles on 3̇ and the 2̇ 3̇ turn. The second and fourth phrases move the motive onto 2̇ 3̇ 5̇ and end high on 7̇. The last two bars are whole notes on 7̇ and 6 that close the tune.",
-      tip: "With all closed = 2 the tonic 1̇ sits high, so notes marked + under the tube need a thin airstream. The opening two 0s are rests, one of half a beat and one of a quarter: count them before entering on 6. The 3̇ 2̇3̇ in bar 2 is a sixteenth turn, so keep the fingers close and light. The upper 7̇ is the highest note: use fast, thin air rather than force."
+      why: "4/4. One motive, 0 0 6 7 1̇ 5̇, runs through the whole piece: it rests low on 6, leaps to 1̇ and 5̇, then settles on 3̇ and the 2̇ 3̇ turn. The second and fourth phrases move the motive onto 2̇ 3̇ 5̇ and end high on 7̇. The last two bars are whole notes on 7̇ and 6̇ that close the tune.",
+      tip: "With all closed = 2 the tonic 1̇ sits high, so notes marked + under the tube need a thin airstream. The opening two 0s are rests, one of a beat and one of half a beat: count them before entering on 6. The 3̇ 2̇3̇ in bar 2 is a sixteenth turn, so keep the fingers close and light. The upper 7̇ is the highest note: use fast, thin air rather than force."
     },
     lines: [
-      { label: "A", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | z2 d e g d b c | B2 b a e e3 |" },
-      { label: "", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | e2 d e g e g c | b3 a a e2 d |" },
-      { label: "B", abc: "e g a b e4 | e2 e d/2 e/2 e4 | z2 d e g d b c | b2 b a e e3 |" },
-      { label: "", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | e2 d e g e g c | b8 |]" }
+      { label: "A", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | z2 d e g d B c | B2 B A/2 E/2 E4 |" },
+      { label: "", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | e2 d e g e g c | b3/2 a/2 a e4 d |" },
+      { label: "B", abc: "e2 g2 a2 b2 | e2 e d/2 e/2 e4 | z2 d e g d B c | B2 B A/2 E/2 E4 |" },
+      { label: "", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | e2 d e g e g c | b8 | a8 |]" }
     ]
   },
   {
