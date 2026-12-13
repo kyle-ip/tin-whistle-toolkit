@@ -1,4 +1,4 @@
-/* Beginner settings of public-domain melodies, plus seven simplified study
+﻿/* Beginner settings of public-domain melodies, plus sixteen simplified study
    arrangements of copyrighted songs (marked publicDomain: false).
    Ornament dialect, using only symbols abcjs keeps:
    ~ long roll, !roll! short roll, !slide! slide, {/note} upper cut.
@@ -1003,6 +1003,430 @@ export const WHISTLE_TUNES = [
       { label: "A", abc: "|: E B B B d B B B | E B B A F D F A | B E E E B A B c |1 d e f e d B A F :|2 d e f e d B A d |" },
       { label: "B", abc: "B e e d e d2 e | f e d e f e e e | f e B e f e B e | f e d e f e e e | B e e d e d2 e | f e d e f a a a | b b b f a a a f | d e f e d B A F |" },
       { label: "To Finish", abc: "e8 |]" }
+    ]
+  },
+  {
+    id: "down-by-the-salley-gardens",
+    title: "Down by the Salley Gardens",
+    titleZh: "莎莉花园",
+    meter: "4/4",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "1/4=72",
+    meterLabel: "4/4",
+    quarterBpm: 72,
+    beatFactor: 1,
+    publicDomain: true,
+    zh: {
+      credit: "爱尔兰传统曲调（又名 The Maids of Mourne Shore），叶芝（W. B. Yeats）1889 年为它填词。曲调属公有领域。",
+      keyLabel: "D 大调",
+      level: "入门",
+      why: "一首 4/4 拍的爱尔兰抒情曲（air），D 大调，D 调哨笛上没有变化音，音域 D4–D5。A 段（8 小节）从 1 2 3 2 1 2 3 5 的级进上行开始，句尾落在长音 6—5 1̇ 5；B 段（3 小节）先走到高音 1̇，再用 6 5 3 5 6 1̇ 2̇ 一句爬上去；最后 A 段在低音区再现，收在全曲最长的 1——。",
+      tip: "4/4 拍，慢速、连贯地吹，像唱歌一样一句一口气。开头两个八分音符 1 2 是弱起，数满一拍再进。长音（1——、1̇——、7—）要把时值吹足，句尾自然收弱。2. 是附点四分音符，后面接的 1 是短音，一长一短要交代清楚。B 段的高音 1̇、2̇ 在指法谱里管子下方有 +，气流要收细、送稳。"
+    },
+    en: {
+      credit: "Traditional Irish air, also known as The Maids of Mourne Shore; W. B. Yeats wrote the words in 1889. The tune is in the public domain.",
+      keyLabel: "D major",
+      level: "Beginner",
+      why: "A 4/4 Irish air in D major with no accidentals on a D whistle, range D4 to D5. The A section (8 bars) opens with the rising step figure 1 2 3 2 1 2 3 5 and closes on the long 6—5 1̇ 5; the B section (3 bars) reaches the upper 1̇ and climbs on through 6 5 3 5 6 1̇ 2̇; then the A music returns and the tune ends on its longest note, 1——.",
+      tip: "Slow, flowing 4/4 — sing it, one breath per phrase. The opening two eighths (1 2) are a pickup: count the beat before coming in. Give every long note (1——, 1̇——, 7—) its full value and let the phrase fade at the end. A 2. is a dotted quarter followed by a short 1, so make the long-short pair clear. The upper 1̇ and 2̇ in the B section carry a + under the tube: thin, steady air."
+    },
+    lines: [
+      { label: "A", abc: "D E | F2 E D E2 F A | B4 A2 d A |" },
+      { label: "", abc: "B2 A F E3 D | D6 D E |" },
+      { label: "", abc: "F2 E D E2 F A | B4 A2 d A |" },
+      { label: "", abc: "B2 A F E3 D | D6 A2 |" },
+      { label: "B", abc: "d2 c A B2 c d | c4 A2 F A |" },
+      { label: "", abc: "B2 A F A B d e | d6 D E |" },
+      { label: "A", abc: "F2 E D E2 F A | B4 A2 d A |" },
+      { label: "", abc: "B2 A F E3 D | D6 |]" }
+    ]
+  },
+  {
+    id: "greensleeves",
+    title: "Greensleeves",
+    titleZh: "绿袖子",
+    meter: "6/8",
+    unit: "1/8",
+    key: "Am",
+    tempoQ: "3/8=56",
+    meterLabel: "6/8",
+    quarterBpm: 84,
+    beatFactor: 1.5,
+    publicDomain: true,
+    zh: {
+      credit: "英国传统民谣，曲调见于 16 世纪末的文献（1580 年前后），作者佚名。曲调属公有领域。",
+      keyLabel: "A 小调（1=C，全按作 2）",
+      level: "进阶",
+      why: "这首 6/8 拍的英国古谣用 1=C 记谱、D 调哨笛全按作 2，实际落在 A 小调上，音域 E4–G5。旋律里有 F# 与 G# 两个变化音，还有 1̇· #4̇ 3̇ 这种“附点八分 + 十六分 + 八分”的装饰音型，是练半孔和气息的好材料。A 段（前两行）与 B 段（后两行）的开头几乎一样，结尾一句才分开。",
+      tip: "6/8 拍按“两拍、每拍三个八分”数。附点八分（3̇·、5̇·、#5·）后面的十六分要贴着吹，像一个小装饰。G#（#5）和 F#（#4）是变化音：G# 用半孔，F# 是 D 调哨笛的天然音孔（第六孔下方那个交叉指法），先把这两处单独慢练。B 段整体高一个八度（5̇ = G5，指法谱管子下方有 +），气流收细。"
+    },
+    en: {
+      credit: "Traditional English tune, first found in late 16th-century sources (around 1580), composer unknown. The tune is in the public domain.",
+      keyLabel: "A minor (1=C, all closed = 2)",
+      level: "Intermediate",
+      why: "This old English tune in 6/8 is written in 1=C for a D whistle with all closed = 2, so it sounds in A minor across E4–G5. It carries two accidentals, F# and G#, and the dotted-eighth-plus-sixteenth figure (1̇· #4̇ 3̇) that makes a good study for half-holing and breath control. The A section (first two lines) and the B section (last two lines) open almost alike and only part at the final phrase.",
+      tip: "Count 6/8 as two beats of three eighths. A dotted eighth (3̇·, 5̇·, #5·) is followed by a sixteenth tucked right against it, like a small ornament. G# (#5) and F# (#4) are the accidentals: G# takes a half-hole, while F# is at home on a D whistle, so practise those two spots slowly on their own. The B section sits an octave higher (5̇ = G5, with a + under the tube), so thin the airstream."
+    },
+    lines: [
+      { label: "A", abc: "A | c2 d e3/2 ^f/2 e | d2 B G3/2 A/2 B |" },
+      { label: "", abc: "c2 A A3/2 ^G/2 A | B2 ^G E2 A |" },
+      { label: "", abc: "c2 d e3/2 ^f/2 e | d2 B G3/2 A/2 B |" },
+      { label: "", abc: "c3/2 B/2 A ^G3/2 ^F/2 G | A6 |" },
+      { label: "B", abc: "g3 g3/2 f/2 e | d2 B g3/2 A/2 B |" },
+      { label: "", abc: "c2 A A3/2 ^G/2 A | B2 ^G E3 |" },
+      { label: "", abc: "g3 g3/2 f/2 e | d2 B G3/2 A/2 B |" },
+      { label: "", abc: "c3/2 B/2 A ^G3/2 ^F/2 G | A6 |]" }
+    ]
+  },
+  {
+    id: "susan-said",
+    title: "Susan Said",
+    titleZh: "Susan说（前奏）",
+    meter: "4/4",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "1/4=92",
+    meterLabel: "4/4",
+    quarterBpm: 92,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "陶喆《Susan说》前奏。原谱为 A 调哨笛全按作 1，此处按同一套指法移到 D 调哨笛上（全按仍作 1），实际音高比原谱低纯四度。依教材简谱整理，仅供个人学习。",
+      keyLabel: "D 大调（全按作 1）",
+      level: "进阶",
+      why: "流行曲前奏改编，4/4 拍，全曲只有 9 小节，主要在高音区（D5–A5）活动。节奏是这首曲子的难点：附点八分接十六分（3̇. 2̇）、连续十六分（3̇2̇）和切分式的长音交替出现，句尾常停在 5—、1̇——— 这样的长音上。",
+      tip: "开头三拍是休止，第四拍才进 5 6，数准拍子再起音。附点八分（1̇.、3̇.）要吹足，跟在后半拍的十六分（5、2̇）要轻、要贴。高音 5̇（指法谱管子下方 +）是全曲最高音，气流收细、别用蛮力。第 5 小节的 5——— 是两拍长音加延长，气要留住。"
+    },
+    en: {
+      credit: "The intro of David Tao's 'Susan Said'. The book writes it for an A whistle with all closed = 1; here the same fingering is played on a D whistle (all closed still = 1), so it sounds a perfect fourth lower. Transcribed from the book's numbered score for personal study only.",
+      keyLabel: "D major (all closed = 1)",
+      level: "Intermediate",
+      why: "A pop intro arrangement in 4/4 and only 9 bars long, living mostly in the upper register (D5–A5). Rhythm is the challenge: dotted-eighth-plus-sixteenth figures (3̇. 2̇), pairs of sixteenths (3̇2̇) and syncopated long notes alternate, and phrases often settle on long notes such as 5— and 1̇———.",
+      tip: "The first three beats are rests, so count them and enter on beat four with 5 6. Give the dotted eighths (1̇., 3̇.) their full length and keep the sixteenths that follow (5, 2̇) light and close. The upper 5̇ (with a + under the tube) is the top note: thin the air instead of pushing. In bar 5 the 5——— is a two-beat note plus a hold, so keep the air supported."
+    },
+    lines: [
+      { label: "A", abc: "z2 z2 z2 A B | d3 e f3 a | e f/2 e/2 d B A4 |" },
+      { label: "", abc: "f3/2 A/2 B e d2 B2 | A6 A B | e3 e f3 a |" },
+      { label: "B", abc: "e f/2 e/2 d B A4 | f3/2 A/2 B e d2 B e | d8 |]" }
+    ]
+  },
+  {
+    id: "primrose-theme",
+    title: "Primrose's Theme",
+    titleZh: "舞娘的主题（八方旅人）",
+    meter: "3/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=120",
+    meterLabel: "3/4",
+    quarterBpm: 120,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "游戏《八方旅人》（Octopath Traveler）中舞娘普莉姆罗洁的主题曲，作曲西木康智。原谱 1=F 转 1=Bb，C 调哨笛全按作 5 转全按作 2；此处按同一套指法移到 D 调哨笛（全按作 5 / 作 2），B 段整体移低一个八度以便在 D 调哨笛上演奏。依教材简谱整理，仅供个人学习。",
+      keyLabel: "G 大调（全按作 5），B 段转 C（全按作 2）",
+      level: "进阶",
+      why: "一首 3/4 拍的圆舞曲。A 段（1=G，全按作 5）以 3 6 7、1̇ 2̇1̇、7 3̇ 7 这样的三音组来回摆动，第 5 行还有 4̇3̇2̇ 的十六分回音和 #5 的变化音；B 段（1=C，全按作 2）旋律转到中低音区，最后在 7——— 上反复收尾。全曲基本是一小节三个音，很适合练三拍子的律动。",
+      tip: "3/4 拍按“强、弱、弱”数。附点与连音线的长音（6———、1̇———、7———）要吹满三拍，下一小节换气。6 76 5 这一组是“八分、两个十六分、八分”的回音，手指要轻快、贴键。A 段的高音 3̇、4̇、5̇（指法谱管子下方 +）要收细气流；B 段的 #5 是变化音，用半孔。"
+    },
+    en: {
+      credit: "Primrose's theme from Octopath Traveler, composed by Yasunori Nishiki. The book writes it in F then Bb for a C whistle with all closed = 5, then = 2; here the same fingerings are used on a D whistle (all closed = 5 / = 2), with the B section taken an octave lower so it fits a D whistle. Transcribed from the book's numbered score for personal study only.",
+      keyLabel: "G major (all closed = 5), B section in C (all closed = 2)",
+      level: "Intermediate",
+      why: "A 3/4 waltz. The A section (1=G, all closed = 5) rocks between three-note cells such as 3 6 7, 1̇ 2̇1̇ and 7 3̇ 7; the fifth line adds the sixteenth turn 4̇3̇2̇ and a #5 accidental. The B section (1=C, all closed = 2) moves to the middle register and closes by repeating 7———.",
+      tip: "Count 3/4 as strong, weak, weak. The tied long notes (6———, 1̇———, 7———) last a whole bar, so breathe at the barline. The 6 76 5 figure is eighth, two sixteenths, eighth: keep the fingers light and close. In the A section the upper 3̇, 4̇ and 5̇ (with a + under the tube) need a thin airstream; the #5 in the B section takes a half-hole."
+    },
+    lines: [
+      { label: "A", abc: "z2 z B e f | g4 a g | f2 b2 f2 | e2 e f/2 e/2 d2 |" },
+      { label: "", abc: "B4 A B | c B c d e2 | f2 g2 f2 | e2 e f/2 e/2 d2 |" },
+      { label: "", abc: "e6 | z2 z B e f | g4 a g | f2 b2 f2 |" },
+      { label: "", abc: "e2 e f/2 e/2 d2 | B4 A B | c2 c d e2 | f2 g2 a2 |" },
+      { label: "", abc: "B2 b c'/2 b/2 a2 | B2 b ^d e f | g2 g a b2 | d'2 b2 f2 |" },
+      { label: "B", abc: "A2 A B/2 A/2 G2 | z2 z E A B | c4 d c | B2 e2 B2 |" },
+      { label: "", abc: "A2 A B/2 A/2 G2 | E6 | =F E =F G A2 | E2 A2 c2 |" },
+      { label: "", abc: "B2 B A/2 ^G/2 A2 | B2 B E A B | c6 | B6 |" },
+      { label: "", abc: "A6 | G6 | =F E =F G A2 | E2 A2 c2 |" },
+      { label: "", abc: "c6 | c4 d c | B6 | B6 |" },
+      { label: "", abc: "B6 | B4 z2 |]" }
+    ]
+  },
+  {
+    id: "kaer-morhen",
+    title: "Kaer Morhen",
+    titleZh: "凯尔莫罕（巫师 3）",
+    meter: "4/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=66",
+    meterLabel: "4/4",
+    quarterBpm: 66,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "游戏《巫师 3：狂猎》中的凯尔莫罕主题，作曲 Marcin Przybyłowicz。原谱 1=F，C 调哨笛全按作 5；此处按同一套指法移到 D 调哨笛（全按作 5）。依教材简谱整理，仅供个人学习。",
+      keyLabel: "G 大调（全按作 5）",
+      level: "进阶",
+      why: "4/4 拍的慢板，全曲只有 16 小节，是全库最短的曲子之一。旋律反复用「6. 3̇2̇ 7」和「1̇ 7 6 5」两个动机，句尾大量停在整小节的 6——— 上；第 2、3 行末尾各出现一次 6712 的四连十六分，是唯一的快速音型。",
+      tip: "慢吹，长音占总时值的一大半，气要稳、不要抖。开头 6. 是附点四分音符，后面 3̇ 2̇ 要接得轻。高音 3̇（B5）和 1̇（G5）在指法谱里管子下方有 +，是全曲最需要控制的地方：气流收细、别顶。6712 四个十六分要平均，先慢练成一组再加速。"
+    },
+    en: {
+      credit: "The Kaer Morhen theme from The Witcher 3: Wild Hunt, composed by Marcin Przybyłowicz. The book writes it in F for a C whistle with all closed = 5; here the same fingerings are used on a D whistle (all closed = 5). Transcribed from the book's numbered score for personal study only.",
+      keyLabel: "G major (all closed = 5)",
+      level: "Intermediate",
+      why: "A slow 4/4 tune of only 16 bars, one of the shortest here. The melody keeps returning to two cells, 6. 3̇2̇ 7 and 1̇ 7 6 5, and phrases usually settle on a full bar of 6———; the 6712 sixteenth run at the end of lines 2 and 3 is the only fast figure.",
+      tip: "Play it slowly: long notes take up most of the tune, so keep the air steady. The opening 6. is a dotted quarter and the 3̇ 2̇ after it should be light. The upper 3̇ (B5) and 1̇ (G5) carry a + under the tube and are the real test here: thin the airstream rather than push. Make the four sixteenths of 6712 even, practising them slowly as a group first."
+    },
+    lines: [
+      { label: "A", abc: "e3 b a2 f2 | g3 a e4 | e8 | e4 z2 z d |" },
+      { label: "", abc: "e3 b a2 f2 | g2 f e d4 | e8 | e4 z2 e/2 f/2 g/2 a/2 |" },
+      { label: "B", abc: "b3 a/2 b/2 f2 d2 | g2 f e d2 B2 | e8 | e4 z2 e/2 f/2 g/2 a/2 |" },
+      { label: "", abc: "b3 a/2 b/2 f2 d2 | g2 f e d2 B2 | e8 | e8 |]" }
+    ]
+  },
+  {
+    id: "hymn-to-the-sea",
+    title: "Hymn to the Sea",
+    titleZh: "大海的咏叹",
+    meter: "4/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=60",
+    meterLabel: "4/4",
+    quarterBpm: 60,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "电影《泰坦尼克号》配乐《Hymn to the Sea》，作曲 James Horner。原谱 1=Ab，Eb 调哨笛全按作 5；此处按同一套指法移到 D 调哨笛（全按作 5）。依教材简谱整理，仅供个人学习。",
+      keyLabel: "G 大调（全按作 5）",
+      level: "入门",
+      why: "4/4 拍的慢板，旋律几乎只围绕 1 2 3 5 6 几个音，音域只在低音 5 到高音 3 之间，是这份教材里最容易上手的曲子之一。前半段每句都是「长音 + 两个短音」的呼吸型，后半段（第 17 小节起）用到 6, 5, 这样的低音，最后以 3432 1.2 3.1 的下行小句子收尾。",
+      tip: "非常慢，一句一口气。每个「x — —」是两拍长音加延长，吹满再把气放掉，不要提前断。低音 5,（全按，指法谱管子下方有 + 号的是高音，没有的是低音）和 6, 要轻，气太猛会翻高八度。4321、3321、3432 这些四连音是十六分，要平均、不要赶。"
+    },
+    en: {
+      credit: "Hymn to the Sea from the Titanic score, composed by James Horner. The book writes it in Ab for an Eb whistle with all closed = 5; here the same fingerings are used on a D whistle (all closed = 5). Transcribed from the book's numbered score for personal study only.",
+      keyLabel: "G major (all closed = 5)",
+      level: "Beginner",
+      why: "A slow 4/4 tune built almost entirely from 1 2 3 5 6, never going below the low 5 or above the upper 3, which makes it one of the easiest pieces in the book. The first half breathes in long-note-plus-two-short-note phrases; the second half (from bar 17) adds the low 6, and 5, and ends on the descending 3432 1.2 3.1 figure.",
+      tip: "Very slow: one breath per phrase. Each x — — is a two-beat note plus a hold, so fill it and release only at the barline. The low 5, (all holes closed) and 6, need a gentle airstream or they jump an octave. The four-note groups 4321, 3321 and 3432 are sixteenths: keep them even and unhurried."
+    },
+    lines: [
+      { label: "A", abc: "G A | B6 c/2 B/2 A/2 G/2 | A d d4 B A | G2 E6 |" },
+      { label: "", abc: "D6 G A | B6 B/2 B/2 A/2 G/2 | A d d4 B d | e6 d B |" },
+      { label: "", abc: "A6 e f | G6 f d | B6 c d | e6 d B |" },
+      { label: "B", abc: "A6 G A | B2 A2 G2 E2 | E4 D4 | D6 G A |" },
+      { label: "", abc: "B c B A G3/2 A/2 B3/2 G/2 | A2 G2 F2 E2 | E6 |]" }
+    ]
+  },
+  {
+    id: "littleroot-town",
+    title: "Littleroot Town",
+    titleZh: "未白镇（宝可梦）",
+    meter: "4/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=88",
+    meterLabel: "4/4",
+    quarterBpm: 88,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "游戏《宝可梦 红宝石／蓝宝石／绿宝石》中未白镇（Littleroot Town）的主题曲，作曲一之濑刚。原谱 1=F，C 调哨笛全按作 5；此处按同一套指法移到 D 调哨笛（全按作 5），实际音高比原谱高一个大二度。依教材简谱整理，仅供个人学习。",
+      keyLabel: "G 大调（全按作 5）",
+      level: "进阶",
+      why: "4/4 拍，25 小节。旋律几乎全部在主音上方的高音区（1̇ 以上）活动，低音只用到 5, 6, 7, 这几个。A 段（前 10 小节）以「0 5, 1 2 3 3 2」起句，随后 32345、321713 这样的级进音型反复出现；B 段（后 15 小节）从 1 7, 1 2 2 3 开始上行，经过 #5 与高音 2̇ 3̇，最后停在 3 2 的短句上。",
+      tip: "大部分音在指法谱里管子下方有 +，属于超吹区，气流要收细、速度要稳，不要用蛮力顶。第 2 小节的 5 上方有一个小 5，是倚音，轻点一下再落到 6。0 是休止，数满一拍再进。附点与延长线（5 —）要吹满两拍。B 段两次出现 #5，用半孔，先把这一处单独慢练。"
+    },
+    en: {
+      credit: "Littleroot Town from Pokémon Ruby, Sapphire and Emerald, composed by Go Ichinose. The book writes it in F for a C whistle with all closed = 5; here the same fingerings are used on a D whistle (all closed = 5), a major second higher. Transcribed from the book's numbered score for personal study only.",
+      keyLabel: "G major (all closed = 5)",
+      level: "Intermediate",
+      why: "4/4, 25 bars. The tune lives almost entirely above the tonic in the upper register, dipping only to the low 5, 6, and 7. The A section (first 10 bars) opens on the figure 0 5, 1 2 3 3 2 and keeps returning to stepwise cells such as 32345 and 321713; the B section (last 15 bars) climbs from 1 7, 1 2 2 3 through #5 and the upper 2 and 3, closing on the short 3 2 figure.",
+      tip: "Most notes carry a + under the tube, so they are overblown: use a thin, fast airstream and do not force them. In bar 2 the small 5 above the 6 is a grace note, so touch it lightly before landing on the 6. A 0 is a rest, so count the beat before entering. Dotted and held notes (5 —) last two beats. The #5 appears twice in the B section: half-hole it, and practise those two spots slowly on their own."
+    },
+    lines: [
+      { label: "A", abc: "z D G A B2 B A |: B A B c d2 d e | B2 B ^d e2 f2 | e2 B A G f G B | e2 e f G4 |" },
+      { label: "", abc: "d c c B G4 | {d}e B B A G4 | G2 f e F2 f G | A d d c B2 B A | B A B c z d d e |" },
+      { label: "B", abc: "B A B ^d e2 f2 | g2 B A G f G B | e2 e f G4 | d c c B G4 | {d}e B B A G4 |" },
+      { label: "C", abc: "G2 F G A2 A B | c2 B c d4 | ^d2 c B A G G F | E2 G B A4 | A G E G F F2 G |" },
+      { label: "", abc: "A2 B c d4 | d B ^d f a g f g | e2 g b a4 | a g e g f f2 g | a2 d A B2 B A :|" }
+    ]
+  },
+  {
+    id: "isara",
+    title: "Isara",
+    titleZh: "伊萨拉",
+    meter: "4/4",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "1/4=84",
+    meterLabel: "4/4",
+    quarterBpm: 84,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "曲名「Isara」，教材未标注作曲者与出处。原谱为 D 调哨笛全按作 1 编写，此处照原谱整理，仅供个人学习。",
+      keyLabel: "D 大调（全按作 1）",
+      level: "进阶",
+      why: "4/4 拍，13 小节。这是一首几乎没有长音的练习型旋律：整首由一个两小节的动机反复组成，十六分音符连成串，句尾才落到 6 3̇ 或 6 7̇ 上。第 5–8 小节带反复记号，第 9–12 小节把动机换到 4̇5̇4̇3̇ 与 4̇3̇2̇1̇ 上，最后以全音符 6 收束。",
+      tip: "全曲大部分是十六分音符，先按两小节一组慢练，把它当成「1 2 3 4」的四连音来数。高音 1̇ 2̇ 3̇ 4̇ 5̇ 7̇（指法谱管子下方有 +）要用细而快的气，注意 7̇ 是 C♯6，音很高，别吹破。第 10 小节是十六个十六分音符一口气串下来，手指要提前准备，速度宁可慢也不要赶。"
+    },
+    en: {
+      credit: "The tune is titled 'Isara'; the book gives no composer or source. It is written for a D whistle with all closed = 1, and is transcribed here as printed, for personal study only.",
+      keyLabel: "D major (all closed = 1)",
+      level: "Intermediate",
+      why: "4/4, 13 bars. A study-like melody with almost no long notes: one two-bar motive repeats throughout in running sixteenths, landing at phrase ends on 6 3̇ or 6 7̇. Bars 5–8 carry repeat marks, bars 9–12 move the motive onto 4̇5̇4̇3̇ and 4̇3̇2̇1̇, and the piece closes on a whole-note 6.",
+      tip: "Most of the tune is sixteenths, so practise two bars at a time and count them as four-note groups. The upper 1̇ 2̇ 3̇ 4̇ 5̇ 7̇ (with a + under the tube) need a thin, fast airstream; the 7̇ is C♯6 and very high, so do not force it. Bar 10 is sixteen sixteenths in one run: prepare the fingers early and choose a slower tempo rather than rushing."
+    },
+    lines: [
+      { label: "A", abc: "B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 f/2 | g g g/2 a/2 g/2 f/2 g/2 f/2 e/2 d/2 B/2 e/2 e/2 f/2 |" },
+      { label: "", abc: "B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 c'/2 | d d d/2 e/2 d/2 c'/2 d/2 c'/2 B/2 A/2 F/2 B/2 c/2 d/2 |" },
+      { label: "B", abc: "|: B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 f/2 | g g g/2 a/2 g/2 f/2 g/2 f/2 e/2 d/2 B/2 e/2 e/2 f/2 |" },
+      { label: "", abc: "B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 c'/2 | d d d/2 e/2 d/2 c'/2 d/2 c'/2 B/2 A/2 F/2 B/2 c/2 d/2 :|" },
+      { label: "C", abc: "B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 f/2 | g/2 a/2 g/2 f/2 g/2 f/2 e/2 f/2 g/2 f/2 e/2 d/2 B/2 e/2 e/2 f/2 |" },
+      { label: "", abc: "B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 c'/2 | d d d/2 e/2 d/2 c'/2 d/2 c'/2 B/2 A/2 F/2 B/2 c/2 d/2 |" },
+      { label: "", abc: "B8 |]" }
+    ]
+  },
+  {
+    id: "tori-no-uta",
+    title: "Tori no Uta",
+    titleZh: "鸟之诗（AIR）",
+    meter: "4/4",
+    unit: "1/8",
+    key: "C",
+    tempoQ: "1/4=76",
+    meterLabel: "4/4",
+    quarterBpm: 76,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "游戏及同名动画《AIR》的主题曲《鸟之诗》，作曲折户伸治。原谱 1=Bb，C 调哨笛全按作 2；此处按同一套指法移到 D 调哨笛（全按作 2），实际音高比原谱高一个大二度。依教材简谱整理，仅供个人学习。",
+      keyLabel: "C 大调（全按作 2）",
+      level: "进阶",
+      why: "4/4 拍。旋律以「0 0 6 7 1̇ 5̇」这个动机贯穿全曲：低音停在 6 上，然后跳进到 1̇ 5̇，再落到 3̇ 与 2̇ 3̇ 构成的回音。第二、四句把动机移到 2̇ 3̇ 5̇ 上，句尾用高音 7̇。最后两小节是 7̇ 与 6 的两个全音符，把整首收干净。",
+      tip: "全按作 2 时主音 1̇ 在高音区，指法谱里带 + 的音要收细气流。开头的两个 0 是休止，第一个占半拍、第二个占四分之一拍，数准再进 6。第 2 小节的「3̇ 2̇3̇」是十六分回音，贴键轻点。高音 7̇（6̇ 上的 7）是全曲最高音，别用力顶，用细而快的气。"
+    },
+    en: {
+      credit: "Tori no Uta, the theme of the game and anime AIR, composed by Shinji Orito. The book writes it in Bb for a C whistle with all closed = 2; here the same fingerings are used on a D whistle (all closed = 2), a major second higher. Transcribed from the book's numbered score for personal study only.",
+      keyLabel: "C major (all closed = 2)",
+      level: "Intermediate",
+      why: "4/4. One motive, 0 0 6 7 1̇ 5̇, runs through the whole piece: it rests low on 6, leaps to 1̇ and 5̇, then settles on 3̇ and the 2̇ 3̇ turn. The second and fourth phrases move the motive onto 2̇ 3̇ 5̇ and end high on 7̇. The last two bars are whole notes on 7̇ and 6 that close the tune.",
+      tip: "With all closed = 2 the tonic 1̇ sits high, so notes marked + under the tube need a thin airstream. The opening two 0s are rests, one of half a beat and one of a quarter: count them before entering on 6. The 3̇ 2̇3̇ in bar 2 is a sixteenth turn, so keep the fingers close and light. The upper 7̇ is the highest note: use fast, thin air rather than force."
+    },
+    lines: [
+      { label: "A", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | z2 d e g d b c | B2 b a e e3 |" },
+      { label: "", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | e2 d e g e g c | b3 a a e2 d |" },
+      { label: "B", abc: "e g a b e4 | e2 e d/2 e/2 e4 | z2 d e g d b c | b2 b a e e3 |" },
+      { label: "", abc: "z2 z A2 B c g | e2 e d/2 e/2 e4 | e2 d e g e g c | b8 |]" }
+    ]
+  },
+  {
+    id: "the-rake-hornpipe",
+    title: "The Rake Hornpipe",
+    titleZh: "耙子角笛舞曲（海绵宝宝）",
+    meter: "4/4",
+    unit: "1/8",
+    key: "G",
+    tempoQ: "1/4=96",
+    meterLabel: "4/4",
+    quarterBpm: 96,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "动画《海绵宝宝》中的《The Rake Hornpipe》。原谱 1=G，D 调哨笛全按作 5，Swing 节奏；依教材简谱整理，仅供个人学习。",
+      keyLabel: "G 大调（全按作 5）",
+      level: "进阶",
+      why: "三段体的角笛舞曲，共 27 小节。A 段（第 1–9 小节）由三连音「5 #4 ♮4」起句，随后围绕 1–3–5 的骨干音模进，并在第 9 小节以 :| 反复；B 段（第 10–18 小节）从低音 7、5 的长音起唱，用 (3DFA 分解和弦与八度跳进推进；C 段（第 19–27 小节）把 A 段的材料与高音区的 (3gab 三连音再现后收束。三连音是贯穿全曲的动机。",
+      tip: "Swing 节奏把每对八分音符奏成前长后短，但三连音的三个音要绝对均匀，别被 swing 带成「长短短」。#4 与 ♮4 相邻出现，用半孔指法先慢练把音准对好；带点的高音（如 1̇ 7̇ 1̇）在管子下方标了 +，用收紧、加快的气流吹高音区；低音 5 就是全按，起音时气要轻。第 9 小节的收尾只占三拍，正好接回开头的一拍弱起。"
+    },
+    en: {
+      credit: "The Rake Hornpipe from SpongeBob SquarePants. The book writes it in G for a D whistle with all closed = 5, with a swing feel; transcribed for personal study only.",
+      keyLabel: "G major (all closed = 5)",
+      level: "Intermediate",
+      why: "A three-part hornpipe in 27 bars. The A section (bars 1–9) opens with the triplet \"5 #4 ♮4\" and then sequences around the 1–3–5 skeleton, closing with the :| repeat at bar 9; the B section (bars 10–18) starts from long low 7 and 5 and drives on the (3DFA arpeggio triplet and octave leaps; the C section (bars 19–27) brings back the A material and ends with the (3gab triplet in the upper register. Triplets are the motive running through the whole tune.",
+      tip: "Swing the eighth-note pairs long-short, but keep the three notes of each triplet perfectly even so the swing feel does not drag them out of shape. The #4 and ♮4 sit next to each other, so practise the half-hole fingering slowly and check the tuning. Dotted upper notes such as 1̇ 7̇ 1̇ carry a + under the tube, so use a tighter, faster airstream up there. The low 5 is all holes closed: start it gently. The truncated three-beat bar 9 leads straight back into the one-beat pickup."
+    },
+    lines: [
+      { label: "A", abc: "(3d^cc | B G D G B G d B | (3gfg (3agf g d B G |" },
+      { label: "", abc: "F E F G A B (3cBA | d ^c d e f d c A | B G D G B G d B |" },
+      { label: "", abc: "(3gfg (3agf g d B G | (3Bcd g d c A F G | A G G F G2 :|" },
+      { label: "B", abc: "A4 G4 | F2 D2 (3DFA d c | B G G F G2 A G |" },
+      { label: "", abc: "F2 D2 d ^c e d | f e d ^c d2 A B | F2 D2 (3DFA d c |" },
+      { label: "C", abc: "B G G F G2 A G | F2 A d f e ^c e | d4 c2 (3d^cc |" },
+      { label: "", abc: "B G D G B G d B | (3gfg (3agf g d B G | F E F G A B (3cBA |" },
+      { label: "", abc: "d ^c d e f d c A | B G D G B G d B | (3gfg (3agf g d B G |" },
+      { label: "", abc: "(3Bcd g d c A F G | A G G F G2 z2 | (3gab a b g d g z |]" }
+    ]
+  },
+  {
+    id: "stonefire",
+    title: "Stonefire",
+    titleZh: "酒馆小调",
+    meter: "3/4",
+    unit: "1/8",
+    key: "D",
+    tempoQ: "1/4=108",
+    meterLabel: "3/4",
+    quarterBpm: 108,
+    beatFactor: 1,
+    publicDomain: false,
+    zh: {
+      credit: "曲名「酒馆小调」，教材未标注作曲者与出处。原谱为 D 调哨笛全按作 1 编写，依教材简谱整理，仅供个人学习。",
+      keyLabel: "D 大调（全按作 1）",
+      level: "进阶",
+      why: "全曲 82 小节，3/4 拍，D 大调但六声色彩很重。开头四小节（第 1–4 小节）由低音 2、6 起句，落到 B 的长音上收住；第 13–16 小节第一次整句爬上高音区（4̇ 3̇ 2̇ 一带），第 45–48 小节又用 6̇ 4̇ 2̇ 把旋律顶到最高；结尾（第 73–82 小节）落回中音区，最后两小节在小字一组的 2（E）上停住。",
+      tip: "高音区的 2̇ 3̇ 4̇、6̇ 4̇（第 9–16、45–48 小节）要把气收细、送快，不要用低音的气量硬顶；{67} {34} {23} 这些倚音只占极短时间，指头轻轻带过，落到主音再稳住音准；附点四分音符（第 3 小节的 1·、第 5 小节的 6·、第 33 小节的 2̇·）要真的数满一拍半，整小节的 6 — — 用腹部撑住，句尾别掉音。"
+    },
+    en: {
+      credit: "Tune titled “Stonefire”; the tutor gives no composer or source. The score is written for a D whistle with all holes closed = 1, transcribed from the tutor's numbered notation for personal study.",
+      keyLabel: "D major (all closed = 1)",
+      level: "Intermediate",
+      why: "Eighty-two bars of 3/4, in D major with a strong six-note, folk flavour. The opening four bars (bars 1–4) start on the low 2 and 6 and settle on a held B; bars 13–16 are the first full phrase in the upper register (around 4̇ 3̇ 2̇), and bars 45–48 push the melody to its highest point with 6̇ 4̇ 2̇; the last ten bars come back down to the middle register and finish on a held low 2 (E).",
+      tip: "In the upper register (bars 9–16 and 45–48) thin the airstream and speed it up instead of pushing the low-register volume; the grace notes {67} {34} {23} should take almost no time — flick the fingers and land cleanly on the main note; count the dotted quarters (1· in bar 3, 6· in bar 5, 2̇· in bar 33) for a full beat and a half, and support the whole-bar 6 — — from the diaphragm so the phrase does not sag at the end."
+    },
+    lines: [
+      { label: "A", abc: "E2 B2 {Bc} B A | B4 B c |" },
+      { label: "", abc: "d3 e d c | B6 |" },
+      { label: "B", abc: "E2 B2 {Bc} B A | B3 E G B |" },
+      { label: "", abc: "A3 {FG} G F E | F6 |" },
+      { label: "C", abc: "E2 B2 {Bc} B A | B3 E B c |" },
+      { label: "", abc: "d3 e f g | {ef} f e B4 |" },
+      { label: "D", abc: "g f g {fg} g f e | {ef} f e d2 e f |" },
+      { label: "", abc: "{ef} e6 | e6 |" },
+      { label: "A2", abc: "E2 B2 {Bc} B A | B4 B c |" },
+      { label: "", abc: "d3 e d c | B6 |" },
+      { label: "B2", abc: "E2 B2 {Bc} B A | B3 B d B |" },
+      { label: "", abc: "A3 {FG} G F E | F6 |" },
+      { label: "C2", abc: "E2 B2 {Bc} B A | B3 E B c |" },
+      { label: "", abc: "d3 e f g | {ef} f e B4 |" },
+      { label: "D2", abc: "g f g {fg} g f e | {ef} f e d2 e f |" },
+      { label: "", abc: "{ef} e6 | e6 |" },
+      { label: "E", abc: "A2 e3 f | d2 B4 |" },
+      { label: "", abc: "E2 B2 A G | F E D4 |" },
+      { label: "F", abc: "A2 e3 f | d2 B2 B d |" },
+      { label: "", abc: "c3 e d e | c4 z2 |" },
+      { label: "E2", abc: "A2 e3 f | d2 B4 |" },
+      { label: "", abc: "E2 B2 A G | F E D4 |" },
+      { label: "G", abc: "e f g f g a | b g e g f2 |" },
+      { label: "", abc: "f6 | f6 |" },
+      { label: "A3", abc: "E2 B2 {Bc} B A | B4 B c |" },
+      { label: "", abc: "d3 e d c | B6 |" },
+      { label: "B3", abc: "E2 B2 {Bc} B A | B3 E G B |" },
+      { label: "", abc: "A3 {FG} G F E | F6 |" },
+      { label: "C3", abc: "E2 B2 {Bc} B A | B3 E B c |" },
+      { label: "", abc: "d3 e f g | {ef} f e B4 |" },
+      { label: "D3", abc: "g f g {fg} g f e | {ef} f e d2 e f |" },
+      { label: "", abc: "{ef} e6 | e6 |" },
+      { label: "H", abc: "z2 z2 e d | e d B4 |" },
+      { label: "", abc: "A G F2 G D | B3 {FE} d D2 |" },
+      { label: "I", abc: "B3 D E F | G B e f g2 |" },
+      { label: "", abc: "f e d2 e2 | B4 B/2 c/2 B/2 A/2 |" },
+      { label: "J", abc: "B4 B/2 c/2 B/2 A/2 | B4 G F |" },
+      { label: "", abc: "G4 F E | D4 z2 |" },
+      { label: "K", abc: "E F G2 F E | D4 E F |" },
+      { label: "", abc: "e3 e d2 | D2 E D E2 |" },
+      { label: "L", abc: "E6 | E6 |" }
     ]
   }
 ];
