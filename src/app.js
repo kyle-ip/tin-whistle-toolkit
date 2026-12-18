@@ -553,7 +553,7 @@ const Whistle = {
       staffRead.textContent = combined ? t().readCombined : t().readStaff;
     }
     paintChrome();
-    if (combined) scheduleStaffNumbers();
+    if (state.views.staff) scheduleStaffNumbers();
     else clearStaffNumbers();
   }
 
@@ -1147,6 +1147,7 @@ const Whistle = {
       { kind: "slide", label: strings.ornSlide, checked: !!marks.slide },
       { kind: "fall", label: strings.ornFall, checked: !!marks.fall },
       { kind: "crann", label: strings.ornCrann, title: lowBell ? "" : strings.ornCrannHint, checked: !!marks.crann },
+      { kind: "breath", label: strings.ornBreath, checked: !!marks.breath },
       { sep: true },
       { kind: "reset", label: strings.ornReset, check: false, disabled: state.ornamentEdits.size === 0 }
     ];
@@ -1902,6 +1903,7 @@ const Whistle = {
     if (found.shortRoll) bits.push(strings.ornLegShort);
     if (found.slide) bits.push(strings.ornLegSlide);
     if (found.fall) bits.push(strings.ornLegFall);
+    if (found.breath) bits.push(strings.ornLegBreath);
     if (found.crann) bits.push(strings.ornLegCrann);
     if (found.slur) bits.push(strings.ornLegSlur);
     return bits.length ? bits.join("; ") + "." : "";

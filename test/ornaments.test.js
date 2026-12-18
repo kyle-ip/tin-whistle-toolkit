@@ -82,6 +82,18 @@ describe("classifyOrnaments", () => {
     assert.doesNotMatch(prefix, /!slide!/);
   });
 
+  it("reads a breath and keeps it beside a tongue", () => {
+    const breath = classifyOrnaments({ midi: 62, decorations: [], chords: [{ name: "@b" }], graces: [] });
+    assert.equal(breath.breath, true);
+    assert.equal(ornamentPrefix(breath, function () { return "D"; }), "\"^@b\"");
+    const both = classifyOrnaments({ midi: 62, decorations: [], chords: [{ name: "@tb" }], graces: [] });
+    assert.equal(both.tongue, true);
+    assert.equal(both.breath, true);
+    assert.equal(ornamentPrefix(both, function () { return "D"; }), "\"^@tb\"");
+    const toggled = toggleOrnament(breath, "breath", function () { return null; });
+    assert.equal(toggled.breath, false);
+  });
+
   it("uses !roll! as a short roll and prefers a long roll when both are present", () => {
     const short = classifyOrnaments({ midi: 69, decorations: ["roll"], chords: [], graces: [] });
     assert.equal(short.roll, "short");

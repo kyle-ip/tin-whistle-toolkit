@@ -1255,6 +1255,20 @@ body.is-combined .staff {
   transform-origin: right top;
   align-self: flex-start;
 }
+.orn-breath {
+  font-size: 18px;
+  line-height: 0.7;
+  margin-left: 1px;
+  align-self: flex-end;
+}
+.cell.has-breath { width: 42px; }
+.hcell.has-breath { width: 44px; min-width: 44px; }
+.cell.has-grace.has-breath { width: 52px; }
+.hcell.has-grace.has-breath { width: 58px; min-width: 58px; }
+.cell.has-fall.has-breath { width: 50px; }
+.hcell.has-fall.has-breath { width: 54px; min-width: 54px; }
+.cell.has-grace.has-fall.has-breath { width: 62px; }
+.hcell.has-grace.has-fall.has-breath { width: 68px; min-width: 68px; }
 .cell.has-grace { width: 46px; }
 .hcell.has-grace { width: 52px; min-width: 52px; }
 .cell.has-fall { width: 44px; }

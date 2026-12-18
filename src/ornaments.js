@@ -1,11 +1,11 @@
 /* Whistle ornaments on a numbered note.
    ABC only uses symbols abcjs keeps: ~, !roll!, !slide!, grace notes,
-   and a "^@..." annotation for tongue, lower cut, tap, fall, and crann.
+   and a "^@..." annotation for tongue, lower cut, tap, fall, crann, and breath.
    A grace from below with no @s is a slide, so older tunes keep their meaning. */
 
 const LETTERS = ["C", "D", "E", "F", "G", "A", "B"];
 const NATURAL = [0, 2, 4, 5, 7, 9, 11];
-const MARK_LETTERS = "tlsfc";
+const MARK_LETTERS = "tlsfcb";
 
 function emptyOrnaments() {
   return {
@@ -15,6 +15,7 @@ function emptyOrnaments() {
     tap: null,
     slide: null,
     fall: false,
+    breath: false,
     roll: null,
     crann: false
   };
@@ -73,6 +74,7 @@ function classifyOrnaments(input) {
   ornaments.tongue = letters.indexOf("t") >= 0;
   ornaments.lowerCut = letters.indexOf("l") >= 0;
   ornaments.fall = letters.indexOf("f") >= 0;
+  ornaments.breath = letters.indexOf("b") >= 0;
   ornaments.crann = letters.indexOf("c") >= 0;
 
   if (midi == null) return ornaments;
@@ -136,6 +138,7 @@ function ornamentPrefix(ornaments, nameOf) {
   if (marks.tap) anno += "s";
   if (marks.fall) anno += "f";
   if (marks.crann) anno += "c";
+  if (marks.breath) anno += "b";
   let prefix = "";
   if (anno) prefix += "\"^@" + anno + "\"";
   if (marks.slide) prefix += "!slide!";
@@ -167,6 +170,7 @@ function toggleOrnament(ornaments, kind, pitchFor) {
   if (kind === "tongue") next.tongue = !next.tongue;
   else if (kind === "lowerCut") next.lowerCut = !next.lowerCut;
   else if (kind === "fall") next.fall = !next.fall;
+  else if (kind === "breath") next.breath = !next.breath;
   else if (kind === "upperCut") next.upperCut = next.upperCut ? null : pitchFor(1);
   else if (kind === "tap") next.tap = next.tap ? null : pitchFor(-1);
   else if (kind === "slide") next.slide = next.slide ? null : pitchFor(-1);
@@ -350,6 +354,7 @@ function collectMarks(notes) {
     tap: false,
     slide: false,
     fall: false,
+    breath: false,
     longRoll: false,
     shortRoll: false,
     crann: false,
@@ -365,6 +370,7 @@ function collectMarks(notes) {
     if (marks.tap) found.tap = true;
     if (marks.slide) found.slide = true;
     if (marks.fall) found.fall = true;
+    if (marks.breath) found.breath = true;
     if (marks.roll === "long") found.longRoll = true;
     if (marks.roll === "short") found.shortRoll = true;
     if (marks.crann) found.crann = true;
@@ -416,10 +422,13 @@ function appendBeforeMarks(fig, note) {
 
 function appendAfterMarks(fig, note) {
   const marks = note && note.ornaments;
-  if (!marks || !marks.fall) return;
-  const fall = span("orn orn-fall");
-  fall.appendChild(span("orn-stroke"));
-  fig.appendChild(fall);
+  if (!marks) return;
+  if (marks.fall) {
+    const fall = span("orn orn-fall");
+    fall.appendChild(span("orn-stroke"));
+    fig.appendChild(fall);
+  }
+  if (marks.breath) fig.appendChild(span("orn orn-breath", ","));
 }
 
 function appendPrivateMarks(parent, note) {
@@ -433,11 +442,12 @@ function appendPrivateMarks(parent, note) {
     fall.appendChild(span("orn-stroke"));
     parent.appendChild(fall);
   }
+  if (marks.breath) parent.appendChild(span("orn orn-breath", ","));
 }
 
 function hasPrivateMark(note) {
   const marks = note && note.ornaments;
-  return !!(marks && (marks.tongue || marks.lowerCut || marks.fall || marks.crann));
+  return !!(marks && (marks.tongue || marks.lowerCut || marks.fall || marks.crann || marks.breath));
 }
 
 function ornamentCellClass(note) {
@@ -447,6 +457,7 @@ function ornamentCellClass(note) {
   if (marks.upperCut || marks.tap || marks.slide || marks.lowerCut) bits.push("has-grace");
   if (marks.roll) bits.push("has-roll");
   if (marks.fall) bits.push("has-fall");
+  if (marks.breath) bits.push("has-breath");
   return bits.length ? " " + bits.join(" ") : "";
 }
 
