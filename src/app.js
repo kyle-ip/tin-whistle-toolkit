@@ -301,7 +301,10 @@ const Whistle = {
               '<option value="65"></option>' +
               '<option value="69"></option>' +
             "</select></label>" +
-          '<div class="end-actions">' +
+            '<div class="end-actions">' +
+            (pageKind === "tune"
+              ? '<a class="ghost" id="resources-link" href="../resources.html"></a>'
+              : "") +
             '<div class="menu-pop align-end">' +
               '<button type="button" id="file-menu" class="ghost" aria-haspopup="true" aria-expanded="false" aria-controls="file-menu-list"></button>' +
               '<div id="file-menu-list" class="menu-list" hidden role="menu">' +
@@ -495,6 +498,7 @@ const Whistle = {
     $("metro-panel").hidden = !sheetOpen() || !state.metroOpen;
     $("loop").textContent = strings.loop;
     $("file-menu").textContent = strings.moreMenu;
+    if ($("resources-link")) $("resources-link").textContent = strings.heroResources;
     $("play-options").textContent = strings.playOptions;
     $("count-in").textContent = strings.countIn;
     $("count-in").setAttribute("aria-checked", state.countIn ? "true" : "false");
@@ -523,6 +527,8 @@ const Whistle = {
       if (cta) cta.textContent = strings.heroCta;
       const fromAudio = $("hero-transcribe");
       if (fromAudio) fromAudio.textContent = strings.heroTranscribe;
+      const resources = $("hero-resources");
+      if (resources) resources.textContent = strings.heroResources;
       const note = $("catalog-note");
       if (note) note.textContent = strings.libraryNote;
       $("home").setAttribute("aria-label", state.libraryOpen ? strings.heroClose : strings.brand);
@@ -845,6 +851,7 @@ const Whistle = {
         '<div class="hero-actions">' +
           '<button type="button" class="hero-cta" id="hero-cta"></button>' +
           '<button type="button" class="hero-cta" id="hero-transcribe"></button>' +
+          '<a class="hero-cta" id="hero-resources" href="resources.html"></a>' +
         "</div>" +
       "</div>";
 
@@ -868,6 +875,13 @@ const Whistle = {
     note.className = "catalog-note";
     note.id = "catalog-note";
     note.textContent = strings.libraryNote;
+
+    const resourcesLink = document.createElement("p");
+    resourcesLink.className = "catalog-resources";
+    const resourcesAnchor = document.createElement("a");
+    resourcesAnchor.href = "resources.html";
+    resourcesAnchor.textContent = strings.heroResources;
+    resourcesLink.appendChild(resourcesAnchor);
 
     const grid = document.createElement("div");
     grid.className = "catalog-grid";
@@ -899,6 +913,7 @@ const Whistle = {
 
     wrap.appendChild(heading);
     wrap.appendChild(note);
+    wrap.appendChild(resourcesLink);
     wrap.appendChild(grid);
     main.appendChild(hero);
     main.appendChild(wrap);

@@ -256,6 +256,11 @@ html[lang="zh-CN"] .hero-title {
   margin-top: 28px;
 }
 .hero-actions .hero-cta { margin-top: 0; }
+a.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
 
 .transcribe-dialog {
   position: fixed;
@@ -576,6 +581,14 @@ body.is-index.is-open .catalog {
   color: rgba(246, 241, 231, 0.68);
   font-size: 14px;
 }
+.catalog-resources {
+  margin: 10px 0 0;
+  font-family: var(--font-zh);
+  font-size: 14px;
+}
+.catalog-resources a {
+  color: var(--gold);
+}
 .catalog-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -646,6 +659,120 @@ html[lang="zh-CN"] .library-heading {
   line-height: 1.6;
   color: var(--ink-soft);
 }
+
+body.is-resources .toolbar-resources {
+  width: min(1120px, 92%);
+}
+.resources {
+  width: min(1120px, 92%);
+  margin: 8px auto 0;
+  padding-bottom: 72px;
+}
+.resources-intro { max-width: 42rem; }
+.resources-title {
+  margin: 0;
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--cream);
+}
+html[lang="zh-CN"] .resources-title,
+html[lang="zh-CN"] .resource-section h2 {
+  font-family: var(--font-zh-display);
+  font-style: normal;
+}
+.resources-lead,
+.resources-note,
+.resources-foot,
+.resource-section-lead {
+  font-family: var(--font-zh);
+}
+.resources-lead {
+  margin: 18px 0 0;
+  font-size: clamp(17px, 2.2vw, 20px);
+  line-height: 1.7;
+  color: rgba(247, 242, 233, 0.82);
+}
+.resources-note,
+.resources-foot {
+  margin: 12px 0 0;
+  color: rgba(246, 241, 231, 0.68);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.resources-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+.resources-jump a {
+  padding: 7px 14px;
+  border: 1px solid var(--gold-soft);
+  border-radius: 999px;
+  color: var(--cream);
+  text-decoration: none;
+  font-family: var(--font-zh);
+  font-size: 14px;
+}
+.resources-jump a:hover { border-color: var(--gold); color: var(--gold); }
+.resource-section { margin-top: 42px; }
+.resource-section h2 {
+  margin: 0;
+  font-size: clamp(26px, 3.4vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--gold);
+}
+.resource-section-lead {
+  margin: 8px 0 0;
+  max-width: 40rem;
+  color: rgba(246, 241, 231, 0.72);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+.resource-card {
+  display: block;
+  padding: 18px 18px 16px;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 240, 0.55), transparent 38%),
+    var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  border-radius: 4px;
+  box-shadow:
+    0 0 0 1px rgba(160, 122, 69, 0.35),
+    inset 0 0 0 1px rgba(212, 180, 131, 0.55),
+    0 18px 40px rgba(0, 0, 0, 0.28);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+a.resource-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 0 1px rgba(212, 180, 131, 0.85),
+    inset 0 0 0 1px rgba(212, 180, 131, 0.9),
+    0 22px 48px rgba(0, 0, 0, 0.34);
+}
+.resource-card h3 {
+  margin: 8px 0 0;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+html[lang="zh-CN"] .resource-card h3 {
+  font-family: var(--font-zh);
+  font-style: normal;
+}
+.resource-card.is-plain { cursor: default; }
+.resources-foot { margin-top: 42px; }
 .read {
   margin: 16px 0 0;
   font-family: var(--font-zh);
@@ -775,6 +902,11 @@ select, .metro button, .ghost {
   border-radius: 999px;
   padding: 6px 12px;
   color: var(--cream);
+}
+a.ghost {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
 }
 
 select { background: var(--desk-lift); }
@@ -1396,7 +1528,7 @@ body.is-combined .staff {
   font-size: 13px;
 }
 
-button:focus-visible, select:focus-visible, input:focus-visible {
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible {
   outline: 2px solid var(--copper);
   outline-offset: 2px;
 }
@@ -1414,7 +1546,7 @@ button:focus-visible, select:focus-visible, input:focus-visible {
 @media (max-width: 720px) {
   .piece h1 { font-size: 32px; }
   .ghost { margin-left: 0; }
-  .paper, .toolbar, .catalog, .hero, .toolbar-index { width: auto; margin-inline: 12px; }
+  .paper, .toolbar, .catalog, .hero, .toolbar-index, .resources { width: auto; margin-inline: 12px; }
   .paper { padding: 18px 12px 28px; }
   .toolbar { padding-inline: 12px; }
   .toolbar-top { flex-wrap: wrap; }
@@ -1564,6 +1696,7 @@ button:focus-visible, select:focus-visible, input:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .tune-card,
+  .resource-card,
   body.is-index .hero,
   body.is-index.is-open .catalog,
   .hero-cta {

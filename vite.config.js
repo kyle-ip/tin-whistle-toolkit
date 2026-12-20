@@ -32,6 +32,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(root, 'index.html'),
+        resources: resolve(root, 'resources.html'),
         ...tuneInput,
       },
     },
