@@ -1,5 +1,11 @@
 import { WhistleI18n } from "./i18n.js";
 import { WHISTLE_TUNES } from "./tunes.js";
+import {
+  catalogLetters,
+  groupedCatalog,
+  isLibraryHash,
+  letterFromHash
+} from "./catalog-index.js";
 import { WhistleAudio } from "./audio.js";
 import { perform, takePass } from "./melody.js";
 import {
@@ -115,7 +121,8 @@ const Whistle = {
     barLen: 1,
     beats: 4,
     keyInfo: null,
-    libraryOpen: pageKind === "index" && window.location.hash === "#library",
+    libraryOpen: pageKind === "index" && isLibraryHash(window.location.hash),
+    catalogQuery: "",
     draft: null,
     variants: [],
     variantIndex: 0,
@@ -304,7 +311,7 @@ const Whistle = {
             '<div class="end-actions">' +
             (pageKind === "tune"
               ? '<a class="ghost" id="resources-link" href="../resources.html"></a>'
-              : "") +
+              : '<a class="ghost" id="resources-link" href="resources.html" hidden></a>') +
             '<div class="menu-pop align-end">' +
               '<button type="button" id="file-menu" class="ghost" aria-haspopup="true" aria-expanded="false" aria-controls="file-menu-list"></button>' +
               '<div id="file-menu-list" class="menu-list" hidden role="menu">' +
@@ -436,7 +443,11 @@ const Whistle = {
     $("now").hidden = !open;
     $("pdf").hidden = !open;
     $("abc").hidden = !open;
-    $("brand-sub").hidden = !open;
+    const library = pageKind === "index" && state.libraryOpen && !state.draft;
+    $("brand-sub").hidden = !open && !library;
+    if ($("resources-link") && pageKind === "index") $("resources-link").hidden = !library;
+    const libraryMenu = document.querySelector(".toolbar .menu-pop.align-end");
+    if (libraryMenu && pageKind === "index") libraryMenu.hidden = library;
     $("metro-panel").hidden = !open || !state.metroOpen;
     document.body.classList.toggle("is-index", pageKind === "index" && !state.draft);
     document.body.classList.toggle("is-open", pageKind === "index" && state.libraryOpen && !state.draft);
@@ -452,21 +463,20 @@ const Whistle = {
       if (open) {
         library.removeAttribute("inert");
         library.setAttribute("aria-hidden", "false");
-        if (window.location.hash !== "#library") {
+        if (!isLibraryHash(window.location.hash)) {
           history.replaceState(null, "", "#library");
         }
-        window.requestAnimationFrame(function () {
-          window.scrollTo({ top: 0, behavior: "auto" });
-        });
+        window.requestAnimationFrame(scrollToLibraryTarget);
       } else {
         library.setAttribute("inert", "");
         library.setAttribute("aria-hidden", "true");
-        if (window.location.hash === "#library") {
+        if (isLibraryHash(window.location.hash)) {
           history.replaceState(null, "", window.location.pathname + window.location.search);
         }
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     }
+    syncTuneChrome();
     paintChrome();
   }
 
@@ -474,7 +484,9 @@ const Whistle = {
     const strings = t();
     document.documentElement.lang = lang() === "en" ? "en" : "zh-CN";
     $("home").textContent = strings.brand;
-    $("brand-sub").textContent = strings.brandSub;
+    $("brand-sub").textContent = pageKind === "index" && state.libraryOpen && !state.draft
+      ? strings.resourcesBrandSub
+      : strings.brandSub;
     $("tabs").querySelectorAll("button").forEach(function (button) {
       const name = button.dataset.view;
       button.textContent = viewName(name);
@@ -518,10 +530,12 @@ const Whistle = {
     paintLlmDialog();
     if (pageKind === "index") {
       const kicker = $("hero-kicker");
+      const libraryKicker = $("library-kicker");
       const title = $("hero-title");
       const lead = $("hero-lead");
       const cta = $("hero-cta");
       if (kicker) kicker.textContent = strings.heroKicker;
+      if (libraryKicker) libraryKicker.textContent = strings.heroKicker;
       if (title) title.textContent = strings.heroTitle;
       if (lead) lead.textContent = strings.heroLead;
       if (cta) cta.textContent = strings.heroCta;
@@ -531,6 +545,15 @@ const Whistle = {
       if (resources) resources.textContent = strings.heroResources;
       const note = $("catalog-note");
       if (note) note.textContent = strings.libraryNote;
+      const filter = $("catalog-filter");
+      if (filter) {
+        filter.placeholder = strings.catalogFilterPlaceholder;
+        filter.setAttribute("aria-label", strings.catalogFilter);
+      }
+      const catalogIndex = $("catalog-index");
+      if (catalogIndex) catalogIndex.setAttribute("aria-label", strings.catalogIndex);
+      const empty = $("catalog-empty");
+      if (empty) empty.textContent = strings.catalogEmpty;
       $("home").setAttribute("aria-label", state.libraryOpen ? strings.heroClose : strings.brand);
     }
     if (sheetOpen() && tune()) {
@@ -827,6 +850,146 @@ const Whistle = {
     });
   }
 
+  function scrollToLibraryTarget() {
+    const letter = letterFromHash(window.location.hash);
+    const target = letter ? document.getElementById("letter-" + letter) : null;
+    if (target) {
+      target.scrollIntoView({ block: "start", behavior: "auto" });
+      return;
+    }
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function makeTuneCard(item, index) {
+    const text = copyOf(item);
+    const card = document.createElement("a");
+    card.className = "tune-card";
+    card.href = "tunes/" + item.id + ".html";
+    card.dataset.tuneId = item.id;
+    card.style.setProperty("--i", String(index));
+    const kicker = document.createElement("p");
+    kicker.className = "card-kicker";
+    kicker.textContent = item.meterLabel + " · " + text.keyLabel;
+    const title = document.createElement("h3");
+    title.textContent = item.title;
+    const why = document.createElement("p");
+    why.className = "card-why";
+    why.textContent = text.why;
+    card.appendChild(kicker);
+    card.appendChild(title);
+    if (lang() !== "en") {
+      const zh = document.createElement("p");
+      zh.className = "card-zh";
+      zh.textContent = item.titleZh;
+      card.appendChild(zh);
+    }
+    card.appendChild(why);
+    return card;
+  }
+
+  function catalogTuneById(id) {
+    return WHISTLE_TUNES.find(function (item) { return item.id === id; }) || null;
+  }
+
+  function buildCatalogList() {
+    const list = $("catalog-list");
+    const indexNav = $("catalog-index");
+    if (!list || !indexNav) return;
+    const grouped = groupedCatalog(WHISTLE_TUNES, "");
+    let cardIndex = 0;
+    list.replaceChildren();
+
+    const practice = document.createElement("div");
+    practice.className = "catalog-practice";
+    const practiceGrid = document.createElement("div");
+    practiceGrid.className = "catalog-grid";
+    grouped.practice.forEach(function (item) {
+      practiceGrid.appendChild(makeTuneCard(item, cardIndex++));
+    });
+    practice.appendChild(practiceGrid);
+    list.appendChild(practice);
+
+    grouped.groups.forEach(function (group) {
+      const section = document.createElement("section");
+      section.className = "catalog-letter";
+      section.id = "letter-" + group.letter;
+      const heading = document.createElement("h3");
+      heading.className = "catalog-letter-heading";
+      heading.textContent = group.letter;
+      const grid = document.createElement("div");
+      grid.className = "catalog-grid";
+      group.tunes.forEach(function (item) {
+        grid.appendChild(makeTuneCard(item, cardIndex++));
+      });
+      section.appendChild(heading);
+      section.appendChild(grid);
+      list.appendChild(section);
+    });
+
+    const empty = document.createElement("p");
+    empty.className = "catalog-empty";
+    empty.id = "catalog-empty";
+    empty.hidden = true;
+    empty.textContent = t().catalogEmpty;
+    list.appendChild(empty);
+
+    indexNav.replaceChildren();
+    catalogLetters().forEach(function (letter) {
+      const link = document.createElement("a");
+      link.dataset.letter = letter;
+      link.textContent = letter;
+      link.addEventListener("click", function (event) {
+        if (link.getAttribute("aria-disabled") === "true") event.preventDefault();
+      });
+      indexNav.appendChild(link);
+    });
+  }
+
+  function paintCatalogList() {
+    const list = $("catalog-list");
+    const indexNav = $("catalog-index");
+    if (!list || !indexNav) return;
+    const grouped = groupedCatalog(WHISTLE_TUNES, state.catalogQuery);
+    const visible = {};
+    const present = {};
+    grouped.practice.forEach(function (item) { visible[item.id] = true; });
+    grouped.groups.forEach(function (group) {
+      present[group.letter] = true;
+      group.tunes.forEach(function (item) { visible[item.id] = true; });
+    });
+
+    list.querySelectorAll(".tune-card").forEach(function (card) {
+      const item = catalogTuneById(card.dataset.tuneId);
+      card.hidden = !(item && visible[item.id]);
+    });
+
+    const practice = list.querySelector(".catalog-practice");
+    if (practice) practice.hidden = grouped.practice.length === 0;
+
+    list.querySelectorAll(".catalog-letter").forEach(function (section) {
+      const letter = section.id.replace(/^letter-/, "");
+      section.hidden = !present[letter];
+    });
+
+    const empty = $("catalog-empty");
+    if (empty) empty.hidden = grouped.practice.length + grouped.groups.length > 0;
+
+    indexNav.querySelectorAll("[data-letter]").forEach(function (link) {
+      const letter = link.dataset.letter;
+      if (present[letter]) {
+        link.href = "#letter-" + letter;
+        link.removeAttribute("aria-disabled");
+        link.removeAttribute("tabindex");
+        link.classList.remove("is-off");
+      } else {
+        link.removeAttribute("href");
+        link.setAttribute("aria-disabled", "true");
+        link.tabIndex = -1;
+        link.classList.add("is-off");
+      }
+    });
+  }
+
   function renderIndex() {
     const strings = t();
     document.title = strings.brand;
@@ -871,52 +1034,55 @@ const Whistle = {
     heading.className = "library-heading";
     heading.textContent = strings.back;
 
+    const kicker = document.createElement("p");
+    kicker.className = "hero-kicker";
+    kicker.id = "library-kicker";
+    kicker.textContent = strings.heroKicker;
+
     const note = document.createElement("p");
     note.className = "catalog-note";
     note.id = "catalog-note";
     note.textContent = strings.libraryNote;
 
-    const resourcesLink = document.createElement("p");
-    resourcesLink.className = "catalog-resources";
-    const resourcesAnchor = document.createElement("a");
-    resourcesAnchor.href = "resources.html";
-    resourcesAnchor.textContent = strings.heroResources;
-    resourcesLink.appendChild(resourcesAnchor);
+    const tools = document.createElement("div");
+    tools.className = "catalog-tools";
+    const filterInput = document.createElement("input");
+    filterInput.type = "search";
+    filterInput.id = "catalog-filter";
+    filterInput.className = "catalog-filter";
+    filterInput.autocomplete = "off";
+    filterInput.spellcheck = false;
+    filterInput.value = state.catalogQuery;
+    filterInput.placeholder = strings.catalogFilterPlaceholder;
+    filterInput.setAttribute("aria-label", strings.catalogFilter);
+    tools.appendChild(filterInput);
 
-    const grid = document.createElement("div");
-    grid.className = "catalog-grid";
-    WHISTLE_TUNES.forEach(function (item, index) {
-      const text = copyOf(item);
-      const card = document.createElement("a");
-      card.className = "tune-card";
-      card.href = "tunes/" + item.id + ".html";
-      card.style.setProperty("--i", String(index));
-      const kicker = document.createElement("p");
-      kicker.className = "card-kicker";
-      kicker.textContent = item.meterLabel + " · " + text.keyLabel;
-      const title = document.createElement("h3");
-      title.textContent = item.title;
-      const why = document.createElement("p");
-      why.className = "card-why";
-      why.textContent = text.why;
-      card.appendChild(kicker);
-      card.appendChild(title);
-      if (lang() !== "en") {
-        const zh = document.createElement("p");
-        zh.className = "card-zh";
-        zh.textContent = item.titleZh;
-        card.appendChild(zh);
-      }
-      card.appendChild(why);
-      grid.appendChild(card);
-    });
+    const list = document.createElement("div");
+    list.className = "catalog-list";
+    list.id = "catalog-list";
 
+    const oldIndex = $("catalog-index");
+    if (oldIndex) oldIndex.remove();
+    const indexNav = document.createElement("nav");
+    indexNav.className = "catalog-index";
+    indexNav.id = "catalog-index";
+    indexNav.setAttribute("aria-label", strings.catalogIndex);
+
+    wrap.appendChild(kicker);
     wrap.appendChild(heading);
     wrap.appendChild(note);
-    wrap.appendChild(resourcesLink);
-    wrap.appendChild(grid);
+    wrap.appendChild(tools);
+    wrap.appendChild(list);
     main.appendChild(hero);
     main.appendChild(wrap);
+    $("app").appendChild(indexNav);
+
+    filterInput.addEventListener("input", function () {
+      state.catalogQuery = filterInput.value;
+      paintCatalogList();
+    });
+    buildCatalogList();
+    paintCatalogList();
 
     $("hero-cta").addEventListener("click", function () {
       setLibraryOpen(true);
@@ -3744,7 +3910,7 @@ const Whistle = {
     }
     window.addEventListener("pointerdown", function (event) {
       if (event.button !== 0) return;
-      if (event.target.closest("button, a, input, select, label, textarea, .now, .metro, .tabs")) return;
+      if (event.target.closest("button, a, input, select, label, textarea, .now, .metro, .tabs, .catalog-index, .catalog-filter")) return;
       if (!inSideGutter(event.clientX)) return;
       edgeDrag = { y: event.clientY, scroll: window.scrollY, id: event.pointerId };
       try { event.target.setPointerCapture(event.pointerId); } catch (e) { /* ignore */ }
@@ -3777,8 +3943,6 @@ export function boot() {
   restoreDir();
   render();
   if (pageKind === "index" && state.libraryOpen) {
-    window.requestAnimationFrame(function () {
-      window.scrollTo({ top: 0, behavior: "auto" });
-    });
+    window.requestAnimationFrame(scrollToLibraryTarget);
   }
 }
