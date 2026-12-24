@@ -2,6 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { WHISTLE_TUNES } from "../src/tunes.js";
 import {
+  TAG_GROUPS,
   catalogLetter,
   catalogMatches,
   catalogSortKey,
@@ -12,6 +13,11 @@ import {
 
 function titlesOf(items) {
   return items.map(function (item) { return item.title; });
+}
+
+function idsOf(grouped) {
+  return grouped.practice.concat(grouped.groups.flatMap(function (group) { return group.tunes; }))
+    .map(function (item) { return item.id; });
 }
 
 describe("catalog sort keys", () => {
@@ -41,27 +47,37 @@ describe("catalog grouping", () => {
 
   it("groups the rest by letter after ignoring The and A", () => {
     const grouped = groupedCatalog(WHISTLE_TUNES, "");
-    const byLetter = {};
+    const letters = grouped.groups.map(function (group) { return group.letter; });
+    assert.deepEqual(letters, letters.slice().sort());
     grouped.groups.forEach(function (group) {
-      byLetter[group.letter] = titlesOf(group.tunes);
+      const keys = group.tunes.map(function (item) { return catalogSortKey(item.title); });
+      const sorted = keys.slice().sort(function (a, b) {
+        return a.localeCompare(b, "en", { sensitivity: "base" });
+      });
+      assert.deepEqual(keys, sorted);
+      group.tunes.forEach(function (item) {
+        assert.equal(catalogLetter(item.title), group.letter);
+      });
     });
-    assert.deepEqual(byLetter.A, ["Always with Me"]);
-    assert.deepEqual(byLetter.B, ["Blind Mary", "The Britches Full of Stitches"]);
-    assert.deepEqual(byLetter.I, ["The Irish Washerwoman", "Isara"]);
-    assert.deepEqual(byLetter.L, [
-      "The Last Rose of Summer",
-      "The Leg of Duck",
-      "The Level Plain",
-      "Littleroot Town"
-    ]);
-    assert.deepEqual(byLetter.S, [
-      "The Slopes of the Blessure",
-      "The South Wind",
-      "Stonefire",
-      "A Story You Won't Believe",
-      "Susan Said"
-    ]);
-    assert.deepEqual(byLetter.T, ["Tori no Uta", "Toss the Feathers"]);
+    const rose = grouped.groups.find(function (group) { return group.letter === "L"; });
+    assert.ok(rose.tunes.some(function (item) { return item.id === "the-last-rose-of-summer"; }));
+    assert.equal(catalogLetter("The Last Rose of Summer"), "L");
+  });
+});
+
+describe("catalog tags", () => {
+  it("gives every tune one type, at least one collection, and a matching level", () => {
+    WHISTLE_TUNES.forEach(function (item) {
+      const tags = item.tags || [];
+      const types = tags.filter(function (id) { return TAG_GROUPS.type.indexOf(id) >= 0; });
+      const collections = tags.filter(function (id) { return TAG_GROUPS.collection.indexOf(id) >= 0; });
+      const levels = tags.filter(function (id) { return TAG_GROUPS.level.indexOf(id) >= 0; });
+      assert.equal(types.length, 1, item.id + " type");
+      assert.ok(collections.length >= 1, item.id + " collection");
+      assert.equal(levels.length, 1, item.id + " level");
+      const expected = item.en && item.en.level === "Beginner" ? "beginner" : "intermediate";
+      assert.equal(levels[0], expected, item.id);
+    });
   });
 });
 
@@ -77,6 +93,16 @@ describe("catalog filter", () => {
   it("matches a Chinese title substring", () => {
     const rose = WHISTLE_TUNES.find(function (item) { return item.id === "the-last-rose-of-summer"; });
     assert.equal(catalogMatches(rose, "玫瑰"), true);
+  });
+
+  it("matches Chinese and English tag labels", () => {
+    const jig = WHISTLE_TUNES.find(function (item) { return item.id === "the-irish-washer-woman"; });
+    const carol = WHISTLE_TUNES.find(function (item) { return item.id === "silent-night"; });
+    assert.equal(catalogMatches(jig, "jig"), true);
+    assert.equal(catalogMatches(jig, "吉格"), true);
+    assert.equal(catalogMatches(carol, "christmas"), true);
+    assert.equal(catalogMatches(carol, "圣诞"), true);
+    assert.equal(catalogMatches(jig, "圣诞"), false);
   });
 
   it("treats a blank query as the full catalog", () => {
@@ -95,12 +121,42 @@ describe("catalog filter", () => {
   it("filters the library down to matching letter groups", () => {
     const grouped = groupedCatalog(WHISTLE_TUNES, "rose");
     assert.equal(grouped.practice.length, 0);
-    assert.deepEqual(
-      grouped.groups.map(function (group) { return group.letter; }),
-      ["L", "P"]
-    );
-    assert.deepEqual(titlesOf(grouped.groups[0].tunes), ["The Last Rose of Summer"]);
-    assert.deepEqual(titlesOf(grouped.groups[1].tunes), ["Primrose's Theme"]);
+    const titles = grouped.groups.flatMap(function (group) { return titlesOf(group.tunes); });
+    assert.ok(titles.indexOf("The Last Rose of Summer") >= 0);
+    assert.ok(titles.indexOf("Primrose's Theme") >= 0);
+    titles.forEach(function (title) {
+      const item = WHISTLE_TUNES.find(function (tune) { return tune.title === title; });
+      assert.equal(catalogMatches(item, "rose"), true, title);
+    });
+  });
+
+  it("uses OR within a tag group and AND across groups", () => {
+    const jigs = groupedCatalog(WHISTLE_TUNES, "", { type: ["jig"], collection: [], level: [] });
+    assert.ok(idsOf(jigs).length >= 2);
+    idsOf(jigs).forEach(function (id) {
+      const item = WHISTLE_TUNES.find(function (tune) { return tune.id === id; });
+      assert.ok(item.tags.indexOf("jig") >= 0, id);
+    });
+
+    const either = groupedCatalog(WHISTLE_TUNES, "", { type: ["jig", "reel"], collection: [], level: [] });
+    idsOf(either).forEach(function (id) {
+      const item = WHISTLE_TUNES.find(function (tune) { return tune.id === id; });
+      assert.ok(item.tags.indexOf("jig") >= 0 || item.tags.indexOf("reel") >= 0, id);
+    });
+    assert.ok(idsOf(either).length > idsOf(jigs).length);
+
+    const beginnerIrish = groupedCatalog(WHISTLE_TUNES, "", {
+      type: [],
+      collection: ["irish"],
+      level: ["beginner"]
+    });
+    idsOf(beginnerIrish).forEach(function (id) {
+      const item = WHISTLE_TUNES.find(function (tune) { return tune.id === id; });
+      assert.ok(item.tags.indexOf("irish") >= 0, id);
+      assert.ok(item.tags.indexOf("beginner") >= 0, id);
+    });
+    assert.ok(idsOf(beginnerIrish).indexOf("blind-mary") >= 0);
+    assert.equal(idsOf(beginnerIrish).indexOf("toss-the-feathers"), -1);
   });
 });
 

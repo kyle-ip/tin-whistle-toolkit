@@ -1,0 +1,70 @@
+export default {
+  "id": "the-flowers-of-dungarvan",
+  "title": "The Flowers of Dungarvan",
+  "titleZh": "Flowers的Dungarvan",
+  "meter": "6/8",
+  "unit": "1/8",
+  "key": "D",
+  "tempoQ": "3/8=112",
+  "meterLabel": "6/8",
+  "quarterBpm": 168,
+  "beatFactor": 1.5,
+  "publicDomain": true,
+  "tags": [
+    "jig",
+    "irish",
+    "beginner"
+  ],
+  "zh": {
+    "credit": "O'Neill《The Dance Music of Ireland》（1907）第 348 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
+    "keyLabel": "D 大调",
+    "level": "入门",
+    "why": "一首吉格，D 大调，6/8 拍，音域 D4–A5。反复没有用反复记号，每一遍都写在谱上。",
+    "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
+  },
+  "en": {
+    "credit": "O'Neill, The Dance Music of Ireland (1907), no. 348. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
+    "keyLabel": "D major",
+    "level": "Beginner",
+    "why": "A jig in D major, 6/8, spanning D4–A5. Repeats are written out, so each pass is on the page.",
+    "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
+  },
+  "lines": [
+    {
+      "label": "A",
+      "abc": "G | AFD DdB | AdF (FE)D | Bcd ge(d |"
+    },
+    {
+      "label": "",
+      "abc": "c)AA A2B | ABG FED | BdB ABc | dfa gf(e |"
+    },
+    {
+      "label": "",
+      "abc": "f)dd d2 | G | AFD DdB | AdF (FE)D |"
+    },
+    {
+      "label": "",
+      "abc": "Bcd ge(d | c)AA A2B | ABG FED | BdB ABc |"
+    },
+    {
+      "label": "B",
+      "abc": "dfa gf(e | f)dd d2 | e | fed afd |"
+    },
+    {
+      "label": "",
+      "abc": "edc Bcd | AFA Da(f | g)fg e2a | fed ec(A |"
+    },
+    {
+      "label": "",
+      "abc": "d)AG (FG)A | Bcd ea(g | f)dd d2 | e |"
+    },
+    {
+      "label": "",
+      "abc": "fed afd | edc Bcd | AFA Da(f | g)fg e2a |"
+    },
+    {
+      "label": "",
+      "abc": "fed ec(A | d)AG (FG)A | Bcd ea(g | f)dd d2 |"
+    }
+  ]
+};

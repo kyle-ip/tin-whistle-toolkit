@@ -1,0 +1,70 @@
+export default {
+  "id": "the-streams-of-bunclody",
+  "title": "The Streams of Bunclody",
+  "titleZh": "Streams的Bunclody",
+  "meter": "3/4",
+  "unit": "1/8",
+  "key": "G",
+  "tempoQ": "1/4=76",
+  "meterLabel": "3/4",
+  "quarterBpm": 76,
+  "beatFactor": 1,
+  "publicDomain": true,
+  "tags": [
+    "air",
+    "irish",
+    "beginner"
+  ],
+  "zh": {
+    "credit": "O'Neill《The Music of Ireland》（1903）第 338 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
+    "keyLabel": "G 大调",
+    "level": "入门",
+    "why": "一首慢板，G 大调，3/4 拍，音域 G4–A5。反复没有用反复记号，每一遍都写在谱上。",
+    "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
+  },
+  "en": {
+    "credit": "O'Neill, The Music of Ireland (1903), no. 338. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
+    "keyLabel": "G major",
+    "level": "Beginner",
+    "why": "An air in G major, 3/4, spanning G4–A5. Repeats are written out, so each pass is on the page.",
+    "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
+  },
+  "lines": [
+    {
+      "label": "A",
+      "abc": "gf | e2 d2 BA | G2 G2 GA | Bc d2 dB |"
+    },
+    {
+      "label": "",
+      "abc": "e2 d2 gf | e2 d2 BA | G2 G2 GA | B3 edB |"
+    },
+    {
+      "label": "",
+      "abc": "A4 gf | e2 d2 BA | G2 G2 GA | Bc d2 dB |"
+    },
+    {
+      "label": "",
+      "abc": "e2 d2 gf | e2 d2 Bc | d2 dg dB | A2 G2 G2 |"
+    },
+    {
+      "label": "B",
+      "abc": "G4 | GA | B2 d2 ef | g2 g2 fg |"
+    },
+    {
+      "label": "",
+      "abc": "a3 gfd | e2 d2 gf | e2 d2 BA | G2 G2 GA |"
+    },
+    {
+      "label": "",
+      "abc": "B3 edB | A4 gf | e2 d2 BA | G2 G2 GA |"
+    },
+    {
+      "label": "",
+      "abc": "Bc d2 dB | e2 d2 gf | e2 d2 Bc | d2 dg dB |"
+    },
+    {
+      "label": "",
+      "abc": "A2 G2 G2 | G4 |"
+    }
+  ]
+};

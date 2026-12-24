@@ -1,0 +1,70 @@
+export default {
+  "id": "planxty-miss-burke",
+  "title": "Planxty Miss Burke",
+  "titleZh": "PlanxtyMissBurke",
+  "meter": "6/8",
+  "unit": "1/8",
+  "key": "D",
+  "tempoQ": "3/8=112",
+  "meterLabel": "6/8",
+  "quarterBpm": 168,
+  "beatFactor": 1.5,
+  "publicDomain": true,
+  "tags": [
+    "jig",
+    "irish",
+    "beginner"
+  ],
+  "zh": {
+    "credit": "O'Neill《The Music of Ireland》（1903）第 672 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
+    "keyLabel": "D 大调",
+    "level": "入门",
+    "why": "一首吉格，D 大调，6/8 拍，音域 F4–B5。反复没有用反复记号，每一遍都写在谱上。",
+    "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
+  },
+  "en": {
+    "credit": "O'Neill, The Music of Ireland (1903), no. 672. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
+    "keyLabel": "D major",
+    "level": "Beginner",
+    "why": "A jig in D major, 6/8, spanning F4–B5. Repeats are written out, so each pass is on the page.",
+    "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
+  },
+  "lines": [
+    {
+      "label": "A",
+      "abc": "d2d ded | (c<e)z efg | {g}fed fed | (f<a)z z3 |"
+    },
+    {
+      "label": "",
+      "abc": "a2f {a}gfe | dcB ABc | dFA dFA | d3 d2 |"
+    },
+    {
+      "label": "",
+      "abc": "d2d ded | (c<e)z efg | {g}fed fed | (f<a)z z3 |"
+    },
+    {
+      "label": "",
+      "abc": "a2f {a}gfe | dcB ABc | dFA dFA | d3 d2 |"
+    },
+    {
+      "label": "B",
+      "abc": "A | (fa/b/).a {a}gfe | d2A d2A | bag fed |"
+    },
+    {
+      "label": "",
+      "abc": "(c<e)z z2e | .a(f/g/a) .b(g/a/b) | .a(f/g/a) geg | {g}fed {B}cAc |"
+    },
+    {
+      "label": "",
+      "abc": "d3 d2 | A | (fa/b/).a {a}gfe | d2A d2A |"
+    },
+    {
+      "label": "",
+      "abc": "bag fed | (c<e)z z2e | .a(f/g/a) .b(g/a/b) | .a(f/g/a) geg |"
+    },
+    {
+      "label": "",
+      "abc": "{g}fed {B}cAc | d3 d2 |"
+    }
+  ]
+};

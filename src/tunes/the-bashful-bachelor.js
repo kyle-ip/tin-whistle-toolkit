@@ -1,0 +1,50 @@
+export default {
+  "id": "the-bashful-bachelor",
+  "title": "The Bashful Bachelor",
+  "titleZh": "BashfulBachelor",
+  "meter": "2/2",
+  "unit": "1/8",
+  "key": "D",
+  "tempoQ": "1/4=76",
+  "meterLabel": "2/2",
+  "quarterBpm": 76,
+  "beatFactor": 1,
+  "publicDomain": true,
+  "tags": [
+    "air",
+    "irish",
+    "intermediate"
+  ],
+  "zh": {
+    "credit": "O'Neill《The Music of Ireland》（1903）第 1443 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
+    "keyLabel": "D 大调",
+    "level": "进阶",
+    "why": "一首慢板，D 大调，2/2 拍，音域 D4–B5。反复没有用反复记号，每一遍都写在谱上。",
+    "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
+  },
+  "en": {
+    "credit": "O'Neill, The Music of Ireland (1903), no. 1443. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
+    "keyLabel": "D major",
+    "level": "Intermediate",
+    "why": "An air in D major, 2/2, spanning D4–B5. Repeats are written out, so each pass is on the page.",
+    "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
+  },
+  "lines": [
+    {
+      "label": "A",
+      "abc": "D2 FA d2 AF | d2 (fd) ecAc | d2 (Ad) BAGF | EFGE (~FD) D2 |"
+    },
+    {
+      "label": "",
+      "abc": "D2 FA d2 AF | d2 (fd) ecAc | defg a2 (af) | bgeg (fd) d2 |"
+    },
+    {
+      "label": "B",
+      "abc": "d2 dg ((3fga) fd | g2 bg e2 cA | d2 dg ((3fga) fd | ecAc d2 (FA) |"
+    },
+    {
+      "label": "",
+      "abc": "d2 dg ((3fga) fd | g2 bg e2 fg | afge fdec | dBAG (FD) D2 |"
+    }
+  ]
+};

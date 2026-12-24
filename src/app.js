@@ -1,10 +1,12 @@
 import { WhistleI18n } from "./i18n.js";
 import { WHISTLE_TUNES } from "./tunes.js";
 import {
+  TAG_GROUPS,
   catalogLetters,
   groupedCatalog,
   isLibraryHash,
-  letterFromHash
+  letterFromHash,
+  tagLabel
 } from "./catalog-index.js";
 import { WhistleAudio } from "./audio.js";
 import { perform, takePass } from "./melody.js";
@@ -123,6 +125,7 @@ const Whistle = {
     keyInfo: null,
     libraryOpen: pageKind === "index" && isLibraryHash(window.location.hash),
     catalogQuery: "",
+    catalogFilters: { type: [], collection: [], level: [] },
     draft: null,
     variants: [],
     variantIndex: 0,
@@ -550,6 +553,7 @@ const Whistle = {
         filter.placeholder = strings.catalogFilterPlaceholder;
         filter.setAttribute("aria-label", strings.catalogFilter);
       }
+      paintCatalogFilters();
       const catalogIndex = $("catalog-index");
       if (catalogIndex) catalogIndex.setAttribute("aria-label", strings.catalogIndex);
       const empty = $("catalog-empty");
@@ -869,7 +873,11 @@ const Whistle = {
     card.style.setProperty("--i", String(index));
     const kicker = document.createElement("p");
     kicker.className = "card-kicker";
-    kicker.textContent = item.meterLabel + " · " + text.keyLabel;
+    const typeId = (item.tags || []).find(function (id) { return TAG_GROUPS.type.indexOf(id) >= 0; });
+    const levelId = (item.tags || []).find(function (id) { return TAG_GROUPS.level.indexOf(id) >= 0; });
+    kicker.textContent = [typeId ? tagLabel(typeId, lang()) : "", levelId ? tagLabel(levelId, lang()) : "", item.meterLabel, text.keyLabel]
+      .filter(Boolean)
+      .join(" · ");
     const title = document.createElement("h3");
     title.textContent = item.title;
     const why = document.createElement("p");
@@ -895,7 +903,7 @@ const Whistle = {
     const list = $("catalog-list");
     const indexNav = $("catalog-index");
     if (!list || !indexNav) return;
-    const grouped = groupedCatalog(WHISTLE_TUNES, "");
+    const grouped = groupedCatalog(WHISTLE_TUNES, "", state.catalogFilters);
     let cardIndex = 0;
     list.replaceChildren();
 
@@ -945,11 +953,70 @@ const Whistle = {
     });
   }
 
+  function catalogFilterState() {
+    if (!state.catalogFilters) state.catalogFilters = { type: [], collection: [], level: [] };
+    return state.catalogFilters;
+  }
+
+  function toggleCatalogFilter(group, id) {
+    const filters = catalogFilterState();
+    const list = filters[group] || [];
+    const at = list.indexOf(id);
+    if (at >= 0) list.splice(at, 1);
+    else list.push(id);
+    filters[group] = list;
+    paintCatalogFilters();
+    paintCatalogList();
+  }
+
+  function paintCatalogFilters() {
+    const root = $("catalog-filters");
+    if (!root) return;
+    const strings = t();
+    const filters = catalogFilterState();
+    const groups = [
+      ["type", strings.catalogFilterType],
+      ["collection", strings.catalogFilterCollection],
+      ["level", strings.catalogFilterLevel]
+    ];
+    root.replaceChildren();
+    groups.forEach(function (pair) {
+      const group = pair[0];
+      const row = document.createElement("div");
+      row.className = "catalog-filter-group";
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", pair[1]);
+      const label = document.createElement("p");
+      label.className = "catalog-filter-label";
+      label.textContent = pair[1];
+      row.appendChild(label);
+      const chips = document.createElement("div");
+      chips.className = "catalog-filter-chips";
+      TAG_GROUPS[group].forEach(function (id) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "catalog-chip";
+        button.dataset.group = group;
+        button.dataset.tag = id;
+        button.textContent = tagLabel(id, lang());
+        const on = (filters[group] || []).indexOf(id) >= 0;
+        button.setAttribute("aria-pressed", on ? "true" : "false");
+        button.classList.toggle("is-on", on);
+        button.addEventListener("click", function () {
+          toggleCatalogFilter(group, id);
+        });
+        chips.appendChild(button);
+      });
+      row.appendChild(chips);
+      root.appendChild(row);
+    });
+  }
+
   function paintCatalogList() {
     const list = $("catalog-list");
     const indexNav = $("catalog-index");
     if (!list || !indexNav) return;
-    const grouped = groupedCatalog(WHISTLE_TUNES, state.catalogQuery);
+    const grouped = groupedCatalog(WHISTLE_TUNES, state.catalogQuery, state.catalogFilters);
     const visible = {};
     const present = {};
     grouped.practice.forEach(function (item) { visible[item.id] = true; });
@@ -1056,6 +1123,10 @@ const Whistle = {
     filterInput.placeholder = strings.catalogFilterPlaceholder;
     filterInput.setAttribute("aria-label", strings.catalogFilter);
     tools.appendChild(filterInput);
+    const filters = document.createElement("div");
+    filters.className = "catalog-filters";
+    filters.id = "catalog-filters";
+    tools.appendChild(filters);
 
     const list = document.createElement("div");
     list.className = "catalog-list";
@@ -1082,6 +1153,7 @@ const Whistle = {
       paintCatalogList();
     });
     buildCatalogList();
+    paintCatalogFilters();
     paintCatalogList();
 
     $("hero-cta").addEventListener("click", function () {
@@ -3910,7 +3982,7 @@ const Whistle = {
     }
     window.addEventListener("pointerdown", function (event) {
       if (event.button !== 0) return;
-      if (event.target.closest("button, a, input, select, label, textarea, .now, .metro, .tabs, .catalog-index, .catalog-filter")) return;
+      if (event.target.closest("button, a, input, select, label, textarea, .now, .metro, .tabs, .catalog-index, .catalog-filter, .catalog-filters")) return;
       if (!inSideGutter(event.clientX)) return;
       edgeDrag = { y: event.clientY, scroll: window.scrollY, id: event.pointerId };
       try { event.target.setPointerCapture(event.pointerId); } catch (e) { /* ignore */ }

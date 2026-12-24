@@ -1,0 +1,70 @@
+export default {
+  "id": "janes-heart-inclines-to-me",
+  "title": "Jane's Heart Inclines to Me",
+  "titleZh": "Janes心Inclines到Me",
+  "meter": "6/8",
+  "unit": "1/8",
+  "key": "Em",
+  "tempoQ": "3/8=112",
+  "meterLabel": "6/8",
+  "quarterBpm": 168,
+  "beatFactor": 1.5,
+  "publicDomain": true,
+  "tags": [
+    "jig",
+    "irish",
+    "intermediate"
+  ],
+  "zh": {
+    "credit": "O'Neill《The Music of Ireland》（1903）第 471 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
+    "keyLabel": "E 小调",
+    "level": "进阶",
+    "why": "一首吉格，E 小调，6/8 拍，音域 D4–B5。反复没有用反复记号，每一遍都写在谱上。",
+    "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
+  },
+  "en": {
+    "credit": "O'Neill, The Music of Ireland (1903), no. 471. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
+    "keyLabel": "E minor",
+    "level": "Intermediate",
+    "why": "A jig in E minor, 6/8, spanning D4–B5. Repeats are written out, so each pass is on the page.",
+    "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
+  },
+  "lines": [
+    {
+      "label": "A",
+      "abc": "(G/F/) | .E(E>F) {A}GFE | .e(e>f) {a}gfe | (d<g).d (~dB).G |"
+    },
+    {
+      "label": "",
+      "abc": "FDF {B}AGF | .E(E>F) {A}GFE | .e(e>f) Hg2 (g/a/) | .b.g.e (~dB).A |"
+    },
+    {
+      "label": "",
+      "abc": "(~GE).E E2 | (G/F/) | .E(E>F) {A}GFE | .e(e>f) {a}gfe |"
+    },
+    {
+      "label": "",
+      "abc": "(d<g).d (~dB).G | FDF {B}AGF | .E(E>F) {A}GFE | .e(e>f) Hg2 (g/a/) |"
+    },
+    {
+      "label": "B",
+      "abc": ".b.g.e (~dB).A | (~GE).E E2 | (e/f/) | .g2 (f/4g/4a/4b/4) afd |"
+    },
+    {
+      "label": "",
+      "abc": "{a}gfe dBd | (e/f/g/f/g/a/ g).d.B | .D.A.G .F.E.^D | (E2 e) (g2 f) |"
+    },
+    {
+      "label": "",
+      "abc": ".b.a.g .f.g.a | g(a/g/f/e/) (~dB).A | (~GE).E E2 | (e/f/) |"
+    },
+    {
+      "label": "",
+      "abc": ".g2 (f/4g/4a/4b/4) afd | {a}gfe dBd | (e/f/g/f/g/a/ g).d.B | .D.A.G .F.E.^D |"
+    },
+    {
+      "label": "",
+      "abc": "(E2 e) (g2 f) | .b.a.g .f.g.a | g(a/g/f/e/) (~dB).A | (~GE).E E2 |"
+    }
+  ]
+};

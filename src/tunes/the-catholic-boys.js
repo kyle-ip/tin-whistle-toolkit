@@ -1,0 +1,70 @@
+export default {
+  "id": "the-catholic-boys",
+  "title": "The Catholic Boys",
+  "titleZh": "Catholic男孩们",
+  "meter": "6/8",
+  "unit": "1/8",
+  "key": "G",
+  "tempoQ": "3/8=112",
+  "meterLabel": "6/8",
+  "quarterBpm": 168,
+  "beatFactor": 1.5,
+  "publicDomain": true,
+  "tags": [
+    "jig",
+    "irish",
+    "intermediate"
+  ],
+  "zh": {
+    "credit": "O'Neill《The Music of Ireland》（1903）第 18 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
+    "keyLabel": "G 大调",
+    "level": "进阶",
+    "why": "一首吉格，G 大调，6/8 拍，音域 D4–G5。反复没有用反复记号，每一遍都写在谱上。",
+    "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
+  },
+  "en": {
+    "credit": "O'Neill, The Music of Ireland (1903), no. 18. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
+    "keyLabel": "G major",
+    "level": "Intermediate",
+    "why": "A jig in G major, 6/8, spanning D4–G5. Repeats are written out, so each pass is on the page.",
+    "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
+  },
+  "lines": [
+    {
+      "label": "A",
+      "abc": "D | D-<G.G (GFG) | D-<B.B (cBc) | (d<ed) (cBA) |"
+    },
+    {
+      "label": "",
+      "abc": "(BGE) (=F2 {GF}D) | D-GG (GFG) | D-B.B (cBc) | (d>ed) (cBA) |"
+    },
+    {
+      "label": "",
+      "abc": "B-<GG G2 | D | D-<G.G (GFG) | D-<B.B (cBc) |"
+    },
+    {
+      "label": "",
+      "abc": "(d<ed) (cBA) | (BGE) (=F2 {GF}D) | D-GG (GFG) | D-B.B (cBc) |"
+    },
+    {
+      "label": "B",
+      "abc": "(d>ed) (cBA) | B-<GG G2 | (d/2e/4f/4) | gdB gGg |"
+    },
+    {
+      "label": "",
+      "abc": "gdc BAG | F-<=ff f>ef | A=FA c_BA | G-<gg g>=fe |"
+    },
+    {
+      "label": "",
+      "abc": "d-cd/2-e/2 =fdc | (B/2c/2d)B {cd}cAF | A-<GG G2 | (d/2e/4f/4) |"
+    },
+    {
+      "label": "",
+      "abc": "gdB gGg | gdc BAG | F-<=ff f>ef | A=FA c_BA |"
+    },
+    {
+      "label": "",
+      "abc": "G-<gg g>=fe | d-cd/2-e/2 =fdc | (B/2c/2d)B {cd}cAF | A-<GG G2 |"
+    }
+  ]
+};
