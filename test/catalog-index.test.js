@@ -1,15 +1,32 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { WHISTLE_TUNES } from "../src/tunes.js";
+import { readdirSync, readFileSync } from "node:fs";
 import {
   TAG_GROUPS,
   catalogLetter,
   catalogMatches,
+  catalogSearchText,
   catalogSortKey,
   groupedCatalog,
   isLibraryHash,
-  letterFromHash
+  letterFromHash,
+  prepareCatalog
 } from "../src/catalog-index.js";
+
+function readJson(rel) {
+  return JSON.parse(readFileSync(new URL(rel, import.meta.url), "utf8"));
+}
+
+const INDEX = readJson("../public/catalog-index.json");
+const COPY_EN = readJson("../public/catalog-copy-en.json");
+const COPY_ZH = readJson("../public/catalog-copy-zh.json");
+const CATALOG = INDEX.map(function (item) {
+  return Object.assign({}, item, {
+    en: { keyLabel: item.keyLabel, why: COPY_EN[item.id] || "", level: item.level },
+    zh: { keyLabel: item.keyLabelZh, why: COPY_ZH[item.id] || "", level: item.levelZh }
+  });
+});
+const WHISTLE_TUNES = CATALOG;
 
 function titlesOf(items) {
   return items.map(function (item) { return item.title; });
@@ -157,6 +174,55 @@ describe("catalog filter", () => {
     });
     assert.ok(idsOf(beginnerIrish).indexOf("blind-mary") >= 0);
     assert.equal(idsOf(beginnerIrish).indexOf("toss-the-feathers"), -1);
+  });
+});
+
+describe("catalog summary", () => {
+  it("lists every tune file and keeps library order", () => {
+    const files = readdirSync(new URL("../src/tunes/", import.meta.url))
+      .filter(function (name) { return name.endsWith(".js"); })
+      .map(function (name) { return name.slice(0, -3); })
+      .sort();
+    const ids = CATALOG.map(function (item) { return item.id; }).slice().sort();
+    assert.deepEqual(ids, files);
+    assert.equal(CATALOG[0].id, "practice-one");
+    CATALOG.forEach(function (item) {
+      assert.equal(item.lines, undefined, item.id);
+      assert.ok(item.title, item.id);
+      assert.ok(item.en && item.en.why, item.id);
+    });
+  });
+});
+
+describe("catalog search index", () => {
+  it("precomputes search text, sort key, and letter", () => {
+    const rose = CATALOG.find(function (item) { return item.id === "the-last-rose-of-summer"; });
+    const prepared = prepareCatalog([Object.assign({}, rose)]);
+    assert.equal(prepared[0].sortKey, "Last Rose of Summer");
+    assert.equal(prepared[0].letter, "L");
+    assert.equal(prepared[0].searchText, catalogSearchText(rose));
+    assert.equal(catalogMatches(prepared[0], "rose"), true);
+    assert.equal(catalogMatches(prepared[0], "玫瑰"), true);
+    assert.equal(catalogMatches(prepared[0], "zzz"), false);
+  });
+
+  it("keeps grouped order after the catalog is prepared", () => {
+    const plain = groupedCatalog(CATALOG, "");
+    const prepared = groupedCatalog(prepareCatalog(CATALOG.map(function (item) {
+      return Object.assign({}, item);
+    })), "");
+    assert.deepEqual(
+      prepared.practice.map(function (item) { return item.id; }),
+      plain.practice.map(function (item) { return item.id; })
+    );
+    assert.deepEqual(
+      prepared.groups.map(function (group) { return group.letter; }),
+      plain.groups.map(function (group) { return group.letter; })
+    );
+    assert.deepEqual(
+      prepared.groups.flatMap(function (group) { return group.tunes.map(function (item) { return item.id; }); }),
+      plain.groups.flatMap(function (group) { return group.tunes.map(function (item) { return item.id; }); })
+    );
   });
 });
 

@@ -27,4 +27,6 @@ writeFileSync(
   header + imports + "\n\nexport const WHISTLE_TUNES = [\n" + list + "\n];\n"
 );
 
+const { buildCatalog } = await import("./build-catalog.mjs");
+await buildCatalog();
 console.log("split", ids.length);

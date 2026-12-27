@@ -4,7 +4,8 @@ const STR = {
     brandSub: "五线谱 · 简谱 · 指法谱",
     heroKicker: "爱尔兰音乐",
     heroTitle: "爱尔兰哨笛",
-    heroLead: "吉格、里尔、慢板，什么调都有。打开一首，看五线谱、简谱和孔位，也可以跟着听。",
+    heroLead:
+      "吉格、里尔、慢板，什么调都有。打开一首，看五线谱、简谱和孔位，也可以跟着听。",
     heroCta: "翻开曲目",
     heroTranscribe: "从音频记谱",
     heroResources: "教程与资源",
@@ -12,7 +13,8 @@ const STR = {
     resourcesKicker: "爱尔兰音乐",
     resourcesTitle: "教程与资源",
     resourcesBrandSub: "哨笛 · 木长笛 · 曲库",
-    resourcesLead: "这里收集爱尔兰哨笛、木长笛的外部入口：教程、教材、曲库、录音和 session。用这两种乐器演奏其他类型的音乐，也可以从这里找跟吹材料。",
+    resourcesLead:
+      "这里收集爱尔兰哨笛、木长笛的外部入口：教程、教材、曲库、录音和 session。用这两种乐器演奏其他类型的音乐，也可以从这里找跟吹材料。",
     resourcesNote: "核心材料目前以英文为主。外链会打开其他网站。",
     resourcesJump: "资源分类",
     resourcesFree: "免费",
@@ -22,13 +24,16 @@ const STR = {
     resourcesBoth: "哨笛与长笛",
     resourcesGeneral: "通用",
     resourcesNameOnly: "只列名称",
-    resourcesFoot: "外链指向原作者、档案馆或长期维护的曲库。没有链接的条目只列书名、唱片名或软件名。",
+    resourcesFoot:
+      "外链指向原作者、档案馆或长期维护的曲库。没有链接的条目只列书名、唱片名或软件名。",
     transcribeTitle: "从音频记谱",
-    transcribeLead: "上传、用麦克风录，或从本机正在播放的声音里内录。10 到 180 秒的单声部旋律。拍号和调可以指定，留空就按旋律来认。",
+    transcribeLead:
+      "上传、用麦克风录，或从本机正在播放的声音里内录。10 到 180 秒的单声部旋律。拍号和调可以指定，留空就按旋律来认。",
     transcribeUpload: "上传音频",
     transcribeRecord: "实时录音",
     transcribeLoopback: "内录",
-    transcribeLoopbackHint: "选择正在播放声音的标签页，并打开分享音频。这一页会静音，麦克风不会打开。",
+    transcribeLoopbackHint:
+      "选择正在播放声音的标签页，并打开分享音频。这一页会静音，麦克风不会打开。",
     transcribeLoopbackNone: "没有拿到音频。请在选择时打开“分享音频”。",
     transcribeStop: "结束并记谱",
     transcribeCancel: "取消",
@@ -36,7 +41,8 @@ const STR = {
     transcribeRecording: "正在录音",
     transcribeTooShort: "这段音频不到 10 秒。",
     transcribeTooLong: "这段音频超过 180 秒。",
-    transcribeSilent: "没有听出一段可以记谱的旋律。请在安静的地方再试一次，一次只吹一个音。",
+    transcribeSilent:
+      "没有听出一段可以记谱的旋律。请在安静的地方再试一次，一次只吹一个音。",
     transcribeMic: "无法使用麦克风。",
     transcribeDecode: "这个文件打不开。",
     transcribeProgress: "正在听 {n}%",
@@ -133,11 +139,13 @@ const STR = {
     libraryNote: "长音上标了滚音，少数音前有切音。",
     catalogIndex: "曲目索引",
     catalogFilter: "按曲名或标签筛选",
-    catalogFilterPlaceholder: "曲名、中文名或标签",
+    catalogFilterPlaceholder: "曲名或标签",
     catalogFilterType: "类型",
     catalogFilterCollection: "传统与主题",
     catalogFilterLevel: "难度",
     catalogEmpty: "没有符合筛选的曲子。",
+    loadingCatalog: "正在打开曲库…",
+    loadingTune: "正在打开乐谱…",
     lang: "EN",
     back: "全部曲子",
     staff: "五线谱",
@@ -226,17 +234,23 @@ const STR = {
     beatQuarter: "四分音符",
     beatDotted: "附点四分音符",
     warn: "指法按当前哨笛计算。",
-    readStaff: "五线谱按哨笛习惯记低一个八度。播放时提高八度，接近哨笛真正的音高。",
-    readJianpu: "简谱是首调，1 是主音。上面的点高八度，下面的点低八度。横线表示把这个音保持下去。弧线是连音，T 是吐音，带斜线的小字是上切，带点的小字是打音，↓ 是下切，~ 是长滚，较小的 ~ 是短滚，上行斜线是滑音，下行斜线是下落，cr 是克兰。逗号在音后面，短收再吸气。管子仍按主音。",
-    readCombined: "五线谱下方的数字是首调简谱，与谱上每个音左右对齐。1 是主音；点在数字上面高八度，下面低八度。",
-    readHoles: "每个数字下面是一根竖着的哨笛，靠近吹口的孔在上。实心按住，空心打开。管子底下的 · 表示高八度，·· 表示倍高八度，孔位不变，气要更细更快。弧线是连音，一口气吹过去。T 是吐音，带斜线的小字是上切，带点的小字是打音，↓ 是下切，~ 是长滚，较小的 ~ 是短滚，上行斜线是滑音，下行斜线是下落，cr 是克兰。逗号在音后面，短收再吸气。管子仍按主音。",
+    readStaff:
+      "五线谱按哨笛习惯记低一个八度。播放时提高八度，接近哨笛真正的音高。",
+    readJianpu:
+      "简谱是首调，1 是主音。上面的点高八度，下面的点低八度。横线表示把这个音保持下去。弧线是连音，T 是吐音，带斜线的小字是上切，带点的小字是打音，↓ 是下切，~ 是长滚，较小的 ~ 是短滚，上行斜线是滑音，下行斜线是下落，cr 是克兰。逗号在音后面，短收再吸气。管子仍按主音。",
+    readCombined:
+      "五线谱下方的数字是首调简谱，与谱上每个音左右对齐。1 是主音；点在数字上面高八度，下面低八度。",
+    readHoles:
+      "每个数字下面是一根竖着的哨笛，靠近吹口的孔在上。实心按住，空心打开。管子底下的 · 表示高八度，·· 表示倍高八度，孔位不变，气要更细更快。弧线是连音，一口气吹过去。T 是吐音，带斜线的小字是上切，带点的小字是打音，↓ 是下切，~ 是长滚，较小的 ~ 是短滚，上行斜线是滑音，下行斜线是下落，cr 是克兰。逗号在音后面，短收再吸气。管子仍按主音。",
     scaleTitle: "这支哨笛的自然音阶",
-    scaleText: "从全按开始，自下往上逐个抬指。高八度在下面加 ·，倍高八度加 ··。",
+    scaleText:
+      "从全按开始，自下往上逐个抬指。高八度在下面加 ·，倍高八度加 ··。",
     specialTitle: "本曲里要多看一眼的指法",
     specialEmpty: "这首曲子没有半孔或交叉指法。",
     specialSome: "只列出这首曲子里真正出现的半孔或交叉指法。",
     footPublic: "打印窗口里选“另存为 PDF”，只会保存当前勾选的谱面。",
-    footStudy: "本页为个人学习用的简化改编，版权归原作者所有。打印窗口里选“另存为 PDF”，只会保存当前勾选的谱面。",
+    footStudy:
+      "本页为个人学习用的简化改编，版权归原作者所有。打印窗口里选“另存为 PDF”，只会保存当前勾选的谱面。",
     footPublicPrint: "",
     footStudyPrint: "本页为个人学习用的简化改编，版权归原作者所有。",
     printMasthead: "{whistle} · 1 = {k} · 全按作 {n}",
@@ -244,14 +258,15 @@ const STR = {
     minor: "{k} 小调",
     closedLine: "{whistle}，全按作 {n}",
     jianpuLine: "1 = {k}",
-    plus: "高八度"
+    plus: "高八度",
   },
   en: {
     brand: "Tin Whistle",
     brandSub: "Staff · Numbers · Holes",
     heroKicker: "Irish music",
     heroTitle: "Tin whistle",
-    heroLead: "Jigs, reels, and airs — in whatever key the tune is in. Open one for staff, numbered notation, and hole charts, or listen along.",
+    heroLead:
+      "Jigs, reels, and airs — in whatever key the tune is in. Open one for staff, numbered notation, and hole charts, or listen along.",
     heroCta: "Tunes",
     heroTranscribe: "From audio",
     heroResources: "Resources",
@@ -259,8 +274,10 @@ const STR = {
     resourcesKicker: "Irish music",
     resourcesTitle: "Resources",
     resourcesBrandSub: "Whistle · Flute · Tunes",
-    resourcesLead: "External starting points for Irish tin whistle and wooden flute: lessons, tutors, tune libraries, recordings, and sessions. Play-along material for other kinds of music on these instruments is included as well.",
-    resourcesNote: "The core material is currently in English. External links open other sites.",
+    resourcesLead:
+      "External starting points for Irish tin whistle and wooden flute: lessons, tutors, tune libraries, recordings, and sessions. Play-along material for other kinds of music on these instruments is included as well.",
+    resourcesNote:
+      "The core material is currently in English. External links open other sites.",
     resourcesJump: "Resource sections",
     resourcesFree: "Free",
     resourcesPaid: "Paid",
@@ -269,26 +286,32 @@ const STR = {
     resourcesBoth: "Whistle and flute",
     resourcesGeneral: "General",
     resourcesNameOnly: "Name only",
-    resourcesFoot: "Links go to authors, archives, or long-running tune libraries. Entries without a link are titles of books, recordings, or software.",
+    resourcesFoot:
+      "Links go to authors, archives, or long-running tune libraries. Entries without a link are titles of books, recordings, or software.",
     transcribeTitle: "From audio",
-    transcribeLead: "Upload a file, use the microphone, or capture sound already playing on this computer. 10 to 180 seconds of a single melody. Meter and key can be set, or left to the tune.",
+    transcribeLead:
+      "Upload a file, use the microphone, or capture sound already playing on this computer. 10 to 180 seconds of a single melody. Meter and key can be set, or left to the tune.",
     transcribeUpload: "Upload audio",
     transcribeRecord: "Record",
     transcribeLoopback: "This computer",
-    transcribeLoopbackHint: "Choose the tab that is playing and turn on share audio. That tab goes quiet, and the microphone stays off.",
-    transcribeLoopbackNone: "No audio was shared. Turn on share audio when you choose a tab.",
+    transcribeLoopbackHint:
+      "Choose the tab that is playing and turn on share audio. That tab goes quiet, and the microphone stays off.",
+    transcribeLoopbackNone:
+      "No audio was shared. Turn on share audio when you choose a tab.",
     transcribeStop: "Stop and write",
     transcribeCancel: "Cancel",
     transcribeListening: "Listening",
     transcribeRecording: "Recording",
     transcribeTooShort: "This audio is shorter than 10 seconds.",
     transcribeTooLong: "This audio is longer than 180 seconds.",
-    transcribeSilent: "No melody came through. Try again somewhere quieter, one note at a time.",
+    transcribeSilent:
+      "No melody came through. Try again somewhere quieter, one note at a time.",
     transcribeMic: "The microphone is not available.",
     transcribeDecode: "This file could not be opened.",
     transcribeProgress: "Listening {n}%",
     transcribeAuto: "Auto",
-    transcribeNoFolder: "No folder was chosen, so this recording stays in the page.",
+    transcribeNoFolder:
+      "No folder was chosen, so this recording stays in the page.",
     whistleG: "Alto G",
     whistleF: "Alto F",
     whistleA: "Alto A",
@@ -317,11 +340,15 @@ const STR = {
     reason_marksOk: "Few notes are marked unsure.",
     reason_marksMany: "Many notes are marked unsure.",
     reason_overlapOk: "No accompaniment sits on the melody.",
-    reason_overlapMud: "Accompaniment covers the melody. Reading the sheet cannot recover it.",
+    reason_overlapMud:
+      "Accompaniment covers the melody. Reading the sheet cannot recover it.",
     verdict_stable: "This sheet is steady. A model is optional.",
-    verdict_local: "Another meter or octave is already available. Switch first, or still ask the model.",
-    verdict_ask: "The trackers mostly agree. What is left is ornaments, mode, or a few unsure notes.",
-    verdict_blocked: "This recording is hard to hear. A model reading the sheet cannot uncover a covered melody.",
+    verdict_local:
+      "Another meter or octave is already available. Switch first, or still ask the model.",
+    verdict_ask:
+      "The trackers mostly agree. What is left is ornaments, mode, or a few unsure notes.",
+    verdict_blocked:
+      "This recording is hard to hear. A model reading the sheet cannot uncover a covered melody.",
     llmAsk: "Ask the model",
     llmAsking: "Asking",
     llmApply: "Apply edits",
@@ -343,7 +370,8 @@ const STR = {
     llmOk: "Connected.",
     llmFail: "Could not connect.",
     llmEmpty: "The model returned nothing.",
-    llmParse: "The reply was not a usable edit plan. The sheet was not changed.",
+    llmParse:
+      "The reply was not a usable edit plan. The sheet was not changed.",
     llmSaved: "Saved.",
     llmLead: "The key stays in this browser.",
     draftBarline: "Barline",
@@ -380,11 +408,13 @@ const STR = {
     libraryNote: "Long notes carry rolls and a few notes have cuts.",
     catalogIndex: "Tune index",
     catalogFilter: "Filter by title or tag",
-    catalogFilterPlaceholder: "Title, Chinese name, or tag",
+    catalogFilterPlaceholder: "Title or tag",
     catalogFilterType: "Type",
     catalogFilterCollection: "Tradition and theme",
     catalogFilterLevel: "Level",
     catalogEmpty: "No tunes match these filters.",
+    loadingCatalog: "Opening the library…",
+    loadingTune: "Opening the score…",
     lang: "中文",
     back: "All tunes",
     staff: "Staff",
@@ -438,7 +468,8 @@ const STR = {
     ornLegShort: "a smaller ~ is a short roll",
     ornLegSlide: "a rising stroke is a slide",
     ornLegFall: "a falling stroke is a fall",
-    ornLegBreath: "a comma after a note is a breath: shorten its tail, then breathe",
+    ornLegBreath:
+      "a comma after a note is a breath: shorten its tail, then breathe",
     ornLegCrann: "cr is a crann",
     ornLegSlur: "a curve is a slur",
     whistle: "Whistle",
@@ -473,26 +504,35 @@ const STR = {
     beatQuarter: "quarter",
     beatDotted: "dotted quarter",
     warn: "Fingerings are calculated for the current whistle.",
-    readStaff: "The staff is written an octave below where a whistle speaks. Playback sounds an octave higher.",
-    readJianpu: "Numbers are movable do: 1 is the tonic. A dot above is an octave higher, a dot below an octave lower. A dash holds the note. A curve is a slur, T is a tongue, a slashed small number is an upper cut, a dotted small number is a tap, ↓ is a lower cut, ~ is a long roll, a smaller ~ is a short roll, a rising stroke is a slide, a falling stroke is a fall, and cr is a crann. A comma after a note is a breath: shorten its tail, then breathe. The fingering stays the main note.",
-    readCombined: "Numbers under the staff are movable-do jianpu, aligned to each note. 1 is the tonic; a dot above is an octave higher, a dot below an octave lower.",
-    readHoles: "Each number has a whistle drawn under it, mouthpiece at the top. Filled holes are closed. A dot under the tube marks the upper octave, two dots the double octave: same fingers, a faster airstream. A curve is a slur, played in one breath. T is a tongue, a slashed small number is an upper cut, a dotted small number is a tap, ↓ is a lower cut, ~ is a long roll, a smaller ~ is a short roll, a rising stroke is a slide, a falling stroke is a fall, and cr is a crann. A comma after a note is a breath: shorten its tail, then breathe. The tube is still the main note.",
+    readStaff:
+      "The staff is written an octave below where a whistle speaks. Playback sounds an octave higher.",
+    readJianpu:
+      "Numbers are movable do: 1 is the tonic. A dot above is an octave higher, a dot below an octave lower. A dash holds the note. A curve is a slur, T is a tongue, a slashed small number is an upper cut, a dotted small number is a tap, ↓ is a lower cut, ~ is a long roll, a smaller ~ is a short roll, a rising stroke is a slide, a falling stroke is a fall, and cr is a crann. A comma after a note is a breath: shorten its tail, then breathe. The fingering stays the main note.",
+    readCombined:
+      "Numbers under the staff are movable-do jianpu, aligned to each note. 1 is the tonic; a dot above is an octave higher, a dot below an octave lower.",
+    readHoles:
+      "Each number has a whistle drawn under it, mouthpiece at the top. Filled holes are closed. A dot under the tube marks the upper octave, two dots the double octave: same fingers, a faster airstream. A curve is a slur, played in one breath. T is a tongue, a slashed small number is an upper cut, a dotted small number is a tap, ↓ is a lower cut, ~ is a long roll, a smaller ~ is a short roll, a rising stroke is a slide, a falling stroke is a fall, and cr is a crann. A comma after a note is a breath: shorten its tail, then breathe. The tube is still the main note.",
     scaleTitle: "This whistle's natural scale",
-    scaleText: "Start with every hole closed, then lift fingers from the bottom. The upper octave adds a dot below; the double octave adds two.",
+    scaleText:
+      "Start with every hole closed, then lift fingers from the bottom. The upper octave adds a dot below; the double octave adds two.",
     specialTitle: "Fingerings to watch in this tune",
     specialEmpty: "This tune has no half-holes or cross-fingerings.",
-    specialSome: "Only the half-holes and cross-fingerings that actually occur.",
-    footPublic: "The print dialog's Save as PDF keeps only the notation views you have selected.",
-    footStudy: "This is a simplified arrangement for personal study; copyright remains with the original creators. The print dialog's Save as PDF keeps only the notation views you have selected.",
+    specialSome:
+      "Only the half-holes and cross-fingerings that actually occur.",
+    footPublic:
+      "The print dialog's Save as PDF keeps only the notation views you have selected.",
+    footStudy:
+      "This is a simplified arrangement for personal study; copyright remains with the original creators. The print dialog's Save as PDF keeps only the notation views you have selected.",
     footPublicPrint: "",
-    footStudyPrint: "This is a simplified arrangement for personal study; copyright remains with the original creators.",
+    footStudyPrint:
+      "This is a simplified arrangement for personal study; copyright remains with the original creators.",
     printMasthead: "{whistle} · 1 = {k} · all closed = {n}",
     major: "{k} major",
     minor: "{k} minor",
     closedLine: "{whistle}, all closed = {n}",
     jianpuLine: "1 = {k}",
-    plus: "Upper octave"
-  }
+    plus: "Upper octave",
+  },
 };
 
 function get() {
@@ -507,5 +547,7 @@ function set() {
 export const WhistleI18n = {
   get: get,
   set: set,
-  str: function (lang) { return STR[lang] || STR.en; }
+  str: function (lang) {
+    return STR[lang] || STR.en;
+  },
 };

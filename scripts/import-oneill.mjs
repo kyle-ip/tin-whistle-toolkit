@@ -660,6 +660,8 @@ ${list}
 ];
 `);
 
+await import("./build-catalog.mjs").then(function (mod) { return mod.buildCatalog(); });
+
 writeFileSync(join(root, "scripts", "import-report.json"), JSON.stringify({
   loaded: { tunes1850: tunes1850.length, tunes1001: tunes1001.length, tunesWas: tunesWas.length },
   chosen: chosen.length,

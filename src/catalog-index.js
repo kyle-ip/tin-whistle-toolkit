@@ -64,9 +64,18 @@ function tagSearchText(item) {
   }).join(" ").toLowerCase();
 }
 
+export function catalogSearchText(item) {
+  return [
+    String((item && item.title) || "").toLowerCase(),
+    String((item && item.titleZh) || "").toLowerCase(),
+    tagSearchText(item)
+  ].join("\n");
+}
+
 export function catalogMatches(item, query) {
   const q = String(query || "").trim().toLowerCase();
   if (!q) return true;
+  if (item && item.searchText) return item.searchText.indexOf(q) >= 0;
   const en = String((item && item.title) || "").toLowerCase();
   const zh = String((item && item.titleZh) || "").toLowerCase();
   if (en.indexOf(q) >= 0 || zh.indexOf(q) >= 0) return true;
@@ -108,30 +117,63 @@ export function isLibraryHash(hash) {
   return hash === "#library" || !!letterFromHash(hash);
 }
 
+function compareCatalogItems(a, b) {
+  const keyCmp = String(a.sortKey || catalogSortKey(a.title)).localeCompare(
+    String(b.sortKey || catalogSortKey(b.title)),
+    "en",
+    { sensitivity: "base" }
+  );
+  if (keyCmp) return keyCmp;
+  return String(a.title || "").localeCompare(String(b.title || ""), "en", {
+    sensitivity: "base"
+  });
+}
+
+export function prepareCatalogItem(item) {
+  if (!item) return item;
+  item.sortKey = catalogSortKey(item.title);
+  item.letter = catalogLetter(item.title);
+  item.searchText = catalogSearchText(item);
+  return item;
+}
+
+export function prepareCatalog(tunes) {
+  const list = tunes || [];
+  list.forEach(prepareCatalogItem);
+  list.sort(function (a, b) {
+    const aPractice = isPracticeTune(a);
+    const bPractice = isPracticeTune(b);
+    if (aPractice || bPractice) {
+      if (aPractice && bPractice) {
+        return PRACTICE_IDS.indexOf(a.id) - PRACTICE_IDS.indexOf(b.id);
+      }
+      return aPractice ? -1 : 1;
+    }
+    return compareCatalogItems(a, b);
+  });
+  list.catalogPrepared = true;
+  return list;
+}
+
 export function groupedCatalog(tunes, query, filters) {
   const practice = [];
   const rest = [];
+  const prepared = !!(tunes && tunes.catalogPrepared);
   (tunes || []).forEach(function (item) {
     if (!catalogMatches(item, query)) return;
     if (!catalogFilterMatch(item, filters)) return;
     if (isPracticeTune(item)) practice.push(item);
     else rest.push(item);
   });
-  practice.sort(function (a, b) {
-    return PRACTICE_IDS.indexOf(a.id) - PRACTICE_IDS.indexOf(b.id);
-  });
-  rest.sort(function (a, b) {
-    const keyCmp = catalogSortKey(a.title).localeCompare(catalogSortKey(b.title), "en", {
-      sensitivity: "base"
+  if (!prepared) {
+    practice.sort(function (a, b) {
+      return PRACTICE_IDS.indexOf(a.id) - PRACTICE_IDS.indexOf(b.id);
     });
-    if (keyCmp) return keyCmp;
-    return String(a.title || "").localeCompare(String(b.title || ""), "en", {
-      sensitivity: "base"
-    });
-  });
+    rest.sort(compareCatalogItems);
+  }
   const groups = [];
   rest.forEach(function (item) {
-    const letter = catalogLetter(item.title);
+    const letter = item.letter || catalogLetter(item.title);
     const last = groups[groups.length - 1];
     if (!last || last.letter !== letter) groups.push({ letter: letter, tunes: [item] });
     else last.tunes.push(item);

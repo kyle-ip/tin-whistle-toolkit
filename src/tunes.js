@@ -2326,6 +2326,7 @@ import t2318 from "./tunes/the-woods-of-old-limerick.js";
 import t2319 from "./tunes/yellow-stockings.js";
 import t2320 from "./tunes/yesterdays-kisses.js";
 import t2321 from "./tunes/young-ellen-of-my-heart.js";
+import t2322 from "./tunes/praying-to-the-gods.js";
 
 export const WHISTLE_TUNES = [
   t0,
@@ -4649,5 +4650,6 @@ export const WHISTLE_TUNES = [
   t2318,
   t2319,
   t2320,
-  t2321
+  t2321,
+  t2322
 ];

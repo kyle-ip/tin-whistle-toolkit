@@ -1,4 +1,6 @@
 import "./sheet.css";
 import { boot } from "./app.js";
 
-boot();
+boot().catch(function (error) {
+  console.error(error);
+});

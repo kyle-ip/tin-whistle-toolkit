@@ -716,7 +716,6 @@ body.is-index.is-open .catalog-index {
   pointer-events: none;
 }
 .tune-card {
-  --i: 0;
   display: block;
   padding: 18px 18px 16px;
   background:
@@ -727,23 +726,14 @@ body.is-index.is-open .catalog-index {
   border-radius: 4px;
   box-shadow:
     0 0 0 1px rgba(160, 122, 69, 0.35),
-    inset 0 0 0 1px rgba(212, 180, 131, 0.55),
-    0 18px 40px rgba(0, 0, 0, 0.28);
+    0 8px 18px rgba(0, 0, 0, 0.18);
   transition: transform 200ms ease, box-shadow 200ms ease;
-  animation: card-rise 560ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
-  animation-delay: calc(var(--i) * 45ms);
 }
-body.is-index:not(.is-open) .tune-card { animation: none; }
 .tune-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-2px);
   box-shadow:
     0 0 0 1px rgba(212, 180, 131, 0.85),
-    inset 0 0 0 1px rgba(212, 180, 131, 0.9),
-    0 22px 48px rgba(0, 0, 0, 0.34);
-}
-@keyframes card-rise {
-  from { opacity: 0; transform: translateY(18px); }
-  to { opacity: 1; transform: translateY(0); }
+    0 10px 22px rgba(0, 0, 0, 0.22);
 }
 .card-kicker {
   margin: 0;
@@ -779,6 +769,13 @@ html[lang="zh-CN"] .catalog-letter-heading {
   font-size: 14px;
   line-height: 1.6;
   color: var(--ink-soft);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.catalog-more {
+  height: 1px;
 }
 
 body.is-resources .toolbar-resources {
