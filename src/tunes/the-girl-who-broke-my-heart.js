@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D(G{A}G^F) G2 | (dc) | BGFG DC-D/4C/B,/4C | DG({A}G^F) GABc |"
+      "abc": "D(G{A}G^F) G2 (dc) | BGFG DC-D/4C/B,/4C | DG({A}G^F) GABc | d=efd cAGF |"
     },
     {
       "label": "",
-      "abc": "d=efd cAGF | D(F{G}FE) F2(dc) | BGFG DC-D/4C/B,/4C | D(G{A}G^F) GABc |"
+      "abc": "D(F{G}FE) F2(dc) | BGFG DC-D/4C/B,/4C | D(G{A}G^F) GABc | d=efd cAGF |"
     },
     {
       "label": "B",
-      "abc": "d=efd cAGF | D(G{A}G^F) G2 | (D^F) | G2(Bd) gdBG |"
+      "abc": "D(G{A}G^F) G2 (D^F) | G2(Bd) gdBG | F2(Ac) fcAF | G2(Bd) gdBd |"
     },
     {
       "label": "",
-      "abc": "F2(Ac) fcAF | G2(Bd) gdBd | c//d//c/=Bcd cAFA | G2(Bd) gdBG |"
+      "abc": "c//d//c/=Bcd cAFA | G2(Bd) gdBG | F2(Ac) fcdB | GABd cAGF |"
     },
     {
       "label": "",
-      "abc": "F2(Ac) fcdB | GABd cAGF | D(G{A}G^F) G2 | (D^F) |"
+      "abc": "D(G{A}G^F) G2 (D^F) | G2(Bd) gdBG | F2(Ac) fcAF | G2(Bd) gdBd |"
     },
     {
       "label": "",
-      "abc": "G2(Bd) gdBG | F2(Ac) fcAF | G2(Bd) gdBd | c//d//c/=Bcd cAFA |"
+      "abc": "c//d//c/=Bcd cAFA | G2(Bd) gdBG | F2(Ac) fcdB | GABd cAGF |"
     },
     {
       "label": "",
-      "abc": "G2(Bd) gdBG | F2(Ac) fcdB | GABd cAGF | D(G{A}G^F) G2 |"
+      "abc": "D(G{A}G^F) G2 (D^F) |"
     }
   ]
 };

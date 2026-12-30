@@ -56,35 +56,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G2G2 | (GA) | B(3B/c/B/ A/B/(c Bc)d=e | f(cAB) cAF(B |"
+      "abc": "B2G2G2 (GA) | B(3B/c/B/ A/B/(c Bc)d=e | f(cAB) cAF(B | AF)cF dFcF |"
     },
     {
       "label": "",
-      "abc": "AF)cF dFcF | AFcA d(cBA) | B2(BA) Bcd=e | f(cAB) cAFA |"
+      "abc": "AFcA d(cBA) | B2(BA) Bcd=e | f(cAB) cAFA | G2(gf) d(cBA) |"
     },
     {
       "label": "",
-      "abc": "G2(gf) d(cBA) | B2G2G2 | (Bd) | g(3g/a/g/ ^f/g/(a g2)^fg |"
+      "abc": "B2G2G2 (Bd) | g(3g/a/g/ ^f/g/(a g2)^fg | a(gf=e) d(3d/e/d/ c/d/e | fcgc acgc |"
     },
     {
       "label": "",
-      "abc": "a(gf=e) d(3d/e/d/ c/d/e | fcgc acgc | fcgc a(gf=e) | d2g2 g2(^fg) |"
-    },
-    {
-      "label": "",
-      "abc": "a(gf=e) d2c2 | df=e(g fd)cA | B2G2G2 | (Bd) |"
+      "abc": "fcgc a(gf=e) | d2g2 g2(^fg) | a(gf=e) d2c2 | df=e(g fd)cA |"
     },
     {
       "label": "B",
-      "abc": "g(3g/a/g/ ^f/g/(a g2)^fg | a(gf=e) d(3d/e/d/ c/d/e | fcgc acgc | fcgc a(gf=e) |"
+      "abc": "B2G2G2 (Bd) | g(3g/a/g/ ^f/g/(a g2)^fg | a(gf=e) d(3d/e/d/ c/d/e | fcgc acgc |"
     },
     {
       "label": "",
-      "abc": "d2g2 g2(^fg) | a(gf=e) d2c2 | df=e(g fd)cA | B2G2G2 |"
+      "abc": "fcgc a(gf=e) | d2g2 g2(^fg) | a(gf=e) d2c2 | df=e(g fd)cA |"
     },
     {
       "label": "",
-      "abc": "(D=F) | G(BdB) GBdB | F(AcA) FAcA | G(BdB) GBdB |"
+      "abc": "B2G2G2 (D=F) | G(BdB) GBdB | F(AcA) FAcA | G(BdB) GBdB |"
     },
     {
       "label": "",
@@ -92,31 +88,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G2G2 | (D=F) | G(BdB) GBdB | F(AcA) FAcA |"
+      "abc": "B2G2G2 (D=F) | G(BdB) GBdB | F(AcA) FAcA | G(BdB) GBdB |"
     },
     {
       "label": "",
-      "abc": "G(BdB) GBdB | cBA(G FG)AF | G(BdB) GBdB | FAc(A FG)Ac |"
+      "abc": "cBA(G FG)AF | G(BdB) GBdB | FAc(A FG)Ac | df=e(g fd)cA |"
     },
     {
       "label": "",
-      "abc": "df=e(g fd)cA | B2G2G2 | (Bd) | g(dgb) gdgb |"
+      "abc": "B2G2G2 (Bd) | g(dgb) gdgb | f(cfa) fcfa | g(dgb) gdgb |"
     },
     {
       "label": "",
-      "abc": "f(cfa) fcfa | g(dgb) gdgb | fdc(A dB)cA | BGB(d AF)Ac |"
+      "abc": "fdc(A dB)cA | BGB(d AF)Ac | BAB(d c=B)ce | df=e(g fd)cA |"
     },
     {
       "label": "",
-      "abc": "BAB(d c=B)ce | df=e(g fd)cA | B2G2G2 | (Bd) |"
+      "abc": "B2G2G2 (Bd) | g(dgb) gdgb | f(cfa) fcfa | g(dgb) gdgb |"
     },
     {
       "label": "",
-      "abc": "g(dgb) gdgb | f(cfa) fcfa | g(dgb) gdgb | fdc(A dB)cA |"
+      "abc": "fdc(A dB)cA | BGB(d AF)Ac | BAB(d c=B)ce | df=e(g fd)cA |"
     },
     {
       "label": "",
-      "abc": "BGB(d AF)Ac | BAB(d c=B)ce | df=e(g fd)cA | B2G2G2 |"
+      "abc": "B2G2G2 (Bd) |"
     }
   ]
 };

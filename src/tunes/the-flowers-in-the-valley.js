@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "(eBc) d2 | f | fde (f<b) (a/g/) | fde (f<d) (f/e/) |"
+      "abc": "(eBc) d2 f | fde (f<b) (a/g/) | fde (f<d) (f/e/) | ecd (e<a)f |"
     },
     {
       "label": "B",
-      "abc": "ecd (e<a)f | ecB A2A | dfe (f/d/) z e | (f>ga) (g/e/) z f |"
+      "abc": "ecB A2A | dfe (f/d/) z e | (f>ga) (g/e/) z f | gab (b/a/)(g/f/)(e/d/) |"
     },
     {
       "label": "",
-      "abc": "gab (b/a/)(g/f/)(e/d/) | eBc d2 c/B/ | ABG (F/A/) z (d/e/) | (f>ga) (g/e/) z f |"
+      "abc": "eBc d2 c/B/ | ABG (F/A/) z (d/e/) | (f>ga) (g/e/) z f | (g>ab) (b/a/)(g/f/)(e/d/) |"
     },
     {
       "label": "",
-      "abc": "(g>ab) (b/a/)(g/f/)(e/d/) | eBTHc {Bc}d2 |"
+      "abc": "eBTHc {Bc}d2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GFG G2 | d/c/ | BAB GBd | cBc ABc |"
+      "abc": "GFG G2 d/c/ | BAB GBd | cBc ABc | Bcd cBA |"
     },
     {
       "label": "",
-      "abc": "Bcd cBA | Gge d2c | BAB GBd | cBc ABc |"
+      "abc": "Gge d2c | BAB GBd | cBc ABc | Bcd cAF |"
     },
     {
       "label": "B",
-      "abc": "Bcd cAF | GFG G2 | c | Bcd def |"
+      "abc": "GFG G2 c | Bcd def | {a}gfe dBG | Bcd def |"
     },
     {
       "label": "",
-      "abc": "{a}gfe dBG | Bcd def | age d2d | gag gdB |"
+      "abc": "age d2d | gag gdB | cdc cAF | GBd cAF |"
     },
     {
       "label": "",
-      "abc": "cdc cAF | GBd cAF | GFG G2 | c |"
+      "abc": "GFG G2 c | Bcd def | {a}gfe dBG | Bcd def |"
     },
     {
       "label": "",
-      "abc": "Bcd def | {a}gfe dBG | Bcd def | age d2d |"
+      "abc": "age d2d | gag gdB | cdc cAF | GBd cAF |"
     },
     {
       "label": "",
-      "abc": "gag gdB | cdc cAF | GBd cAF | GFG G2 |"
+      "abc": "GFG G2 c |"
     }
   ]
 };

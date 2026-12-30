@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDAD BDAD | FDAF E2 (EG) | FDAD BDAD | Bdce d2 d2 Hx |"
+      "abc": "FDAD BDAD | FDAF E2 (EG) | FDAD BDAD | Bdce d2 d2 |"
     },
     {
       "label": "",
@@ -44,7 +44,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDAD BDAD | FDAF E2 (EG) | FDAD BDAD | Bdce d2 d2 Hx |"
+      "abc": "FDAD BDAD | FDAF E2 (EG) | FDAD BDAD | Bdce d2 d2 |"
     },
     {
       "label": "B",

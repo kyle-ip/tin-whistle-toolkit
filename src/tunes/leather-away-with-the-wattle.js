@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(G/A/B/c/) AG | FD D |"
+      "abc": "(G/A/B/c/) AG | FD D2 |"
     }
   ]
 };

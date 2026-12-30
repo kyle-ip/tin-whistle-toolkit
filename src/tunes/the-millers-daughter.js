@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gefg a2 | (ag) | e>c (3ccc (ec)fc | dfec B2(af) |"
+      "abc": "gefg a2 (ag) | e>c (3ccc (ec)fc | dfec B2(af) | e>c (3ccc (ec)Ac |"
     },
     {
       "label": "",
-      "abc": "e>c (3ccc (ec)Ac | BABc A2(af) | e<c (3ccc (ec)ac | dfec B3f |"
+      "abc": "BABc A2(af) | e<c (3ccc (ec)ac | dfec B3f | ecea fdfa |"
     },
     {
       "label": "B",
-      "abc": "ecea fdfa | gefg a2 | (fg) | afge fdef |"
+      "abc": "gefg a2 (fg) | afge fdef | afec B2(fg) | afge fdec |"
     },
     {
       "label": "",
-      "abc": "afec B2(fg) | afge fdec | defg agaf | eaga bgaf |"
+      "abc": "defg agaf | eaga bgaf | ecAc B2(Bc) | Ad({e}d)c defa |"
     },
     {
       "label": "",
-      "abc": "ecAc B2(Bc) | Ad({e}d)c defa | gefg a2 | (fg) |"
+      "abc": "gefg a2 (fg) | afge fdef | afec B2(fg) | afge fdec |"
     },
     {
       "label": "",
-      "abc": "afge fdef | afec B2(fg) | afge fdec | defg agaf |"
+      "abc": "defg agaf | eaga bgaf | ecAc B2(Bc) | Ad({e}d)c defa |"
     },
     {
       "label": "",
-      "abc": "eaga bgaf | ecAc B2(Bc) | Ad({e}d)c defa | gefg a2 |"
+      "abc": "gefg a2 (fg) |"
     }
   ]
 };

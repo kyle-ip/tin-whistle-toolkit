@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "egfa g2 | ((3DEF) | G2 BG A2 ((3Bcd) | edcA BEEF |"
+      "abc": "egfa g2 ((3DEF) | G2 BG A2 ((3Bcd) | edcA BEEF | G2 BG A2 ((3Bcd) |"
     },
     {
       "label": "",
-      "abc": "G2 BG A2 ((3Bcd) | edcA BGGD | G2 BG A2 ((3Bcd) | edcA BEEF |"
+      "abc": "edcA BGGD | G2 BG A2 ((3Bcd) | edcA BEEF | G2 BG A2 ((3Bcd) |"
     },
     {
       "label": "B",
-      "abc": "G2 BG A2 ((3Bcd) | egfa g2 | z2 | g2 ge f2 fd |"
+      "abc": "egfa g2 z2 | g2 ge f2 fd | e2 fg af d2 | g2 ge f2 fd |"
     },
     {
       "label": "",
-      "abc": "e2 fg af d2 | g2 ge f2 fd | efaf g2 g2 | gabg fgaf |"
+      "abc": "efaf g2 g2 | gabg fgaf | edeg fd d2 | g2 (fg) eAAB |"
     },
     {
       "label": "",
-      "abc": "edeg fd d2 | g2 (fg) eAAB | dcAF G2 | z2 |"
+      "abc": "dcAF G2 z2 | g2 ge f2 fd | e2 fg af d2 | g2 ge f2 fd |"
     },
     {
       "label": "",
-      "abc": "g2 ge f2 fd | e2 fg af d2 | g2 ge f2 fd | efaf g2 g2 |"
+      "abc": "efaf g2 g2 | gabg fgaf | edeg fd d2 | g2 (fg) eAAB |"
     },
     {
       "label": "",
-      "abc": "gabg fgaf | edeg fd d2 | g2 (fg) eAAB | dcAF G2 |"
+      "abc": "dcAF G2 z2 |"
     }
   ]
 };

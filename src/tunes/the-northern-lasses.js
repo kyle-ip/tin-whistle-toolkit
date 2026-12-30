@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAFG2 | (3(def) | gG (3GGG (EG)DG | (EG)DG (EG)AB |"
+      "abc": "BGAFG2 (3(def) | gG (3GGG (EG)DG | (EG)DG (EG)AB | cBAG FGAB |"
     },
     {
       "label": "",
-      "abc": "cBAG FGAB | cBAB cdef | gG (3GGG (EG)DG | (Aa)af gfed |"
+      "abc": "cBAB cdef | gG (3GGG (EG)DG | (Aa)af gfed | cBAG FGAc |"
     },
     {
       "label": "B",
-      "abc": "cBAG FGAc | BGAFG2 | (Bd) | g2dg egdg |"
+      "abc": "BGAFG2 (Bd) | g2dg egdg | agbg agef | g2dg egdg |"
     },
     {
       "label": "",
-      "abc": "agbg agef | g2dg egdg | agba g2(ga) | (3(bag) (3(agf) gfed |"
+      "abc": "agba g2(ga) | (3(bag) (3(agf) gfed | Bdef gedc | (3(Bcd) ef gfge |"
     },
     {
       "label": "",
-      "abc": "Bdef gedc | (3(Bcd) ef gfge | dgba gfef | (Bd) |"
+      "abc": "dgba gfef | (Bd) | g2dg egdg | agbg agef |"
     },
     {
       "label": "",
-      "abc": "g2dg egdg | agbg agef | g2dg egdg | agba g2(ga) |"
+      "abc": "g2dg egdg | agba g2(ga) | (3(bag) (3(agf) gfed | Bdef gedc |"
     },
     {
       "label": "",
-      "abc": "(3(bag) (3(agf) gfed | Bdef gedc | (3(Bcd) ef gfge | dB (3(cBA) G2 |"
+      "abc": "(3(Bcd) ef gfge | dB (3(cBA) G2 |"
     }
   ]
 };

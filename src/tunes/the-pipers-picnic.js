@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFG A2 | E | AcA BGE | cde dBG |"
+      "abc": "EFG A2 E | AcA BGE | cde dBG | AcA BGE |"
     },
     {
       "label": "",
-      "abc": "AcA BGE | {F}EDE GAB | AcA BGE | cde dBG |"
+      "abc": "{F}EDE GAB | AcA BGE | cde dBG | {d}cBA BGE |"
     },
     {
       "label": "B",
-      "abc": "{d}cBA BGE | EFG A2 | (A/B/) | ceA ceA |"
+      "abc": "EFG A2 (A/B/) | ceA ceA | cee edc | (B/c/d)G (B/c/d)G |"
     },
     {
       "label": "",
-      "abc": "cee edc | (B/c/d)G (B/c/d)G | Bdd dcB | cde dcB |"
+      "abc": "Bdd dcB | cde dcB | {d}cBA Ggf | ecA GED |"
     },
     {
       "label": "",
-      "abc": "{d}cBA Ggf | ecA GED | EFGA2 | (A/B/) |"
+      "abc": "EFGA2 (A/B/) | ceA ceA | cee edc | (B/c/d)G (B/c/d)G |"
     },
     {
       "label": "",
-      "abc": "ceA ceA | cee edc | (B/c/d)G (B/c/d)G | Bdd dcB |"
+      "abc": "Bdd dcB | cde dcB | {d}cBA Ggf | ecA GED |"
     },
     {
       "label": "",
-      "abc": "cde dcB | {d}cBA Ggf | ecA GED | EFGA2 |"
+      "abc": "EFGA2 (A/B/) |"
     }
   ]
 };

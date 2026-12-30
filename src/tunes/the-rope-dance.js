@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | B/2c/2 | def gfg | d2 B Bcd |"
+      "abc": "G3 G2 B/2c/2 | def gfg | d2 B Bcd | edc BAG |"
     },
     {
       "label": "",
-      "abc": "edc BAG | F2 D DBc | def gfg | d2 B Bcd |"
+      "abc": "F2 D DBc | def gfg | d2 B Bcd | edc BcA |"
     },
     {
       "label": "B",
-      "abc": "edc BcA | G3 G2 | B | c2 A ABA |"
+      "abc": "G3 G2 B | c2 A ABA | B2 G GAG | c2 A ABA |"
     },
     {
       "label": "",
-      "abc": "B2 G GAG | c2 A ABA | B2 G GBd | def gfg |"
+      "abc": "B2 G GBd | def gfg | d2 B Bcd | edc BcA |"
     },
     {
       "label": "",
-      "abc": "d2 B Bcd | edc BcA | G3 G2 | B |"
+      "abc": "G3 G2 B | c2 A ABA | B2 G GAG | c2 A ABA |"
     },
     {
       "label": "",
-      "abc": "c2 A ABA | B2 G GAG | c2 A ABA | B2 G GBd |"
+      "abc": "B2 G GBd | def gfg | d2 B Bcd | edc BcA |"
     },
     {
       "label": "",
-      "abc": "def gfg | d2 B Bcd | edc BcA | G3 G2 |"
+      "abc": "G3 G2 B |"
     }
   ]
 };

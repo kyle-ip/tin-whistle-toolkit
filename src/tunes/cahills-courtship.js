@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGFE D2 | A,2 | D2(FD) EDCA, | D2(FD) dBAF |"
+      "abc": "AGFE D2 A,2 | D2(FD) EDCA, | D2(FD) dBAF | D2(FD) EDB,B |"
     },
     {
       "label": "",
-      "abc": "D2(FD) EDB,B | AGFE DGFE | D2(FD) EDCA, | D2(FD) dBAF |"
+      "abc": "AGFE DGFE | D2(FD) EDCA, | D2(FD) dBAF | D2FD EDB,B |"
     },
     {
       "label": "B",
-      "abc": "D2FD EDB,B | AGFE D2 | (3(ABc) | dAFA BAFA |"
+      "abc": "AGFE D2 (3(ABc) | dAFA BAFA | dAFD EDB,A, | dAFA BAFB |"
     },
     {
       "label": "",
-      "abc": "dAFD EDB,A, | dAFA BAFB | AGFE D2(3(ABc) | dAFA BAFA |"
+      "abc": "AGFE D2(3(ABc) | dAFA BAFA | dAFD EDB,A, | DEFG AdcB |"
     },
     {
       "label": "",
-      "abc": "dAFD EDB,A, | DEFG AdcB | AGFE DGFE | (3(ABc) |"
+      "abc": "AGFE DGFE | (3(ABc) | dAFA BAFA | dAFD EDB,A, |"
     },
     {
       "label": "",
-      "abc": "dAFA BAFA | dAFD EDB,A, | dAFA BAFB | AGFE D2(3(ABc) |"
+      "abc": "dAFA BAFB | AGFE D2(3(ABc) | dAFA BAFA | dAFD EDB,A, |"
     },
     {
       "label": "",
-      "abc": "dAFA BAFA | dAFD EDB,A, | DEFG AdcB | AGFE DGFE |"
+      "abc": "DEFG AdcB | AGFE DGFE |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c)AA A2 | G | EAB AEA | (A/B/c)(A B)G(E |"
+      "abc": "c)AA A2 G | EAB AEA | (A/B/c)(A B)G(E | D)GG G2A |"
     },
     {
       "label": "",
-      "abc": "D)GG G2A | (G/A/B)(G A)GE | EAB AG(A | B)AG (Bc)d |"
+      "abc": "(G/A/B)(G A)GE | EAB AG(A | B)AG (Bc)d | (e/^f/g)(e d)c(B |"
     },
     {
       "label": "B",
-      "abc": "(e/^f/g)(e d)c(B | c)AA A2 | d | ecA (A2B) |"
+      "abc": "c)AA A2 d | ecA (A2B) | (c/B/c)(d e)dc | (B/c/d)B G2B |"
     },
     {
       "label": "",
-      "abc": "(c/B/c)(d e)dc | (B/c/d)B G2B | GAG Bcd | (c/d/e)c A2B |"
+      "abc": "GAG Bcd | (c/d/e)c A2B | cBA (a2g) | ece dc(B |"
     },
     {
       "label": "",
-      "abc": "cBA (a2g) | ece dc(B | c)AA A2 | d |"
+      "abc": "c)AA A2 d | ecA (A2B) | (c/B/c)(d e)dc | (B/c/d)B G2B |"
     },
     {
       "label": "",
-      "abc": "ecA (A2B) | (c/B/c)(d e)dc | (B/c/d)B G2B | GAG Bcd |"
+      "abc": "GAG Bcd | (c/d/e)c A2B | cBA (a2g) | ece dc(B |"
     },
     {
       "label": "",
-      "abc": "(c/d/e)c A2B | cBA (a2g) | ece dc(B | c)AA A2 |"
+      "abc": "c)AA A2 d |"
     }
   ]
 };

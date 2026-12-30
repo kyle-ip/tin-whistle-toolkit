@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d2- d | B | A>d dd | B>d dd |"
+      "abc": "d2- d B | A>d dd | B>d dd | f>d dd |"
     },
     {
       "label": "",
-      "abc": "f>d dd | {f}ed cB | A>d dd | B>d dd |"
+      "abc": "{f}ed cB | A>d dd | B>d dd | fd ec |"
     },
     {
       "label": "",
-      "abc": "fd ec | d2- d |"
+      "abc": "d2- d B |"
     }
   ]
 };

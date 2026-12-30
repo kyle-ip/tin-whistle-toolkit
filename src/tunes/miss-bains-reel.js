@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "BdAF D/2D/2D D | B | AFDF AdcB | dfeg e/2e/2e e2 |"
+      "abc": "BdAF D/2D/2D D B | AFDF AdcB | dfeg e/2e/2e e2 | AFDF AdcA |"
     },
     {
       "label": "B",
-      "abc": "AFDF AdcA | BdAF D/2D/2D D | f/2g/2 | afdf abaf |"
+      "abc": "BdAF D/2D/2D D f/2g/2 | afdf abaf | geaf e/2e/2e e/2f/2g | afdf abaf |"
     },
     {
       "label": "",
-      "abc": "geaf e/2e/2e e/2f/2g | afdf abaf | geaf d/2d/2d df/2g/2 | afdf abaf |"
+      "abc": "geaf d/2d/2d df/2g/2 | afdf abaf | geaf e/2e/2e eg | fdec dBAF |"
     },
     {
       "label": "",
-      "abc": "geaf e/2e/2e eg | fdec dBAF | GBAF D/2D/2D D |"
+      "abc": "GBAF D/2D/2D D |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "({G}F)DD D2 | G | Add Add | (e/f/ed) c2A |"
+      "abc": "({G}F)DD D2 G | Add Add | (e/f/ed) c2A | Add Add |"
     },
     {
       "label": "",
-      "abc": "Add Add | (e/f/ed) cAG | Add Add | (e/f/ed) c2d |"
+      "abc": "(e/f/ed) cAG | Add Add | (e/f/ed) c2d | ecA (G2E) |"
     },
     {
       "label": "B",
-      "abc": "ecA (G2E) | ({G}F)DD D2 | (f/g/) | aba gag |"
+      "abc": "({G}F)DD D2 (f/g/) | aba gag | fed ecA | (Ac/B/A) c2d |"
     },
     {
       "label": "",
-      "abc": "fed ecA | (Ac/B/A) c2d | cAd cAG | Add Add |"
+      "abc": "cAd cAG | Add Add | (e/f/ed) c2d | eaa gec |"
     },
     {
       "label": "",
-      "abc": "(e/f/ed) c2d | eaa gec | edd d2 | (f/g/) |"
+      "abc": "edd d2 (f/g/) | aba gag | fed ecA | (Ac/B/A) c2d |"
     },
     {
       "label": "",
-      "abc": "aba gag | fed ecA | (Ac/B/A) c2d | cAd cAG |"
+      "abc": "cAd cAG | Add Add | (e/f/ed) c2d | eaa gec |"
     },
     {
       "label": "",
-      "abc": "Add Add | (e/f/ed) c2d | eaa gec | edd d2 |"
+      "abc": "edd d2 (f/g/) |"
     }
   ]
 };

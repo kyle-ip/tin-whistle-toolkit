@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(e>dc/B/) A2 | (A/G/) | EAA A>Bc | BAG (B<c)d |"
+      "abc": "(e>dc/B/) A2 (A/G/) | EAA A>Bc | BAG (B<c)d | efe dge |"
     },
     {
       "label": "",
-      "abc": "efe dge | dBG G2(A/G/) | EAA A>Bc | BAG (B<c)d |"
+      "abc": "dBG G2(A/G/) | EAA A>Bc | BAG (B<c)d | efe deg |"
     },
     {
       "label": "B",
-      "abc": "efe deg | (e>dc/B/) A2 | (B/A/) | GBd gab |"
+      "abc": "(e>dc/B/) A2 (B/A/) | GBd gab | BAG (B<c)d | eaa a^ga |"
     },
     {
       "label": "",
-      "abc": "BAG (B<c)d | eaa a^ga | (b>ag/^f/) e2f | gag gab |"
+      "abc": "(b>ag/^f/) e2f | gag gab | BAG (B<c)d | efe deg |"
     },
     {
       "label": "",
-      "abc": "BAG (B<c)d | efe deg | (e>dc/B/) A2 | (B/A/) |"
+      "abc": "(e>dc/B/) A2 (B/A/) | GBd gab | BAG (B<c)d | eaa a^ga |"
     },
     {
       "label": "",
-      "abc": "GBd gab | BAG (B<c)d | eaa a^ga | (b>ag/^f/) e2f |"
+      "abc": "(b>ag/^f/) e2f | gag gab | BAG (B<c)d | efe deg |"
     },
     {
       "label": "",
-      "abc": "gag gab | BAG (B<c)d | efe deg | (e>dc/B/) A2 |"
+      "abc": "(e>dc/B/) A2 (B/A/) |"
     }
   ]
 };

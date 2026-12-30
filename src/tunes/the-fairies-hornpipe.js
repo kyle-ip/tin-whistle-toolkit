@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2GG G2 | D2 | GFGA BdcB | AGAB G2Bc |"
+      "abc": "G2GG G2 D2 | GFGA BdcB | AGAB G2Bc | dgfg edcB |"
     },
     {
       "label": "",
-      "abc": "dgfg edcB | cedB A2Bc | dgfa g2fe | dedc B2AG |"
+      "abc": "cedB A2Bc | dgfa g2fe | dedc B2AG | ABcA dcAF |"
     },
     {
       "label": "B",
-      "abc": "ABcA dcAF | G2GG G2 | (Bc) | eggf g2fe |"
+      "abc": "G2GG G2 (Bc) | eggf g2fe | dedc B2AG | ABcA edcB |"
     },
     {
       "label": "",
-      "abc": "dedc B2AG | ABcA edcB | A2dd d2Bc | dggf g2fe |"
+      "abc": "A2dd d2Bc | dggf g2fe | dedc B2AG | ABcA dcAF |"
     },
     {
       "label": "",
-      "abc": "dedc B2AG | ABcA dcAF | G2GG G2 | (Bc) |"
+      "abc": "G2GG G2 (Bc) | eggf g2fe | dedc B2AG | ABcA edcB |"
     },
     {
       "label": "",
-      "abc": "eggf g2fe | dedc B2AG | ABcA edcB | A2dd d2Bc |"
+      "abc": "A2dd d2Bc | dggf g2fe | dedc B2AG | ABcA dcAF |"
     },
     {
       "label": "",
-      "abc": "dggf g2fe | dedc B2AG | ABcA dcAF | G2GG G2 |"
+      "abc": "G2GG G2 (Bc) |"
     }
   ]
 };

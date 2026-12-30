@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D4 | A^c | (d2 A2) .A2 | (d2 A2) (AG) |"
+      "abc": "D4 A^c | (d2 A2) .A2 | (d2 A2) (AG) | (F2 D2) (E{FE}D) |"
     },
     {
       "label": "",
-      "abc": "(F2 D2) (E{FE}D) | (D2 C2) (AG) | (A2 d2) (de) | (f2 e2) (dc) |"
+      "abc": "(D2 C2) (AG) | (A2 d2) (de) | (f2 e2) (dc) | (A2 d2) {f}e2 |"
     },
     {
       "label": "",
-      "abc": "(A2 d2) {f}e2 | d4 (de) | (f2 e2 d2) | (d2 A2 (AG)) |"
+      "abc": "d4 (de) | (f2 e2 d2) | (d2 A2 (AG)) | (F2 D2) (E>D) |"
     },
     {
       "label": "",
-      "abc": "(F2 D2) (E>D) | (D2 C2) (DE) | F3 G (A/B/^c) | d4 (A>G) |"
+      "abc": "(D2 C2) (DE) | F3 G (A/B/^c) | d4 (A>G) | (F3 D) (E<A) |"
     },
     {
       "label": "",
-      "abc": "(F3 D) (E<A) | D4 |"
+      "abc": "D4 A^c |"
     }
   ]
 };

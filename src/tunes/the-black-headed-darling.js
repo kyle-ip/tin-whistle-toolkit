@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | A | A2 c d2 e | fag fed |"
+      "abc": "FDD D2 A | A2 c d2 e | fag fed | cAg fed |"
     },
     {
       "label": "",
-      "abc": "cAg fed | cAd D2 (D/E/) | D>(GA/B/) cBA | (d/c/d/e/f/g/) fed |"
+      "abc": "cAd D2 (D/E/) | D>(GA/B/) cBA | (d/c/d/e/f/g/) fed | c(B/A/G/F/) G>(BA/G/) |"
     },
     {
       "label": "B",
-      "abc": "c(B/A/G/F/) G>(BA/G/) | FDD D2 | z | f2 g a2 ((3g/a/b/) |"
+      "abc": "FDD D2 z | f2 g a2 ((3g/a/b/) | agf edc | fed gfe |"
     },
     {
       "label": "",
-      "abc": "agf edc | fed gfe | agf edc | a(b/a/g/f/) g(a/g/f/e/) |"
+      "abc": "agf edc | a(b/a/g/f/) g(a/g/f/e/) | f(g/f/e/d) (cB/c/A) | .a((3b/a/g/ (3a/g/f/) .g((3a/g/f/ (3g/f/e) |"
     },
     {
       "label": "",
-      "abc": "f(g/f/e/d) (cB/c/A) | .a((3b/a/g/ (3a/g/f/) .g((3a/g/f/ (3g/f/e) | .f(g/f/e/d/) {d}cBc | dDD D2 E |"
+      "abc": ".f(g/f/e/d/) {d}cBc | dDD D2 E | F2 G AcB | cCD EFG |"
     },
     {
       "label": "",
-      "abc": "F2 G AcB | cCD EFG | A^GA D2 D/E/ | F>(GA/B/) cBA |"
+      "abc": "A^GA D2 D/E/ | F>(GA/B/) cBA | (d/c/d/e/f/g/) fed | {d}c(B/A/G/F/) G>BA/G/ |"
     },
     {
       "label": "",
-      "abc": "(d/c/d/e/f/g/) fed | {d}c(B/A/G/F/) G>BA/G/ | FDD D2 |"
+      "abc": "FDD D2 z |"
     }
   ]
 };

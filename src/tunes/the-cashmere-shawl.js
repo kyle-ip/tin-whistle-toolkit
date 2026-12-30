@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "gedB ({d}c2) | (BG) | A2AB AGED | EGAB ({d}c2)(BG) |"
+      "abc": "gedB ({d}c2) (BG) | A2AB AGED | EGAB ({d}c2)(BG) | AcBG AGEa |"
     },
     {
       "label": "B",
-      "abc": "AcBG AGEa | gedB ({d}c2) | (cd) | ecgc eccg |"
+      "abc": "gedB ({d}c2) (cd) | ecgc eccg | ecge d2(cd) | ecgc eccg |"
     },
     {
       "label": "",
-      "abc": "ecge d2(cd) | ecgc eccg | a^fge d2(cd) | ecgc eccg |"
+      "abc": "a^fge d2(cd) | ecgc eccg | ecge d2(cd) | e^fg2 eaa2 |"
     },
     {
       "label": "",
-      "abc": "ecge d2(cd) | e^fg2 eaa2 | gedB ({d}c2) |"
+      "abc": "gedB ({d}c2) (cd) |"
     }
   ]
 };

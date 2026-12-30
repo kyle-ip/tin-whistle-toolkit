@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "fga gfe d2 | f | cdB ABG FAc | cAF FAc d2 f |"
+      "abc": "fga gfe d2 f | cdB ABG FAc | cAF FAc d2 f | cdB ABG FAc |"
     },
     {
       "label": "B",
-      "abc": "cdB ABG FAc | fga gfe d2 | c | fef gfe dcA |"
+      "abc": "fga gfe d2 c | fef gfe dcA | fef gfe d2 (f/g/) | aff gfe def |"
     },
     {
       "label": "",
-      "abc": "fef gfe d2 (f/g/) | aff gfe def | cAF FAc d2 | c |"
+      "abc": "cAF FAc d2 c | fef gfe dcA | fef gfe d2 (f/g/) | aff gfe def |"
     },
     {
       "label": "",
-      "abc": "fef gfe dcA | fef gfe d2 (f/g/) | aff gfe def | cAF FAc d2 |"
+      "abc": "cAF FAc d2 c |"
     }
   ]
 };

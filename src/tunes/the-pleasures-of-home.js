@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2G2G2 | (dc) | BG2G G^FGA | BABc d2(cB) |"
+      "abc": "D2G2G2 (dc) | BG2G G^FGA | BABc d2(cB) | AF2F F=EFG |"
     },
     {
       "label": "",
-      "abc": "AF2F F=EFG | AGAB c2(dc) | BG2F DEFD | GABc d2(cB) |"
+      "abc": "AGAB c2(dc) | BG2F DEFD | GABc d2(cB) | AFAc BGAF |"
     },
     {
       "label": "B",
-      "abc": "AFAc BGAF | D2G2G2 | (GA) | BABc dedc |"
+      "abc": "D2G2G2 (GA) | BABc dedc | BABc d2(d=e) | fgfd cdcB |"
     },
     {
       "label": "",
-      "abc": "BABc d2(d=e) | fgfd cdcB | AFAB c2(dc) | BABG AG^FA |"
+      "abc": "AFAB c2(dc) | BABG AG^FA | GABc d2(d=e) | fdcA FAcA |"
     },
     {
       "label": "",
-      "abc": "GABc d2(d=e) | fdcA FAcA | B2G2G2 | (GA) |"
+      "abc": "B2G2G2 (GA) | BABc dedc | BABc d2(d=e) | fgfd cdcB |"
     },
     {
       "label": "",
-      "abc": "BABc dedc | BABc d2(d=e) | fgfd cdcB | AFAB c2(dc) |"
+      "abc": "AFAB c2(dc) | BABG AG^FA | GABc d2(d=e) | fdcA FAcA |"
     },
     {
       "label": "",
-      "abc": "BABG AG^FA | GABc d2(d=e) | fdcA FAcA | B2G2G2 |"
+      "abc": "B2G2G2 (GA) |"
     }
   ]
 };

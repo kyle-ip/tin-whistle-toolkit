@@ -40,47 +40,47 @@ export default {
     },
     {
       "label": "",
-      "abc": "bgg | (3(d/e/f/) | gB BA/G/ | FA AB/A/ |"
+      "abc": "bgg (3(d/e/f/) | gB BA/G/ | FA AB/A/ | Gg g/f/g/a/ |"
     },
     {
       "label": "",
-      "abc": "Gg g/f/g/a/ | bgg (3(d/e/f/) | gB BA/G/ | FA FB/A/ |"
+      "abc": "bgg (3(d/e/f/) | gB BA/G/ | FA FB/A/ | Gg g/f/g/a/ |"
     },
     {
       "label": "",
-      "abc": "Gg g/f/g/a/ | bgg | (B/c/) | dB d(e/f/) |"
+      "abc": "bgg (B/c/) | dB d(e/f/) | gfed | dB d(e/f/) |"
     },
     {
       "label": "",
-      "abc": "gfed | dB d(e/f/) | gfed | e/e/e/e/ ed |"
+      "abc": "gfed | e/e/e/e/ ed | gBBA | G/G/G/F/ GA |"
     },
     {
       "label": "B",
-      "abc": "gBBA | G/G/G/F/ GA | BGED | G/G/G/F/ GB |"
+      "abc": "BGED | G/G/G/F/ GB | A/A/A/A/ AB | Ggfe |"
     },
     {
       "label": "",
-      "abc": "A/A/A/A/ AB | Ggfe | dcBA | G/G/G/G/ GB |"
+      "abc": "dcBA | G/G/G/G/ GB | A/A/A/A/ AB | Gg(fa) |"
     },
     {
       "label": "",
-      "abc": "A/A/A/A/ AB | Gg(fa) | g3g | (B/c/) |"
+      "abc": "g3g | (B/c/) | dB d(e/f/) | gfed |"
     },
     {
       "label": "",
-      "abc": "dB d(e/f/) | gfed | dB d(e/f/) | gfed |"
+      "abc": "dB d(e/f/) | gfed | e/e/e/e/ ed | gBBA |"
     },
     {
       "label": "",
-      "abc": "e/e/e/e/ ed | gBBA | G/G/G/F/ GA | BGED |"
+      "abc": "G/G/G/F/ GA | BGED | G/G/G/F/ GB | A/A/A/A/ AB |"
     },
     {
       "label": "",
-      "abc": "G/G/G/F/ GB | A/A/A/A/ AB | Ggfe | dcBA |"
+      "abc": "Ggfe | dcBA | G/G/G/G/ GB | A/A/A/A/ AB |"
     },
     {
       "label": "",
-      "abc": "G/G/G/G/ GB | A/A/A/A/ AB | Gg(fa) | g3g |"
+      "abc": "Gg(fa) | g3g |"
     }
   ]
 };

@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "A)GG G2 | c | BAG FD(C | D)E^F G2c |"
+      "abc": "A)GG G2 c | BAG FD(C | D)E^F G2c | dfd cd(c |"
     },
     {
       "label": "B",
-      "abc": "dfd cd(c | B)AG (FG)A | BAG FD(C | F)DE (FG)A |"
+      "abc": "B)AG (FG)A | BAG FD(C | F)DE (FG)A | (d/e/f)(d c)A(F |"
     },
     {
       "label": "",
-      "abc": "(d/e/f)(d c)A(F | A)GG G2 | D | GBd g^fg |"
+      "abc": "A)GG G2 D | GBd g^fg | dec BAG | FAc f=ef |"
     },
     {
       "label": "",
-      "abc": "dec BAG | FAc f=ef | cdB AGF | GBd (g2a) |"
+      "abc": "cdB AGF | GBd (g2a) | bag fga | d=ef gd(c |"
     },
     {
       "label": "",
-      "abc": "bag fga | d=ef gd([Ac | B)GG G2 | B)GG G2 |"
+      "abc": "B)GG G2 | B)GG G2 |"
     }
   ]
 };

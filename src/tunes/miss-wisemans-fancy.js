@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "({B}A)GG G2 | D | DGG GBG | AFD (3D/E/F/GA |"
+      "abc": "({B}A)GG G2 D | DGG GBG | AFD (3D/E/F/GA | (3f/g/f/df ecA |"
     },
     {
       "label": "",
-      "abc": "(3f/g/f/df ecA | BGd AFD | DGG GBG | AFD (3D/E/F/GA |"
+      "abc": "BGd AFD | DGG GBG | AFD (3D/E/F/GA | ({g}f)ed ecA |"
     },
     {
       "label": "",
-      "abc": "({g}f)ed ecA | ({B}A)GG G2 | (B/d/) | (g/a/g/f/g) GFG |"
+      "abc": "({B}A)GG G2 (B/d/) | (g/a/g/f/g) GFG | (f/g/f/^e/f) FGA | fed (e/f/e)d |"
     },
     {
       "label": "",
-      "abc": "(f/g/f/^e/f) FGA | fed (e/f/e)d | cAG FED | (g/a/g/f/g) GFG |"
-    },
-    {
-      "label": "",
-      "abc": "(f/g/f/^e/f) FGA | ({g}f)ed ecA | ({B}A)GG G2 | (B/d/) |"
+      "abc": "cAG FED | (g/a/g/f/g) GFG | (f/g/f/^e/f) FGA | ({g}f)ed ecA |"
     },
     {
       "label": "B",
-      "abc": "(g/a/g/f/g) GFG | (f/g/f/^e/f) FGA | fed (e/f/e)d | cAG FED |"
+      "abc": "({B}A)GG G2 (B/d/) | (g/a/g/f/g) GFG | (f/g/f/^e/f) FGA | fed (e/f/e)d |"
     },
     {
       "label": "",
-      "abc": "(g/a/g/f/g) GFG | (f/g/f/^e/f) FGA | ({g}f)ed ecA | ({B}A)GG G2 |"
+      "abc": "cAG FED | (g/a/g/f/g) GFG | (f/g/f/^e/f) FGA | ({g}f)ed ecA |"
     },
     {
       "label": "",
-      "abc": "(d/c/) | BGd BGd | AFD (3D/E/F/GA | ((3f/g/f/ g/f/d) ((3e/f/e/ f/e/d) |"
+      "abc": "({B}A)GG G2 (d/c/) | BGd BGd | AFD (3D/E/F/GA | ((3f/g/f/ g/f/d) ((3e/f/e/ f/e/d) |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "({B}A)GG G2 | (d/c/) | BGd BGd | AFD (3D/E/F/GA |"
+      "abc": "({B}A)GG G2 (d/c/) | BGd BGd | AFD (3D/E/F/GA | ((3f/g/f/ g/f/d) ((3e/f/e/ f/e/d) |"
     },
     {
       "label": "",
-      "abc": "((3f/g/f/ g/f/d) ((3e/f/e/ f/e/d) | cAG FDC | DGG BGd | AFD (3D/E/F/GA |"
+      "abc": "cAG FDC | DGG BGd | AFD (3D/E/F/GA | ({g}f)ed ecA |"
     },
     {
       "label": "",
-      "abc": "({g}f)ed ecA | ({B}A)GG G2 |"
+      "abc": "({B}A)GG G2 (d/c/) |"
     }
   ]
 };

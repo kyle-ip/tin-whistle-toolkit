@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | e | c2A ABA | agf e2d |"
+      "abc": "A3 A2 e | c2A ABA | agf e2d | c2A ABc |"
     },
     {
       "label": "",
-      "abc": "c2A ABc | d2c Bcd | c2A ABA | agf e2d |"
+      "abc": "d2c Bcd | c2A ABA | agf e2d | c2A BGB |"
     },
     {
       "label": "B",
-      "abc": "c2A BGB | A3 A2 | e | A2Bc2d |"
+      "abc": "A3 A2 e | A2Bc2d | efe e3 | d2B Bcd |"
     },
     {
       "label": "",
-      "abc": "efe e3 | d2B Bcd | e2d cBA | f2g agf |"
+      "abc": "e2d cBA | f2g agf | e2d c2a | c2A BGB |"
     },
     {
       "label": "",
-      "abc": "e2d c2a | c2A BGB | A3 A2 | e |"
+      "abc": "A3 A2 e | A2Bc2d | efe e3 | d2B Bcd |"
     },
     {
       "label": "",
-      "abc": "A2Bc2d | efe e3 | d2B Bcd | e2d cBA |"
+      "abc": "e2d cBA | f2g agf | e2d c2a | c2A BGB |"
     },
     {
       "label": "",
-      "abc": "f2g agf | e2d c2a | c2A BGB | A3 A2 |"
+      "abc": "A3 A2 |"
     }
   ]
 };

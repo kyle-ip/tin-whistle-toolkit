@@ -2327,6 +2327,110 @@ import t2319 from "./tunes/yellow-stockings.js";
 import t2320 from "./tunes/yesterdays-kisses.js";
 import t2321 from "./tunes/young-ellen-of-my-heart.js";
 import t2322 from "./tunes/praying-to-the-gods.js";
+import t2323 from "./tunes/canon-in-d.js";
+import t2324 from "./tunes/minuet-in-g-2.js";
+import t2325 from "./tunes/musette-in-d.js";
+import t2326 from "./tunes/march-in-d.js";
+import t2327 from "./tunes/air-on-the-g-string.js";
+import t2328 from "./tunes/jesu-joy-of-mans-desiring.js";
+import t2329 from "./tunes/bourree-in-e-minor.js";
+import t2330 from "./tunes/badinerie.js";
+import t2331 from "./tunes/wachet-auf.js";
+import t2332 from "./tunes/goldberg-aria.js";
+import t2333 from "./tunes/sheep-may-safely-graze.js";
+import t2334 from "./tunes/water-music-air.js";
+import t2335 from "./tunes/handel-bourree.js";
+import t2336 from "./tunes/handel-gavotte.js";
+import t2337 from "./tunes/ombra-mai-fu.js";
+import t2338 from "./tunes/silent-worship.js";
+import t2339 from "./tunes/conquering-hero.js";
+import t2340 from "./tunes/lascia-chio-pianga.js";
+import t2341 from "./tunes/water-music-hornpipe.js";
+import t2342 from "./tunes/fireworks-minuet.js";
+import t2343 from "./tunes/scipione-march.js";
+import t2344 from "./tunes/harmonious-blacksmith.js";
+import t2345 from "./tunes/queen-of-sheba.js";
+import t2346 from "./tunes/abdelazer-rondeau.js";
+import t2347 from "./tunes/purcell-trumpet-tune.js";
+import t2348 from "./tunes/prince-of-denmarks-march.js";
+import t2349 from "./tunes/vivaldi-spring.js";
+import t2350 from "./tunes/vivaldi-winter-largo.js";
+import t2351 from "./tunes/te-deum-prelude.js";
+import t2352 from "./tunes/dance-of-the-blessed-spirits.js";
+import t2353 from "./tunes/boccherini-minuet.js";
+import t2354 from "./tunes/telemann-fantasia-7.js";
+import t2355 from "./tunes/telemann-fantasia-11.js";
+import t2356 from "./tunes/eine-kleine-nachtmusik.js";
+import t2357 from "./tunes/rondo-alla-turca.js";
+import t2358 from "./tunes/ah-vous-dirai-je-maman.js";
+import t2359 from "./tunes/andante-grazioso-k331.js";
+import t2360 from "./tunes/ave-verum-corpus.js";
+import t2361 from "./tunes/ode-to-joy.js";
+import t2362 from "./tunes/beethoven-minuet-in-g.js";
+import t2363 from "./tunes/fur-elise.js";
+import t2364 from "./tunes/surprise-symphony.js";
+import t2365 from "./tunes/st-anthony-chorale.js";
+import t2366 from "./tunes/emperor-quartet-theme.js";
+import t2367 from "./tunes/schubert-ave-maria.js";
+import t2368 from "./tunes/standchen.js";
+import t2369 from "./tunes/wedding-march.js";
+import t2370 from "./tunes/spring-song.js";
+import t2371 from "./tunes/traumerei.js";
+import t2372 from "./tunes/nocturne-op9-no2.js";
+import t2373 from "./tunes/brahms-lullaby.js";
+import t2374 from "./tunes/hungarian-dance-5.js";
+import t2375 from "./tunes/bridal-chorus.js";
+import t2376 from "./tunes/la-donna-e-mobile.js";
+import t2377 from "./tunes/va-pensiero.js";
+import t2378 from "./tunes/habanera.js";
+import t2379 from "./tunes/toreador-song.js";
+import t2380 from "./tunes/barcarolle.js";
+import t2381 from "./tunes/can-can.js";
+import t2382 from "./tunes/bach-gounod-ave-maria.js";
+import t2383 from "./tunes/swan-lake-theme.js";
+import t2384 from "./tunes/sugar-plum-fairy.js";
+import t2385 from "./tunes/new-world-largo.js";
+import t2386 from "./tunes/humoresque.js";
+import t2387 from "./tunes/morning-mood.js";
+import t2388 from "./tunes/solveigs-song.js";
+import t2389 from "./tunes/the-moldau.js";
+import t2390 from "./tunes/the-swan.js";
+import t2391 from "./tunes/jupiter-theme.js";
+import t2392 from "./tunes/handel-sonata-d.js";
+import t2393 from "./tunes/handel-sonata-g.js";
+import t2394 from "./tunes/handel-sonata-e-minor.js";
+import t2395 from "./tunes/bach-sonata-bwv1034-andante.js";
+import t2396 from "./tunes/telemann-sonata-d.js";
+import t2397 from "./tunes/telemann-sonata-g.js";
+import t2398 from "./tunes/der-vogelfanger.js";
+import t2399 from "./tunes/la-ci-darem-la-mano.js";
+import t2400 from "./tunes/beethoven-sonatina-g.js";
+import t2401 from "./tunes/beethoven-romance.js";
+import t2402 from "./tunes/die-forelle.js";
+import t2403 from "./tunes/on-wings-of-song.js";
+import t2404 from "./tunes/liebestraum.js";
+import t2405 from "./tunes/pilgrims-chorus.js";
+import t2406 from "./tunes/brindisi.js";
+import t2407 from "./tunes/aida-triumphal-march.js";
+import t2408 from "./tunes/juliets-waltz.js";
+import t2409 from "./tunes/waltz-of-the-flowers.js";
+import t2410 from "./tunes/clair-de-lune.js";
+import t2411 from "./tunes/pomp-and-circumstance.js";
+import t2412 from "./tunes/blue-danube.js";
+import t2413 from "./tunes/emperor-waltz.js";
+import t2414 from "./tunes/polovtsian-dance.js";
+import t2415 from "./tunes/scheherazade-theme.js";
+import t2416 from "./tunes/faure-pavane.js";
+import t2417 from "./tunes/vivaldi-autumn.js";
+import t2418 from "./tunes/o-sacred-head.js";
+import t2419 from "./tunes/he-shall-feed-his-flock.js";
+import t2420 from "./tunes/mozart-lullaby.js";
+import t2421 from "./tunes/chopin-waltz-a-minor.js";
+import t2422 from "./tunes/yuki-no-hana.js";
+import t2423 from "./tunes/scarborough-fair.js";
+import t2424 from "./tunes/la-marseillaise.js";
+import t2425 from "./tunes/canon-in-d-easy.js";
+import t2426 from "./tunes/xuan-cao-hua.js";
 
 export const WHISTLE_TUNES = [
   t0,
@@ -4651,5 +4755,109 @@ export const WHISTLE_TUNES = [
   t2319,
   t2320,
   t2321,
-  t2322
+  t2322,
+  t2323,
+  t2324,
+  t2325,
+  t2326,
+  t2327,
+  t2328,
+  t2329,
+  t2330,
+  t2331,
+  t2332,
+  t2333,
+  t2334,
+  t2335,
+  t2336,
+  t2337,
+  t2338,
+  t2339,
+  t2340,
+  t2341,
+  t2342,
+  t2343,
+  t2344,
+  t2345,
+  t2346,
+  t2347,
+  t2348,
+  t2349,
+  t2350,
+  t2351,
+  t2352,
+  t2353,
+  t2354,
+  t2355,
+  t2356,
+  t2357,
+  t2358,
+  t2359,
+  t2360,
+  t2361,
+  t2362,
+  t2363,
+  t2364,
+  t2365,
+  t2366,
+  t2367,
+  t2368,
+  t2369,
+  t2370,
+  t2371,
+  t2372,
+  t2373,
+  t2374,
+  t2375,
+  t2376,
+  t2377,
+  t2378,
+  t2379,
+  t2380,
+  t2381,
+  t2382,
+  t2383,
+  t2384,
+  t2385,
+  t2386,
+  t2387,
+  t2388,
+  t2389,
+  t2390,
+  t2391,
+  t2392,
+  t2393,
+  t2394,
+  t2395,
+  t2396,
+  t2397,
+  t2398,
+  t2399,
+  t2400,
+  t2401,
+  t2402,
+  t2403,
+  t2404,
+  t2405,
+  t2406,
+  t2407,
+  t2408,
+  t2409,
+  t2410,
+  t2411,
+  t2412,
+  t2413,
+  t2414,
+  t2415,
+  t2416,
+  t2417,
+  t2418,
+  t2419,
+  t2420,
+  t2421,
+  t2422,
+  t2423,
+  t2424,
+  t2425,
+  t2426
 ];

@@ -36,27 +36,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>AG GAc | (d2 =e f2) (e/f/) | (3dcA G2 G | G3- G2 |"
+      "abc": "G>AG GAc | (d2 =e f2) (e/f/) | (3dcA G2 G | G3- G2 f |"
     },
     {
       "label": "",
-      "abc": "f | g>fd fga | b2 a g2 a | g>fd d>cA |"
+      "abc": "g>fd fga | b2 a g2 a | g>fd d>cA | (G2 F) (D2 f) |"
     },
     {
       "label": "B",
-      "abc": "(G2 F) (D2 f) | gfd fga | b2 a g2 f | dgb a>g^f |"
+      "abc": "gfd fga | b2 a g2 f | dgb a>g^f | g3- g2 f |"
     },
     {
       "label": "",
-      "abc": "g3- g2 f | g>fd fga | b2 (a/b/) g2 a | g>fd dcA |"
+      "abc": "g>fd fga | b2 (a/b/) g2 a | g>fd dcA | (G2 F) (D2 ^F) |"
     },
     {
       "label": "",
-      "abc": "(G2 F) (D2 ^F) | G>AG GAc | (d2 =e f2) (e/f/) | (3dcA G2 G |"
-    },
-    {
-      "label": "",
-      "abc": "G3- G2 |"
+      "abc": "G>AG GAc | (d2 =e f2) (e/f/) | (3dcA G2 G | G3- G2 f |"
     }
   ]
 };

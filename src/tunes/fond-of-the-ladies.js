@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | e | dBG AGE | GED D2 E |"
+      "abc": "BGG G2 e | dBG AGE | GED D2 E | G2 G A2 A |"
     },
     {
       "label": "",
-      "abc": "G2 G A2 A | BAA Age | dBG AGE | GED D2 E |"
+      "abc": "BAA Age | dBG AGE | GED D2 E | G2 G A2 A |"
     },
     {
       "label": "B",
-      "abc": "G2 G A2 A | BGG G2 | D | G2 G GAB |"
+      "abc": "BGG G2 D | G2 G GAB | A2 A ABd | e>ee efg |"
     },
     {
       "label": "",
-      "abc": "A2 A ABd | e>ee efg | dBG AGE | GAG GAB |"
+      "abc": "dBG AGE | GAG GAB | ABA ABd | ede gdB |"
     },
     {
       "label": "",
-      "abc": "ABA ABd | ede gdB | AGE G2 | D |"
+      "abc": "AGE G2 D | G2 G GAB | A2 A ABd | e>ee efg |"
     },
     {
       "label": "",
-      "abc": "G2 G GAB | A2 A ABd | e>ee efg | dBG AGE |"
+      "abc": "dBG AGE | GAG GAB | ABA ABd | ede gdB |"
     },
     {
       "label": "",
-      "abc": "GAG GAB | ABA ABd | ede gdB | AGE G2 |"
+      "abc": "AGE G2 D |"
     }
   ]
 };

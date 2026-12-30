@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | D | D>BB D>cc | D>BB c2e |"
+      "abc": "BGG G2 D | D>BB D>cc | D>BB c2e | dBG FGA |"
     },
     {
       "label": "",
-      "abc": "dBG FGA | BAG AFD | D>BB D>cc | D>BB c2e |"
+      "abc": "BAG AFD | D>BB D>cc | D>BB c2e | dBG FGA |"
     },
     {
       "label": "B",
-      "abc": "dBG FGA | BGG G2 | G | G>gg efg |"
+      "abc": "BGG G2 G | G>gg efg | fed cAF | G>gg gfg |"
     },
     {
       "label": "",
-      "abc": "fed cAF | G>gg gfg | afd cAF | D>BB D>cc |"
+      "abc": "afd cAF | D>BB D>cc | D>BB c2e | dBG FGA |"
     },
     {
       "label": "",
-      "abc": "D>BB c2e | dBG FGA | BGG G2 | G |"
+      "abc": "BGG G2 G | G>gg efg | fed cAF | G>gg gfg |"
     },
     {
       "label": "",
-      "abc": "G>gg efg | fed cAF | G>gg gfg | afd cAF |"
+      "abc": "afd cAF | D>BB D>cc | D>BB c2e | dBG FGA |"
     },
     {
       "label": "",
-      "abc": "D>BB D>cc | D>BB c2e | dBG FGA | BGG G2 |"
+      "abc": "BGG G2 G |"
     }
   ]
 };

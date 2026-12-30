@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3G B3G | ({B}AGAB) G2 | d2 | (g2fe) .a2.g2 |"
+      "abc": "A3G B3G | ({B}AGAB) G2 d2 | (g2fe) .a2.g2 | f4 ((3e4 |"
     },
     {
       "label": "B",
-      "abc": "f4 ((3e4 | d6) (g>e) | d4 B2A | (B{cB}ABd) (edef) |"
+      "abc": "d6) (g>e) | d4 B2A | (B{cB}ABd) (edef) | Hg6 (D>E) |"
     },
     {
       "label": "",
-      "abc": "Hg6 (D>E) | G4 (GABc) | (dBAG) B4 | (gfge dBAG) |"
+      "abc": "G4 (GABc) | (dBAG) B4 | (gfge dBAG) | A3G B3G |"
     },
     {
       "label": "",
-      "abc": "A3G B3G | ({B}AGAB) G2 |"
+      "abc": "({B}AGAB) G2 d2 |"
     }
   ]
 };

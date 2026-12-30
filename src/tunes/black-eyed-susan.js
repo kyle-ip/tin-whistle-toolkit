@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2^F G2 | D | (G2A) (BAG) | (^F2G) D2D |"
+      "abc": "G2^F G2 D | (G2A) (BAG) | (^F2G) D2D | (G2A) (BAG) |"
     },
     {
       "label": "",
-      "abc": "(G2A) (BAG) | ^F2G HA2 d | (d2A) (GFD) | (D2C) (B,2C) |"
+      "abc": "^F2G HA2 d | (d2A) (GFD) | (D2C) (B,2C) | (D2G) (GBA) |"
     },
     {
       "label": "B",
-      "abc": "(D2G) (GBA) | G2^F G2 | z | (G2F) (F2D) |"
+      "abc": "G2^F G2 z | (G2F) (F2D) | (B2A) G3 | (B>c)d (c<A)G |"
     },
     {
       "label": "",
-      "abc": "(B2A) G3 | (B>c)d (c<A)G | F3- F2D | G2A (B>AB/c/) |"
+      "abc": "F3- F2D | G2A (B>AB/c/) | Hd3 He2 c | (B2A) ((3G^FA) |"
     },
     {
       "label": "",
-      "abc": "Hd3 He2 c | (B2A) ((3G^FA) | G2^F G2 | z |"
+      "abc": "G2^F G2 z | (G2F) (F2D) | (B2A) G3 | (B>c)d (c<A)G |"
     },
     {
       "label": "",
-      "abc": "(G2F) (F2D) | (B2A) G3 | (B>c)d (c<A)G | F3- F2D |"
+      "abc": "F3- F2D | G2A (B>AB/c/) | Hd3 He2 c | (B2A) ((3G^FA) |"
     },
     {
       "label": "",
-      "abc": "G2A (B>AB/c/) | Hd3 He2 c | (B2A) ((3G^FA) | G2^F G2 |"
+      "abc": "G2^F G2 z |"
     }
   ]
 };

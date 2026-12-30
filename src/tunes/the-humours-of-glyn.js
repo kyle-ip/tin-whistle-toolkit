@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DFA B2 | A | B(d/c/B/A/) .B(FA) | .d.d.d .d(FA) |"
+      "abc": "DFA B2 A | B(d/c/B/A/) .B(FA) | .d.d.d .d(FA) | B(d/c/B/A/) .B(FA) |"
     },
     {
       "label": "",
-      "abc": "B(d/c/B/A/) .B(FA) | (DFA) B2 A | B(d/c/B/A/) .B(FA) | .d.d.d .d(FA) |"
+      "abc": "(DFA) B2 A | B(d/c/B/A/) .B(FA) | .d.d.d .d(FA) | GBG FAF |"
     },
     {
       "label": "B",
-      "abc": "GBG FAF | DFA B2 | B | (Ad).d dcd |"
+      "abc": "DFA B2 B | (Ad).d dcd | (dfd) (ecA) | (ga/g/f/e/) .f(dB) |"
     },
     {
       "label": "",
-      "abc": "(dfd) (ecA) | (ga/g/f/e/) .f(dB) | AFA B2 A | dfa b3 |"
+      "abc": "AFA B2 A | dfa b3 | (ab/a/g/f/) a3 | (ga/g/f/e/) fdB |"
     },
     {
       "label": "",
-      "abc": "(ab/a/g/f/) a3 | (ga/g/f/e/) fdB | AFA B2 | B |"
+      "abc": "AFA B2 B | (Ad).d dcd | (dfd) (ecA) | (ga/g/f/e/) .f(dB) |"
     },
     {
       "label": "",
-      "abc": "(Ad).d dcd | (dfd) (ecA) | (ga/g/f/e/) .f(dB) | AFA B2 A |"
+      "abc": "AFA B2 A | dfa b3 | (ab/a/g/f/) a3 | (ga/g/f/e/) fdB |"
     },
     {
       "label": "",
-      "abc": "dfa b3 | (ab/a/g/f/) a3 | (ga/g/f/e/) fdB | AFA B2 |"
+      "abc": "AFA B2 |"
     }
   ]
 };

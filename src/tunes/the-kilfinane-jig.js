@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GFD D2 | (d/B/) | ADD F2d | cAA BAG |"
+      "abc": "GFD D2 (d/B/) | ADD F2d | cAA BAG | FDD A2d |"
     },
     {
       "label": "",
-      "abc": "FDD A2d | cAF GAG | FED def | ged cd(e/g/) |"
+      "abc": "cAF GAG | FED def | ged cd(e/g/) | fed cAF |"
     },
     {
       "label": "B",
-      "abc": "fed cAF | GFD D2 | (d/B/) | ABA fed |"
+      "abc": "GFD D2 (d/B/) | ABA fed | eAB cAG | ABA fed |"
     },
     {
       "label": "",
-      "abc": "eAB cAG | ABA fed | eEF GAB | ABA fed |"
+      "abc": "eEF GAB | ABA fed | eAB cd(e/g/) | fed cAF |"
     },
     {
       "label": "",
-      "abc": "eAB cd(e/g/) | fed cAF | GFD D2 | (d/B/) |"
+      "abc": "GFD D2 (d/B/) | ABA fed | eAB cAG | ABA fed |"
     },
     {
       "label": "",
-      "abc": "ABA fed | eAB cAG | ABA fed | eEF GAB |"
+      "abc": "eEF GAB | ABA fed | eAB cd(e/g/) | fed cAF |"
     },
     {
       "label": "",
-      "abc": "ABA fed | eAB cd(e/g/) | fed cAF | GFD D2 |"
+      "abc": "GFD D2 |"
     }
   ]
 };

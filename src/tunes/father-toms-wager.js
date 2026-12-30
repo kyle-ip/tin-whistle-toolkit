@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAF G2 | (B/c/) | (d<g)e dBG | AEF GDB, |"
+      "abc": "cAF G2 (B/c/) | (d<g)e dBG | AEF GDB, | G,B,D GBd |"
     },
     {
       "label": "",
-      "abc": "G,B,D GBd | {d}cBc ABc | dge dBG | AEF GDB, |"
+      "abc": "{d}cBc ABc | dge dBG | AEF GDB, | G,B,D GBd |"
     },
     {
       "label": "B",
-      "abc": "G,B,D GBd | cAF G2 | (d/c/) | Bdg bag |"
+      "abc": "cAF G2 (d/c/) | Bdg bag | fed cAF | DGG FAA |"
     },
     {
       "label": "",
-      "abc": "fed cAF | DGG FAA | GBB ABc | Bdg bag |"
+      "abc": "GBB ABc | Bdg bag | gfe dBG | cec dBG |"
     },
     {
       "label": "",
-      "abc": "gfe dBG | cec dBG | cAF G2 | (d/c/) |"
+      "abc": "cAF G2 (d/c/) | Bdg bag | fed cAF | DGG FAA |"
     },
     {
       "label": "",
-      "abc": "Bdg bag | fed cAF | DGG FAA | GBB ABc |"
+      "abc": "GBB ABc | Bdg bag | gfe dBG | cec dBG |"
     },
     {
       "label": "",
-      "abc": "Bdg bag | gfe dBG | cec dBG | cAF G2 |"
+      "abc": "cAF G2 (d/c/) |"
     }
   ]
 };

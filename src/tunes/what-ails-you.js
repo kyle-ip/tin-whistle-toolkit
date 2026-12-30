@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2D D2 | A | d2d def | e2d c2A |"
+      "abc": "D2D D2 A | d2d def | e2d c2A | B2B BAF |"
     },
     {
       "label": "",
-      "abc": "B2B BAF | A2A ABc | d2d def | e2d c2A |"
+      "abc": "A2A ABc | d2d def | e2d c2A | B2A GEF |"
     },
     {
       "label": "B",
-      "abc": "B2A GEF | D2D D2 | B | A2G FEF |"
+      "abc": "D2D D2 B | A2G FEF | A2A A2g | f2d edB |"
     },
     {
       "label": "",
-      "abc": "A2A A2g | f2d edB | d2d d2B | A2G FEF |"
+      "abc": "d2d d2B | A2G FEF | A2A A2A | Bcd edc |"
     },
     {
       "label": "",
-      "abc": "A2A A2A | Bcd edc | d2D D2 | B |"
+      "abc": "d2D D2 B | A2G FEF | A2A A2g | f2d edB |"
     },
     {
       "label": "",
-      "abc": "A2G FEF | A2A A2g | f2d edB | d2d d2B |"
+      "abc": "d2d d2B | A2G FEF | A2A A2A | Bcd edc |"
     },
     {
       "label": "",
-      "abc": "A2G FEF | A2A A2A | Bcd edc | d2D D2 |"
+      "abc": "d2D D2 B |"
     }
   ]
 };

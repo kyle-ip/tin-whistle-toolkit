@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 GG G2 | (3DEF | GABG EFGE | ABcA FGAF |"
+      "abc": "G2 GG G2 (3DEF | GABG EFGE | ABcA FGAF | GBdg ecAG |"
     },
     {
       "label": "",
-      "abc": "GBdg ecAG | FGAF DEFD | GABG EFGE | ABcA FGAF |"
+      "abc": "FGAF DEFD | GABG EFGE | ABcA FGAF | GBdg ecAF |"
     },
     {
       "label": "B",
-      "abc": "GBdg ecAF | G2 GG G2 | (Bc) | dedc BcdB |"
+      "abc": "G2 GG G2 (Bc) | dedc BcdB | (3efg ed cdef | gfgd ecAG |"
     },
     {
       "label": "",
-      "abc": "(3efg ed cdef | gfgd ecAG | FGAF DEFD | GABG EFGE |"
+      "abc": "FGAF DEFD | GABG EFGE | ABcA FGAF | GBdg ecAF |"
     },
     {
       "label": "",
-      "abc": "ABcA FGAF | GBdg ecAF | G2 GG G2 | (Bc) |"
+      "abc": "G2 GG G2 (Bc) | dedc BcdB | (3efg ed cdef | gfgd ecAG |"
     },
     {
       "label": "",
-      "abc": "dedc BcdB | (3efg ed cdef | gfgd ecAG | FGAF DEFD |"
+      "abc": "FGAF DEFD | GABG EFGE | ABcA FGAF | GBdg ecAF |"
     },
     {
       "label": "",
-      "abc": "GABG EFGE | ABcA FGAF | GBdg ecAF | G2 GG G2 |"
+      "abc": "G2 GG G2 (Bc) |"
     }
   ]
 };

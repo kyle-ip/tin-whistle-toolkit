@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EGGA G2 | GA | B2 AG E2 D2 | EAAB A2 GA |"
+      "abc": "EGGA G2 GA | B2 AG E2 D2 | EAAB A2 GA | B2 AG E2 D2 |"
     },
     {
       "label": "",
-      "abc": "B2 AG E2 D2 | EGGA G2 A2 | B2 AG E2 D2 | EAAB A2 GA |"
+      "abc": "EGGA G2 A2 | B2 AG E2 D2 | EAAB A2 GA | BABG E2 D2 |"
     },
     {
       "label": "B",
-      "abc": "BABG E2 D2 | EGGA G2 | BA | G2 GB d2 d2 |"
+      "abc": "EGGA G2 BA | G2 GB d2 d2 | e2 ef e3 d | gfed cBAG |"
     },
     {
       "label": "",
-      "abc": "e2 ef e3 d | gfed cBAG | B2 A2 A2 GA | BABG E2 D2 |"
+      "abc": "B2 A2 A2 GA | BABG E2 D2 | EAAB A2 GA | cBAG E2 D2 |"
     },
     {
       "label": "",
-      "abc": "EAAB A2 GA | cBAG E2 D2 | EGGA G2 | BA |"
+      "abc": "EGGA G2 BA | G2 GB d2 d2 | e2 ef e3 d | gfed cBAG |"
     },
     {
       "label": "",
-      "abc": "G2 GB d2 d2 | e2 ef e3 d | gfed cBAG | B2 A2 A2 GA |"
+      "abc": "B2 A2 A2 GA | BABG E2 D2 | EAAB A2 GA | cBAG E2 D2 |"
     },
     {
       "label": "",
-      "abc": "BABG E2 D2 | EAAB A2 GA | cBAG E2 D2 | EGGA G2 |"
+      "abc": "EGGA G2 BA |"
     }
   ]
 };

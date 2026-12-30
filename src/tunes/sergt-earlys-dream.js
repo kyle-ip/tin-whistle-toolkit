@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dcBe A2 | (gf) | eAAB ({d}c)Bce | dBGA BcdB |"
+      "abc": "dcBe A2 (gf) | eAAB ({d}c)Bce | dBGA BcdB | AEAB cBcd |"
     },
     {
       "label": "",
-      "abc": "AEAB cBcd | eaab c'bag | eAAB cege | dBGA BcdB |"
+      "abc": "eaab c'bag | eAAB cege | dBGA BcdB | AEA^f gbge |"
     },
     {
       "label": "B",
-      "abc": "AEA^f gbge | dcBe A2 | cd | ea({b}a)^g a2(a=g) |"
+      "abc": "dcBe A2 cd | ea({b}a)^g a2(a=g) | eaab c'bag | eg({a}g)^f (3g/a/g/ f/g/ga |"
     },
     {
       "label": "",
-      "abc": "eaab c'bag | eg({a}g)^f (3g/a/g/ f/g/ga | bc'ba gfed | ea({b}a)^g agag |"
+      "abc": "bc'ba gfed | ea({b}a)^g agag | eaab c'ba^g | gba^f gedB |"
     },
     {
       "label": "",
-      "abc": "eaab c'ba^g | gba^f gedB | cABe A2 | cd |"
+      "abc": "cABe A2 cd | ea({b}a)^g a2(a=g) | eaab c'bag | eg({a}g)^f (3g/a/g/ f/g/ga |"
     },
     {
       "label": "",
-      "abc": "ea({b}a)^g a2(a=g) | eaab c'bag | eg({a}g)^f (3g/a/g/ f/g/ga | bc'ba gfed |"
+      "abc": "bc'ba gfed | ea({b}a)^g agag | eaab c'ba^g | gba^f gedB |"
     },
     {
       "label": "",
-      "abc": "ea({b}a)^g agag | eaab c'ba^g | gba^f gedB | cABe A2 |"
+      "abc": "cABe A2 cd |"
     }
   ]
 };

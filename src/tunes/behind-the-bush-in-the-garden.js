@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | (A/B/) | c2A AGE | c2A AGE |"
+      "abc": "A3 A2 (A/B/) | c2A AGE | c2A AGE | G2G GAE |"
     },
     {
       "label": "",
-      "abc": "G2G GAE | (G3 E2)B | c2d e2a | g2e d2e |"
+      "abc": "(G3 E2)B | c2d e2a | g2e d2e | c2A BAG |"
     },
     {
       "label": "B",
-      "abc": "c2A BAG | A3 A2 | (A/B/) | c2B c2d |"
+      "abc": "A3 A2 (A/B/) | c2B c2d | efe e2d | c2B c2d |"
     },
     {
       "label": "",
-      "abc": "efe e2d | c2B c2d | e3 G2G | c2B c2d |"
+      "abc": "e3 G2G | c2B c2d | efe e2d | cBA BAG |"
     },
     {
       "label": "",
-      "abc": "efe e2d | cBA BAG | A3 A2 | (A/B/) |"
+      "abc": "A3 A2 (A/B/) | c2B c2d | efe e2d | c2B c2d |"
     },
     {
       "label": "",
-      "abc": "c2B c2d | efe e2d | c2B c2d | e3 G2G |"
+      "abc": "e3 G2G | c2d e2a | g2e d2e | c2A BAG |"
     },
     {
       "label": "",
-      "abc": "c2d e2a | g2e d2e | c2A BAG | A3 A2 |"
+      "abc": "A3 A2 |"
     }
   ]
 };

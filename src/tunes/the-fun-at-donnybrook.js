@@ -39,16 +39,20 @@ export default {
       "abc": "F3z2B/2-c/2 | d>ed c2 d/2-c/2 | B>AG A2 ~B/2-A/2 | G>FD CD^F |"
     },
     {
-      "label": "B",
-      "abc": "G2 G B2 B/2-c/2 ded cBA | G3-G2 | B/2-A/2 | G>FD C>D^F |"
+      "label": "",
+      "abc": "G2 G B2 B/2-c/2 | ded cBA | G3-G2 B/2-A/2 | G>FD C>D^F |"
     },
     {
-      "label": "",
+      "label": "B",
       "abc": "G3z2B/2-c/2 | B>cd cAG | F3z2B/2-c/2 | d>ed c2 d/2-c/2 |"
     },
     {
       "label": "",
-      "abc": "B>AG A2 ~B/2-A/2 | G>FD CD^F | G2 G B2 B/2-c/2 ded cBA | G3-G2 |"
+      "abc": "B>AG A2 ~B/2-A/2 | G>FD CD^F | G2 G B2 B/2-c/2 | ded cBA |"
+    },
+    {
+      "label": "",
+      "abc": "G3-G2 |"
     }
   ]
 };

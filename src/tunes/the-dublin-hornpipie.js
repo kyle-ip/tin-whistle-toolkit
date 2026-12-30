@@ -40,27 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>B (3def g2 | (dc) | BGDG cAFD | d^cde dBGD |"
+      "abc": "G>B (3def g2 (dc) | BGDG cAFD | d^cde dBGD | EdcB AGFG |"
     },
     {
       "label": "",
-      "abc": "EdcB AGFG | (3ABG (3FGE Dcdc | BGDG cAFD | d^cde dBGD |"
+      "abc": "(3ABG (3FGE Dcdc | BGDG cAFD | d^cde dBGD | EdcB AGFA |"
     },
     {
       "label": "B",
-      "abc": "EdcB AGFA | G>B (3def g2 | (ga) | b>g (3ggg dgBg |"
+      "abc": "G>B (3def g2 (ga) | b>g (3ggg dgBg | b>g (3ggg dgBg | c'>a (3aaa eaca |"
     },
     {
       "label": "",
-      "abc": "b>g (3ggg dgBg | c'>a (3aaa eaca c'>a (3aaa eaca | b>g (3ggg dgBg | b>g (3ggg df b2 |"
+      "abc": "c'>a (3aaa eaca | b>g (3ggg dgBg | b>g (3ggg df b2 | 1 (3aba (3gag (3fgf (3efe |"
     },
     {
       "label": "",
-      "abc": "1 (3aba (3gag (3fgf (3efe | (3ded (3cdc (3BcB ga | b>g (3ggg dgBg | b>g (3ggg dgBg |"
+      "abc": "(3ded (3cdc (3BcB ga | b>g (3ggg dgBg | b>g (3ggg dgBg | c'>a (3aaa eaca |"
     },
     {
       "label": "",
-      "abc": "c'>a (3aaa eaca c'>a (3aaa eaca | b>g (3ggg dgBg | b>g (3ggg df b2 | 1 (3aba (3gag (3fgf (3efe |"
+      "abc": "c'>a (3aaa eaca | b>g (3ggg dgBg | b>g (3ggg df b2 | 1 (3aba (3gag (3fgf (3efe |"
     },
     {
       "label": "",

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DEDD2 | A | FED DED | GEG _c2e |"
+      "abc": "DEDD2 A | FED DED | GEG _c2e | dcA (e<f)d |"
     },
     {
       "label": "",
-      "abc": "dcA (e<f)d | ecA A2G | FED EFG | AEG _c2e |"
+      "abc": "ecA A2G | FED EFG | AEG _c2e | dcA GEA |"
     },
     {
       "label": "B",
-      "abc": "dcA GEA | DEDD2 | d | cBA Bcd |"
+      "abc": "DEDD2 d | cBA Bcd | efe e2d | dcd (e<f)d |"
     },
     {
       "label": "",
-      "abc": "efe e2d | dcd (e<f)d | ecA A2d | cBA Bcd |"
+      "abc": "ecA A2d | cBA Bcd | eag e2d | dcA GEA |"
     },
     {
       "label": "",
-      "abc": "eag e2d | dcA GEA | DEDD2 | d |"
+      "abc": "DEDD2 d | cBA Bcd | efe e2d | dcd (e<f)d |"
     },
     {
       "label": "",
-      "abc": "cBA Bcd | efe e2d | dcd (e<f)d | ecA A2d |"
+      "abc": "ecA A2d | cBA Bcd | eag e2d | dcA GEA |"
     },
     {
       "label": "",
-      "abc": "cBA Bcd | eag e2d | dcA GEA | DEDD2 |"
+      "abc": "DEDD2 d |"
     }
   ]
 };

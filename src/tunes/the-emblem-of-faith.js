@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2 de fe | d2 cA GF | G2 c2 B2 | A4 |"
+      "abc": "d2 de fe | d2 cA GF | G2 c2 B2 | A4 FG |"
     },
     {
       "label": "B",
-      "abc": "FG | A2 B2 AG | c2 BA GF | G3 B AG |"
+      "abc": "A2 B2 AG | c2 BA GF | G3 B AG | F>E D2 FG |"
     },
     {
       "label": "",
-      "abc": "F>E D2 FG | A2 f2 e2 | d2 A2 F2 | GB AG FE |"
-    },
-    {
-      "label": "",
-      "abc": "F2 D4 |"
+      "abc": "A2 f2 e2 | d2 A2 F2 | GB AG FE | F2 D4 |"
     }
   ]
 };

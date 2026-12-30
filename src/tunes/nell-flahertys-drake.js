@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | (D | G)AB AGE | DEG GBd |"
+      "abc": "BGG G2 (D | G)AB AGE | DEG GBd | efg dBG |"
     },
     {
       "label": "",
-      "abc": "efg dBG | {c}BAA A2(D | G)AB AGE | DGE GBd |"
+      "abc": "{c}BAA A2(D | G)AB AGE | DGE GBd | efg dBA |"
     },
     {
       "label": "B",
-      "abc": "efg dBA | BGG G2 | B | def {a}gfg |"
+      "abc": "BGG G2 B | def {a}gfg | afd edB | gfg edB |"
     },
     {
       "label": "",
-      "abc": "afd edB | gfg edB | {c}BAA A2 (D | G)AB AGE |"
+      "abc": "{c}BAA A2 (D | G)AB AGE | DEG GBd | efg dBA |"
     },
     {
       "label": "",
-      "abc": "DEG GBd | efg dBA | BGG G2 | B |"
+      "abc": "BGG G2 B | def {a}gfg | afd edB | gfg edB |"
     },
     {
       "label": "",
-      "abc": "def {a}gfg | afd edB | gfg edB | {c}BAA A2 (D |"
+      "abc": "{c}BAA A2 (D | G)AB AGE | DEG GBd | efg dBA |"
     },
     {
       "label": "",
-      "abc": "G)AB AGE | DEG GBd | efg dBA | BGG G2 |"
+      "abc": "BGG G2 B |"
     }
   ]
 };

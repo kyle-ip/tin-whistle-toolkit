@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(B,2E2).E2 E4 | (ED) | (B,2E2F2) (G4FE) | (FGAGFE) (D2E2F2) |"
+      "abc": "(B,2E2).E2 E4 (ED) | (B,2E2F2) (G4FE) | (FGAGFE) (D2E2F2) | (G2B2G2) (BAGFED) |"
     },
     {
       "label": "",
-      "abc": "(G2B2G2) (BAGFED) | (B,2E2).E2 E4(ED) | (B,2E2F2) (G4FE) | (FGAGFE) (D2E2F2) |"
+      "abc": "(B,2E2).E2 E4(ED) | (B,2E2F2) (G4FE) | (FGAGFE) (D2E2F2) | (G2B2).B2 (BAGFED) |"
     },
     {
       "label": "B",
-      "abc": "(G2B2).B2 (BAGFED) | (B,2E2).E2 E4 | (EF) | (G2B2).B2 B4(AG) |"
+      "abc": "(B,2E2).E2 E4 (EF) | (G2B2).B2 B4(AG) | (F2A2).A2 A4(dc) | (B2e2^d2) (e3fg2) |"
     },
     {
       "label": "",
-      "abc": "(F2A2).A2 A4(dc) | (B2e2^d2) (e3fg2) | (B2e2^d2) e4(fg) | (g3fe2) (d3cB2) |"
+      "abc": "(B2e2^d2) e4(fg) | (g3fe2) (d3cB2) | (A2F2).d2 (D2E2F2) | (G2B2G2) (BAGFED) |"
     },
     {
       "label": "",
-      "abc": "(A2F2).d2 (D2E2F2) | (G2B2G2) (BAGFED) | (B,2E2).E2 E4 | (EF) |"
+      "abc": "(B,2E2).E2 E4 (EF) | (G2B2).B2 B4(AG) | (F2A2).A2 A4(dc) | (B2e2^d2) (e3fg2) |"
     },
     {
       "label": "",
-      "abc": "(G2B2).B2 B4(AG) | (F2A2).A2 A4(dc) | (B2e2^d2) (e3fg2) | (B2e2^d2) e4(fg) |"
+      "abc": "(B2e2^d2) e4(fg) | (g3fe2) (d3cB2) | (A2F2).d2 (D2E2F2) | (G2B2G2) (BAGFED) |"
     },
     {
       "label": "",
-      "abc": "(g3fe2) (d3cB2) | (A2F2).d2 (D2E2F2) | (G2B2G2) (BAGFED) | (B,2E2).E2 E4 |"
+      "abc": "(B,2E2).E2 E4 (EF) |"
     }
   ]
 };

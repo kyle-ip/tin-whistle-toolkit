@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D6 D4 | (FG) | A3(BAG) F4 A2 | G3(AFD) C4 (AG) |"
+      "abc": "D6 D4 (FG) | A3(BAG) F4 A2 | G3(AFD) C4 (AG) | .F.E.D .C.A,.C |"
     },
     {
       "label": "",
-      "abc": ".F.E.D .C.A,.C | F4 A2G4 (FG) | A3(BAG) F4 A2 | G3(AFD) C4 (AG) |"
+      "abc": "F4 A2G4 (FG) | A3(BAG) F4 A2 | G3(AFD) C4 (AG) | .F.E.D .C.A,.^C |"
     },
     {
       "label": "B",
-      "abc": ".F.E.D .C.A,.^C | D6 D4 | (DE) | F3(AFD) F4 A2 |"
+      "abc": "D6 D4 (DE) | F3(AFD) F4 A2 | c3(dcA) c4 (AG) | F3(AFD) F2A2c2 |"
     },
     {
       "label": "",
-      "abc": "c3(dcA) c4 (AG) | F3(AFD) F2A2c2 | d6 d4 e2 | f2e2dc A4 (FA) |"
+      "abc": "d6 d4 e2 | f2e2dc A4 (FA) | G3(AFD) C4 (AG) | .F.E.D .C.A,.^C |"
     },
     {
       "label": "",
-      "abc": "G3(AFD) C4 (AG) | .F.E.D .C.A,.^C | D6 D4 | (DE) |"
+      "abc": "D6 D4 (DE) | F3(AFD) F4 A2 | c3(dcA) c4 (AG) | F3(AFD) F2A2c2 |"
     },
     {
       "label": "",
-      "abc": "F3(AFD) F4 A2 | c3(dcA) c4 (AG) | F3(AFD) F2A2c2 | d6 d4 e2 |"
+      "abc": "d6 d4 e2 | f2e2dc A4 (FA) | G3(AFD) C4 (AG) | .F.E.D .C.A,.^C |"
     },
     {
       "label": "",
-      "abc": "f2e2dc A4 (FA) | G3(AFD) C4 (AG) | .F.E.D .C.A,.^C | D6 D4 |"
+      "abc": "D6 D4 (DE) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecc c2 | G | Gcc cBA | G>AG GEF |"
+      "abc": "ecc c2 G | Gcc cBA | G>AG GEF | Gcc c2 d |"
     },
     {
       "label": "",
-      "abc": "Gcc c2 d | ecA A2 G | Gcc cA | G>AG GEF |"
+      "abc": "ecA A2 G | Gcc cA | G>AG GEF | Gcc Bdf |"
     },
     {
       "label": "B",
-      "abc": "Gcc Bdf | ecc c2 | (e/f/) | gec cBc |"
+      "abc": "ecc c2 (e/f/) | gec cBc | AFF F2 (f/g/) | afd dec |"
     },
     {
       "label": "",
-      "abc": "AFF F2 (f/g/) | afd dec | BGG G2 G | Gcc cBA |"
+      "abc": "BGG G2 G | Gcc cBA | G>AG GEF | Gcc Bdf |"
     },
     {
       "label": "",
-      "abc": "G>AG GEF | Gcc Bdf | ecc c2 | (e/f/) |"
+      "abc": "ecc c2 (e/f/) | gec cBc | AFF F2 (f/g/) | afd dec |"
     },
     {
       "label": "",
-      "abc": "gec cBc | AFF F2 (f/g/) | afd dec | BGG G2 G |"
+      "abc": "BGG G2 G | Gcc cBA | G>AG GEF | Gcc Bdf |"
     },
     {
       "label": "",
-      "abc": "Gcc cBA | G>AG GEF | Gcc Bdf | ecc c2 |"
+      "abc": "ecc c2 (e/f/) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GAG G2 | e | dBG AGE | GAB c2e |"
+      "abc": "GAG G2 e | dBG AGE | GAB c2e | dBG BAG |"
     },
     {
       "label": "",
-      "abc": "dBG BAG | ABd e2g | dBG AGE | GBd gfe |"
+      "abc": "ABd e2g | dBG AGE | GBd gfe | dBG AGE |"
     },
     {
       "label": "B",
-      "abc": "dBG AGE | GAG G2 | B | BcB Beg |"
+      "abc": "GAG G2 B | BcB Beg | fed e2g | fed dBA |"
     },
     {
       "label": "",
-      "abc": "fed e2g | fed dBA | Ad^c d2B | BcB Bef |"
+      "abc": "Ad^c d2B | BcB Bef | gab a2(b/a/) | gfe dBA |"
     },
     {
       "label": "",
-      "abc": "gab a2(b/a/) | gfe dBA | GEE E2 | B |"
+      "abc": "GEE E2 B | BcB Beg | fed e2g | fed dBA |"
     },
     {
       "label": "",
-      "abc": "BcB Beg | fed e2g | fed dBA | Ad^c d2B |"
+      "abc": "Ad^c d2B | BcB Bef | gab a2(b/a/) | gfe dBA |"
     },
     {
       "label": "",
-      "abc": "BcB Bef | gab a2(b/a/) | gfe dBA | GEE E2 |"
+      "abc": "GEE E2 B |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FGAB G2 | D2 | G2 D2 (3E2 (DC) | B,DGB (3d2 (^cd) |"
+      "abc": "FGAB G2 D2 | G2 D2 (3E2 (DC) | B,DGB (3d2 (^cd) | edcB cBAG |"
     },
     {
       "label": "",
-      "abc": "edcB cBAG | FGAB cDEF | G2 D2 (3E2 (DC) | B,DGB (3d2 ^cd |"
+      "abc": "FGAB cDEF | G2 D2 (3E2 (DC) | B,DGB (3d2 ^cd | edcB cBAG |"
     },
     {
       "label": "B",
-      "abc": "edcB cBAG | FGAB G2 | d2 | (Bd) z e dBAG |"
+      "abc": "FGAB G2 d2 | (Bd) z e dBAG | (Bd) z d b2 g2 | (Bd) z e dBAG |"
     },
     {
       "label": "",
-      "abc": "(Bd) z d b2 g2 | (Bd) z e dBAG | FGAB (3c2 (BA) | (Bd) z e dBAG |"
+      "abc": "FGAB (3c2 (BA) | (Bd) z e dBAG | (Bd) z d b2 g2 | (Bd) z e dBAG |"
     },
     {
       "label": "",
-      "abc": "(Bd) z d b2 g2 | (Bd) z e dBAG | FGAB G2 | d2 |"
+      "abc": "FGAB G2 d2 | (Bd) z e dBAG | (Bd) z d b2 g2 | (Bd) z e dBAG |"
     },
     {
       "label": "",
-      "abc": "(Bd) z e dBAG | (Bd) z d b2 g2 | (Bd) z e dBAG | FGAB (3c2 (BA) |"
+      "abc": "FGAB (3c2 (BA) | (Bd) z e dBAG | (Bd) z d b2 g2 | (Bd) z e dBAG |"
     },
     {
       "label": "",
-      "abc": "(Bd) z e dBAG | (Bd) z d b2 g2 | (Bd) z e dBAG | FGAB G2 |"
+      "abc": "FGAB G2 d2 |"
     }
   ]
 };

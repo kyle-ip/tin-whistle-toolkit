@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D3 D2 | (D/2E/2) | (FGA) (GAE) | (DEG) (A2B/2c/2) |"
+      "abc": "D3 D2 (D/2E/2) | (FGA) (GAE) | (DEG) (A2B/2c/2) | (dcA) (GAE) |"
     },
     {
       "label": "",
-      "abc": "(dcA) (GAE) | d3 C2 (D/2E/2) | FGA GAE | DEG A2 (B/2c/2) |"
+      "abc": "d3 C2 (D/2E/2) | FGA GAE | DEG A2 (B/2c/2) | dcA GAE |"
     },
     {
       "label": "B",
-      "abc": "dcA GAE | D3 D2 | G | (ABc) (d2 e/2d/2) |"
+      "abc": "D3 D2 G | (ABc) (d2 e/2d/2) | (cdc) (A2 G/2A/2) | (dcA) (GAE) |"
     },
     {
       "label": "",
-      "abc": "(cdc) (A2 G/2A/2) | (dcA) (GAE) | D3 C2 (D/2E/2) | FGA GAE |"
+      "abc": "D3 C2 (D/2E/2) | FGA GAE | DEG A2 (B/2c/2) | dcA GAE |"
     },
     {
       "label": "",
-      "abc": "DEG A2 (B/2c/2) | dcA GAE | D3 D2 | G |"
+      "abc": "D3 D2 G | (ABc) (d2 e/2d/2) | (cdc) (A2 G/2A/2) | (dcA) (GAE) |"
     },
     {
       "label": "",
-      "abc": "(ABc) (d2 e/2d/2) | (cdc) (A2 G/2A/2) | (dcA) (GAE) | D3 C2 (D/2E/2) |"
+      "abc": "D3 C2 (D/2E/2) | FGA GAE | DEG A2 (B/2c/2) | dcA GAE |"
     },
     {
       "label": "",
-      "abc": "FGA GAE | DEG A2 (B/2c/2) | dcA GAE | D3 D2 |"
+      "abc": "D3 D2 G |"
     }
   ]
 };

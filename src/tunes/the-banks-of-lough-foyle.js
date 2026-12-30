@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "GAc c2 | (G/A/) | c2c (dcd) | (eg)>e d>cd |"
+      "abc": "GAc c2 (G/A/) | c2c (dcd) | (eg)>e d>cd | e>dc cAG |"
     },
     {
       "label": "B",
-      "abc": "e>dc cAG | (GAc) d2(e/d/) | c2c (d>cd) | (eg)>e d>cd |"
+      "abc": "(GAc) d2(e/d/) | c2c (d>cd) | (eg)>e d>cd | e>dc cAG |"
     },
     {
       "label": "",
-      "abc": "e>dc cAG | GAc c2 | (d/e/) | (f2g) age |"
+      "abc": "GAc c2 (d/e/) | (f2g) age | (g2e) (d2e) | fga age |"
     },
     {
       "label": "",
-      "abc": "(g2e) (d2e) | fga age | (e/g/)(f/e/)(d/c/) d2(e/d/) | c2c (dcd) |"
+      "abc": "(e/g/)(f/e/)(d/c/) d2(e/d/) | c2c (dcd) | (eg)>e d>cd | e>dc cAG |"
     },
     {
       "label": "",
-      "abc": "(eg)>e d>cd | e>dc cAG | GAc c2 |"
+      "abc": "GAc c2 (d/e/) |"
     }
   ]
 };

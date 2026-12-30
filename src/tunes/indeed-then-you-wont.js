@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAF G2 | d | gfe d2 B | cBA BAG |"
+      "abc": "cAF G2 d | gfe d2 B | cBA BAG | gfe d2 B |"
     },
     {
       "label": "",
-      "abc": "gfe d2 B | cAF G2 d | gfe d2 B | cBA GBd |"
+      "abc": "cAF G2 d | gfe d2 B | cBA GBd | gbg d2 B |"
     },
     {
       "label": "B",
-      "abc": "gbg d2 B | cAF G2 | G | FGA A2 d |"
+      "abc": "cAF G2 G | FGA A2 d | cAd cAG | FGA A2 d |"
     },
     {
       "label": "",
-      "abc": "cAd cAG | FGA A2 d | cAF G2 G | FGA A2 d |"
+      "abc": "cAF G2 G | FGA A2 d | cAd cAG | gbg d2 B |"
     },
     {
       "label": "",
-      "abc": "cAd cAG | gbg d2 B | cAF G2 | G |"
+      "abc": "cAF G2 G | FGA A2 d | cAd cAG | FGA A2 d |"
     },
     {
       "label": "",
-      "abc": "FGA A2 d | cAd cAG | FGA A2 d | cAF G2 G |"
+      "abc": "cAF G2 G | FGA A2 d | cAd cAG | gbg d2 B |"
     },
     {
       "label": "",
-      "abc": "FGA A2 d | cAd cAG | gbg d2 B | cAF G2 |"
+      "abc": "cAF G2 G |"
     }
   ]
 };

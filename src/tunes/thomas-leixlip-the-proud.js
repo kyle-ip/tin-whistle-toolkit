@@ -40,27 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "GAc d2 | A | d(f/e/)(d/c/) dAA | Afe fAA |"
+      "abc": "GAc d2 A | d(f/e/)(d/c/) dAA | Afe fAA | d(f/e/)(d/c/) dAF |"
     },
     {
       "label": "",
-      "abc": "d(f/e/)(d/c/) dAF | GAc d2A | d(f/e/)(d/c/) dAA | Afe fAA |"
+      "abc": "GAc d2A | d(f/e/)(d/c/) dAA | Afe fAA | B(c/B/)(A/G/) A(B/A/)(G/F/) |"
     },
     {
       "label": "B",
-      "abc": "B(c/B/)(A/G/) A(B/A/)(G/F/) | GAc d2 | A | Add d2(f/e/) |"
+      "abc": "GAc d2 A | Add d2(f/e/) | (d/c/) (d/e/) (f/g/) afd | gfe {e}fdB |"
     },
     {
       "label": "",
-      "abc": "(d/c/) (d/e/) (f/g/) afd | gfe {e}fdB | AFA HB2(c/d/) | AFF BGG |"
+      "abc": "AFA HB2(c/d/) | AFF BGG | AFd (B/A/) (G/F/) (E/D/) | AFd (B/A/) (G/F/) (E/D/) |"
     },
     {
       "label": "",
-      "abc": "AFd (B/A/) (G/F/) (E/D/) | AFd (B/A/) (G/F/) (E/D/) | EFA HB2 (c/d/) | AFF BGG |"
+      "abc": "EFA HB2 (c/d/) | AFF BGG | AFd (B/A/) (G/F/) (E/D/) | g>fe fdB |"
     },
     {
       "label": "",
-      "abc": "AFd (B/A/) (G/F/) (E/D/) | g>fe fdB | ABc d2 |"
+      "abc": "ABc d2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ded d2 | B | AFA dcB | BAG FED |"
+      "abc": "ded d2 B | AFA dcB | BAG FED | FAD FED |"
     },
     {
       "label": "",
-      "abc": "FAD FED | CDE EFG | AFA dcB | BAG FED |"
+      "abc": "CDE EFG | AFA dcB | BAG FED | (f<a)f gec |"
     },
     {
       "label": "B",
-      "abc": "(f<a)f gec | ded d2 | B | AFA dfa |"
+      "abc": "ded d2 B | AFA dfa | agf efg | (f<a)g fed |"
     },
     {
       "label": "",
-      "abc": "agf efg | (f<a)g fed | cde e2A | AFA dfa |"
+      "abc": "cde e2A | AFA dfa | agf efg | (f<a)f gec |"
     },
     {
       "label": "",
-      "abc": "agf efg | (f<a)f gec | ded d2 | B |"
+      "abc": "ded d2 B | AFA dfa | agf efg | (f<a)g fed |"
     },
     {
       "label": "",
-      "abc": "AFA dfa | agf efg | (f<a)g fed | cde e2A |"
+      "abc": "cde e2A | AFA dfa | agf efg | (f<a)f gec |"
     },
     {
       "label": "",
-      "abc": "AFA dfa | agf efg | (f<a)f gec | ded d2 |"
+      "abc": "ded d2 |"
     }
   ]
 };

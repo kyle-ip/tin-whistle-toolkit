@@ -19,14 +19,14 @@ export default {
     "credit": "O'Neill《The Dance Music of Ireland》（1907）第 912 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
     "keyLabel": "G 大调",
     "level": "进阶",
-    "why": "一首角笛舞曲，G 大调，2/4 拍，音域 D4–B5。反复没有用反复记号，每一遍都写在谱上。",
+    "why": "一首角笛舞曲，G 大调，2/4 拍，音域 D4–A5。反复没有用反复记号，每一遍都写在谱上。",
     "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
   },
   "en": {
     "credit": "O'Neill, The Dance Music of Ireland (1907), no. 912. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
     "keyLabel": "G major",
     "level": "Intermediate",
-    "why": "A hornpipe in G major, 2/4, spanning D4–B5. Repeats are written out, so each pass is on the page.",
+    "why": "A hornpipe in G major, 2/4, spanning D4–A5. Repeats are written out, so each pass is on the page.",
     "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
   },
   "lines": [
@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2G2G2 | (ge) | dBGG GBdB | (3ABG (3FGE DcBA |"
+      "abc": "G2G2G2 (ge) | dBGG GBdB | (3ABG (3FGE DcBA | GFGG GBdB |"
     },
     {
       "label": "",
-      "abc": "GFGG GBdB | BAAA A2(ge) | dBGG GBdB | (3ABG (3FGE DcBA |"
+      "abc": "BAAA A2(ge) | dBGG GBdB | (3ABG (3FGE DcBA | GBdg ecAF |"
     },
     {
       "label": "B",
-      "abc": "GBdg ecAF | G2G2G2 | (Bc) | dga/4g/f/4g dga/4g/f/4g |"
+      "abc": "G2G2G2 (Bc) | dga/4g/f/4g dga/4g/f/4g | dga/4g/f/4g edcB | Aa({b}a)g fedc |"
     },
     {
       "label": "",
-      "abc": "dga/4g/f/4g edcB | Aa({b}a)g fedc | Bdef gfge | dBGG GBdB |"
+      "abc": "Bdef gfge | dBGG GBdB | (3ABG (3FGE DcBA | GBdg ecAF |"
     },
     {
       "label": "",
-      "abc": "(3ABG (3FGE DcBA | GBdg ecAF | G2G2G2 | (Bc) |"
+      "abc": "G2G2G2 (Bc) | dga/4g/f/4g dga/4g/f/4g | dga/4g/f/4g edcB | Aa({b}a)g fedc |"
     },
     {
       "label": "",
-      "abc": "dga/4g/f/4g dga/4g/f/4g | dga/4g/f/4g edcB | Aa({b}a)g fedc | Bdef gfge |"
+      "abc": "Bdef gfge | dBGG GBdB | (3ABG (3FGE DcBA | GBdg ecAF |"
     },
     {
       "label": "",
-      "abc": "dBGG GBdB | (3ABG (3FGE DcBA | GBdg ecAF | G2G2G2 |"
+      "abc": "G2G2G2 (Bc) |"
     }
   ]
 };

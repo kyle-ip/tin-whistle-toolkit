@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAG)B A2 | gf | eA (3AAA (3(efg) d(c | BA)G(A Bc)df |"
+      "abc": "BAG)B A2 gf | eA (3AAA (3(efg) d(c | BA)G(A Bc)df | eA (3AAA (3(efg) dc |"
     },
     {
       "label": "",
-      "abc": "eA (3AAA (3(efg) dc | BAGB A2(gf) | eA (3AAA (3(efg) d(c | BA)GA Bcd2 |"
+      "abc": "BAGB A2(gf) | eA (3AAA (3(efg) d(c | BA)GA Bcd2 | eaa(g (3efg) d(c |"
     },
     {
       "label": "B",
-      "abc": "eaa(g (3efg) d(c | BAG)B A2 | (dc) | BGBd g(3g/a/g/ f/g/a |"
+      "abc": "BAG)B A2 (dc) | BGBd g(3g/a/g/ f/g/a | bgaf g(ed2) | e(aag) a2(ga) |"
     },
     {
       "label": "",
-      "abc": "bgaf g(ed2) | e(aag) a2(ga) | bga(f ge)dc | B(GBd) g(3g/a/g/ f/g/a |"
+      "abc": "bga(f ge)dc | B(GBd) g(3g/a/g/ f/g/a | bga(f gf)ed | eaa(g (3efg) d(c |"
     },
     {
       "label": "",
-      "abc": "bga(f gf)ed | eaa(g (3efg) d(c | BA)GB A2 | (dc) |"
+      "abc": "BA)GB A2 (dc) | BGBd g(3g/a/g/ f/g/a | bgaf g(ed2) | e(aag) a2(ga) |"
     },
     {
       "label": "",
-      "abc": "BGBd g(3g/a/g/ f/g/a | bgaf g(ed2) | e(aag) a2(ga) | bga(f ge)dc |"
+      "abc": "bga(f ge)dc | B(GBd) g(3g/a/g/ f/g/a | bga(f gf)ed | eaa(g (3efg) d(c |"
     },
     {
       "label": "",
-      "abc": "B(GBd) g(3g/a/g/ f/g/a | bga(f gf)ed | eaa(g (3efg) d(c | BA)GB A2 |"
+      "abc": "BA)GB A2 (dc) |"
     }
   ]
 };

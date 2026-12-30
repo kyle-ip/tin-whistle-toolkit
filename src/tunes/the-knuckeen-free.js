@@ -40,35 +40,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 AA A2 | cd | (3efg ed c2 Bc | AcBA G2 (3EFG |"
+      "abc": "A2 AA A2 cd | (3efg ed c2 Bc | AcBA G2 (3EFG | ABAG EDEG |"
     },
     {
       "label": "",
-      "abc": "ABAG EDEG | AGAB cBcd | (3efg ed c2 Bc | AcBA G2 (3EFG |"
+      "abc": "AGAB cBcd | (3efg ed c2 Bc | AcBA G2 (3EFG | ABAG EDEG |"
     },
     {
       "label": "",
-      "abc": "ABAG EDEG | A2 AA A2 | E2 | ABcd e2 ef |"
+      "abc": "A2 AA A2 E2 | ABcd e2 ef | gage dBG>d | (3efg ed c2 Bc |"
     },
     {
       "label": "B",
-      "abc": "gage dBG>d | (3efg ed c2 Bc | AGEF G2 cd | 1(3efg ed c2 Bc |"
+      "abc": "AGEF G2 cd | 1(3efg ed c2 Bc | AcBA G2 (3EFG | ABAG EDEG |"
     },
     {
       "label": "",
-      "abc": "AcBA G2 (3EFG | ABAG EDEG | A2 AA A2 | E2 |"
+      "abc": "A2 AA A2 E2 | ABcd e2 ef | gage dBG>d | (3efg ed c2 Bc |"
     },
     {
       "label": "",
-      "abc": "ABcd e2 ef | gage dBG>d | (3efg ed c2 Bc | AGEF G2 cd |"
+      "abc": "AGEF G2 cd | 1(3efg ed c2 Bc | AcBA G2 (3EFG | ABAG EDEG |"
     },
     {
       "label": "",
-      "abc": "1(3efg ed c2 Bc | AcBA G2 (3EFG | ABAG EDEG | A2 AA A2 |"
+      "abc": "A2 AA A2 E2 | 2(3efg ed cedB | AcBA G2 (3EFG | ABAG EDEG |"
     },
     {
       "label": "",
-      "abc": "2(3efg ed cedB | AcBA G2 (3EFG | ABAG EDEG | A2 AA A2 |"
+      "abc": "A2 AA A2 E2 |"
     }
   ]
 };

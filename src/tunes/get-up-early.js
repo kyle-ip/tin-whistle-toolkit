@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | D2G {A}G^FG | A2d d2=e |"
+      "abc": "G3 G2 D | D2G {A}G^FG | A2d d2=e | f2d cBA |"
     },
     {
       "label": "",
-      "abc": "f2d cBA | {A}B2G AFD | D2G {A}G^FG | A2d d2e |"
+      "abc": "{A}B2G AFD | D2G {A}G^FG | A2d d2e | f2d {d}cA^F |"
     },
     {
       "label": "B",
-      "abc": "f2d {d}cA^F | G3 G2 | g | g2d g2d |"
+      "abc": "G3 G2 g | g2d g2d | g2b a2g | f2d f2d |"
     },
     {
       "label": "",
-      "abc": "g2b a2g | f2d f2d | f2d {d}cAF | g2d g2d |"
+      "abc": "f2d {d}cAF | g2d g2d | g2b a2g | {e}f2d cA^F |"
     },
     {
       "label": "",
-      "abc": "g2b a2g | {e}f2d cA^F | G3 G2 | g |"
+      "abc": "G3 G2 g | g2d g2d | g2b a2g | f2d f2d |"
     },
     {
       "label": "",
-      "abc": "g2d g2d | g2b a2g | f2d f2d | f2d {d}cAF |"
+      "abc": "f2d {d}cAF | g2d g2a | b2g a2g | f2d {d}cA^F |"
     },
     {
       "label": "",
-      "abc": "g2d g2a | b2g a2g | f2d {d}cA^F | G3 G2 |"
+      "abc": "G3 G2 g |"
     }
   ]
 };

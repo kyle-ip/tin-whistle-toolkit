@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | B | cAd cAG | EGE GAB |"
+      "abc": "cAA A2 B | cAd cAG | EGE GAB | cAd cAG |"
     },
     {
       "label": "",
-      "abc": "cAd cAG | EAA A2B | cAd cAG | EGE GAB |"
+      "abc": "EAA A2B | cAd cAG | EGE GAB | cde {g}fed |"
     },
     {
       "label": "B",
-      "abc": "cde {g}fed | cAA A2 | (e/^f/) | gag ged |"
+      "abc": "cAA A2 (e/^f/) | gag ged | cAB cde | eaa age |"
     },
     {
       "label": "",
-      "abc": "cAB cde | eaa age | edd d2(e/^f/) | gag ged |"
+      "abc": "edd d2(e/^f/) | gag ged | cAB cde | fed cAG |"
     },
     {
       "label": "",
-      "abc": "cAB cde | fed cAG | EAA A2 | (e/^f/) |"
+      "abc": "EAA A2 (e/^f/) | gag ged | cAB cde | eaa age |"
     },
     {
       "label": "",
-      "abc": "gag ged | cAB cde | eaa age | edd d2(e/^f/) |"
+      "abc": "edd d2(e/^f/) | gag ged | cAB cde | fed cAG |"
     },
     {
       "label": "",
-      "abc": "gag ged | cAB cde | fed cAG | EAA A2 |"
+      "abc": "EAA A2 (e/^f/) |"
     }
   ]
 };

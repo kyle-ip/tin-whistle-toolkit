@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "EAAG A2 z | cB | AGED CDEF | GFGA G2 cB |"
+      "abc": "EAAG A2 z B | cB | AGED CDEF | GFGA G2 cB |"
     },
     {
       "label": "",
@@ -48,7 +48,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "ecdB cABG | EAAG A2 z | B | cBAB cedc |"
+      "abc": "ecdB cABG | EAAG A2 z B | cBAB cedc | BGdB eBdB |"
+    },
+    {
+      "label": "",
+      "abc": "cBAB cedc | BAGB A3 B | cBAB cedc | BGGF GBdB |"
+    },
+    {
+      "label": "",
+      "abc": "cedc BdBG | EAAG A2 z B | B | cBAB cedc |"
     },
     {
       "label": "",
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGGF GBdB | cedc BdBG | EAAG A2 | B |"
-    },
-    {
-      "label": "",
-      "abc": "cBAB cedc | BGdB eBdB | cBAB cedc | BAGB A3 B |"
-    },
-    {
-      "label": "",
-      "abc": "cBAB cedc | BGGF GBdB | cedc BdBG | EAAG A2 |"
+      "abc": "BGGF GBdB | cedc BdBG | EAAG A2 z B |"
     }
   ]
 };

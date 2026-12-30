@@ -32,27 +32,23 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "F2D DFD DFD DFD | E2A, A,CA, A,CA, A,CA, | F2D DFD DFD DFD | Bcd edc |"
+      "abc": "F2D DFD DFD DFD | E2A, A,CA, A,CA, A,CA, | F2D DFD DFD DFD | Bcd edc d2B A2G |"
     },
     {
       "label": "",
-      "abc": "d2B A2G | F2D DFD DFD DFD | E2A, A,CA, A,CA, A,CA, | F2D DFD DFD DFD |"
-    },
-    {
-      "label": "",
-      "abc": "Bcd edc | d2 z d2 zH | A | f2d def gag fgf |"
+      "abc": "F2D DFD DFD DFD | E2A, A,CA, A,CA, A,CA, | F2D DFD DFD DFD | Bcd edc d2 z d2 zH |"
     },
     {
       "label": "B",
-      "abc": "ecA AcA ecA AcA | f2d def gbg faf | ecA ABc | d2 z d2 z |"
-    },
-    {
-      "label": "",
       "abc": "A | f2d def gag fgf | ecA AcA ecA AcA | f2d def gbg faf |"
     },
     {
       "label": "",
-      "abc": "ecA ABc | d2B A2G |"
+      "abc": "ecA ABc d2 z d2 z | A | f2d def gag fgf | ecA AcA ecA AcA |"
+    },
+    {
+      "label": "",
+      "abc": "f2d def gbg faf | ecA ABc d2B A2G |"
     }
   ]
 };

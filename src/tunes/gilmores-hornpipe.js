@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G2G2 | B-A | G2G-A BdGB | cdec dgGB |"
+      "abc": "B2G2G2 B-A | G2G-A BdGB | cdec dgGB | caBgAgGe |"
     },
     {
       "label": "",
-      "abc": "caBgAgGe | Fdfe dcBA | G2G-A BdGB | cdec dgGB |"
+      "abc": "Fdfe dcBA | G2G-A BdGB | cdec dgGB | cdef gdec |"
     },
     {
       "label": "B",
-      "abc": "cdef gdec | B2G2G2 | B-c | dgBd GBdg |"
+      "abc": "B2G2G2 B-c | dgBd GBdg | fage dfac' | bgaf gedB |"
     },
     {
       "label": "",
-      "abc": "fage dfac' | bgaf gedB | c-eA2 A2B-c | dgBd GBdg |"
+      "abc": "c-eA2 A2B-c | dgBd GBdg | fage dfac' | bgaf gedc |"
     },
     {
       "label": "",
-      "abc": "fage dfac' | bgaf gedc | B2G2G | B-c |"
+      "abc": "B2G2G2 B-c | B-c | dgBd GBdg | fage dfac' |"
     },
     {
       "label": "",
-      "abc": "dgBd GBdg | fage dfac' | bgaf gedB | c-eA2 A2B-c |"
+      "abc": "bgaf gedB | c-eA2 A2B-c | dgBd GBdg | fage dfac' |"
     },
     {
       "label": "",
-      "abc": "dgBd GBdg | fage dfac' | bgaf gedc | B2G2G |"
+      "abc": "bgaf gedc | B2G2G2 B-c |"
     }
   ]
 };

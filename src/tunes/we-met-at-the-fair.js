@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | (c/d/) | e>AB GFE | (3c>Bc dcd |"
+      "abc": "A3 A2 (c/d/) | e>AB GFE | (3c>Bc dcd | ede cAF |"
     },
     {
       "label": "",
-      "abc": "ede cAF | =G3- G3 (c/d/) | e>AB GFE | (3c>Bc eag |"
+      "abc": "=G3- G3 (c/d/) | e>AB GFE | (3c>Bc eag | fde cAB |"
     },
     {
       "label": "B",
-      "abc": "fde cAB | A3 A2 | (A/B/) | c(cd) e(ef) |"
+      "abc": "A3 A2 (A/B/) | c(cd) e(ef) | {a}=gec d2(c/d/) | eAB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "{a}=gec d2(c/d/) | eAB {d}cAF | =G3- G3 (c/d/) | eAB GFE |"
+      "abc": "=G3- G3 (c/d/) | eAB GFE | (3c>Bc eag | fde cAB |"
     },
     {
       "label": "",
-      "abc": "(3c>Bc eag | fde cAB | A3 A2 | (A/B/) |"
+      "abc": "A3 A2 (A/B/) | c(cd) e(ef) | {a}=gec d2(c/d/) | eAB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "c(cd) e(ef) | {a}=gec d2(c/d/) | eAB {d}cAF | =G3- G3 (c/d/) |"
+      "abc": "=G3- G3 (c/d/) | eAB GFE | (3c>Bc eag | fde cAB |"
     },
     {
       "label": "",
-      "abc": "eAB GFE | (3c>Bc eag | fde cAB | A3 A2 |"
+      "abc": "A3 A2 (A/B/) |"
     }
   ]
 };

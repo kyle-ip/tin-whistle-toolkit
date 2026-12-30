@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "GED D2 | D2 | (DEG) A2A | (ABG) A2E |"
+      "abc": "GED D2 (G/E/) | D2 | (DEG) A2A | (ABG) A2E |"
     },
     {
       "label": "",
@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": ".D(cB) (cBA) | GED D2 | (G/E/) | (DG).G (DA).A |"
+      "abc": ".D(cB) (cBA) | GED D2 (G/E/) | (DG).G (DA).A | (DB).B A2(E/F/) |"
     },
     {
       "label": "",
-      "abc": "(DB).B A2(E/F/) | (GAB) (c>BA) | (B2G) (E2B) | (c>dc) B2B |"
+      "abc": "(GAB) (c>BA) | (B2G) (E2B) | (c>dc) B2B | A2E G2E/E/ |"
     },
     {
       "label": "",
-      "abc": "A2E G2E/E/ | .D(cB) (cBA) | GED D2 | (G/E/) |"
+      "abc": ".D(cB) (cBA) | GED D2 (G/E/) | (DG).G (DA).A | (DB).B A2(E/F/) |"
     },
     {
       "label": "",
-      "abc": "(DG).G (DA).A | (DB).B A2(E/F/) | (GAB) (c>BA) | (B2G) (E2B) |"
+      "abc": "(GAB) (c>BA) | (B2G) (E2B) | (c>dc) B2B | A2E G2E/E/ |"
     },
     {
       "label": "",
-      "abc": "(c>dc) B2B | A2E G2E/E/ | .D(cB) (cBA) | GED D2 |"
+      "abc": ".D(cB) (cBA) | GED D2 (G/E/) |"
     }
   ]
 };

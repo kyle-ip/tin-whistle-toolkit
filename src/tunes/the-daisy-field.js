@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "faec d2 | (AG) | FGAF DEFD | E(A,{B,}A,G,) A,2(AG) |"
+      "abc": "faec d2 (AG) | FGAF DEFD | E(A,{B,}A,G,) A,2(AG) | FGAF DEFG |"
     },
     {
       "label": "",
-      "abc": "FGAF DEFG | (3(fga) ec dBAG | FGAF DEFD | E>(A,{B,}A,G,) E>(A,{B,}A,G,) |"
+      "abc": "(3(fga) ec dBAG | FGAF DEFD | E>(A,{B,}A,G,) E>(A,{B,}A,G,) | FGAF DEFA |"
     },
     {
       "label": "B",
-      "abc": "FGAF DEFA | faec d2 | (ag) | fd({e}d)c ((3d/e/d/cd).f |"
+      "abc": "faec d2 (ag) | fd({e}d)c ((3d/e/d/cd).f | edcd efge | fd({e}d)c dfaf |"
     },
     {
       "label": "",
-      "abc": "edcd efge | fd({e}d)c dfaf | ec (3(ABc) d2(ag) | fd({e}d)c dfaf |"
+      "abc": "ec (3(ABc) d2(ag) | fd({e}d)c dfaf | edcd efge | fdef gbag |"
     },
     {
       "label": "",
-      "abc": "edcd efge | fdef gbag | (3(fga) (ec) dBAG | (ag) |"
+      "abc": "(3(fga) (ec) dBAG | (ag) | fd({e}d)c ((3d/e/d/cd).f | edcd efge |"
     },
     {
       "label": "",
-      "abc": "fd({e}d)c ((3d/e/d/cd).f | edcd efge | fd({e}d)c dfaf | ec (3(ABc) d2(ag) |"
+      "abc": "fd({e}d)c dfaf | ec (3(ABc) d2(ag) | fd({e}d)c dfaf | edcd efge |"
     },
     {
       "label": "",
-      "abc": "fd({e}d)c dfaf | edcd efge | fdef gbag | (3(fga) (ec) dBAG |"
+      "abc": "fdef gbag | (3(fga) (ec) dBAG |"
     }
   ]
 };

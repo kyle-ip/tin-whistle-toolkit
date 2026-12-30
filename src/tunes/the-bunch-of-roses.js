@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | d/c/ | B2B Bcd | c2A ABc |"
+      "abc": "G3 G2 d/c/ | B2B Bcd | c2A ABc | B2G GAB |"
     },
     {
       "label": "",
-      "abc": "B2G GAB | AFD DGA | B2B Bcd | c2A ABc |"
+      "abc": "AFD DGA | B2B Bcd | c2A ABc | BAG AG^F |"
     },
     {
       "label": "B",
-      "abc": "BAG AG^F | G3 G2 | d/=e/ | f2d d=e^f |"
+      "abc": "G3 G2 d/=e/ | f2d d=e^f | g2d dcA | G2f f2g |"
     },
     {
       "label": "",
-      "abc": "g2d dcA | G2f f2g | afd d2=e | fga gf=e |"
+      "abc": "afd d2=e | fga gf=e | f=ed cBA | GAB AG^F |"
     },
     {
       "label": "",
-      "abc": "f=ed cBA | GAB AG^F | G3 G2 | d/=e/ |"
+      "abc": "G3 G2 d/=e/ | f2d d=e^f | g2d dcA | G2f f2g |"
     },
     {
       "label": "",
-      "abc": "f2d d=e^f | g2d dcA | G2f f2g | afd d2=e |"
+      "abc": "afd d2=e | fga gf=e | f=ed cBA | GAB AG^F |"
     },
     {
       "label": "",
-      "abc": "fga gf=e | f=ed cBA | GAB AG^F | G3 G2 |"
+      "abc": "G3 G2 d/=e/ |"
     }
   ]
 };

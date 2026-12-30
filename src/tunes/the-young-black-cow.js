@@ -48,15 +48,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | d2 | d2 g2 (g^f) | g3 a b2 |"
+      "abc": "G4 d2 | d2 g2 (g^f) | g3 a b2 | a2 g2 fd |"
     },
     {
       "label": "",
-      "abc": "a2 g2 fd | d4 =e2 | f3 g fd | f2 g2 a>g |"
+      "abc": "d4 =e2 | f3 g fd | f2 g2 a>g | (fd)(cB)(AG) |"
     },
     {
       "label": "",
-      "abc": "(fd)(cB)(AG) | F4 (GF) |"
+      "abc": "F4 (GF) |"
     }
   ]
 };

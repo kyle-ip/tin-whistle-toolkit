@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | DGG BGG | AGG GBd | efg dBG |"
+      "abc": "AGG G2 f | DGG BGG | AGG GBd | efg dBG |"
     },
     {
       "label": "",
@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "AGG G2 | f | gfg efg | efd def |"
+      "abc": "AGG G2 f | gfg efg | efd def | gfg eag |"
     },
     {
       "label": "",
-      "abc": "gfg eag | fdd d2f | gfg efg | edB def |"
+      "abc": "fdd d2f | gfg efg | edB def | gfe dBA |"
     },
     {
       "label": "",
-      "abc": "gfe dBA | BGG G2 | f | gfg efg |"
+      "abc": "BGG G2 f | gfg efg | efd def | gfg eag |"
     },
     {
       "label": "",
-      "abc": "efd def | gfg eag | fdd d2f | gfg efg |"
+      "abc": "fdd d2f | gfg efg | edB def | gba gfe |"
     },
     {
       "label": "",
-      "abc": "edB def | gba gfe | dBA BGEW |"
+      "abc": "dBA BGEW |"
     }
   ]
 };

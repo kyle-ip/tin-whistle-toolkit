@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGF G2 | D | GAG BcB | AFA c2 e |"
+      "abc": "AGF G2 D | GAG BcB | AFA c2 e | dBG GcB |"
     },
     {
       "label": "",
-      "abc": "dBG GcB | AGF G2 D | GAG BcB | AFA c2 e |"
+      "abc": "AGF G2 D | GAG BcB | AFA c2 e | dBG c2 B |"
     },
     {
       "label": "B",
-      "abc": "dBG c2 B | AGF G2 | d | g2-d e2-d |"
+      "abc": "AGF G2 d | g2-d e2-d | g2-d e2-d | def gfe |"
     },
     {
       "label": "",
-      "abc": "g2-d e2-d | def gfe | dcB A2 g | edc Bcd |"
+      "abc": "dcB A2 g | edc Bcd | dcB ABc | dBG c2 B |"
     },
     {
       "label": "",
-      "abc": "dcB ABc | dBG c2 B | AGF G2 | d |"
+      "abc": "AGF G2 d | g2-d e2-d | g2-d e2-d | def gfe |"
     },
     {
       "label": "",
-      "abc": "g2-d e2-d | g2-d e2-d | def gfe | dcB A2 g |"
+      "abc": "dcB A2 g | edc Bcd | dcB ABc | dBG c2 B |"
     },
     {
       "label": "",
-      "abc": "edc Bcd | dcB ABc | dBG c2 B | AGF G2 |"
+      "abc": "AGF G2 d |"
     }
   ]
 };

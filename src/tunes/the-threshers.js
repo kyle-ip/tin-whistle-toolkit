@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 D2 D2 | (FG) | A2 (Bc) dcdB | AdFD EA,B,C |"
+      "abc": "F2 D2 D2 (FG) | A2 (Bc) dcdB | AdFD EA,B,C | DCDE FEFG |"
     },
     {
       "label": "",
-      "abc": "DCDE FEFG | dBAF E2 (FG) | A^GAc dcdB | AdFD EA,B,C |"
+      "abc": "dBAF E2 (FG) | A^GAc dcdB | AdFD EA,B,C | ABdB AFEG |"
     },
     {
       "label": "B",
-      "abc": "ABdB AFEG | F2 D2 D2 | (de) | fa{b}af bfag |"
+      "abc": "F2 D2 D2 (de) | fa{b}af bfag | ((3fga) ec dcBA | FABc dcdb |"
     },
     {
       "label": "",
-      "abc": "((3fga) ec dcBA | FABc dcdb | afed e2 (fg) | afbf agfe |"
+      "abc": "afed e2 (fg) | afbf agfe | ((3fga) ec dcBA | FAdA BGEG |"
     },
     {
       "label": "",
-      "abc": "((3fga) ec dcBA | FAdA BGEG | F2 D2 D2 | (de) |"
+      "abc": "F2 D2 D2 (de) | fa{b}af bfag | ((3fga) ec dcBA | FABc dcdb |"
     },
     {
       "label": "",
-      "abc": "fa{b}af bfag | ((3fga) ec dcBA | FABc dcdb | afed e2 (fg) |"
+      "abc": "afed e2 (fg) | afbf agfe | ((3fga) ec dcBA | FAdA BGEG |"
     },
     {
       "label": "",
-      "abc": "afbf agfe | ((3fga) ec dcBA | FAdA BGEG | F2 D2 D2 |"
+      "abc": "F2 D2 D2 (de) |"
     }
   ]
 };

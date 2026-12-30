@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dfed cA A | g | a2(ed) cdec | Bcde fBBg |"
+      "abc": "dfed cA A g | a2(ed) cdec | Bcde fBBg | a2(ed) cdec |"
     },
     {
       "label": "",
-      "abc": "a2(ed) cdec | dfed cAAg | a2(ed)cdec | Bcde fefg |"
+      "abc": "dfed cAAg | a2(ed)cdec | Bcde fefg | agae faec |"
     },
     {
       "label": "B",
-      "abc": "agae faec | dfed cA A | B | cAEA cdec |"
+      "abc": "dfed cA A B | cAEA cdec | Bcde fBBd | cAEA cdec |"
     },
     {
       "label": "",
-      "abc": "Bcde fBBd | cAEA cdec | dfed cAAB | cAEA cdec |"
+      "abc": "dfed cAAB | cAEA cdec | Bcde fefg | agae faec |"
     },
     {
       "label": "",
-      "abc": "Bcde fefg | agae faec | dfed cA A | B |"
+      "abc": "dfed cA A B | cAEA cdec | Bcde fBBd | cAEA cdec |"
     },
     {
       "label": "",
-      "abc": "cAEA cdec | Bcde fBBd | cAEA cdec | dfed cAAB |"
+      "abc": "dfed cAAB | cAEA cdec | Bcde fefg | agae faec |"
     },
     {
       "label": "",
-      "abc": "cAEA cdec | Bcde fefg | agae faec | dfed cA A |"
+      "abc": "dfed cA A B |"
     }
   ]
 };

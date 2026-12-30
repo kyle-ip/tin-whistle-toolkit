@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d3 | a ag | f>g af gf | e>f ge fe |"
+      "abc": "d3 a ag | f>g af gf | e>f ge fe | d>f ed d^c |"
     },
     {
       "label": "",
-      "abc": "d>f ed d^c | A3 G ^FG | A=B cA d^c | d>e Ha>g fe |"
+      "abc": "A3 G ^FG | A=B cA d^c | d>e Ha>g fe | d>f ed ^ce |"
     },
     {
       "label": "",
-      "abc": "d>f ed ^ce | d3 |"
+      "abc": "d3 a ag |"
     }
   ]
 };

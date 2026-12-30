@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AG({A}G)F G2 | A2 | B2BA Bcde | fdcB AF (3FEF |"
+      "abc": "AG({A}G)F G2 A2 | B2BA Bcde | fdcB AF (3FEF | CF (3FEF AF (3FEF |"
     },
     {
       "label": "",
-      "abc": "CF (3FEF AF (3FEF | ABcA BG (3GFG | B2BA Bcde | fdcA dBcA |"
+      "abc": "ABcA BG (3GFG | B2BA Bcde | fdcA dBcA | dfeg fdcA |"
     },
     {
       "label": "",
-      "abc": "dfeg fdcA | AG({A}G)F G2 | c2 | d2g2 g2fg |"
+      "abc": "AG({A}G)F G2 c2 | d2g2 g2fg | abag f2af | d^cde fefg |"
     },
     {
       "label": "",
-      "abc": "abag f2af | d^cde fefg | abag f2fe | d2g2 g2fg |"
-    },
-    {
-      "label": "",
-      "abc": "abag f2fe | d^cde fd=cA | AG({A}G)F G2 | D2 |"
+      "abc": "abag f2fe | d2g2 g2fg | abag f2fe | d^cde fd=cA |"
     },
     {
       "label": "B",
-      "abc": "G>d (3Bcd G>d (3Bcd | =F>c (3ABc F2(A^F) | G>d (3Bcd G2(Bc) | d^cde fdcA |"
+      "abc": "AG({A}G)F G2 D2 | G>d (3Bcd G>d (3Bcd | =F>c (3ABc F2(A^F) | G>d (3Bcd G2(Bc) |"
     },
     {
       "label": "",
-      "abc": "G>d (3Bcd G>d (3Bcd | =F>c (3ABc F2(Bc) | d^cde fd=cA | AG({A}G)F G2 |"
+      "abc": "d^cde fdcA | G>d (3Bcd G>d (3Bcd | =F>c (3ABc F2(Bc) | d^cde fd=cA |"
     },
     {
       "label": "",
-      "abc": "d2 | g>d (3Bcd g>d (3Bcd | f>c (3ABc f>c (3ABc | g>d (3Bcd g>d (3Bcd |"
+      "abc": "AG({A}G)F G2 d2 | g>d (3Bcd g>d (3Bcd | f>c (3ABc f>c (3ABc | g>d (3Bcd g>d (3Bcd |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "AG({A}G)F G2 | d2 | g>d (3Bcd g>d (3Bcd | f>c (3ABc f>c (3ABc |"
+      "abc": "AG({A}G)F G2 d2 | g>d (3Bcd g>d (3Bcd | f>c (3ABc f>c (3ABc | g>d (3Bcd g>d (3Bcd |"
     },
     {
       "label": "",
-      "abc": "g>d (3Bcd g>d (3Bcd | A>G (3ABc A>G (3ABc | dedB cdcA | (3Bcd BG AcBd |"
+      "abc": "A>G (3ABc A>G (3ABc | dedB cdcA | (3Bcd BG AcBd | dfeg fdcA |"
     },
     {
       "label": "",
-      "abc": "dfeg fdcA | AG({A}G)F G2 |"
+      "abc": "AG({A}G)F G2 d2 |"
     }
   ]
 };

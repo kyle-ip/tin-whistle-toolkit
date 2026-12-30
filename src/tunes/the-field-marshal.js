@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Agfed2 | A2 | d2fdedfd | defd BAFA |"
+      "abc": "Agfed2 A2 | d2fdedfd | defd BAFA | BAGB AFDF |"
     },
     {
       "label": "",
-      "abc": "BAGB AFDF | Eeedegfe | d2fdedfd | defdBAFA |"
+      "abc": "Eeedegfe | d2fdedfd | defdBAFA | BAGBAFDF |"
     },
     {
       "label": "B",
-      "abc": "BAGBAFDF | Agfed2 | AG | F2FDEFED |"
+      "abc": "Agfed2 AG | F2FDEFED | FGFEFAAB | defdedfd |"
     },
     {
       "label": "",
-      "abc": "FGFEFAAB | defdedfd | gefdedBA | FGFDEFED |"
+      "abc": "gefdedBA | FGFDEFED | FGFEFAAB | defdBAFA |"
     },
     {
       "label": "",
-      "abc": "FGFEFAAB | defdBAFA | agefd2 | AG |"
+      "abc": "agefd2 AG | F2FDEFED | FGFEFAAB | defdedfd |"
     },
     {
       "label": "",
-      "abc": "F2FDEFED | FGFEFAAB | defdedfd | gefdedBA |"
+      "abc": "gefdedBA | FGFDEFED | FGFEFAAB | defdBAFA |"
     },
     {
       "label": "",
-      "abc": "FGFDEFED | FGFEFAAB | defdBAFA | agefd2 |"
+      "abc": "agefd2 AG |"
     }
   ]
 };

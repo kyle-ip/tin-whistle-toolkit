@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(c<A)A A2 | G | Acd (e2 {fe}d) | (e2 {fe}d) edB |"
+      "abc": "(c<A)A A2 G | Acd (e2 {fe}d) | (e2 {fe}d) edB | GBc (d2 {ed}B) |"
     },
     {
       "label": "",
-      "abc": "GBc (d2 {ed}B) | d2 {ed}B dBG | Acd (e2 {fe}d) | (e2 {fe}d) ecA |"
+      "abc": "d2 {ed}B dBG | Acd (e2 {fe}d) | (e2 {fe}d) ecA | cBA (e2 {fe}d) |"
     },
     {
       "label": "B",
-      "abc": "cBA (e2 {fe}d) | (c<A)A A2 | B | cBA {b}a^ga |"
+      "abc": "(c<A)A A2 B | cBA {b}a^ga | cBA {b}a^ga | BAG {a}=g^fg |"
     },
     {
       "label": "",
-      "abc": "cBA {b}a^ga | BAG {a}=g^fg | BAG {a}g^fg | cBA {b}a^ga |"
+      "abc": "BAG {a}g^fg | cBA {b}a^ga | cBA a2 b | c'ba gfe |"
     },
     {
       "label": "",
-      "abc": "cBA a2 b | c'ba gfe | dcB A2 | B |"
+      "abc": "dcB A2 B | (cd/e/^f) g2 a | g2 a gec | (GA/B/c) d2 e |"
     },
     {
       "label": "",
-      "abc": "(cd/e/^f) g2 a | g2 a gec | (GA/B/c) d2 e | dge dBG |"
+      "abc": "dge dBG | (cd/e/^f) g2 a | g2 a geB | {d}cBA (e2 {fe}d) |"
     },
     {
       "label": "",
-      "abc": "(cd/e/^f) g2 a | g2 a geB | {d}cBA (e2 {fe}d) | (c<A)A A2 |"
+      "abc": "(c<A)A A2 B |"
     }
   ]
 };

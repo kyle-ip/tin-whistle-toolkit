@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | DB,D DB,D | (EC)C (EC)C |"
+      "abc": "G3 G2 D | DB,D DB,D | (EC)C (EC)C | (F/G/A).A A>(BA/G/) |"
     },
     {
       "label": "B",
-      "abc": "(F/G/A).A A>(BA/G/) | FDd d2c | BAG GgG | GgG ecA |"
+      "abc": "FDd d2c | BAG GgG | GgG ecA | (B/c/d).d d>(ed/c/) |"
     },
     {
       "label": "",
-      "abc": "(B/c/d).d d>(ed/c/) | B(c/B/)(A/G/) AFD | GEC CEC | DFD dcB |"
+      "abc": "B(c/B/)(A/G/) AFD | GEC CEC | DFD dcB | (c/d/e).A FDF |"
     },
     {
       "label": "",
-      "abc": "(c/d/e).A FDF | G3G2 |"
+      "abc": "G3G2 |"
     }
   ]
 };

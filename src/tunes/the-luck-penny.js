@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAF G2 | (G/A/) | BAG AGF | DGE FGA |"
+      "abc": "cAF G2 (G/A/) | BAG AGF | DGE FGA | BAG Bcd |"
     },
     {
       "label": "",
-      "abc": "BAG Bcd | cAG F2(d/c/) | BAG AGF | GBd gag |"
+      "abc": "cAG F2(d/c/) | BAG AGF | GBd gag | fed gdB |"
     },
     {
       "label": "",
-      "abc": "fed gdB | cAF G2 | d | dgf gfg |"
+      "abc": "cAF G2 d | dgf gfg | abg fed | bag afd |"
     },
     {
       "label": "",
-      "abc": "abg fed | bag afd | def g2a | bag agf |"
-    },
-    {
-      "label": "",
-      "abc": "gbg fed | def gdB | cAF G2 | d |"
+      "abc": "def g2a | bag agf | gbg fed | def gdB |"
     },
     {
       "label": "B",
-      "abc": "dgf gfg | abg fed | bag afd | def g2a |"
+      "abc": "cAF G2 d | dgf gfg | abg fed | bag afd |"
     },
     {
       "label": "",
-      "abc": "bag agf | gbg fed | def gdB | cAF G2 |"
+      "abc": "def g2a | bag agf | gbg fed | def gdB |"
     },
     {
       "label": "",
-      "abc": "(B/c/) | dBG GFG | BGB dBG | cAF FEF |"
+      "abc": "cAF G2 (B/c/) | dBG GFG | BGB dBG | cAF FEF |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAF G2 | (B/c/) | dBG GFG | BGB dBG |"
+      "abc": "cAF G2 (B/c/) | dBG GFG | BGB dBG | cAF FEF |"
     },
     {
       "label": "",
-      "abc": "cAF FEF | AFA cAF | dBG GFG | gbg fed |"
+      "abc": "AFA cAF | dBG GFG | gbg fed | def gdB |"
     },
     {
       "label": "",
-      "abc": "def gdB | cAF G2 |"
+      "abc": "cAF G2 (B/c/) |"
     }
   ]
 };

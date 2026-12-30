@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "fdec d2 | d>c | .B.A.G.F E3e | e>f (g/f/)(e/d/) Hd{ced}Hc .A.B/.c/ |"
+      "abc": "fdec d2 d>c | .B.A.G.F E3e | e>f (g/f/)(e/d/) Hd{ced}Hc .A.B/.c/ | d2 .B.c/.d/ e2 .d.e/.f/ |"
     },
     {
       "label": "",
-      "abc": "d2 .B.c/.d/ e2 .d.e/.f/ | (a/g/)(f/g/) fe d2z |"
+      "abc": "(a/g/)(f/g/) fe d2z |"
     }
   ]
 };

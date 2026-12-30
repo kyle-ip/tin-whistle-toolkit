@@ -56,19 +56,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "GBFA GEE | d | ADFD ADDd | ADFD BEEd |"
+      "abc": "GBFA GEE d | ADFD ADDd | ADFD BEEd | ADFD ADFD |"
     },
     {
       "label": "",
-      "abc": "ADFD ADFD | GBFA GEE | c | d>edA FDDc |"
+      "abc": "GBFA GEE c | d>edA FDDc | d/2c/2B/2A/2 dA BDDc | d>edA F/2G/2AFD |"
     },
     {
       "label": "",
-      "abc": "d/2c/2B/2A/2 dA BDDc | d>edA F/2G/2AFD | GBFA BE E | c |"
+      "abc": "GBFA BE E c | d>edA FDDc | d/2c/2B/2A/2 dA BDDc | d>edA F/2G/2AFD |"
     },
     {
       "label": "",
-      "abc": "d>edA FDDc | d/2c/2B/2A/2 dA BDDc | d>edA F/2G/2AFD | GBFA BE E |"
+      "abc": "GBFA BE E c |"
     }
   ]
 };

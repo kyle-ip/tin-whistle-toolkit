@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | D | DGG GFG | AFD FGA |"
+      "abc": "AGG G2 D | DGG GFG | AFD FGA | ((3B/c/B/ A/B/G) ((3A/B/A/ G/A/F) |"
     },
     {
       "label": "",
-      "abc": "((3B/c/B/ A/B/G) ((3A/B/A/ G/A/F) | GFD D2D | DGG GFG | BAG ABc |"
+      "abc": "GFD D2D | DGG GFG | BAG ABc | (B/c/d)(B {d}cA)F |"
     },
     {
       "label": "B",
-      "abc": "(B/c/d)(B {d}cA)F | AGG G2 | g | fef dfd |"
+      "abc": "AGG G2 g | fef dfd | cAG FGA | fef dfd |"
     },
     {
       "label": "",
-      "abc": "cAG FGA | fef dfd | cAF G2g | fef dfd |"
+      "abc": "cAF G2g | fef dfd | cAG FGA | (B/c/d)(B {d}c)AF |"
     },
     {
       "label": "",
-      "abc": "cAG FGA | (B/c/d)(B {d}c)AF | AGG G2 | g |"
+      "abc": "AGG G2 g | fef dfd | cAG FGA | fef dfd |"
     },
     {
       "label": "",
-      "abc": "fef dfd | cAG FGA | fef dfd | cAF G2g |"
+      "abc": "cAF G2g | fef dfd | cAG FGA | (B/c/d)(B {d}c)AF |"
     },
     {
       "label": "",
-      "abc": "fef dfd | cAG FGA | (B/c/d)(B {d}c)AF | AGG G2 |"
+      "abc": "AGG G2 g |"
     }
   ]
 };

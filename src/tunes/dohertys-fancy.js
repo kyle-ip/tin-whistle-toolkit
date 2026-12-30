@@ -32,39 +32,39 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "E | A cBA | ecA aec | A cBA |"
+      "abc": "E | A3 cBA | ecA aec | A3 cBA |"
     },
     {
       "label": "",
-      "abc": "BGE dBG | A cBA | ecA aec | fga ecA |"
+      "abc": "BGE dBG | A3 cBA | ecA aec | fga ecA |"
     },
     {
       "label": "",
-      "abc": "dBG A2 | E | A cBA | ecA aec |"
+      "abc": "dBG A2 E | A3 cBA | ecA aec | A3 cBA |"
     },
     {
       "label": "",
-      "abc": "A cBA | BGE dBG | A cBA | ecA aec |"
+      "abc": "BGE dBG | A3 cBA | ecA aec | fga ecA |"
     },
     {
       "label": "B",
-      "abc": "fga ecA | dBG A2 | e | aga fga |"
+      "abc": "dBG A2 e | aga fga | gba gfe | aga fga |"
     },
     {
       "label": "",
-      "abc": "gba gfe | aga fga | bag a2 (3e/f/g/ | agf edc |"
+      "abc": "bag a2 (3e/f/g/ | agf edc | fed cBA | fga ecA |"
     },
     {
       "label": "",
-      "abc": "fed cBA | fga ecA | dBG A2 | e |"
+      "abc": "dBG A2 e | aga fga | gba gfe | aga fga |"
     },
     {
       "label": "",
-      "abc": "aga fga | gba gfe | aga fga | bag a2 (3e/f/g/ |"
+      "abc": "bag a2 (3e/f/g/ | agf edc | fed cBA | fga ecA |"
     },
     {
       "label": "",
-      "abc": "agf edc | fed cBA | fga ecA | dBG A2 |"
+      "abc": "dBG A2 e |"
     }
   ]
 };

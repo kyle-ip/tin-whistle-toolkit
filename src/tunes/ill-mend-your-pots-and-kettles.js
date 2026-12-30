@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "AGEG FD2 | G | .F.F.G.G .A.A.A.G | .F.A.G.E ED2G |"
+      "abc": "AGEG FD2 G | .F.F.G.G .A.A.A.G | .F.A.G.E ED2G | .F.F.G.G AA d(c/d/) |"
     },
     {
       "label": "",
-      "abc": ".F.F.G.G AA d(c/d/) | efed cA2(A/G/) | FFGG AA Hd(d/e/) | fdec Hd3 (d/e/) |"
+      "abc": "efed cA2(A/G/) | FFGG AA Hd(d/e/) | fdec Hd3 (d/e/) | fdec dA2B |"
     },
     {
       "label": "",
-      "abc": "fdec dA2B | AGEG FD2 |"
+      "abc": "AGEG FD2 G |"
     }
   ]
 };

@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 d dcB | ABA AFA | dcd eag | fdd d2 |"
+      "abc": "A2 d dcB | ABA AFA | dcd eag | fdd d2 f/g/ |"
     },
     {
       "label": "",
@@ -44,27 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 d dcB | ABA AFA | dcd eag | fdd d2 |"
+      "abc": "A2 d dcB | ABA AFA | dcd eag | fdd d2 f/g/ |"
     },
     {
       "label": "B",
-      "abc": "f/g/ | afd cBA | BGG G2 g/a/ | bge dcB |"
+      "abc": "afd cBA | BGG G2 g/a/ | bge dcB | cAA A2 A |"
     },
     {
       "label": "",
-      "abc": "cAA A2 A | A2 d dcB | ABA AFA | dcd eag |"
+      "abc": "A2 d dcB | ABA AFA | dcd eag | fdd d2 f/g/ |"
     },
     {
       "label": "",
-      "abc": "fdd d2 | f/g/ | afd cBA | BGG G2 g/a/ |"
+      "abc": "afd cBA | BGG G2 g/a/ | bge dcB | cAA A2 A |"
     },
     {
       "label": "",
-      "abc": "bge dcB | cAA A2 A | A2 d dcB | ABA AFA |"
-    },
-    {
-      "label": "",
-      "abc": "dcd eag | fdd d2 |"
+      "abc": "A2 d dcB | ABA AFA | dcd eag | fdd d2 f/g/ |"
     }
   ]
 };

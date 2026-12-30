@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gec d2 | g | fdB Bcd | ecA A2G |"
+      "abc": "gec d2 g | fdB Bcd | ecA A2G | F>AA def |"
     },
     {
       "label": "",
-      "abc": "F>AA def | gfg bag | fdB Bcd | ecA A z G |"
+      "abc": "gfg bag | fdB Bcd | ecA A z G | F>AA def |"
     },
     {
       "label": "B",
-      "abc": "F>AA def | gec d2 | e | fg/4f/e/4f fed |"
+      "abc": "gec d2 e | fg/4f/e/4f fed | faa a2f | gfg Bcd |"
     },
     {
       "label": "",
-      "abc": "faa a2f | gfg Bcd | ecA A2d | fg/4f/e/4f fed |"
+      "abc": "ecA A2d | fg/4f/e/4f fed | faa agf | gfg bag |"
     },
     {
       "label": "",
-      "abc": "faa agf | gfg bag | fdd d2 | e |"
+      "abc": "fdd d2 e | fg/4f/e/4f fed | faa a2f | gfg Bcd |"
     },
     {
       "label": "",
-      "abc": "fg/4f/e/4f fed | faa a2f | gfg Bcd | ecA A2d |"
+      "abc": "ecA A2d | fg/4f/e/4f fed | faa agf | gfg bag |"
     },
     {
       "label": "",
-      "abc": "fg/4f/e/4f fed | faa agf | gfg bag | fdd d2 |"
+      "abc": "fdd d2 e |"
     }
   ]
 };

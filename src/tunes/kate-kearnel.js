@@ -48,15 +48,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4 | D2 | D2 B,2 D2 | D2 B,2 D2 |"
+      "abc": "G4 D2 | D2 B,2 D2 | D2 B,2 D2 | G6 |"
     },
     {
       "label": "",
-      "abc": "G6 | G4 D2 | D2 B,2 D2 | D2 B,2 D2 |"
+      "abc": "G4 D2 | D2 B,2 D2 | D2 B,2 D2 | A6 |"
     },
     {
       "label": "",
-      "abc": "A6 A4 (Bd) | e3 c e2 | d2 B2 d2 | c3 A c2 |"
+      "abc": "A4 (Bd) | e3 c e2 | d2 B2 d2 | c3 A c2 |"
     },
     {
       "label": "",

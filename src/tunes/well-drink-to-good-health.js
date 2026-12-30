@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2)DDD2 | (3(ABc) | dce(c dB)AF | DCE(C DEF)G |"
+      "abc": "D2)DDD2 (3(ABc) | dce(c dB)AF | DCE(C DEF)G | A(dcd) BGED |"
     },
     {
       "label": "",
-      "abc": "A(dcd) BGED | CDEF E2(3(ABc) | (3(dcd) (ec) dBAF | DCE(C DEF)G |"
+      "abc": "CDEF E2(3(ABc) | (3(dcd) (ec) dBAF | DCE(C DEF)G | A(dcd) BGE(C |"
     },
     {
       "label": "B",
-      "abc": "A(dcd) BGE(C | D2)DDD2 | (FG) | A(Bcd) edeg |"
+      "abc": "D2)DDD2 (FG) | A(Bcd) edeg | fde(c dc)de | fde(c dB)A(F |"
     },
     {
       "label": "",
-      "abc": "fde(c dc)de | fde(c dB)A(F | E2)EEE2 (3(ABc) | (3(dcd) (ec) dBAF |"
+      "abc": "E2)EEE2 (3(ABc) | (3(dcd) (ec) dBAF | D(CEC) DEFG | A(dcd) BGE(C |"
     },
     {
       "label": "",
-      "abc": "D(CEC) DEFG | A(dcd) BGE(C | D2)DDD2 | (FG) |"
+      "abc": "D2)DDD2 (FG) | A(Bcd) edeg | fde(c dc)de | fde(c dB)A(F |"
     },
     {
       "label": "",
-      "abc": "A(Bcd) edeg | fde(c dc)de | fde(c dB)A(F | E2)EEE2 (3(ABc) |"
+      "abc": "E2)EEE2 (3(ABc) | (3(dcd) (ec) dBAF | D(CEC) DEFG | A(dcd) BGE(C |"
     },
     {
       "label": "",
-      "abc": "(3(dcd) (ec) dBAF | D(CEC) DEFG | A(dcd) BGE(C | D2)DDD2 |"
+      "abc": "D2)DDD2 (FG) |"
     }
   ]
 };

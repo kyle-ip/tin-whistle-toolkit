@@ -36,23 +36,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "gedB c2 | .GE ({F}(3(E)DE) cdef | gedB c2 | cd |"
+      "abc": "gedB c2 cd | .GE ({F}(3(E)DE) cdef | gedB c2 cd | ef({a}(3(g)fg) eaaf |"
     },
     {
       "label": "",
-      "abc": "ef({a}(3(g)fg) eaaf | gedB (cA)A2 | ef ({a}(3(g)fg) eaab | c'bag a2(gf) |"
+      "abc": "gedB (cA)A2 | ef ({a}(3(g)fg) eaab | c'bag a2(gf) | ef ({a}(3(g)fg) eaaf |"
     },
     {
       "label": "B",
-      "abc": "ef ({a}(3(g)fg) eaaf | gedB cAA2 | GE ({F}(3(E)DE) cdef | gedB c2(cd) |"
+      "abc": "gedB cAA2 | GE ({F}(3(E)DE) cdef | gedB c2(cd) | ef ({a}(3(g)fg) eaaf |"
     },
     {
       "label": "",
-      "abc": "ef ({a}(3(g)fg) eaaf | gedB (cA)A2 | ef ({a}(3(g)fg) eaab | c'bag a2ab |"
+      "abc": "gedB (cA)A2 | ef ({a}(3(g)fg) eaab | c'bag a2ab | (3(c'ba) bg agef |"
     },
     {
       "label": "",
-      "abc": "(3(c'ba) bg agef | GE ({F}(3(E)DE) cdef | gedB c2 |"
+      "abc": "GE ({F}(3(E)DE) cdef | gedB c2(cd) |"
     }
   ]
 };

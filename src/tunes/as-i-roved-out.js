@@ -36,23 +36,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "A6 | ag | e2 dB A2 E2 | G3 A B2 =g>f |"
+      "abc": "A6 ag | e2 dB A2 E2 | G3 A B2 =g>f | e2 dB A2 A2 |"
     },
     {
       "label": "",
-      "abc": "e2 dB A2 A2 | A6 | (AB) | =c2 AB ^cdef |"
+      "abc": "A6 (AB) | =c2 AB ^cdef | g2 d2 e2 (ef/g/) | a2 ab agec |"
     },
     {
       "label": "B",
-      "abc": "g2 d2 e2 (ef/g/) | a2 ab agec | d2 c2 A3 B | =c2 AB ^cdef |"
+      "abc": "d2 c2 A3 B | =c2 AB ^cdef | =g2 d2 e2 f^g | a3 b agec |"
     },
     {
       "label": "",
-      "abc": "=g2 d2 e2 f^g | a3 b agec | d6 a>g | e2 d>B A2 E2 |"
+      "abc": "d6 a>g | e2 d>B A2 E2 | G3 A B2 =g>f | e2 dB A2 A2 |"
     },
     {
       "label": "",
-      "abc": "G3 A B2 =g>f | e2 dB A2 A2 | A6 |"
+      "abc": "A6 (AB) |"
     }
   ]
 };

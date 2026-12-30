@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "{a}gec d2 | A | Add dcd | efg afd |"
+      "abc": "{a}gec d2 A | Add dcd | efg afd | Add dcd |"
     },
     {
       "label": "",
-      "abc": "Add dcd | edc d2A | Add dcd | efg aga |"
+      "abc": "edc d2A | Add dcd | efg aga | bab afd |"
     },
     {
       "label": "",
-      "abc": "bab afd | {a}gec d2 | A | dfa afd |"
+      "abc": "{a}gec d2 A | dfa afd | Bgf gec | dcd Bgd |"
     },
     {
       "label": "",
-      "abc": "Bgf gec | dcd Bgd | edc d2A | dfa afd |"
-    },
-    {
-      "label": "",
-      "abc": "Bgf gec | dAF DFA | Bec d2 | A |"
+      "abc": "edc d2A | dfa afd | Bgf gec | dAF DFA |"
     },
     {
       "label": "B",
-      "abc": "dfa afd | Bgf gec | dcd Bgd | edc d2A |"
+      "abc": "Bec d2 A | dfa afd | Bgf gec | dcd Bgd |"
     },
     {
       "label": "",
-      "abc": "dfa afd | Bgf gec | dAF DFA | Bec d2 |"
+      "abc": "edc d2A | dfa afd | Bgf gec | dAF DFA |"
     },
     {
       "label": "",
-      "abc": "B | AFA GEc d2B | AFA GFE D2(F/G/) | AFA GEa a2g |"
+      "abc": "Bec d2 | [M:9/8] B | AFA GEc d2B | AFA GFE D2(F/G/) |"
     },
     {
       "label": "",

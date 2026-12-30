@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A6 | AG | E2 AB c>dec | d2 eg f2 d2 |"
+      "abc": "A6 AG | E2 AB c>dec | d2 eg f2 d2 | edcA G2 ED |"
     },
     {
       "label": "",
-      "abc": "edcA G2 ED | E6 E^G | A2 A>B cAGE | c2 d>c BAGE |"
+      "abc": "E6 E^G | A2 A>B cAGE | c2 d>c BAGE | A^GAB GEDB, |"
     },
     {
       "label": "",
-      "abc": "A^GAB GEDB, | A,2 A,2 A,2 |"
+      "abc": "A,2 A,2 A,2 |"
     }
   ]
 };

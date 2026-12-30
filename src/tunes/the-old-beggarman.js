@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ded d2 | d | A>BA A<AB | (=c>d)c c2e |"
+      "abc": "ded d2 d | A>BA A<AB | (=c>d)c c2e | (dc).B (AB).c |"
     },
     {
       "label": "",
-      "abc": "(dc).B (AB).c | d2e f2d | A>BA Adc | BcB Be.d |"
+      "abc": "d2e f2d | A>BA Adc | BcB Be.d | cBA ABc |"
     },
     {
       "label": "B",
-      "abc": "cBA ABc | ded d2 | (d/e/) | f2f (fga) |"
+      "abc": "ded d2 (d/e/) | f2f (fga) | (agf) (e2f/g/) | a2a gfe |"
     },
     {
       "label": "",
-      "abc": "(agf) (e2f/g/) | a2a gfe | dcB (A2d/e/) | (fgf) (fga) |"
+      "abc": "dcB (A2d/e/) | (fgf) (fga) | agf efg | fed cBc |"
     },
     {
       "label": "",
-      "abc": "agf efg | fed cBc | ded d2 | (d/e/) |"
+      "abc": "ded d2 (d/e/) | f2f (fga) | (agf) (e2f/g/) | a2a gfe |"
     },
     {
       "label": "",
-      "abc": "f2f (fga) | (agf) (e2f/g/) | a2a gfe | dcB (A2d/e/) |"
+      "abc": "dcB (A2d/e/) | (fgf) (fga) | agf efg | fed cBc |"
     },
     {
       "label": "",
-      "abc": "(fgf) (fga) | agf efg | fed cBc | ded d2 |"
+      "abc": "ded d2 (d/e/) |"
     }
   ]
 };

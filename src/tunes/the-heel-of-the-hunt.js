@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "eage d2 | cd | e2 dB e2 dB | G2 AG EG G2 |"
+      "abc": "eage d2 cd | e2 dB e2 dB | G2 AG EG G2 | AGAB cBcd |"
     },
     {
       "label": "B",
-      "abc": "AGAB cBcd | eage d2 | cd | efgf ef g2 |"
+      "abc": "eage d2 cd | efgf ef g2 | eaag ea a2 | efgf ef g2 |"
     },
     {
       "label": "",
-      "abc": "eaag ea a2 | efgf ef g2 | afge d2 cd | efgf ef g2 |"
+      "abc": "afge d2 cd | efgf ef g2 | eaag ea a2 | AGAB cBcd |"
     },
     {
       "label": "",
-      "abc": "eaag ea a2 | AGAB cBcd | eage d2 |"
+      "abc": "eage d2 |"
     }
   ]
 };

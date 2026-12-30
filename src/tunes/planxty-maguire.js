@@ -56,7 +56,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "gG G |"
+      "abc": "gG Ge |"
     }
   ]
 };

@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2c2 z2 | e2 | d>^cde A3e | d>^cde A3B |"
+      "abc": "d2c2 z2 e2 | d>^cde A3e | d>^cde A3B | =c>dcA (Gc)(fe) |"
     },
     {
       "label": "B",
-      "abc": "=c>dcA (Gc)(fe) | e4 d2d2 | e>fed ABc2 | (f>g)fd Bcd2 |"
+      "abc": "e4 d2d2 | e>fed ABc2 | (f>g)fd Bcd2 | g>age cdec |"
     },
     {
       "label": "",
-      "abc": "g>age cdec | agge d2c2 | E>DC2 c>de2 | F>ED2 d>ef2 |"
+      "abc": "agge d2c2 | E>DC2 c>de2 | F>ED2 d>ef2 | G>FE2 He>~fHgf |"
     },
     {
       "label": "",
-      "abc": "G>FE2 He>~fHgf | ecfe d2c2 |"
+      "abc": "ecfe d2c2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c2A2A2 | E2 | AGAB cBcd | efec d2(ge) |"
+      "abc": "c2A2A2 E2 | AGAB cBcd | efec d2(ge) | (3ddd ge (3ddd ge |"
     },
     {
       "label": "",
-      "abc": "(3ddd ge (3ddd ge | dcBA G2G2 | AGAB cBcd | efec d2(ge) |"
+      "abc": "dcBA G2G2 | AGAB cBcd | efec d2(ge) | dBGB dedB |"
     },
     {
       "label": "B",
-      "abc": "dBGB dedB | c2A2A2 | d2 | efec d2g2 |"
+      "abc": "c2A2A2 d2 | efec d2g2 | efec d2g2 | (3ffg af dgg2 |"
     },
     {
       "label": "",
-      "abc": "efec d2g2 | (3ffg af dgg2 | (3ffg af d2(ga) | bagf efga |"
+      "abc": "(3ffg af d2(ga) | bagf efga | bagf efga | baga bagf |"
     },
     {
       "label": "",
-      "abc": "bagf efga | baga bagf | ((3e/f/e/d)ef g2(fg) | efec d2g2 |"
+      "abc": "((3e/f/e/d)ef g2(fg) | efec d2g2 | efed c2(Bc) | ABcd gfge |"
     },
     {
       "label": "",
-      "abc": "efed c2(Bc) | ABcd gfge | dcBA G2G2 | AGAB cBcd |"
+      "abc": "dcBA G2G2 | AGAB cBcd | efec d2(ge) | dBGB dedB |"
     },
     {
       "label": "",
-      "abc": "efec d2(ge) | dBGB dedB | c2A2A2 |"
+      "abc": "c2A2A2 d2 |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "({d}c>)BGG G2z | (G/2A/2) | B>ABc d>edc | db a/2g/2f/2a/2 g3(G/2A/2) |"
+      "abc": "({d}c>)BGG G2z (G/2A/2) | B>ABc d>edc | db a/2g/2f/2a/2 g3(G/2A/2) | B>ABc d2g>f |"
     },
     {
       "label": "",
-      "abc": "B>ABc d2g>f | d>edc B2cd | dggf dB({d}c)A | G>BAG F3(G/2A/2) |"
+      "abc": "d>edc B2cd | dggf dB({d}c)A | G>BAG F3(G/2A/2) | B>cdg gddB |"
     },
     {
       "label": "",
-      "abc": "B>cdg gddB | ({d}c>)BGG G2z |"
+      "abc": "({d}c>)BGG G2z |"
     }
   ]
 };

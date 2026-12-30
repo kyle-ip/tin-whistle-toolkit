@@ -36,15 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 z | (A/B/) | (cd/e/) (fg) | fe z (e/f/) |"
+      "abc": "F2 z (A/B/) | (cd/e/) (fg) | fe z (e/f/) | g(c/d/) e>d |"
     },
     {
       "label": "B",
-      "abc": "g(c/d/) e>d | c2 z (c/d/4e/4) | f>e {e2}d>c | c2 A(3F/A/c/ |"
+      "abc": "c2 z (c/d/4e/4) | f>e {e2}d>c | c2 A(3F/A/c/ | d2 G>A |"
     },
     {
       "label": "",
-      "abc": "d2 G>A | F3 |"
+      "abc": "F3 |"
     }
   ]
 };

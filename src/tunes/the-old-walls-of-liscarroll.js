@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | A | DFF DGG | EFF DEE |"
+      "abc": "FDD D2 A | DFF DGG | EFF DEE | DFF GEA |"
     },
     {
       "label": "",
-      "abc": "DFF GEA | FDD D2 E | DFF GFG | A/2B/2cA fed |"
+      "abc": "FDD D2 E | DFF GFG | A/2B/2cA fed | ecA GFE |"
     },
     {
       "label": "",
-      "abc": "ecA GFE | FDD D2 | A | cBc dfd |"
+      "abc": "FDD D2 A | cBc dfd | ecA AGE | cBc dcA |"
     },
     {
       "label": "",
-      "abc": "ecA AGE | cBc dcA | AGE GAB | cBc dcd |"
+      "abc": "AGE GAB | cBc dcd | efg fed | ecA GFE |"
     },
     {
       "label": "",
-      "abc": "efg fed | ecA GFE | FDD D2 | A |"
+      "abc": "FDD D2 A | cBc dfd | ecA AGE | cBc dcA |"
     },
     {
       "label": "",
-      "abc": "cBc dfd | ecA AGE | cBc dcA | AGE GAB |"
-    },
-    {
-      "label": "",
-      "abc": "cBc dcd | efg fed | ecA GFE | FDD D2 |"
+      "abc": "AGE GAB | cBc dcd | efg fed | ecA GFE |"
     },
     {
       "label": "B",
-      "abc": "A | dcd AGF | EDE GFE | dcd AFA |"
+      "abc": "FDD D2 A | dcd AGF | EDE GFE | dcd AFA |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | A | dcd AGF | EDE GFE |"
+      "abc": "FDD D2 A | dcd AGF | EDE GFE | dcd AFA |"
     },
     {
       "label": "",
-      "abc": "dcd AFA | GFE D2 A | dcd AGF | E/2F/2GE fed |"
+      "abc": "GFE D2 A | dcd AGF | E/2F/2GE fed | ecA GFE |"
     },
     {
       "label": "",
-      "abc": "ecA GFE | FDD D2 | A | dFF AFF |"
+      "abc": "FDD D2 A | dFF AFF | dFF AGF | GEE cEE |"
     },
     {
       "label": "",
-      "abc": "dFF AGF | GEE cEE | GBA GFE | dFF AFF |"
+      "abc": "GBA GFE | dFF AFF | A/2B/2de fed | ecA GFE |"
     },
     {
       "label": "",
-      "abc": "A/2B/2de fed | ecA GFE | FDD D2 | A |"
+      "abc": "FDD D2 A | dFF AFF | dFF AGF | GEE cEE |"
     },
     {
       "label": "",
-      "abc": "dFF AFF | dFF AGF | GEE cEE | GBA GFE |"
+      "abc": "GBA GFE | dFF AFF | A/2B/2de fed | ecA GFE |"
     },
     {
       "label": "",
-      "abc": "dFF AFF | A/2B/2de fed | ecA GFE | FDD D2 |"
+      "abc": "FDD D2 |"
     }
   ]
 };

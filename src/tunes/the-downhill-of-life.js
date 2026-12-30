@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | ((3d/e/f) | gGD G>AB | def g2f/e/ |"
+      "abc": "G3 G2 d | ((3d/e/f) | gGD G>AB | def g2f/e/ |"
     },
     {
       "label": "",
@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "ded BGA | G3 G2 | d | dBG gfg |"
+      "abc": "ded BGA | G3 G2 d | dBG gfg | afd g2b/a/ |"
     },
     {
       "label": "",
-      "abc": "afd g2b/a/ | gfe dBG | A3- A2 B/c/ | dBG gfg |"
+      "abc": "gfe dBG | A3- A2 B/c/ | dBG gfg | afd g2f/e/ |"
     },
     {
       "label": "",
-      "abc": "afd g2f/e/ | dBG DEF | G3 G2 | d |"
+      "abc": "dBG DEF | G3 G2 d | dBG gfg | afd g2b/a/ |"
     },
     {
       "label": "",
-      "abc": "dBG gfg | afd g2b/a/ | gfe dBG | A3- A2 B/c/ |"
+      "abc": "gfe dBG | A3- A2 B/c/ | dBG gfg | afd g2f/e/ |"
     },
     {
       "label": "",
-      "abc": "dBG gfg | afd g2f/e/ | dBG DEF | G3 G2 |"
+      "abc": "dBG DEF | G3 G2 d |"
     }
   ]
 };

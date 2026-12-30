@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": ".D(.DC).B,2 (B,/C/) | DGG G2 ^F | DGG G2 |"
+      "abc": ".D(.DC).B,2 (B,/C/) | DGG G2 ^F | DGG G2 ^F |"
     }
   ]
 };

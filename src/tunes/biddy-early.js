@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c2A2A2 | (3(GAB) | c2(cB) cdeg | d(edB) GABd |"
+      "abc": "c2A2A2 (3(GAB) | c2(cB) cdeg | d(edB) GABd | cA (3AAA (ec)A(c |"
     },
     {
       "label": "",
-      "abc": "cA (3AAA (ec)A(c | d)cBA GABd | c2(cA) cde(g | d)ed(B GA)Bd |"
+      "abc": "d)cBA GABd | c2(cA) cde(g | d)ed(B GA)Bd | cBA(g ed)cB |"
     },
     {
       "label": "B",
-      "abc": "cBA(g ed)cB | c2A2A2 | (ef) | g(fga)ged(c |"
+      "abc": "c2A2A2 (ef) | g(fga)ged(c | B)cdB GABd | a(gab) age(a |"
     },
     {
       "label": "",
-      "abc": "B)cdB GABd | a(gab) age(a | ge)d(e cd)ef | gea(f ged)B |"
+      "abc": "ge)d(e cd)ef | gea(f ged)B | cBA(B cd)ea | g(fge) dfed |"
     },
     {
       "label": "",
-      "abc": "cBA(B cd)ea | g(fge) dfed | c2A2A2 | (ef) |"
+      "abc": "c2A2A2 (ef) | g(fga)ged(c | B)cdB GABd | a(gab) age(a |"
     },
     {
       "label": "",
-      "abc": "g(fga)ged(c | B)cdB GABd | a(gab) age(a | ge)d(e cd)ef |"
+      "abc": "ge)d(e cd)ef | gea(f ged)B | cBA(B cd)ea | g(fge) dfed |"
     },
     {
       "label": "",
-      "abc": "gea(f ged)B | cBA(B cd)ea | g(fge) dfed | c2A2A2 |"
+      "abc": "c2A2A2 (ef) |"
     }
   ]
 };

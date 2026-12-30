@@ -36,27 +36,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "cBAc B2 | BA | FBBA BABd | cBAf ecBA |"
+      "abc": "cBAc B2 BA | FBBA BABd | cBAf ecBA | FB ({c}B)A B2(Bd) |"
     },
     {
       "label": "",
-      "abc": "FB ({c}B)A B2(Bd) | cBAc B2 | (Bc) | d2(dc) dfed |"
+      "abc": "cBAc B2 (Bc) | d2(dc) dfed | cAeg faec | d2(dc) defb |"
     },
     {
       "label": "B",
-      "abc": "cAeg faec | d2(dc) defb | afec B2(Bc) | dcdc dfed |"
+      "abc": "afec B2(Bc) | dcdc dfed | cAeg faec | dcBc defb |"
     },
     {
       "label": "",
-      "abc": "cAeg faec | dcBc defb | afec B2 | (Bc) |"
+      "abc": "afec B2 (Bc) | d>B (3(BBB) bafb | afec ABce | d>B (3(BBB) bafb |"
     },
     {
       "label": "",
-      "abc": "d>B (3(BBB) bafb | afec ABce | d>B (3(BBB) bafb | afec B2(de) |"
+      "abc": "afec B2(de) | fbbc' bafb | afec ABce | dcBc defb |"
     },
     {
       "label": "",
-      "abc": "fbbc' bafb | afec ABce | dcBc defb | afec dBcA |"
+      "abc": "afec dBcA |"
     }
   ]
 };

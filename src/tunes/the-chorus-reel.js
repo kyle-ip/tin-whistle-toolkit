@@ -36,39 +36,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3EFE =cAG2 | (dB) | A>D (3DDD AGFG | A>D (3DDD D2dB |"
+      "abc": "(3EFE =cAG2 (dB) | A>D (3DDD AGFG | A>D (3DDD D2dB | A>D (3DDD AGFG |"
     },
     {
       "label": "",
-      "abc": "A>D (3DDD AGFG | (3EFE =cAG2 | (FE) | DddB ABAF |"
+      "abc": "(3EFE =cAG2 (FE) | DddB ABAF | DddB A2(FE) | DddB ABAF |"
     },
     {
       "label": "",
-      "abc": "DddB A2(FE) | DddB ABAF | (3EFE =cA G2(FE) | DddB ABAF |"
-    },
-    {
-      "label": "",
-      "abc": "DddB A2(Bc) | dBcA BGAF | (3EFE =cAG2 | (eg) |"
+      "abc": "(3EFE =cA G2(FE) | DddB ABAF | DddB A2(Bc) | dBcA BGAF |"
     },
     {
       "label": "B",
-      "abc": "(3fgf dg (3fgf dg | (3fgf df gbag | (3fgf dg (3fgf df | edef gfge |"
+      "abc": "(3EFE =cAG2 (eg) | (3fgf dg (3fgf dg | (3fgf df gbag | (3fgf dg (3fgf df |"
     },
     {
       "label": "",
-      "abc": "(eg) | (3fgf dg (3fgf dg | (3fgf df gbag | (3fgf dg (3fgf df |"
+      "abc": "edef gfge | (eg) | (3fgf dg (3fgf dg | (3fgf df gbag |"
     },
     {
       "label": "",
-      "abc": "edef g2 | z (g | f)dec dcdB | AFDF A2(Bc) |"
+      "abc": "(3fgf dg (3fgf df | edef g2 z (g | f)dec dcdB | AFDF A2(Bc) |"
     },
     {
       "label": "",
-      "abc": "dBcA BGAF | (3EFE =cAG2 | z (g | f)dec dcdB |"
+      "abc": "dBcA BGAF | (3EFE =cAG2 z (g | f)dec dcdB | AFDF A2(Bc) |"
     },
     {
       "label": "",
-      "abc": "AFDF A2(Bc) | dBcA BGAF | (3EFE =cAG2 |"
+      "abc": "dBcA BGAF | (3EFE =cAG2 z (g |"
     }
   ]
 };

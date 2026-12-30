@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B G G G2 | e | d c B B A G | B d B A2 B |"
-    },
-    {
-      "label": "",
-      "abc": "G E D G2 A | B A B G E D | d c B B A G | B d B A2 B |"
+      "abc": "B G G G2 e | d c B B A G | B d B A2 B | G E D G2 A |"
     },
     {
       "label": "B",
-      "abc": "G E D G2 A | B G G G2 | d | e f e e d B |"
+      "abc": "B A B G E D | d c B B A G | B d B A2 B | G E D G2 A |"
     },
     {
       "label": "",
-      "abc": "e f e f d B | d e d d B d | g f e d B A | G F G A G A |"
-    },
-    {
-      "label": "",
-      "abc": "B c B B2 A | G E D G2 A | B G G G2 | d |"
-    },
-    {
-      "label": "",
-      "abc": "e f e e d B | e f e f d B | d e d d B d | g f e d B A |"
+      "abc": "B G G G2 d | e f e e d B | e f e f d B | d e d d B d |"
     },
     {
       "label": "C",
-      "abc": "G F G A G A | B c B B2 A | G E D G2 A | B G G G2 |"
+      "abc": "g f e d B A | G F G A G A | B c B B2 A | G E D G2 A |"
+    },
+    {
+      "label": "",
+      "abc": "B G G G2 d | e f e e d B | e f e f d B | d e d d B d |"
+    },
+    {
+      "label": "",
+      "abc": "g f e d B A | G F G A G A | B c B B2 A | G E D G2 A |"
+    },
+    {
+      "label": "",
+      "abc": "B G G G2 d |"
     }
   ]
 };

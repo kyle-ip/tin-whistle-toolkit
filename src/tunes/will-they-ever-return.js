@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2D2 D2 | A>F | (GFD).C D2((3ABc) | (dcA).G A2((3ABc) |"
+      "abc": "F2D2 D2 A>F | (GFD).C D2((3ABc) | (dcA).G A2((3ABc) | (dcAF) (G2EG) |"
     },
     {
       "label": "B",
-      "abc": "(dcAF) (G2EG) | F2D2 D2 | A2 | (d3e) (f2ec) |"
+      "abc": "F2D2 D2 A2 | (d3e) (f2ec) | (dcAF) (GFDE) | (FGAB) (c2Bc) |"
     },
     {
       "label": "",
-      "abc": "(dcAF) (GFDE) | (FGAB) (c2Bc) | A6 ((3ABc) | .d.c.A.G A2(FA) |"
+      "abc": "A6 ((3ABc) | .d.c.A.G A2(FA) | .G.F.D.B, C2(DE) | F3E D2D2 |"
     },
     {
       "label": "",
-      "abc": ".G.F.D.B, C2(DE) | F3E D2D2 | D4- .D2 |"
+      "abc": "D4- .D2 |"
     }
   ]
 };

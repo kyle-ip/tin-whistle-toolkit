@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 D2 D4 | (D>E) | (FEFG) (A3 =B) c2 (c>_B) | A2 (A>G) (E3 D) (C3 D) |"
+      "abc": "D2 D2 D4 z2 (D>E) | (D>E) | (FEFG) (A3 =B) c2 (c>_B) | A2 (A>G) (E3 D) (C3 D) |"
     },
     {
       "label": "",
-      "abc": ".E(c=Bc) (A3 G) (E2 G>E) | D2 D2 D4 | A2 | (d^cde) (f3 d) (e2 a2) |"
+      "abc": ".E(c=Bc) (A3 G) (E2 G>E) | D2 D2 D4 z2 (D>E) | A2 | (d^cde) (f3 d) (e2 a2) |"
     },
     {
       "label": "",
@@ -48,35 +48,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(cdc).A (G3 E) (C3 D) | .E(c=Bc) (A3 G) (E2 G>E) | D2 D2 D6 | A2 |"
+      "abc": "(cdc).A (G3 E) (C3 D) | .E(c=Bc) (A3 G) (E2 G>E) | D2 D2 D6 A2 | (d^cde) (f3 d) (e2 a2) |"
     },
     {
       "label": "",
-      "abc": "(d^cde) (f3 d) (e2 a2) | (ge^ce) (d3 =c) A2 z2 | (d^cde) (f3 d) (e2 a2) | (aged) (d3 e) (d3 e) |"
-    },
-    {
-      "label": "",
-      "abc": "(fgf).e d3 c A3 B | (cdc).A (G3 E) (C3 D) | .E(c=Bc) (A3 G) (E2 G>E) | D2 D2 D6 |"
+      "abc": "(ge^ce) (d3 =c) A2 z2 | (d^cde) (f3 d) (e2 a2) | (aged) (d3 e) (d3 e) | (fgf).e d3 c A3 B |"
     },
     {
       "label": "B",
-      "abc": "D>E | (FEFG) (A3 =B) c2 (Bc) | d2 (A>G) (G3 E) (C3 D) | (E>D(3EFG) (A3 G) (C2 G>E) |"
+      "abc": "(cdc).A (G3 E) (C3 D) | .E(c=Bc) (A3 G) (E2 G>E) | D2 D2 D6 D>E | (FEFG) (A3 =B) c2 (Bc) |"
     },
     {
       "label": "",
-      "abc": "D2 D2 D4 z2 (D>E) | (FEFG) A3 =B c2 (3cde | A3 ^F G3 E A,3 D | (E>D(3EFG) (A3 G) (E2 G>E) |"
+      "abc": "d2 (A>G) (G3 E) (C3 D) | (E>D(3EFG) (A3 G) (C2 G>E) | D2 D2 D4 z2 (D>E) | (FEFG) A3 =B c2 (3cde |"
     },
     {
       "label": "",
-      "abc": "D2 D2 D4 z2 | D>E | (FEFG) (A3 =B) c2 (Bc) | d2 (A>G) (G3 E) (C3 D) |"
+      "abc": "A3 ^F G3 E A,3 D | (E>D(3EFG) (A3 G) (E2 G>E) | D2 D2 D4 z2 D>E | (FEFG) (A3 =B) c2 (Bc) |"
     },
     {
       "label": "",
-      "abc": "(E>D(3EFG) (A3 G) (C2 G>E) | D2 D2 D4 z2 (D>E) | (FEFG) A3 =B c2 (3cde | A3 ^F G3 E A,3 D |"
+      "abc": "d2 (A>G) (G3 E) (C3 D) | (E>D(3EFG) (A3 G) (C2 G>E) | D2 D2 D4 z2 (D>E) | (FEFG) A3 =B c2 (3cde |"
     },
     {
       "label": "",
-      "abc": "(E>D(3EFG) (A3 G) (E2 G>E) | D2 D2 D4 z2 | (3A=B^c | .d.^c.d.e f3 d e3 a |"
+      "abc": "A3 ^F G3 E A,3 D | (E>D(3EFG) (A3 G) (E2 G>E) | D2 D2 D4 z2 (3A=B^c | .d.^c.d.e f3 d e3 a |"
     },
     {
       "label": "",
@@ -84,7 +80,7 @@ export default {
     },
     {
       "label": "",
-      "abc": ".d.e.d.c .A.B.A.G .E.D.C.D | (.ED(3EFG) .A.B.A.G .E2 G>E | D2 D2 D6 |"
+      "abc": ".d.e.d.c .A.B.A.G .E.D.C.D | (.ED(3EFG) .A.B.A.G .E2 G>E | D2 D2 D6 D>E |"
     }
   ]
 };

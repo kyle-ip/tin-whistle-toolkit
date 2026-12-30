@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 H | (A/G/) | FGA Afe | dBB B2(A/G/) |"
+      "abc": "fdd d2 H (A/G/) | FGA Afe | dBB B2(A/G/) | FGA Ade |"
     },
     {
       "label": "",
-      "abc": "FGA Ade | fdd d2(A/G/) | FGA Afe | dBB B2 (A/G/) |"
+      "abc": "fdd d2(A/G/) | FGA Afe | dBB B2 (A/G/) | FGA Aag |"
     },
     {
       "label": "B",
-      "abc": "FGA Aag | fdd d2 H | (d/e/) | fef afe |"
+      "abc": "fdd d2 H (d/e/) | fef afe | dBc d2(d/e/) | fgf ede |"
     },
     {
       "label": "",
-      "abc": "dBc d2(d/e/) | fgf ede | fdB B2 (d/e/) | fef afe |"
+      "abc": "fdB B2 (d/e/) | fef afe | dBc d2 (d/e/) | faf ede |"
     },
     {
       "label": "",
-      "abc": "dBc d2 (d/e/) | faf ede | fdB B2 | (d/e/) |"
+      "abc": "fdB B2 (d/e/) | fef afe | dBc d2(d/e/) | fgf ede |"
     },
     {
       "label": "",
-      "abc": "fef afe | dBc d2(d/e/) | fgf ede | fdB B2 (d/e/) |"
+      "abc": "fdB B2 (d/e/) | fef afe | dBc d2 (d/e/) | faf ede |"
     },
     {
       "label": "",
-      "abc": "fef afe | dBc d2 (d/e/) | faf ede | fdB B2 |"
+      "abc": "fdB B2 (d/e/) |"
     }
   ]
 };

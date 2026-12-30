@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3- A2 | (e/d/) | c2 A d2 B | G2 A Bde |"
+      "abc": "A3- A2 (e/d/) | c2 A d2 B | G2 A Bde | f>ed c2 d |"
     },
     {
       "label": "",
-      "abc": "f>ed c2 d | e3- e2 (e/d/) | c2 A d2 B | G2 A Bde |"
+      "abc": "e3- e2 (e/d/) | c2 A d2 B | G2 A Bde | f>ed B2 A |"
     },
     {
       "label": "B",
-      "abc": "f>ed B2 A | A3- A2 | d | efg a2 f |"
+      "abc": "A3- A2 d | efg a2 f | g2 e fec | efg f2 d |"
     },
     {
       "label": "",
-      "abc": "g2 e fec | efg f2 d | e3- e2 (e/d/) | c2 A d2 B |"
+      "abc": "e3- e2 (e/d/) | c2 A d2 B | G2 A Bde | f>ed B2 A |"
     },
     {
       "label": "",
-      "abc": "G2 A Bde | f>ed B2 A | A3- A2 | d |"
+      "abc": "A3- A2 d | efg a2 f | g2 e fec | efg f2 d |"
     },
     {
       "label": "",
-      "abc": "efg a2 f | g2 e fec | efg f2 d | e3- e2 (e/d/) |"
+      "abc": "e3- e2 (e/d/) | c2 A d2 B | G2 A Bde | f>ed B2 A |"
     },
     {
       "label": "",
-      "abc": "c2 A d2 B | G2 A Bde | f>ed B2 A | A3- A2 |"
+      "abc": "A3- A2 d |"
     }
   ]
 };

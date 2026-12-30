@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G6 | ((3GAG) | .^F2.G2 =f2e2 | d6 ((3GAG) |"
+      "abc": "G6 ((3GAG) | .^F2.G2 =f2e2 | d6 ((3GAG) | ^F2G2 =f2e2 |"
     },
     {
       "label": "",
-      "abc": "^F2G2 =f2e2 | d6 ((3GAG) | ^F2G2 c2e2 | (a4 gfed) |"
+      "abc": "d6 ((3GAG) | ^F2G2 c2e2 | (a4 gfed) | (fe)(Bc) (ed)(AB) |"
     },
     {
       "label": "",
-      "abc": "(fe)(Bc) (ed)(AB) | c6 |"
+      "abc": "c6 |"
     }
   ]
 };

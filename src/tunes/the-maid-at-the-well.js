@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | A | GED DED | GEG c2e |"
+      "abc": "BGG G2 A | GED DED | GEG c2e | dcB AGA |"
     },
     {
       "label": "",
-      "abc": "dcB AGA | BAG E2A | GED DED | GDG c2e |"
+      "abc": "BAG E2A | GED DED | GDG c2e | dcB AGA |"
     },
     {
       "label": "B",
-      "abc": "dcB AGA | BGG G2 | d | gdd edd |"
+      "abc": "BGG G2 d | gdd edd | gdB c2e | dcB AGA |"
     },
     {
       "label": "",
-      "abc": "gdB c2e | dcB AGA | BAG E2d | gdd edd |"
+      "abc": "BAG E2d | gdd edd | gdB c2e | dcB AGA |"
     },
     {
       "label": "",
-      "abc": "gdB c2e | dcB AGA | BGG G2 | d |"
+      "abc": "BGG G2 d | gdd edd | gdB c2e | dcB AGA |"
     },
     {
       "label": "",
-      "abc": "gdd edd | gdB c2e | dcB AGA | BAG E2d |"
+      "abc": "BAG E2d | gdd edd | gdB c2e | dcB AGA |"
     },
     {
       "label": "",
-      "abc": "gdd edd | gdB c2e | dcB AGA | BGG G2 |"
+      "abc": "BGG G2 d |"
     }
   ]
 };

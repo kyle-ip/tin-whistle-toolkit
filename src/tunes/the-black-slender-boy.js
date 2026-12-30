@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 | (G/2A/2 Bc) | (d/4c/4B/4c/4d/4e/4f/4g/4) (fdc>B) | {B}(AG/2F/2) (GDGA) |"
+      "abc": "G3 (G/2A/2 Bc) | (d/4c/4B/4c/4d/4e/4f/4g/4) (fdc>B) | {B}(AG/2F/2) (GDGA) | B-~d (c/2A/2G/2F/2) A>-G |"
     },
     {
       "label": "B",
-      "abc": "B-~d (c/2A/2G/2F/2) A>-G | G3 | (de/2f/2) ga | b2 ag b3/4-a/4a/2-g/2 |"
+      "abc": "G3 (G/2A/2 Bc) | (de/2f/2) ga | b2 ag b3/4-a/4a/2-g/2 | f-d (de/2f/2) g>-a |"
     },
     {
       "label": "",
-      "abc": "f-d (de/2f/2) g>-a | b2 (agba) | ~a3 (a/2g/2 fd) | (f/2g/2a/2g/2) f-d c-B |"
+      "abc": "b2 (agba) | ~a3 (a/2g/2 fd) | (f/2g/2a/2g/2) f-d c-B | (B3/4A/4G/2F/2) (GDGA) |"
     },
     {
       "label": "",
-      "abc": "(B3/4A/4G/2F/2) (GDGA) | B-~d (c/2A/2G/2F/2) A>-G | G3 |"
+      "abc": "B-~d (c/2A/2G/2F/2) A>-G | G3 |"
     }
   ]
 };

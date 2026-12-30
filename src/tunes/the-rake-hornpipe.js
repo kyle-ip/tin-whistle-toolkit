@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3gfg (3agf g d B G | (3Bcd g d c A F G | A G {/A}G F \"^@b\"G2 :|"
+      "abc": "(3gfg (3agf g d B G | (3Bcd g d c A F G | A G {/A}G F \"^@b\"G2 : |"
     },
     {
       "label": "B",
@@ -64,7 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3Bcd g d c A F G | A G {/A}G F G2 z2 | (3gab a b g d g z |]"
+      "abc": "(3Bcd g d c A F G | A G {/A}G F G2 z2 | (3gab a b g d g z |"
     }
   ]
 };

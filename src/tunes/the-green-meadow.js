@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFA (3B/c/B/ A/B/ | A | def AFA | DED AFA |"
+      "abc": "EFA (3B/c/B/ A/B/ A | def AFA | DED AFA | def AFA |"
     },
     {
       "label": "",
-      "abc": "def AFA | EFA (3B/c/B/ A/B/A | def AFA | DED AFA |"
+      "abc": "EFA (3B/c/B/ A/B/A | def AFA | DED AFA | dcB AGF |"
     },
     {
       "label": "B",
-      "abc": "dcB AGF | EFA (3B/c/B/ A/B/ | A | Add fdB |"
+      "abc": "EFA (3B/c/B/ A/B/ A | Add fdB | cBc ecA | Add fdB |"
     },
     {
       "label": "",
-      "abc": "cBc ecA | Add fdB | AFA {A}B2A | Add fdB |"
+      "abc": "AFA {A}B2A | Add fdB | cBc efg | fdB AGF |"
     },
     {
       "label": "",
-      "abc": "cBc efg | fdB AGF | EFA B2 | A |"
+      "abc": "EFA B2 A | Add fdB | cBc ecA | Add fdB |"
     },
     {
       "label": "",
-      "abc": "Add fdB | cBc ecA | Add fdB | AFA {A}B2A |"
+      "abc": "AFA {A}B2A | Aff fed | cee efg | fdB AGF |"
     },
     {
       "label": "",
-      "abc": "Aff fed | cee efg | fdB AGF | EFA B2 |"
+      "abc": "EFA B2 |"
     }
   ]
 };

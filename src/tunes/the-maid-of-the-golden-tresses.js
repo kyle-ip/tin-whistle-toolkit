@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(D3 D2) | A | d2 (e/2d/2) cde | f>gf e2 A |"
+      "abc": "(D3 D2) A | d2 (e/2d/2) cde | f>gf e2 A | .B.A.G .F.G.A |"
     },
     {
       "label": "",
-      "abc": ".B.A.G .F.G.A | (c>de/2c/2) A2 A | d>ed cde | fgf e2 A |"
+      "abc": "(c>de/2c/2) A2 A | d>ed cde | fgf e2 A | .A.F.A .G.F.E |"
     },
     {
       "label": "B",
-      "abc": ".A.F.A .G.F.E | (D3 D2) | E | F (F/2G/2) (A/2B/2) .c.A.A |"
+      "abc": "(D3 D2) E | F (F/2G/2) (A/2B/2) .c.A.A | .B.G.G .c.A.A | F (F/2G/2) (A/2B/2) cAc |"
     },
     {
       "label": "",
-      "abc": ".B.G.G .c.A.A | F (F/2G/2) (A/2B/2) cAc | dec f2 E | F (F/2G/2) (A/2B/2) cAc |"
+      "abc": "dec f2 E | F (F/2G/2) (A/2B/2) cAc | dgf {f}e2 d | .c.A.F {A}.G.F.E |"
     },
     {
       "label": "",
-      "abc": "dgf {f}e2 d | .c.A.F {A}.G.F.E | (D3 D2) | E |"
+      "abc": "(D3 D2) E | F (F/2G/2) (A/2B/2) .c.A.A | .B.G.G .c.A.A | F (F/2G/2) (A/2B/2) cAc |"
     },
     {
       "label": "",
-      "abc": "F (F/2G/2) (A/2B/2) .c.A.A | .B.G.G .c.A.A | F (F/2G/2) (A/2B/2) cAc | dec f2 E |"
+      "abc": "dec f2 E | F (F/2G/2) (A/2B/2) cAc | dgf {f}e2 d | .c.A.F {A}.G.F.E |"
     },
     {
       "label": "",
-      "abc": "F (F/2G/2) (A/2B/2) cAc | dgf {f}e2 d | .c.A.F {A}.G.F.E | (D3 D2) |"
+      "abc": "(D3 D2) E |"
     }
   ]
 };

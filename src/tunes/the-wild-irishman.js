@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3 d2 | A | d2 e f2 d | g2 e f2 d |"
+      "abc": "d3 d2 A | d2 e f2 d | g2 e f2 d | d2 e fed |"
     },
     {
       "label": "",
-      "abc": "d2 e fed | c2 d e3 | d2 e f2 d | g2 e f2 d |"
+      "abc": "c2 d e3 | d2 e f2 d | g2 e f2 d | fga gec |"
     },
     {
       "label": "B",
-      "abc": "fga gec | d3 d2 | g | fed c2 A |"
+      "abc": "d3 d2 g | fed c2 A | ABA c2 A | fed c2 A |"
     },
     {
       "label": "",
-      "abc": "ABA c2 A | fed c2 A | c3 e3 | fed c2 A |"
+      "abc": "c3 e3 | fed c2 A | ABA c2 A | fga gec |"
     },
     {
       "label": "",
-      "abc": "ABA c2 A | fga gec | d3 d2 | g |"
+      "abc": "d3 d2 g | fed c2 A | ABA c2 A | fed c2 A |"
     },
     {
       "label": "",
-      "abc": "fed c2 A | ABA c2 A | fed c2 A | c3 e3 |"
+      "abc": "c3 e3 | fed c2 A | ABA c2 A | fga gec |"
     },
     {
       "label": "",
-      "abc": "fed c2 A | ABA c2 A | fga gec | d3 d2 |"
+      "abc": "d3 d2 g |"
     }
   ]
 };

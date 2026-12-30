@@ -44,59 +44,59 @@ export default {
     },
     {
       "label": "",
-      "abc": "g4 | (B>A) | G2 A2 B2 | g2 a2 b2 |"
+      "abc": "g4 (B>A) | G2 A2 B2 | g2 a2 b2 | a2 (gf)(ed) |"
     },
     {
       "label": "",
-      "abc": "a2 (gf)(ed) | g4 (g>f) | e2 (ge) (dB) | (d>e) (dc) (BA) |"
+      "abc": "g4 (g>f) | e2 (ge) (dB) | (d>e) (dc) (BA) | B6 |"
     },
     {
       "label": "",
-      "abc": "B6 | {GBd}g4 g2 | e2 (ge) (dB) | (d>e) (dc) (BA) |"
+      "abc": "{GBd}g4 g2 | e2 (ge) (dB) | (d>e) (dc) (BA) | G6 |"
     },
     {
       "label": "",
-      "abc": "G6 | g4 | (g>a) | b2 (bg) (fg) |"
+      "abc": "g4 (g>a) | b2 (bg) (fg) | a2 (gf) (ed) | (defg) a2 |"
     },
     {
       "label": "",
-      "abc": "a2 (gf) (ed) | (defg) a2 | b2 g3 f | ef g3 f |"
+      "abc": "b2 g3 f | ef g3 f | {f}(ed) {d}(cB) {B}(AG) | A6 |"
     },
     {
       "label": "B",
-      "abc": "{f}(ed) {d}(cB) {B}(AG) | A6 | A3 (d/c/) (BA) | G2 A2 B2 |"
+      "abc": "A3 (d/c/) (BA) | G2 A2 B2 | g2 a2 b2 | a2 (gf) (ed) |"
     },
     {
       "label": "",
-      "abc": "g2 a2 b2 | a2 (gf) (ed) | g4 g>f | e2 (ge) (dB) |"
+      "abc": "g4 g>f | e2 (ge) (dB) | (d>e) (dc) (BA) | B6 |"
     },
     {
       "label": "",
-      "abc": "(d>e) (dc) (BA) | B6 | {GBd}g4 g2 | e2 (ge) (dB) |"
+      "abc": "{GBd}g4 g2 | e2 (ge) (dB) | (d>e) (dc) (BA) | G6 |"
     },
     {
       "label": "",
-      "abc": "(d>e) (dc) (BA) | G6 | Hg4 | (g>a) |"
+      "abc": "Hg4 (g>a) | b2 (bg) (fg) | a2 (gf) (ed) | (defg) a2 |"
     },
     {
       "label": "",
-      "abc": "b2 (bg) (fg) | a2 (gf) (ed) | (defg) a2 | b2 g3 f |"
+      "abc": "b2 g3 f | ef g3 f | {f}(ed) {d}(cB) {B}(AG) | A6 |"
     },
     {
       "label": "",
-      "abc": "ef g3 f | {f}(ed) {d}(cB) {B}(AG) | A6 | A3 (d/c/) (BA) |"
+      "abc": "A3 (d/c/) (BA) | G2 A2 B2 | g2 a2 b2 | a2 (gf) (ed) |"
     },
     {
       "label": "",
-      "abc": "G2 A2 B2 | g2 a2 b2 | a2 (gf) (ed) | g4 g>f |"
+      "abc": "g4 g>f | e2 (ge) (dB) | (d>e) (dc) (BA) | B6 |"
     },
     {
       "label": "",
-      "abc": "e2 (ge) (dB) | (d>e) (dc) (BA) | B6 | {GBd}g4 g2 |"
+      "abc": "{GBd}g4 g2 | e2 (ge) (dB) | (d>e) (dc) (BA) | G6 |"
     },
     {
       "label": "",
-      "abc": "e2 (ge) (dB) | (d>e) (dc) (BA) | G6 | Hg4 |"
+      "abc": "Hg4 (g>a) |"
     }
   ]
 };

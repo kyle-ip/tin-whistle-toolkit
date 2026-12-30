@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | GAG BAG | Bcd efg |"
+      "abc": "G3 G2 D | GAG BAG | Bcd efg | dBG GAB |"
     },
     {
       "label": "",
-      "abc": "dBG GAB | E3-E2 D | GAG BAG | Bcd efg |"
-    },
-    {
-      "label": "",
-      "abc": "dBG AGA | G3 G2 | B/2c/2 | dBd dBd |"
+      "abc": "E3-E2 D | GAG BAG | Bcd efg | dBG AGA |"
     },
     {
       "label": "B",
-      "abc": "g2 e g2 e | dBG GAB | E3-E2 D | GAG BAG |"
+      "abc": "G3 G2 B/2c/2 | dBd dBd | g2 e g2 e | dBG GAB |"
     },
     {
       "label": "",
-      "abc": "Bcd efg | 1dBG AGA | G3 G2 | B/2c/2 |"
+      "abc": "E3-E2 D | GAG BAG | Bcd efg | 1dBG AGA |"
     },
     {
       "label": "",
-      "abc": "dBd dBd | g2 e g2 e | dBG GAB | E3-E2 D |"
+      "abc": "G3 G2 B/2c/2 | dBd dBd | g2 e g2 e | dBG GAB |"
     },
     {
       "label": "",
-      "abc": "GAG BAG | Bcd efg | 1dBG AGA | G3 G2 |"
+      "abc": "E3-E2 D | GAG BAG | Bcd efg | 1dBG AGA |"
     },
     {
       "label": "",
-      "abc": "2baf agf | g3 g2 |"
+      "abc": "G3 G2 B/2c/2 | 2baf agf | g3 g2 |"
     }
   ]
 };

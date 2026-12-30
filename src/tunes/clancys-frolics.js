@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "g)ec d2 | A | dff fe(c | d)BB (Bc)d |"
+      "abc": "g)ec d2 A | dff fe(c | d)BB (Bc)d | cAA eAA |"
     },
     {
       "label": "",
-      "abc": "cAA eAA | cAA ABc | (dcd) ge(c | d)BB (Bc)d |"
+      "abc": "cAA ABc | (dcd) ge(c | d)BB (Bc)d | dfa df(a |"
     },
     {
       "label": "B",
-      "abc": "dfa df(a | g)ec d2 | A | ((3d/e/d/cd) fed |"
+      "abc": "g)ec d2 A | ((3d/e/d/cd) fed | (f/g/a)(f g)ec | ((3d/e/d/cd) fed |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)(f g)ec | ((3d/e/d/cd) fed | cde ecA | ((3d/e/d/cd) fed |"
+      "abc": "cde ecA | ((3d/e/d/cd) fed | (f/g/a)(f g)ec | dfa df(a |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)(f g)ec | dfa df(a | g)ec d2 | A |"
+      "abc": "g)ec d2 A | ((3d/e/d/cd) fed | (f/g/a)(f g)ec | ((3d/e/d/cd) fed |"
     },
     {
       "label": "",
-      "abc": "((3d/e/d/cd) fed | (f/g/a)(f g)ec | ((3d/e/d/cd) fed | cde ecA |"
+      "abc": "cde ecA | ((3d/e/d/cd) fed | (f/g/a)(f g)ec | dfa df(a |"
     },
     {
       "label": "",
-      "abc": "((3d/e/d/cd) fed | (f/g/a)(f g)ec | dfa df(a | g)ec d2 |"
+      "abc": "g)ec d2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AEF G2 | D | GAG GDE | GAG GAB |"
+      "abc": "AEF G2 D | GAG GDE | GAG GAB | cec BdB |"
     },
     {
       "label": "",
-      "abc": "cec BdB | ABG (3E2D | GDE GAB | cBA Bcd |"
+      "abc": "ABG (3E2D | GDE GAB | cBA Bcd | edc BAG |"
     },
     {
       "label": "B",
-      "abc": "edc BAG | AEF G2 | (A/B/) | c2c cde |"
+      "abc": "AEF G2 (A/B/) | c2c cde | gdc Bcd | cdc BdB |"
     },
     {
       "label": "",
-      "abc": "gdc Bcd | cdc BdB | ABG AFD | GBd cAF |"
+      "abc": "ABG AFD | GBd cAF | GAG Bcd | edc BAG |"
     },
     {
       "label": "",
-      "abc": "GAG Bcd | edc BAG | AEF G2 | (A/B/) |"
+      "abc": "AEF G2 (A/B/) | c2c cde | gdc Bcd | cdc BdB |"
     },
     {
       "label": "",
-      "abc": "c2c cde | gdc Bcd | cdc BdB | ABG AFD |"
+      "abc": "ABG AFD | GBd cAF | GAG Bcd | edc BAG |"
     },
     {
       "label": "",
-      "abc": "GBd cAF | GAG Bcd | edc BAG | AEF G2 |"
+      "abc": "AEF G2 (A/B/) |"
     }
   ]
 };

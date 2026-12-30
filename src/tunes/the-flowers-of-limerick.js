@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAF G2 | (GA) | Gggf g2(ga) | bgga bgaf |"
+      "abc": "BGAF G2 (GA) | Gggf g2(ga) | bgga bgaf | d^cde fefg |"
     },
     {
       "label": "",
-      "abc": "d^cde fefg | abag fdcA | dggf g3(d | BAG)A Bcde |"
+      "abc": "abag fdcA | dggf g3(d | BAG)A Bcde | fefd cAFA |"
     },
     {
       "label": "B",
-      "abc": "fefd cAFA | BGAF G2 | (GF) | DGGA BAGB |"
+      "abc": "BGAF G2 (GF) | DGGA BAGB | dcBd cBAG | FGAB cAFA |"
     },
     {
       "label": "",
-      "abc": "dcBd cBAG | FGAB cAFA | cBcA BGAF | GFGA BABd |"
+      "abc": "cBcA BGAF | GFGA BABd | cBAB cdeg | fefd cAFA |"
     },
     {
       "label": "",
-      "abc": "cBAB cdeg | fefd cAFA | BGAF G2 | (df) |"
+      "abc": "BGAF G2 (df) | gddf gbag | fede fgaf | eccd efge |"
     },
     {
       "label": "",
-      "abc": "gddf gbag | fede fgaf | eccd efge | dcBA GcBA |"
+      "abc": "dcBA GcBA | G2(GA) BcBd | cBAB cdeg | fefd cAFA |"
     },
     {
       "label": "",
-      "abc": "G2(GA) BcBd | cBAB cdeg | fefd cAFA | BGAF G2 |"
+      "abc": "BGAF G2 (df) |"
     }
   ]
 };

@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "(DG)(GF) G3 | (3DGA | B2 (cB) (BA)(BA) | {GA}G>(FGA) (BA) z D |"
+      "abc": "(DG)(GF) G3 D | (3DGA | B2 (cB) (BA)(BA) | {GA}G>(FGA) (BA) z D |"
     },
     {
       "label": "B",
-      "abc": "(DEF).D G>(F D/C/B,/C/) | (DG)(GF) G3 | D | (GB)(cA) d>cBc |"
+      "abc": "(DEF).D G>(F D/C/B,/C/) | (DG)(GF) G3 D | (GB)(cA) d>cBc | dcBA GFD>c |"
     },
     {
       "label": "",
-      "abc": "dcBA GFD>c | dcBA BAGF | G>FDC D2 (3DGA | B2 (cB) ((3BA)(BA) |"
+      "abc": "dcBA BAGF | G>FDC D2 (3DGA | B2 (cB) ((3BA)(BA) | {GA}G>F(GA) (BA) z D |"
     },
     {
       "label": "",
-      "abc": "{GA}G>F(GA) (BA) z D | (DE{G}F)D G>(F D/C/B,/C/) | (DG)(GF) G2 |"
+      "abc": "(DE{G}F)D G>(F D/C/B,/C/) | (DG)(GF) G2 |"
     }
   ]
 };

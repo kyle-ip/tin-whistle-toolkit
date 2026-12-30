@@ -44,7 +44,7 @@ export default {
     },
     {
       "label": "A",
-      "abc": "G2 G G2 A | B2 B B2 B | A B c2 F2 | A2 \"^@f\"G4 |]"
+      "abc": "G2 G G2 A | B2 B B2 B | A B c2 F2 | A2 \"^@f\"G4 |"
     }
   ]
 };

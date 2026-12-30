@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGG G2 | d | cAG F2G | FDE F2D |"
+      "abc": "DGG G2 d | cAG F2G | FDE F2D | DGG FGA |"
     },
     {
       "label": "",
-      "abc": "DGG FGA | BBc ded | cAG FED | GAG gfe |"
+      "abc": "BBc ded | cAG FED | GAG gfe | dBG AFD |"
     },
     {
       "label": "B",
-      "abc": "dBG AFD | DGG G2 | (F/G/) | A>BA fef |"
+      "abc": "DGG G2 (F/G/) | A>BA fef | gag fed | ^cAG FGA |"
     },
     {
       "label": "",
-      "abc": "gag fed | ^cAG FGA | ded ^cAG | ABA fef |"
+      "abc": "ded ^cAG | ABA fef | gag fed | ^cAG F2E |"
     },
     {
       "label": "",
-      "abc": "gag fed | ^cAG F2E | D2D D2 | (F/G/) |"
+      "abc": "D2D D2 (F/G/) | A>BA fef | gag fed | ^cAG FGA |"
     },
     {
       "label": "",
-      "abc": "A>BA fef | gag fed | ^cAG FGA | ded ^cAG |"
+      "abc": "ded ^cAG | ABA fef | gag fed | ^cAG F2E |"
     },
     {
       "label": "",
-      "abc": "ABA fef | gag fed | ^cAG F2E | D2D D2 |"
+      "abc": "D2D D2 (F/G/) |"
     }
   ]
 };

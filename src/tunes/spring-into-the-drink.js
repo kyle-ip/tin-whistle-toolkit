@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G6 | (DE/F/) .G2(GA) | B2d2 (ec)(BA) .G2(GA) | (B3G) .E2(DE) .G2(GA) |"
+      "abc": "G6 (DE/F/) .G2(GA) | B2d2 (ec)(BA) .G2(GA) | (B3G) .E2(DE) .G2(GA) | B2d2 ecBA .G2.G2 |"
     },
     {
       "label": "B",
-      "abc": "B2d2 ecBA .G2.G2 | G6 | GA (Bd).e.f | g4 f2e^d (eg)(fg) |"
+      "abc": "G6 GA (Bd).e.f | g4 f2e^d (eg)(fg) | e3d B2A2 (Bd)(ef) | (g4 f2)(e^d) (eg)(fd) |"
     },
     {
       "label": "",
-      "abc": "e3d B2A2 (Bd)(ef) | (g4 f2)(e^d) (eg)(fd) | e6 Hf2 g2((3efe) | (d3e) B2A2 .G2(GA) |"
+      "abc": "e6 Hf2 g2((3efe) | (d3e) B2A2 .G2(GA) | B3G .E2(DE) .G2(GA) | B2d2 ecBA .G2.G2 |"
     },
     {
       "label": "",
-      "abc": "B3G .E2(DE) .G2(GA) | B2d2 ecBA .G2.G2 | G4 |"
+      "abc": "G4 |"
     }
   ]
 };

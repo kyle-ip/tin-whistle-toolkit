@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EGG G2 | d/c/ | BAG EGD | EGD EGD |"
+      "abc": "EGG G2 d/c/ | BAG EGD | EGD EGD | BAG EGD |"
     },
     {
       "label": "",
-      "abc": "BAG EGD | EAA ABc | BAG EGD | EGD EGD |"
+      "abc": "EAA ABc | BAG EGD | EGD EGD | BAG EGD |"
     },
     {
       "label": "B",
-      "abc": "BAG EGD | EGG G2 | D | GBd ~e2 d |"
+      "abc": "EGG G2 D | GBd ~e2 d | dgd ~B2 A | GBd ~e2 d |"
     },
     {
       "label": "",
-      "abc": "dgd ~B2 A | GBd ~e2 d | eaa aga | bag agf |"
+      "abc": "eaa aga | bag agf | gfe dBG | BAG EGD |"
     },
     {
       "label": "",
-      "abc": "gfe dBG | BAG EGD | EGG G2 | D |"
+      "abc": "EGG G2 D | GBd ~e2 d | dgd ~B2 A | GBd ~e2 d |"
     },
     {
       "label": "",
-      "abc": "GBd ~e2 d | dgd ~B2 A | GBd ~e2 d | eaa aga |"
+      "abc": "eaa aga | bag agf | gfe dBG | BAG EGD |"
     },
     {
       "label": "",
-      "abc": "bag agf | gfe dBG | BAG EGD | EGG G2 |"
+      "abc": "EGG G2 D |"
     }
   ]
 };

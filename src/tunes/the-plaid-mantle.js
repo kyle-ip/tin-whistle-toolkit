@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "faec d2 | (AG) | FEDE FGAF | GBAG FDD(E |"
+      "abc": "faec d2 (AG) | FEDE FGAF | GBAG FDD(E | {G}FE)DE FGAg |"
     },
     {
       "label": "",
-      "abc": "{G}FE)DE FGAg | fdec dcAG | FEDE FGAF | GBAG FDD(E |"
+      "abc": "fdec dcAG | FEDE FGAF | GBAG FDD(E | {G}FE)DE FGAg |"
     },
     {
       "label": "B",
-      "abc": "{G}FE)DE FGAg | faec d2 | (de) | fedc dcAF |"
+      "abc": "faec d2 (de) | fedc dcAF | GBAG FDDg | fdec dcAg |"
     },
     {
       "label": "",
-      "abc": "GBAG FDDg | fdec dcAg | faec d2(de) | fedc dcAF |"
+      "abc": "faec d2(de) | fedc dcAF | GBAG FDD(E | {G}FE)DE FGAg |"
     },
     {
       "label": "",
-      "abc": "GBAG FDD(E | {G}FE)DE FGAg | faec d2 | (de) |"
+      "abc": "faec d2 (de) | fedc dcAF | GBAG FDDg | fdec dcAg |"
     },
     {
       "label": "",
-      "abc": "fedc dcAF | GBAG FDDg | fdec dcAg | faec d2(de) |"
+      "abc": "faec d2(de) | fedc dcAF | GBAG FDD(E | {G}FE)DE FGAg |"
     },
     {
       "label": "",
-      "abc": "fedc dcAF | GBAG FDD(E | {G}FE)DE FGAg | faec d2 |"
+      "abc": "faec d2(de) |"
     }
   ]
 };

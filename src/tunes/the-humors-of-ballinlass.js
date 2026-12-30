@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2(EF) G2B2 | c2(cA) Bdgd | (3(BdB) GB (3(AcA) (FA) | G2(GF) G2 |"
+      "abc": "D2(EF) G2B2 | c2(cA) Bdgd | (3(BdB) GB (3(AcA) (FA) | G2(GF) G2 (ef) |"
     },
     {
       "label": "",
@@ -44,27 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2(EF) G2B2 | c2(cA) Bdgd | (3(BdB) GB (3(AcA) (FA) | G2(GF) G2 |"
+      "abc": "D2(EF) G2B2 | c2(cA) Bdgd | (3(BdB) GB (3(AcA) (FA) | G2(GF) G2 (ef) |"
     },
     {
       "label": "B",
-      "abc": "(ef) | gfe(d e2)e(f | ge)de d(3d/e/d/ c/d/B | cBcd e2(dB) |"
+      "abc": "gfe(d e2)e(f | ge)de d(3d/e/d/ c/d/B | cBcd e2(dB) | (3(cBA) (BG) E2 (ef) |"
     },
     {
       "label": "",
-      "abc": "(3(cBA) (BG) E2 (ef) | gfe(d ed)d(f | ge)de d2c2 | (3(BdB) GB (3(AcA) FA |"
+      "abc": "gfe(d ed)d(f | ge)de d2c2 | (3(BdB) GB (3(AcA) FA | G2(GF)G2 (ef) |"
     },
     {
       "label": "",
-      "abc": "G2(GF)G2 | (ef) | gfe(d e2)e(f | ge)de d(3d/e/d/ c/d/B |"
+      "abc": "gfe(d e2)e(f | ge)de d(3d/e/d/ c/d/B | cBcd e2(dB) | (3cBA (BG) EAG(E |"
     },
     {
       "label": "",
-      "abc": "cBcd e2(dB) | (3cBA (BG) EAG(E | D2)EF (3G/A/G/ F/G/B2 | (3c/d/c/ B/c/cA Bdgd |"
-    },
-    {
-      "label": "",
-      "abc": "(3(BdB) GB (3(AcA) FA | G2(GF)G2 |"
+      "abc": "D2)EF (3G/A/G/ F/G/B2 | (3c/d/c/ B/c/cA Bdgd | (3(BdB) GB (3(AcA) FA | G2(GF)G2 (ef) |"
     }
   ]
 };

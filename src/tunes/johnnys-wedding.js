@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "AF (3D=E^F G2 | (GA) | BGdG BGGB | AFcF AFFA |"
+      "abc": "AF (3D=E^F G2 (GA) | BGdG BGGB | AFcF AFFA | GBAc Bdce |"
     },
     {
       "label": "B",
-      "abc": "GBAc Bdce | dg^fa g2 | (ga) | bgag fdd=e |"
+      "abc": "dg^fa g2 (ga) | bgag fdd=e | fdcB AFFA | bgag fddc |"
     },
     {
       "label": "",
-      "abc": "fdcB AFFA | bgag fddc | dg^fa g2(ga) | bgag fdd=e |"
+      "abc": "dg^fa g2(ga) | bgag fdd=e | fdcB AFFA | GBAc Bdce |"
     },
     {
       "label": "",
-      "abc": "fdcB AFFA | GBAc Bdce | dg^fa g2 |"
+      "abc": "dg^fa g2(ga) |"
     }
   ]
 };

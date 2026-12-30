@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBA(F GE)E | B, | E3(F GF)GA | B2(ec) dBAd |"
+      "abc": "dBA(F GE)E B, | E3(F GF)GA | B2(ec) dBAd | B(GEF) GAB(c |"
     },
     {
       "label": "",
-      "abc": "B(GEF) GAB(c | dB)e(c dBA)F | E(B,EF) G3(A | B2)e(c dB)Ac |"
+      "abc": "dB)e(c dBA)F | E(B,EF) G3(A | B2)e(c dB)Ac | B(GEF) G(FGB) |"
     },
     {
       "label": "B",
-      "abc": "B(GEF) G(FGB) | dBA(F GE)E | A | BA(Bd ed)e(f |"
+      "abc": "dBA(F GE)E A | BA(Bd ed)e(f | g)fed e(dBA) | B(GEF) GABc |"
     },
     {
       "label": "",
-      "abc": "g)fed e(dBA) | B(GEF) GABc | (3ddd (AG) FGAF | (3EEE (BE) dEBE |"
+      "abc": "(3ddd (AG) FGAF | (3EEE (BE) dEBE | Bee(c dB)Ad | B(GEF) G(ABc) |"
     },
     {
       "label": "",
-      "abc": "Bee(c dB)Ad | B(GEF) G(ABc) | dBA(F GE)E | A |"
+      "abc": "dBA(F GE)E A | BA(Bd ed)e(f | g)fed e(dBA) | B(GEF) GABc |"
     },
     {
       "label": "",
-      "abc": "BA(Bd ed)e(f | g)fed e(dBA) | B(GEF) GABc | (3ddd (AG) FGAF |"
+      "abc": "(3ddd (AG) FGAF | (3EEE (BE) dEBE | Bee(c dB)Ad | B(GEF) G(ABc) |"
     },
     {
       "label": "",
-      "abc": "(3EEE (BE) dEBE | Bee(c dB)Ad | B(GEF) G(ABc) | dBA(F GE)E |"
+      "abc": "dBA(F GE)E A |"
     }
   ]
 };

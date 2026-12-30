@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AcBA BGG | B | d(3d/e/d/ c/d/e dBgB | dBgB aAAB |"
+      "abc": "AcBA BGG B | d(3d/e/d/ c/d/e dBgB | dBgB aAAB | d(3d/e/d/ c/d/e dBgB |"
     },
     {
       "label": "",
-      "abc": "d(3d/e/d/ c/d/e dBgB | AcBA BGGB | Bdde dBgB | dBgB aAAc |"
+      "abc": "AcBA BGGB | Bdde dBgB | dBgB aAAc | Bdde dBgB |"
     },
     {
       "label": "B",
-      "abc": "Bdde dBgB | AcBA BGG | B | dgbg agbg |"
+      "abc": "AcBA BGG B | dgbg agbg | dgbg ageg | dgbg agbg |"
     },
     {
       "label": "",
-      "abc": "dgbg ageg | dgbg agbg | dedc BGGE | DGBG AGBG |"
+      "abc": "dedc BGGE | DGBG AGBG | DGBG AGEG | BAGF GFED |"
     },
     {
       "label": "",
-      "abc": "DGBG AGEG | BAGF GFED | EFGA BGG | B |"
+      "abc": "EFGA BGG B | dgbg agbg | dgbg ageg | dgbg agbg |"
     },
     {
       "label": "",
-      "abc": "dgbg agbg | dgbg ageg | dgbg agbg | dedc BGGE |"
+      "abc": "dedc BGGE | DGBG AGBG | DGBG AGEG | BAGF GFED |"
     },
     {
       "label": "",
-      "abc": "DGBG AGBG | DGBG AGEG | BAGF GFED | EFGA BGG |"
+      "abc": "EFGA BGG |"
     }
   ]
 };

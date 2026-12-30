@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | G>AG B2 G | c2 A F2 D |"
+      "abc": "G3 G2 D | G>AG B2 G | c2 A F2 D | G>AG B2 c |"
     },
     {
       "label": "",
-      "abc": "G>AG B2 c | d2 g B2 c | dgd =f2 d | cAG F2 A |"
+      "abc": "d2 g B2 c | dgd =f2 d | cAG F2 A | d>ed cBA |"
     },
     {
       "label": "B",
-      "abc": "d>ed cBA | G3 G2 | d | g2 d B2 G |"
+      "abc": "G3 G2 d | g2 d B2 G | c2 A F2 D | g2 d B2 ^c |"
     },
     {
       "label": "",
-      "abc": "c2 A F2 D | g2 d B2 ^c | dde =f2 e | dgd =f2 d |"
+      "abc": "dde =f2 e | dgd =f2 d | cAG F2 A | d>ed cBA |"
     },
     {
       "label": "",
-      "abc": "cAG F2 A | d>ed cBA | G3 G2 | d |"
+      "abc": "G3 G2 d | g2 d B2 G | c2 A F2 D | g2 d B2 ^c |"
     },
     {
       "label": "",
-      "abc": "g2 d B2 G | c2 A F2 D | g2 d B2 ^c | dde =f2 e |"
+      "abc": "dde =f2 e | dgd =f2 d | cAG F2 A | d>ed cBA |"
     },
     {
       "label": "",
-      "abc": "dgd =f2 d | cAG F2 A | d>ed cBA | G3 G2 |"
+      "abc": "G3 G2 d |"
     }
   ]
 };

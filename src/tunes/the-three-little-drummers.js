@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAA A2 | (g/f/) | eAA eAA | BAB GBd |"
+      "abc": "BAA A2 (g/f/) | eAA eAA | BAB GBd | eAA eAA |"
     },
     {
       "label": "",
-      "abc": "eAA eAA | de^f gfg | eAA eAA | BAB GBd |"
+      "abc": "de^f gfg | eAA eAA | BAB GBd | de^f gdB |"
     },
     {
       "label": "",
-      "abc": "de^f gdB | BAA A2 | d | eaa eaa |"
+      "abc": "BAA A2 d | eaa eaa | egg egg | eaa eaa |"
     },
     {
       "label": "",
-      "abc": "egg egg | eaa eaa | de^f gdB | eaa eaa |"
-    },
-    {
-      "label": "",
-      "abc": "egg egg | de^f gdB | BAA A2 | d |"
+      "abc": "de^f gdB | eaa eaa | egg egg | de^f gdB |"
     },
     {
       "label": "B",
-      "abc": "eaa eaa | egg egg | eaa eaa | de^f gdB |"
+      "abc": "BAA A2 d | eaa eaa | egg egg | eaa eaa |"
     },
     {
       "label": "",
-      "abc": "eaa eaa | egg egg | de^f gdB | BAA A2 |"
+      "abc": "de^f gdB | eaa eaa | egg egg | de^f gdB |"
     },
     {
       "label": "",
-      "abc": "d | eaa a^ga | bab ged | eaa a^ga |"
+      "abc": "BAA A2 d | eaa a^ga | bab ged | eaa a^ga |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAA A2 | d | eaa a^ga | bab ged |"
+      "abc": "BAA A2 d | eaa a^ga | bab ged | eaa a^ga |"
     },
     {
       "label": "",
-      "abc": "eaa a^ga | bab g2d | eaa a^ga | bab ged |"
+      "abc": "bab g2d | eaa a^ga | bab ged | de^f gdB |"
     },
     {
       "label": "",
-      "abc": "de^f gdB | BAA A2 |"
+      "abc": "BAA A2 d |"
     }
   ]
 };

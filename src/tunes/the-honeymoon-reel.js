@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3(efg) (dB) A2 | (dc) | BGAF D(3G/A/G/-G2 | (3(Bcd) e(f ge)dc |"
+      "abc": "(3(efg) (dB) A2 (dc) | BGAF D(3G/A/G/-G2 | (3(Bcd) e(f ge)dc | B(3G/A/G/-G2 D(3G/A/G/-G2 |"
     },
     {
       "label": "",
-      "abc": "B(3G/A/G/-G2 D(3G/A/G/-G2 | B(edB) A2(dc) | BGAF D(3G/A/G/-G2 | B(def) g(3g/a/g/ f/g/a |"
+      "abc": "B(edB) A2(dc) | BGAF D(3G/A/G/-G2 | B(def) g(3g/a/g/ f/g/a | bga(f gf)ed |"
     },
     {
       "label": "B",
-      "abc": "bga(f gf)ed | (3(efg) (dB) A2 | (Bd) | e2(ef) edBA |"
+      "abc": "(3(efg) (dB) A2 (Bd) | e2(ef) edBA | (3(Bcd) e(f ge)dc | B(3G/A/G/-G2 D(3G/A/G/-G2 |"
     },
     {
       "label": "",
-      "abc": "(3(Bcd) e(f ge)dc | B(3G/A/G/-G2 D(3G/A/G/-G2 | B(edB) A2(Bd) | ede(f ed)BA |"
+      "abc": "B(edB) A2(Bd) | ede(f ed)BA | (3(Bcd) ef g(3g/a/g/ f/g/a | bga(f gf)ed |"
     },
     {
       "label": "",
-      "abc": "(3(Bcd) ef g(3g/a/g/ f/g/a | bga(f gf)ed | (3(efg) (dB) A2 | (Bd) |"
+      "abc": "(3(efg) (dB) A2 (Bd) | e2(ef) edBA | (3(Bcd) e(f ge)dc | B(3G/A/G/-G2 D(3G/A/G/-G2 |"
     },
     {
       "label": "",
-      "abc": "e2(ef) edBA | (3(Bcd) e(f ge)dc | B(3G/A/G/-G2 D(3G/A/G/-G2 | B(edB) A2(Bd) |"
+      "abc": "B(edB) A2(Bd) | ede(f ed)BA | (3(Bcd) ef g(3g/a/g/ f/g/a | bga(f gf)ed |"
     },
     {
       "label": "",
-      "abc": "ede(f ed)BA | (3(Bcd) ef g(3g/a/g/ f/g/a | bga(f gf)ed | (3(efg) (dB) A2 |"
+      "abc": "(3(efg) (dB) A2 (Bd) |"
     }
   ]
 };

@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "e2 e g3/2 e/ c | d3 f2 z | d3/2 A/ F A3/2 G/ E | \"^@f\"D6 |]"
+      "abc": "e2 e g3/2 e/ c | d3 f2 z | d3/2 A/ F A3/2 G/ E | \"^@f\"D6 |"
     }
   ]
 };

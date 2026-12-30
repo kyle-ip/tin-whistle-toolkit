@@ -80,7 +80,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "F/E/ F3 F/E/ F3 | FDED FDED FDED FDED | FDdD FDED FDED FDGD | fded fded fded fded |"
+      "abc": "F/E/ F3 F/E/ F3 | [L:1/16] FDED FDED FDED FDED | FDdD FDED FDED FDGD | fded fded fded fded |"
     },
     {
       "label": "",
@@ -88,11 +88,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 ^G/A/ A3 G/A/ | A3 ^G/A/ A3 ^G/A/ | d3 ^c/d/ d3 c/d/ | d3 ^c/d/ d3 ((3A/B/c/) |"
+      "abc": "[L:1/8] A3 ^G/A/ A3 G/A/ | A3 ^G/A/ A3 ^G/A/ | d3 ^c/d/ d3 c/d/ | d3 ^c/d/ d3 ((3A/B/c/) |"
     },
     {
       "label": "",
-      "abc": "K:D d2 F2 A2 | d4 fe | d2 F2 A2 | {d}=c4 (BA) |"
+      "abc": "[K:D] [M:3/4] d2 F2 A2 | d4 fe | d2 F2 A2 | {d}=c4 (BA) |"
     },
     {
       "label": "",
@@ -124,7 +124,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "d4 | K:G D2 | GABc d2 d2 | dedB d2 BA |"
+      "abc": "d4 | [K:G] [M:4/4] D2 | GABc d2 d2 | dedB d2 BA |"
     },
     {
       "label": "",
@@ -132,7 +132,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "g2 B2 A2 GE | GABG A^GAB | G4 G2 z2 | DEF DEF |"
+      "abc": "g2 B2 A2 GE | GABG A^GAB | G4 G2 z2 | [M:6/8] DEF DEF |"
     },
     {
       "label": "",
@@ -140,7 +140,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "DEF DEF | DEF DEF | DEF DEF | DEFE DEFE |"
+      "abc": "DEF DEF | DEF DEF | DEF DEF | [M:4/4] DEFE DEFE |"
     },
     {
       "label": "",
@@ -160,7 +160,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(FGF) F2 D G2 E | (FGF) F2 D E2 D | (FGF) F2 D G2 B | (AFD) D2 F E2 D |"
+      "abc": "[M:9/8] (FGF) F2 D G2 E | (FGF) F2 D E2 D | (FGF) F2 D G2 B | (AFD) D2 F E2 D |"
     },
     {
       "label": "",

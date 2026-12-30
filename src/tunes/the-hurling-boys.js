@@ -40,22 +40,34 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3d2 | d | (G2{A}F) G2B | (d2{e}B) G2B |"
+      "abc": "d3d2 d | (G2{A}F) G2B | (d2{e}B) G2B | c2A AGA |"
     },
     {
       "label": "",
-      "abc": "c2A AGA | B2G DEF | (G2{A}F) G2B | (d2{e}B) G2g |"
+      "abc": "B2G DEF | (G2{A}F) G2B | (d2{e}B) G2g | fed A(B^c) |"
     },
     {
       "label": "",
-      "abc": "fed A(B^c) | d3d2 | f | e2d e2(f |"
+      "abc": "d3d2 f | e2d e2(f | g2)d B2G | d2B Gce |"
+    },
+    {
+      "label": "",
+      "abc": "(d2{e}B) G2g | edc BcA | (G2{A}F) (E2{F}D) | E2E (EF)G |"
+    },
+    {
+      "label": "B",
+      "abc": "D2DD2g | edc Bc(A | G3)G2D | EEE EFG |"
+    },
+    {
+      "label": "",
+      "abc": "D2DD2g | e(dc) Bc(A | G3) G2 f | e2d e2(f |"
     },
     {
       "label": "",
       "abc": "g2)d B2G | d2B Gce | (d2{e}B) G2g | edc BcA |"
     },
     {
-      "label": "B",
+      "label": "",
       "abc": "(G2{A}F) (E2{F}D) | E2E (EF)G | D2DD2g | edc Bc(A |"
     },
     {
@@ -64,19 +76,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3) G2 | f | e2d e2(f | g2)d B2G |"
-    },
-    {
-      "label": "",
-      "abc": "d2B Gce | (d2{e}B) G2g | edc BcA | (G2{A}F) (E2{F}D) |"
-    },
-    {
-      "label": "",
-      "abc": "E2E (EF)G | D2DD2g | edc Bc(A | G3)G2D |"
-    },
-    {
-      "label": "",
-      "abc": "EEE EFG | D2DD2g | e(dc) Bc(A | G3) G2 |"
+      "abc": "G3) G2 f |"
     }
   ]
 };

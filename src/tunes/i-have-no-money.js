@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gedf ecc | G | (3(EFG) cA ((3G/A/G/FG)G | EGcG EDDG |"
+      "abc": "gedf ecc G | (3(EFG) cA ((3G/A/G/FG)G | EGcG EDDG | (3(EFG) cA ((3G/A/G/FG).A |"
     },
     {
       "label": "",
-      "abc": "(3(EFG) cA ((3G/A/G/FG).A | cded cAAG | (3(EFG) cA G3G | EGcG EDDG |"
+      "abc": "cded cAAG | (3(EFG) cA G3G | EGcG EDDG | (3(EFG) cA G3a |"
     },
     {
       "label": "B",
-      "abc": "(3(EFG) cA G3a | gedf ecc | a | gede ((3c/d/c/Bc)f |"
+      "abc": "gedf ecc a | gede ((3c/d/c/Bc)f | ((3g/a/g/e)df eaaf | ((3g/a/g/e)de ((3c/d/c/Bc)A |"
     },
     {
       "label": "",
-      "abc": "((3g/a/g/e)df eaaf | ((3g/a/g/e)de ((3c/d/c/Bc)A | GcGF ECCf | ((3g/a/g/e)de (3c/d/c/Bcf |"
+      "abc": "GcGF ECCf | ((3g/a/g/e)de (3c/d/c/Bcf | gedf eaaf | geaf gedc |"
     },
     {
       "label": "",
-      "abc": "gedf eaaf | geaf gedc | (3(ABc) GF Ecc2 | a |"
+      "abc": "(3(ABc) GF Ecc2 | a | gede ((3c/d/c/Bc)f | ((3g/a/g/e)df eaaf |"
     },
     {
       "label": "",
-      "abc": "gede ((3c/d/c/Bc)f | ((3g/a/g/e)df eaaf | ((3g/a/g/e)de ((3c/d/c/Bc)A | GcGF ECCf |"
+      "abc": "((3g/a/g/e)de ((3c/d/c/Bc)A | GcGF ECCf | ((3g/a/g/e)de (3c/d/c/Bcf | gedf eaaf |"
     },
     {
       "label": "",
-      "abc": "((3g/a/g/e)de (3c/d/c/Bcf | gedf eaaf | geaf gedc | (3(ABc) GF Ecc2 |"
+      "abc": "geaf gedc | (3(ABc) GF Ecc2 |"
     }
   ]
 };

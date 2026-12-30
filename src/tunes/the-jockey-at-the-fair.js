@@ -40,31 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3-d2 | D | G2A B2c | d2g d2c |"
+      "abc": "d3-d2 D | G2A B2c | d2g d2c | BdG GFG |"
     },
     {
       "label": "",
-      "abc": "BdG GFG | cBc A2c | d^cd efg | a2f d2g |"
+      "abc": "cBc A2c | d^cd efg | a2f d2g | fed AB^c |"
     },
     {
       "label": "B",
-      "abc": "fed AB^c | d3-d2 | (f/g/) | afd afd |"
+      "abc": "d3-d2 (f/g/) | afd afd | c2cB2d | dgd dgd |"
     },
     {
       "label": "",
-      "abc": "c2cB2d | dgd dgd | c2c B2d | e2f gfe |"
+      "abc": "c2c B2d | e2f gfe | d2c B2d | edc B2A |"
     },
     {
       "label": "",
-      "abc": "d2c B2d | edc B2A | B2G E2F | G2G GBd |"
+      "abc": "B2G E2F | G2G GBd | e2f g2e | dBG A2B |"
     },
     {
       "label": "",
-      "abc": "e2f g2e | dBG A2B | E2FG2A | B2gB2A |"
-    },
-    {
-      "label": "",
-      "abc": "G3-G2 |"
+      "abc": "E2FG2A | B2gB2A | G3-G2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c2A2A2 | (cB) | A2(AB) AGEG | AGA(B cB)cd |"
+      "abc": "c2A2A2 (cB) | A2(AB) AGEG | AGA(B cB)cd | efg(a ge)dc |"
     },
     {
       "label": "",
-      "abc": "efg(a ge)dc | B2G2G2(cB) | A2(AB) AGEG | A(GAB) (cB)(cd) |"
+      "abc": "B2G2G2(cB) | A2(AB) AGEG | A(GAB) (cB)(cd) | (3(efg) (fa) gede |"
     },
     {
       "label": "B",
-      "abc": "(3(efg) (fa) gede | c2A2A2 | (eg) | a2(ab) age(g |"
+      "abc": "c2A2A2 (eg) | a2(ab) age(g | ag)ab a2(ge) | d(ega) gedc |"
     },
     {
       "label": "",
-      "abc": "ag)ab a2(ge) | d(ega) gedc | B2G2G2(cB) | A2(AB) AGEG |"
+      "abc": "B2G2G2(cB) | A2(AB) AGEG | AGA(B cB)cd | (3(efg) (fa) gede |"
     },
     {
       "label": "",
-      "abc": "AGA(B cB)cd | (3(efg) (fa) gede | c2A2A2 | (eg) |"
+      "abc": "c2A2A2 (eg) | a2(ab) age(g | ag)ab a2(ge) | d(ega) gedc |"
     },
     {
       "label": "",
-      "abc": "a2(ab) age(g | ag)ab a2(ge) | d(ega) gedc | B2G2G2(cB) |"
+      "abc": "B2G2G2(cB) | A2(AB) AGEG | AGA(B cB)cd | (3(efg) (fa) gede |"
     },
     {
       "label": "",
-      "abc": "A2(AB) AGEG | AGA(B cB)cd | (3(efg) (fa) gede | c2A2A2 |"
+      "abc": "c2A2A2 (eg) |"
     }
   ]
 };

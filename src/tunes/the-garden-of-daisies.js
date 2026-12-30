@@ -44,43 +44,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABcA dcAG | FEFG ABcA | dcdf edce | d2ddd2 |"
+      "abc": "ABcA dcAG | FEFG ABcA | dcdf edce | d2ddd2 A2 |"
     },
     {
       "label": "",
-      "abc": "A2 | dcde fefg | a2(af) defg | a2(af) ggag |"
+      "abc": "dcde fefg | a2(af) defg | a2(af) ggag | f2(fe) defg |"
     },
     {
       "label": "",
-      "abc": "f2(fe) defg | a2(af) gbag | fefa gfef | dcde fdec |"
+      "abc": "a2(af) gbag | fefa gfef | dcde fdec | dedc A2(fg) |"
     },
     {
       "label": "B",
-      "abc": "dedc A2(fg) | a2(af) gbag | fefa gfef | dcde fdec |"
+      "abc": "a2(af) gbag | fefa gfef | dcde fdec | dedc AGFG |"
     },
     {
       "label": "",
-      "abc": "dedc AGFG | ABcA dcAG | FEFG ABcA | dcdf edce |"
+      "abc": "ABcA dcAG | FEFG ABcA | dcdf edce | d2ddd2 A2 |"
     },
     {
       "label": "",
-      "abc": "d2ddd2 | A2 | dcde fefg | a2(af) defg |"
+      "abc": "dcde fefg | a2(af) defg | a2(af) ggag | f2(fe) defg |"
     },
     {
       "label": "",
-      "abc": "a2(af) ggag | f2(fe) defg | a2(af) gbag | fefa gfef |"
+      "abc": "a2(af) gbag | fefa gfef | dcde fdec | dedc A2(fg) |"
     },
     {
       "label": "",
-      "abc": "dcde fdec | dedc A2(fg) | a2(af) gbag | fefa gfef |"
+      "abc": "a2(af) gbag | fefa gfef | dcde fdec | dedc AGFG |"
     },
     {
       "label": "",
-      "abc": "dcde fdec | dedc AGFG | ABcA dcAG | FEFG ABcA |"
-    },
-    {
-      "label": "",
-      "abc": "dcdf edce | d2dd defg |"
+      "abc": "ABcA dcAG | FEFG ABcA | dcdf edce | d2dd defg |"
     }
   ]
 };

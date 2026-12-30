@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "GABd g2ga | bagb a2 | (ag) | eaag abag |"
+      "abc": "GABd g2ga | bagb a2 (ag) | eaag abag | eaab c'bag |"
     },
     {
       "label": "",
-      "abc": "eaab c'bag | eggf gage | dega bgag | eaag abag |"
+      "abc": "eggf gage | dega bgag | eaag abag | eaab c'bag |"
     },
     {
       "label": "",
-      "abc": "eaab c'bag | edef gage | dBGB A2 |"
+      "abc": "edef gage | dBGB A2 |"
     }
   ]
 };

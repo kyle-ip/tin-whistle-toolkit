@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2B2 G2 | d2 | gfge decd | Bcdc BcAB |"
+      "abc": "G2B2 G2 d2 | gfge decd | Bcdc BcAB | GFGA BcdB |"
     },
     {
       "label": "",
-      "abc": "GFGA BcdB | AGFE D2d2 | gfge decd | Bcdc BcAB |"
+      "abc": "AGFE D2d2 | gfge decd | Bcdc BcAB | GFGA BcAB |"
     },
     {
       "label": "B",
-      "abc": "GFGA BcAB | G2B2 G2 | dc | BcAB G2A2 |"
+      "abc": "G2B2 G2 dc | BcAB G2A2 | BcAB G2A2 | BcdB edcB |"
     },
     {
       "label": "",
-      "abc": "BcAB G2A2 | BcdB edcB | AGAB A2d2 | BcAB G2A2 |"
+      "abc": "AGAB A2d2 | BcAB G2A2 | BcAB G2A2 | BcdB AGAB |"
     },
     {
       "label": "",
-      "abc": "BcAB G2A2 | BcdB AGAB | G2B2 G2 | dc |"
+      "abc": "G2B2 G2 dc | BcAB G2A2 | BcAB G2A2 | BcdB edcB |"
     },
     {
       "label": "",
-      "abc": "BcAB G2A2 | BcAB G2A2 | BcdB edcB | AGAB A2d2 |"
+      "abc": "AGAB A2d2 | BcAB G2A2 | BcAB G2A2 | BcdB AGAB |"
     },
     {
       "label": "",
-      "abc": "BcAB G2A2 | BcAB G2A2 | BcdB AGAB | G2B2 G2 |"
+      "abc": "G2B2 G2 dc |"
     }
   ]
 };

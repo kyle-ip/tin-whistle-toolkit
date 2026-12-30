@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "(E2A2)(A>B) A4 | (A>B) | .c2(dcBA) .B2(cBAG) | (D>E).G2.G2 G4 (A>B) |"
+      "abc": "(E2A2)(A>B) A4 (A>B) | .c2(dcBA) .B2(cBAG) | (D>E).G2.G2 G4 (A>B) | .c2(dcBA) (Be3) (A>G) |"
     },
     {
       "label": "B",
-      "abc": ".c2(dcBA) (Be3) (A>G) | (E2A2)(A>B) A4(A>B) | (cBcde^f) (g3=fe2) | (edcB) ((3gab) G4 (A>B) |"
+      "abc": "(E2A2)(A>B) A4(A>B) | (cBcde^f) (g3=fe2) | (edcB) ((3gab) G4 (A>B) | .c2(dcBA) (B2e2) (AG) |"
     },
     {
       "label": "",
-      "abc": ".c2(dcBA) (B2e2) (AG) | (E2A2)(A>B) A4 | (a>b) | (c'3ba2) (b2a2g2) |"
+      "abc": "(E2A2)(A>B) A4 (a>b) | (c'3ba2) (b2a2g2) | (d>e).g2.g2 g4 (a>b) | (c'3ba2) (b2a2g2) |"
     },
     {
       "label": "",
-      "abc": "(d>e).g2.g2 g4 (a>b) | (c'3ba2) (b2a2g2) | (e2a2)(a>b) a4 (A>B) | (cBcde^f) (g3=fe2) |"
+      "abc": "(e2a2)(a>b) a4 (A>B) | (cBcde^f) (g3=fe2) | (edcB) ((3gab) G4 (A>B) | .c2(dc)(BA) B2e2 A>G |"
     },
     {
       "label": "",
-      "abc": "(edcB) ((3gab) G4 (A>B) | .c2(dc)(BA) B2e2 A>G | (E2A2)(A>B) A4 |"
+      "abc": "(E2A2)(A>B) A4 (a>b) |"
     }
   ]
 };

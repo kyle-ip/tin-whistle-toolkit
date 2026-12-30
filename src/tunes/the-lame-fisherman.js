@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "faefd2 | (3ABc | d2(FG)A2(3def | gfed fdBc |"
+      "abc": "faefd2 (3ABc | d2(FG)A2(3def | gfed fdBc | d2FGA2AB |"
     },
     {
       "label": "",
-      "abc": "d2FGA2AB | AFEG FDDA | d2FGA2(3def | gfed fdBc |"
+      "abc": "AFEG FDDA | d2FGA2(3def | gfed fdBc | d2FGA2de |"
     },
     {
       "label": "B",
-      "abc": "d2FGA2de | faefd2 | (3efg | afbf afdf |"
+      "abc": "faefd2 (3efg | afbf afdf | gfed cd (3efg | afbf afdf |"
     },
     {
       "label": "",
-      "abc": "gfed cd (3efg | afbf afdf | abag fd (3efg | afbf afdf |"
+      "abc": "abag fd (3efg | afbf afdf | gfed fdBc | dAFGA2(de) |"
     },
     {
       "label": "",
-      "abc": "gfed fdBc | dAFGA2(de) | faefd2 | (3efg |"
+      "abc": "faefd2 (3efg | afbf afdf | gfed cd (3efg | afbf afdf |"
     },
     {
       "label": "",
-      "abc": "afbf afdf | gfed cd (3efg | afbf afdf | abag fd (3efg |"
+      "abc": "abag fd (3efg | afbf afdf | gfed fdBc | dAFGA2(de) |"
     },
     {
       "label": "",
-      "abc": "afbf afdf | gfed fdBc | dAFGA2(de) | faefd2 |"
+      "abc": "faefd2 (3efg |"
     }
   ]
 };

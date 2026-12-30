@@ -40,39 +40,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2GGG2 | D2 | GABG AGEG | (3c/d/c/ B/c/(ce) dcBA |"
+      "abc": "G2GGG2 D2 | GABG AGEG | (3c/d/c/ B/c/(ce) dcBA | GABA GEDG |"
     },
     {
       "label": "",
-      "abc": "GABA GEDG | EAAG AcBA | GABG AGEG | (3c/d/c/ B/c/(ce) dcBA |"
+      "abc": "EAAG AcBA | GABG AGEG | (3c/d/c/ B/c/(ce) dcBA | GABA GEDE |"
     },
     {
       "label": "",
-      "abc": "GABA GEDE | G2GGG2 | D2 | GABc d2(de) |"
+      "abc": "G2GGG2 D2 | GABc d2(de) | =f2f2f2(ed) | e2e2efge |"
     },
     {
       "label": "B",
-      "abc": "=f2f2f2(ed) | e2e2efge | d2ded2(cB) | cBcd edcB |"
+      "abc": "d2ded2(cB) | cBcd edcB | A2ABA2G2 | g2g2gedB |"
     },
     {
       "label": "",
-      "abc": "A2ABA2G2 | g2g2gedB | A2AB A2(GE) | GABG AGEG |"
+      "abc": "A2AB A2(GE) | GABG AGEG | (3c/d/c/ B/c/(ce) dcBA | GABA GEDE |"
     },
     {
       "label": "",
-      "abc": "(3c/d/c/ B/c/(ce) dcBA | GABA GEDE | G2GGG2 | D2 |"
+      "abc": "G2GGG2 D2 | GABc d2(de) | =f2f2f2(ed) | e2e2efge |"
     },
     {
       "label": "",
-      "abc": "GABc d2(de) | =f2f2f2(ed) | e2e2efge | d2ded2(cB) |"
+      "abc": "d2ded2(cB) | cBcd edcB | A2ABA2G2 | g2g2gedB |"
     },
     {
       "label": "",
-      "abc": "cBcd edcB | A2ABA2G2 | g2g2gedB | A2AB A2(GE) |"
+      "abc": "A2AB A2(GE) | GABG AGEG | (3c/d/c/ B/c/(ce) dcBA | GABA GEDE |"
     },
     {
       "label": "",
-      "abc": "GABG AGEG | (3c/d/c/ B/c/(ce) dcBA | GABA GEDE | G2GGG2 |"
+      "abc": "G2GGG2 |"
     }
   ]
 };

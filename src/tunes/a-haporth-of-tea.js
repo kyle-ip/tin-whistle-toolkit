@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "afeg (fd)d | (d/c/) | BA (3(Bcd) A2(FA) | dBcA BF-G/4F/E/4F |"
+      "abc": "afeg (fd)d (d/c/) | BA (3(Bcd) A2(FA) | dBcA BF-G/4F/E/4F | BA (3(Bcd) A2(Af) |"
     },
     {
       "label": "B",
-      "abc": "BA (3(Bcd) A2(Af) | afeg (fd)d | e | fddA dfag |"
+      "abc": "afeg (fd)d e | fddA dfag | fddA (3(Bcd) eg | fddA defg |"
     },
     {
       "label": "",
-      "abc": "fddA (3(Bcd) eg | fddA defg | afeg (fd)de | (fd)dA dfag |"
+      "abc": "afeg (fd)de | (fd)dA dfag | (fd)dA (3(Bcd) eg | f2(fd) g2(fg) |"
     },
     {
       "label": "",
-      "abc": "(fd)dA (3(Bcd) eg | f2(fd) g2(fg) | afeg (fd)d |"
+      "abc": "afeg (fd)de |"
     }
   ]
 };

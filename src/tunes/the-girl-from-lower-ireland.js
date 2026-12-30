@@ -39,20 +39,16 @@ export default {
       "abc": "(A2 d2) d2 | d4 A2 | d2 g2 fd | c2 (AG) FG |"
     },
     {
-      "label": "",
-      "abc": "(Ac) d2 FD | (E2 {FE}D2) D2 | D4 | (FG) |"
-    },
-    {
       "label": "B",
-      "abc": "A2 A2 de | (fa g)(f ed) | d2 (ed cA) | A4 (FG) |"
+      "abc": "(Ac) d2 FD | (E2 {FE}D2) D2 | D4 (FG) | A2 A2 de |"
     },
     {
       "label": "",
-      "abc": "A2 A2 (de) | (fa gf ec) | d3 (c AG) | (E2 {FE}D2) D2 |"
+      "abc": "(fa g)(f ed) | d2 (ed cA) | A4 (FG) | A2 A2 (de) |"
     },
     {
       "label": "",
-      "abc": "D4 |"
+      "abc": "(fa gf ec) | d3 (c AG) | (E2 {FE}D2) D2 | D4 (FG) |"
     }
   ]
 };

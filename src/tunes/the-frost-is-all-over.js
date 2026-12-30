@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "Bdd d2 | def edB | AFD ((3E/F/E/ F/E/D) | FAA AFA |"
+      "abc": "Bdd d2 g | def edB | AFD ((3E/F/E/ F/E/D) | FAA AFA |"
     },
     {
       "label": "",
@@ -48,14 +48,30 @@ export default {
     },
     {
       "label": "",
-      "abc": "Bdd d2 | g | fga agf | gab bag |"
+      "abc": "Bdd d2 g | fga agf | gab bag | fga agf |"
+    },
+    {
+      "label": "",
+      "abc": "gfg e2g | fga agf | gab bag | fed efg |"
+    },
+    {
+      "label": "B",
+      "abc": "fdd d2g | fga agf | gab bag | fga agf |"
+    },
+    {
+      "label": "",
+      "abc": "gfg e2g | fga fga | gab gab | fed efg |"
+    },
+    {
+      "label": "",
+      "abc": "fed edBW | g | fga agf | gab bag |"
     },
     {
       "label": "",
       "abc": "fga agf | gfg e2g | fga agf | gab bag |"
     },
     {
-      "label": "B",
+      "label": "",
       "abc": "fed efg | fdd d2g | fga agf | gab bag |"
     },
     {
@@ -64,23 +80,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "fed efg | fed edBW | g | fga agf |"
-    },
-    {
-      "label": "",
-      "abc": "gab bag | fga agf | gfg e2g | fga agf |"
-    },
-    {
-      "label": "",
-      "abc": "gab bag | fed efg | fdd d2g | fga agf |"
-    },
-    {
-      "label": "",
-      "abc": "gab bag | fga agf | gfg e2g | fga fga |"
-    },
-    {
-      "label": "",
-      "abc": "gab gab | fed efg | fed edBW |"
+      "abc": "fed efg | fed edBW |"
     }
   ]
 };

@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEFG A2 | (ed) | c2cA c2c(A | dc)BA GABd |"
+      "abc": "GEFG A2 (ed) | c2cA c2c(A | dc)BA GABd | c(Bce) dcBA |"
     },
     {
       "label": "B",
-      "abc": "c(Bce) dcBA | GEFG A2 | (cd) | e2ec f2f(e |"
+      "abc": "GEFG A2 (cd) | e2ec f2f(e | dc)df e2(ed) | cBce dcBA |"
     },
     {
       "label": "",
-      "abc": "dc)df e2(ed) | cBce dcBA | GEFG A(Bcd) | efe(c fg)fe |"
+      "abc": "GEFG A(Bcd) | efe(c fg)fe | d(cdf) e2d2 | cBc(e dcB)A |"
     },
     {
       "label": "",
-      "abc": "d(cdf) e2d2 | cBc(e dcB)A | G(EFG)A2 |"
+      "abc": "G(EFG)A2 |"
     }
   ]
 };

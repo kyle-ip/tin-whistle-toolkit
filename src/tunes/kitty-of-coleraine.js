@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(A>Bc) d2 | (A/G/) | (FAd) (dfa) | e(g/f/)(e/d/) (ce).A |"
+      "abc": "(A>Bc) d2 (A/G/) | (FAd) (dfa) | e(g/f/)(e/d/) (ce).A | (df).a (dg).b |"
     },
     {
       "label": "",
-      "abc": "(df).a (dg).b | (b/a/)(g/f/)(e/d/) fe (A/G/) | (FAd) (dfa) | e(g/f/)(e/d/) (ce).A |"
+      "abc": "(b/a/)(g/f/)(e/d/) fe (A/G/) | (FAd) (dfa) | e(g/f/)(e/d/) (ce).A | (df)a (dg)b |"
     },
     {
       "label": "B",
-      "abc": "(df)a (dg)b | (A>Bc) d2 | (f/g/) | afd ecA |"
+      "abc": "(A>Bc) d2 (f/g/) | afd ecA | (af).d (ec).A | (af).d (f/e/)(d/c/)(B/A/) |"
     },
     {
       "label": "",
-      "abc": "(af).d (ec).A | (af).d (f/e/)(d/c/)(B/A/) | Ba^g Ha2 (A/G/) | (FAd) (dfa) |"
+      "abc": "Ba^g Ha2 (A/G/) | (FAd) (dfa) | e(g/f/)(e/d/) (ce).A | (df)a (dg)b |"
     },
     {
       "label": "",
-      "abc": "e(g/f/)(e/d/) (ce).A | (df)a (dg)b | (A>Bc) d2 | (f/g/) |"
+      "abc": "(A>Bc) d2 (f/g/) | afd ecA | (af).d (ec).A | (af).d (f/e/)(d/c/)(B/A/) |"
     },
     {
       "label": "",
-      "abc": "afd ecA | (af).d (ec).A | (af).d (f/e/)(d/c/)(B/A/) | Ba^g Ha2 (A/G/) |"
+      "abc": "Ba^g Ha2 (A/G/) | (FAd) (dfa) | e(g/f/)(e/d/) (ce).A | (df)a (dg)b |"
     },
     {
       "label": "",
-      "abc": "(FAd) (dfa) | e(g/f/)(e/d/) (ce).A | (df)a (dg)b | (A>Bc) d2 |"
+      "abc": "(A>Bc) d2 (f/g/) |"
     }
   ]
 };

@@ -44,11 +44,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "d4 (ed) | B2 B2 (dB/2) | (A2 G) z (GA/2B/2) | (A2 G2) .G2 |"
+      "abc": "d4 (ed) | B2 B2 (d3/2B/2) | (A2 G) z (GA/2B/2) | (A2 G2) .G2 |"
     },
     {
       "label": "",
-      "abc": "G4 |"
+      "abc": "G4 Bd |"
     }
   ]
 };

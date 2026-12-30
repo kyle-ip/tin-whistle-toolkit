@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "B2G2 G2 | Bc | d3c BAGA | B2d2 egfa |"
+      "abc": "B2G2 G2 Bc | d3c BAGA | B2d2 egfa | g3e d3B |"
     },
     {
       "label": "",
-      "abc": "g3e d3B | A2E2 EcBA | G3E D2EG | A2A2 Bdge |"
+      "abc": "A2E2 EcBA | G3E D2EG | A2A2 Bdge | d3c BAGA |"
     },
     {
       "label": "",
-      "abc": "d3c BAGA | B2G2 G2 |"
+      "abc": "B2G2 G2 Bc |"
     }
   ]
 };

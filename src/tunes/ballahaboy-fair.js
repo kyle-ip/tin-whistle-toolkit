@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "e3 d2 | f/e/ | d2 A AFA | BGB A2 f/e/ |"
+      "abc": "e3 d2 f/e/ | d2 A AFA | BGB A2 f/e/ | d2 A AFA |"
     },
     {
       "label": "",
-      "abc": "d2 A AFA | ~g3 f2 d | d2 A AFA | Bdg b2 b/b/ |"
+      "abc": "~g3 f2 d | d2 A AFA | Bdg b2 b/b/ | aba agf |"
     },
     {
       "label": "B",
-      "abc": "aba agf | e3 d2 | a | fga bag |"
+      "abc": "e3 d2 a | fga bag | fga bag | fga fga |"
     },
     {
       "label": "",
-      "abc": "fga bag | fga fga | efg gfe | fga bag |"
+      "abc": "efg gfe | fga bag | fga baa | aba agf |"
     },
     {
       "label": "",
-      "abc": "fga baa | aba agf | e3 d2 | a |"
+      "abc": "e3 d2 a | fga bag | fga bag | fga fga |"
     },
     {
       "label": "",
-      "abc": "fga bag | fga bag | fga fga | efg gfe |"
+      "abc": "efg gfe | fga bag | fga baa | aba agf |"
     },
     {
       "label": "",
-      "abc": "fga bag | fga baa | aba agf | e3 d2 |"
+      "abc": "e3 d2 a |"
     }
   ]
 };

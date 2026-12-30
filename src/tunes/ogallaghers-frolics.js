@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDDD2 | A, | D>ED F>ED | A>BA c>AG |"
+      "abc": "FDDD2 A, | D>ED F>ED | A>BA c>AG | ABA A2G |"
     },
     {
       "label": "",
-      "abc": "ABA A2G | FAF GEC | D>ED F>ED | A>BA c>AG |"
+      "abc": "FAF GEC | D>ED F>ED | A>BA c>AG | AGF EDE |"
     },
     {
       "label": "B",
-      "abc": "AGF EDE | FDDD2 | A | d2e f>ed |"
+      "abc": "FDDD2 A | d2e f>ed | f2g agf | cef gec |"
     },
     {
       "label": "",
-      "abc": "f2g agf | cef gec | gec gec | ded fed |"
+      "abc": "gec gec | ded fed | ced cAG | AGF EDE |"
     },
     {
       "label": "",
-      "abc": "ced cAG | AGF EDE | FDD D2 | A |"
+      "abc": "FDD D2 A | d2e f>ed | f2g agf | cef gec |"
     },
     {
       "label": "",
-      "abc": "d2e f>ed | f2g agf | cef gec | gec gec |"
+      "abc": "gec gec | ded fed | ced cAG | AGF EDE |"
     },
     {
       "label": "",
-      "abc": "ded fed | ced cAG | AGF EDE | FDD D2 |"
+      "abc": "FDD D2 A |"
     }
   ]
 };

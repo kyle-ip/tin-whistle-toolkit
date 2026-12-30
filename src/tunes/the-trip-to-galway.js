@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A)dd d2 | B | AFD DFA | cdc AGF |"
+      "abc": "A)dd d2 B | AFD DFA | cdc AGF | (E/F/G)(D C)DC |"
     },
     {
       "label": "",
-      "abc": "(E/F/G)(D C)DC | EFG Ac=B | AFD DF(G | A)=B^c d2e |"
+      "abc": "EFG Ac=B | AFD DF(G | A)=B^c d2e | fed ed(c |"
     },
     {
       "label": "B",
-      "abc": "fed ed(c | A)dd d2 | e | fed afd |"
+      "abc": "A)dd d2 e | fed afd | (d/e/f)(g a)fd | edc gec |"
     },
     {
       "label": "",
-      "abc": "(d/e/f)(g a)fd | edc gec | (c/d/e)(f g)fe | fed edc |"
+      "abc": "(c/d/e)(f g)fe | fed edc | (d/g/f)(d c)AG | FGA c=B(C |"
     },
     {
       "label": "",
-      "abc": "(d/g/f)(d c)AG | FGA c=B(C | A)dd d2 | e |"
+      "abc": "A)dd d2 e | fed afd | (d/e/f)(g a)fd | edc gec |"
     },
     {
       "label": "",
-      "abc": "fed afd | (d/e/f)(g a)fd | edc gec | (c/d/e)(f g)fe |"
+      "abc": "(c/d/e)(f g)fe | fed edc | (d/g/f)(d c)AG | FGA c=B(C |"
     },
     {
       "label": "",
-      "abc": "fed edc | (d/g/f)(d c)AG | FGA c=B(C | A)dd d2 |"
+      "abc": "A)dd d2 e |"
     }
   ]
 };

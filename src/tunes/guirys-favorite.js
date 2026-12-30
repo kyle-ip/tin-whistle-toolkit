@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GFED2 | e/^f/ | gea ged | cABc2d |"
+      "abc": "GFED2 e/^f/ | gea ged | cABc2d | eaa age |"
     },
     {
       "label": "",
-      "abc": "eaa age | ed^c de^f | gea ged | cAB cde |"
+      "abc": "ed^c de^f | gea ged | cAB cde | fed ecA |"
     },
     {
       "label": "B",
-      "abc": "fed ecA | GFED2 | A/B/ | cBc A2G |"
+      "abc": "GFED2 A/B/ | cBc A2G | E(cB) cde | (de)(d c)AG |"
     },
     {
       "label": "",
-      "abc": "E(cB) cde | (de)(d c)AG | (Ad)(c d)ed | cBc A2G |"
+      "abc": "(Ad)(c d)ed | cBc A2G | EcB cde | fed ecA |"
     },
     {
       "label": "",
-      "abc": "EcB cde | fed ecA | GFED2 | A/B/ |"
+      "abc": "GFED2 A/B/ | cBc A2G | E(cB) cde | (de)(d c)AG |"
     },
     {
       "label": "",
-      "abc": "cBc A2G | E(cB) cde | (de)(d c)AG | (Ad)(c d)ed |"
+      "abc": "(Ad)(c d)ed | cBc A2G | EcB cde | fed ecA |"
     },
     {
       "label": "",
-      "abc": "cBc A2G | EcB cde | fed ecA | GFED2 |"
+      "abc": "GFED2 A/B/ |"
     }
   ]
 };

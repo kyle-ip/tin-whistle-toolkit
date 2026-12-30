@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "A c3 | c2 | B2 d2 d2 | d2 B2 G2 |"
-    },
-    {
-      "label": "",
-      "abc": "F2 A2 A2 | A4 | D2 | G3 G G2 |"
-    },
-    {
-      "label": "",
-      "abc": "G B3 G2 | A2 A2 A2 | A c3 | A2 |"
+      "abc": "A c3 c2 | B2 d2 d2 | d2 B2 G2 | F2 A2 A2 |"
     },
     {
       "label": "B",
-      "abc": "B d3 G2 | B d3 F2 | A3 G G2 | G4 |"
+      "abc": "A4 D2 | G3 G G2 | G B3 G2 | A2 A2 A2 |"
+    },
+    {
+      "label": "",
+      "abc": "A c3 A2 | B d3 G2 | B d3 F2 | A3 G G2 |"
+    },
+    {
+      "label": "",
+      "abc": "G4 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dcAF G2 | (AG) | (3(FED) (AD) BDAD | (3(FED) (3(ABc) d2AG |"
+      "abc": "dcAF G2 (AG) | (3(FED) (AD) BDAD | (3(FED) (3(ABc) d2AG | (3(FED) AD BG (3(GFG) |"
     },
     {
       "label": "",
-      "abc": "(3(FED) AD BG (3(GFG) | BdcA GBAG | (3(FED) (AD) BDAD | (3(FED) (3(ABc) d2(3(ABc) |"
+      "abc": "BdcA GBAG | (3(FED) (AD) BDAD | (3(FED) (3(ABc) d2(3(ABc) | dfec dc (3(ABc) |"
     },
     {
       "label": "B",
-      "abc": "dfec dc (3(ABc) | dcAF G2 | AB | cABG (3(ABA) AB |"
+      "abc": "dcAF G2 AB | cABG (3(ABA) AB | cABG A2(ed) | cBcd eaaf |"
     },
     {
       "label": "",
-      "abc": "cABG A2(ed) | cBcd eaaf | gedc dfed | cABG (3(ABA) AB |"
+      "abc": "gedc dfed | cABG (3(ABA) AB | cABG A2(3(ABc) | dfec dc (3(ABc) |"
     },
     {
       "label": "",
-      "abc": "cABG A2(3(ABc) | dfec dc (3(ABc) | dcAF G2 | AB |"
+      "abc": "dcAF G2 AB | cABG (3(ABA) AB | cABG A2(ed) | cBcd eaaf |"
     },
     {
       "label": "",
-      "abc": "cABG (3(ABA) AB | cABG A2(ed) | cBcd eaaf | gedc dfed |"
+      "abc": "gedc dfed | cABG (3(ABA) AB | cABG A2(3(ABc) | dfec dc (3(ABc) |"
     },
     {
       "label": "",
-      "abc": "cABG (3(ABA) AB | cABG A2(3(ABc) | dfec dc (3(ABc) | dcAF G2 |"
+      "abc": "dcAF G2 AB |"
     }
   ]
 };

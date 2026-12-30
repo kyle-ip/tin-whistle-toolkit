@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "(GA/2B/2) {B}(~A>G) G2z | G | c2 (~ed) {c}B2 (AG) | (cB) (~AG) {F}E2 (G>A) |"
+      "abc": "(GA/2B/2) {B}(~A>G) G2z G | c2 (~ed) {c}B2 (AG) | (cB) (~AG) {F}E2 (G>A) | (Bd3) (D3E) |"
     },
     {
       "label": "B",
-      "abc": "(Bd3) (D3E) | (GA/2B/2) {B}(~A>G) G2z | G | (B3d) (e2 =f2) |"
+      "abc": "(GA/2B/2) {B}(~A>G) G2z G | (B3d) (e2 =f2) | (e3d) (cB) (~AG) | B2 d2 e2 f2 |"
     },
     {
       "label": "",
-      "abc": "(e3d) (cB) (~AG) | B2 d2 e2 f2 | g3B {B}A2 zf | g2 e{fe}d B2 A{BA}G |"
+      "abc": "g3B {B}A2 zf | g2 e{fe}d B2 A{BA}G | (cB) A{BA}G {F}E2 (G>A) | (Bd3) (D3E) |"
     },
     {
       "label": "",
-      "abc": "(cB) A{BA}G {F}E2 (G>A) | (Bd3) (D3E) | (GA/2B/2) {B}(A>G) G2z |"
+      "abc": "(GA/2B/2) {B}(A>G) G2z |"
     }
   ]
 };

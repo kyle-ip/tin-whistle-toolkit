@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | (G/F/) | (DG)G (G2A) | (B/A/G/A/B/G/) (A/G/F/G/A/F/) |"
+      "abc": "G3 G2 (G/F/) | (DG)G (G2A) | (B/A/G/A/B/G/) (A/G/F/G/A/F/) | (G/F/D/C/D/E/) (F2G) |"
     },
     {
       "label": "",
-      "abc": "(G/F/D/C/D/E/) (F2G) | (A{c}BG) FDC | (DG)G (G2B) | (A/G/F/G/A/B/) cAc |"
+      "abc": "(A{c}BG) FDC | (DG)G (G2B) | (A/G/F/G/A/B/) cAc | (d/e/fd) (cAd) |"
     },
     {
       "label": "",
-      "abc": "(d/e/fd) (cAd) | G3 G2 | (B/c/) | (dg)g (g2a) |"
+      "abc": "G3 G2 (B/c/) | (dg)g (g2a) | (b/a/g/a/b/g/) afd | (cf)f (f2g) |"
     },
     {
       "label": "",
-      "abc": "(b/a/g/a/b/g/) afd | (cf)f (f2g) | (a/g/f/g/a/f/) gfd | (dg)g (g2a) |"
-    },
-    {
-      "label": "",
-      "abc": "(b/a/g/a/b/g/) (a/g/f/g/a/f/) | (gfd) (cAD) | G3G2 | (B/c/) |"
+      "abc": "(a/g/f/g/a/f/) gfd | (dg)g (g2a) | (b/a/g/a/b/g/) (a/g/f/g/a/f/) | (gfd) (cAD) |"
     },
     {
       "label": "B",
-      "abc": "(dg)g (g2a) | (b/a/g/a/b/g/) afd | (cf)f (f2g) | (a/g/f/g/a/f/) gfd |"
+      "abc": "G3G2 (B/c/) | (dg)g (g2a) | (b/a/g/a/b/g/) afd | (cf)f (f2g) |"
     },
     {
       "label": "",
-      "abc": "(dg)g (g2a) | (b/a/g/a/b/g/) (a/g/f/g/a/f/) | (gfd) (cAD) | G3G2 |"
+      "abc": "(a/g/f/g/a/f/) gfd | (dg)g (g2a) | (b/a/g/a/b/g/) (a/g/f/g/a/f/) | (gfd) (cAD) |"
     },
     {
       "label": "",
-      "abc": "(=B/c/) | gd=B G>(Bd/B/) | G>(=BdB) c_BA | fcG (F>Ac/A/) |"
+      "abc": "G3G2 (=B/c/) | gd=B G>(Bd/B/) | G>(=BdB) c_BA | fcG (F>Ac/A/) |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3G2 | (=B/c/) | gd=B G>(Bd/B/) | G>(=BdB) c_BA |"
+      "abc": "G3G2 (=B/c/) | gd=B G>(Bd/B/) | G>(=BdB) c_BA | fcG (F>Ac/A/) |"
     },
     {
       "label": "",
-      "abc": "fcG (F>Ac/A/) | (F/G/AB) (cBA) | (B/A/G/A/B/G/) (c/B/A/B/c/A/) | (dg^f) (gab) |"
+      "abc": "(F/G/AB) (cBA) | (B/A/G/A/B/G/) (c/B/A/B/c/A/) | (dg^f) (gab) | (gfd) (cAd) |"
     },
     {
       "label": "",
-      "abc": "(gfd) (cAd) | G3G2 |"
+      "abc": "G3G2 (=B/c/) |"
     }
   ]
 };

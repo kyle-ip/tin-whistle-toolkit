@@ -184,11 +184,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "{a}gfe dcB A2G ABc | C2c {d}cBc | D2d {e}dcd | C2c {d}cBc |"
+      "abc": "{a}gfe dcB | A2G ABc | C2c {d}cBc | D2d {e}dcd |"
     },
     {
       "label": "",
-      "abc": "A2G ABc | C2c {d}cBc | D2d def | {a}gfe dcB A2G ABc |"
+      "abc": "C2c {d}cBc | A2G ABc | C2c {d}cBc | D2d def |"
+    },
+    {
+      "label": "",
+      "abc": "{a}gfe dcB | A2G ABc |"
     }
   ]
 };

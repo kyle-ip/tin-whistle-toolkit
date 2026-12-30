@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGGA B2 AG | B3d cA A2 | AGGA B2 ((3AGE) | GBAG FD D2 Hx |"
+      "abc": "DGGA B2 AG | B3d cA A2 | AGGA B2 ((3AGE) | GBAG FD D2 |"
     },
     {
       "label": "",
@@ -44,7 +44,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGGA B2 AG | B3d cA A2 | AGGA B2 ((3AGE) | GBAG FD D2 Hx |"
+      "abc": "DGGA B2 AG | B3d cA A2 | AGGA B2 ((3AGE) | GBAG FD D2 |"
     },
     {
       "label": "B",

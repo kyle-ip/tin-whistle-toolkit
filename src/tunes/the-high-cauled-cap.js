@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 D2 D2 | C2 | F2 FG A2 c2 | cBAG AGFG |"
+      "abc": "F2 D2 D2 C2 | F2 FG A2 c2 | cBAG AGFG | A2 G2 G2 FG |"
     },
     {
       "label": "",
-      "abc": "A2 G2 G2 FG | A2 G2 G2 FD | F2 FG A2 c2 | BAGF ABGA |"
+      "abc": "A2 G2 G2 FD | F2 FG A2 c2 | BAGF ABGA | F2 D2 D2 CD |"
     },
     {
       "label": "B",
-      "abc": "F2 D2 D2 CD | F2 D2 D2 | c2 | d2 f2 c2 f2 |"
+      "abc": "F2 D2 D2 c2 | d2 f2 c2 f2 | BAGF AGFG | A2 G2 G2 FG |"
     },
     {
       "label": "",
-      "abc": "BAGF AGFG | A2 G2 G2 FG | A2 G2 G2 c2 | d2 f2 c2 f2 |"
+      "abc": "A2 G2 G2 c2 | d2 f2 c2 f2 | BAGF ABGA | F2 D2 D2 CD |"
     },
     {
       "label": "",
-      "abc": "BAGF ABGA | F2 D2 D2 CD | F2 D2 D2 | c2 |"
+      "abc": "F2 D2 D2 c2 | d2 f2 c2 f2 | BAGF AGFG | A2 G2 G2 FG |"
     },
     {
       "label": "",
-      "abc": "d2 f2 c2 f2 | BAGF AGFG | A2 G2 G2 FG | A2 G2 G2 c2 |"
+      "abc": "A2 G2 G2 c2 | d2 f2 c2 f2 | BAGF ABGA | F2 D2 D2 CD |"
     },
     {
       "label": "",
-      "abc": "d2 f2 c2 f2 | BAGF ABGA | F2 D2 D2 CD | F2 D2 D2 |"
+      "abc": "F2 D2 D2 CD |"
     }
   ]
 };

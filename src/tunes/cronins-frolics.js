@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A)dd d2 | G | FEF AFD | dcd ecA |"
+      "abc": "A)dd d2 G | FEF AFD | dcd ecA | fed gec |"
     },
     {
       "label": "",
-      "abc": "fed gec | dcd ecA | FEF AFA | dfa ece |"
+      "abc": "dcd ecA | FEF AFA | dfa ece | fed ge(c |"
     },
     {
       "label": "",
-      "abc": "fed ge(c | A)dd d2 | c | ecA efg |"
+      "abc": "A)dd d2 c | ecA efg | afd bge | afd gec |"
     },
     {
       "label": "",
-      "abc": "afd bge | afd gec | (d/e/f)(d e)cA | FEF AFA |"
+      "abc": "(d/e/f)(d e)cA | FEF AFA | (d/e/f)(a e)cA | faf ge(c |"
     },
     {
       "label": "",
-      "abc": "(d/e/f)(a e)cA | faf ge(c | e)dd d2 | c |"
+      "abc": "e)dd d2 c | ecA efg | afd bge | afd gec |"
     },
     {
       "label": "",
-      "abc": "ecA efg | afd bge | afd gec | (d/e/f)(d e)cA |"
-    },
-    {
-      "label": "",
-      "abc": "FEF AFA | (d/e/f)(a e)cA | faf ge(c | e)dd d2 |"
+      "abc": "(d/e/f)(d e)cA | FEF AFA | (d/e/f)(a e)cA | faf ge(c |"
     },
     {
       "label": "B",
-      "abc": "g | afd dgf | ecA Afg | afd Bg(f |"
+      "abc": "e)dd d2 g | afd dgf | ecA Afg | afd Bg(f |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "e)dd d2 | g | afd dgf | ecA Afg |"
+      "abc": "e)dd d2 g | afd dgf | ecA Afg | afd Bg(f |"
     },
     {
       "label": "",
-      "abc": "afd Bg(f | e)fd (cB)A | afd (dcd) | (gfg) ece |"
+      "abc": "e)fd (cB)A | afd (dcd) | (gfg) ece | fed ge(c |"
     },
     {
       "label": "",
-      "abc": "fed ge(c | e)dd d2 | B | AFD DFA |"
+      "abc": "e)dd d2 B | AFD DFA | (dcd) AFD | AFD DEF |"
     },
     {
       "label": "",
-      "abc": "(dcd) AFD | AFD DEF | (G/A/B)(G E)FG | ABA DFA |"
+      "abc": "(G/A/B)(G E)FG | ABA DFA | (d/e/f)(a e)ce | faf ge(c |"
     },
     {
       "label": "",
-      "abc": "(d/e/f)(a e)ce | faf ge(c | e)dd d2 | B |"
+      "abc": "e)dd d2 B | AFD DFA | (dcd) AFD | AFD DEF |"
     },
     {
       "label": "",
-      "abc": "AFD DFA | (dcd) AFD | AFD DEF | (G/A/B)(G E)FG |"
+      "abc": "(G/A/B)(G E)FG | ABA DFA | (d/e/f)(a e)ce | faf ge(c |"
     },
     {
       "label": "",
-      "abc": "ABA DFA | (d/e/f)(a e)ce | faf ge(c | e)dd d2 |"
+      "abc": "e)dd d2 B |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "edc d2 | A/F/ | DFA dcd | ecA cde |"
+      "abc": "edc d2 A/F/ | DFA dcd | ecA cde | fdf {a}gfg |"
     },
     {
       "label": "",
-      "abc": "fdf {a}gfg | ecA GFE | DFA dcd | ecA efg |"
+      "abc": "ecA GFE | DFA dcd | ecA efg | (f/g/a)f gec |"
     },
     {
       "label": "B",
-      "abc": "(f/g/a)f gec | edc d2 | d | dfa agf |"
+      "abc": "edc d2 d | dfa agf | (e/f/g)e efg | fdf {a}gfg |"
     },
     {
       "label": "",
-      "abc": "(e/f/g)e efg | fdf {a}gfg | ecA GFE | DFA dcd |"
+      "abc": "ecA GFE | DFA dcd | ecA efg | (f/g/a)f gec |"
     },
     {
       "label": "",
-      "abc": "ecA efg | (f/g/a)f gec | edc d2 | d |"
+      "abc": "edc d2 d | dfa agf | (e/f/g)e efg | fdf {a}gfg |"
     },
     {
       "label": "",
-      "abc": "dfa agf | (e/f/g)e efg | fdf {a}gfg | ecA GFE |"
+      "abc": "ecA GFE | DFA dcd | ecA efg | (f/g/a)f gec |"
     },
     {
       "label": "",
-      "abc": "DFA dcd | ecA efg | (f/g/a)f gec | edc d2 |"
+      "abc": "edc d2 d |"
     }
   ]
 };

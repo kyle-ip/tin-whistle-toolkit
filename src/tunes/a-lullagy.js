@@ -52,7 +52,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(f2e/c/) (A2d/B/) | (G2A/F/) D3 | ceg fdB | A>Bc d2 |"
+      "abc": "(f2e/c/) (A2d/B/) | (G2A/F/) D3 | ceg fdB | A>Bc d2(d/e/) |"
     },
     {
       "label": "",
@@ -60,7 +60,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(f2e/c/) (A2d/B/) | (G2A/F/) D3 | ceg fdB | A>Bc d2 |"
+      "abc": "(f2e/c/) (A2d/B/) | (G2A/F/) D3 | ceg fdB | A>Bc d2(d/e/) |"
     }
   ]
 };

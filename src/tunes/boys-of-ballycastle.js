@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 E2 E2 | ef | gfed edBd | edeg B2 sBAs |"
+      "abc": "G2 E2 E2 ef | gfed edBd | edeg B2 sBAs | G2 sGAs BABd |"
     },
     {
       "label": "",
-      "abc": "G2 sGAs BABd | e2 A2 A2 ga | bagf gfed | edeg B2 sBAs |"
+      "abc": "e2 A2 A2 ga | bagf gfed | edeg B2 sBAs | G2 sGAs BcBA |"
     },
     {
       "label": "B",
-      "abc": "G2 sGAs BcBA | G2 E2 E2 | gf | e2 B2 B2 sgfs |"
+      "abc": "G2 E2 E2 gf | e2 B2 B2 sgfs | e2 B2 B2 sgfs | e2 sefs gfga |"
     },
     {
       "label": "",
-      "abc": "e2 B2 B2 sgfs | e2 sefs gfga | b2 e2 e2 ga | bagf gfed |"
+      "abc": "b2 e2 e2 ga | bagf gfed | edeg B2 sBAs | G2 sGAs BcBA |"
     },
     {
       "label": "",
-      "abc": "edeg B2 sBAs | G2 sGAs BcBA | G2 E2 E2 | gf |"
+      "abc": "G2 E2 E2 gf | e2 B2 B2 sgfs | e2 B2 B2 sgfs | e2 sefs gfga |"
     },
     {
       "label": "",
-      "abc": "e2 B2 B2 sgfs | e2 B2 B2 sgfs | e2 sefs gfga | b2 e2 e2 ga |"
+      "abc": "b2 e2 e2 ga | bagf gfed | edeg B2 sBAs | G2 sGAs BcBA |"
     },
     {
       "label": "",
-      "abc": "bagf gfed | edeg B2 sBAs | G2 sGAs BcBA | G2 E2 E2 |"
+      "abc": "G2 E2 E2 gf |"
     }
   ]
 };

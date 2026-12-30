@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | G2 B A2 G | F2 =E D2 E |"
+      "abc": "G3 G2 D | G2 B A2 G | F2 =E D2 E | F2 F F2 A |"
     },
     {
       "label": "",
-      "abc": "F2 F F2 A | c3 A2 A | G2 B A2 G | F2 =E HD2 d |"
+      "abc": "c3 A2 A | G2 B A2 G | F2 =E HD2 d | d2 c B2 A |"
     },
     {
       "label": "B",
-      "abc": "d2 c B2 A | G3 G2 | A | B2 B B2 G |"
+      "abc": "G3 G2 A | B2 B B2 G | c2 c c2 A | B2 B B2 G |"
     },
     {
       "label": "",
-      "abc": "c2 c c2 A | B2 B B2 G | c3 A2 A | B2 B B2 G |"
+      "abc": "c3 A2 A | B2 B B2 G | c2 c Hc2 (=B/c/) | d2 c _B2 A |"
     },
     {
       "label": "",
-      "abc": "c2 c Hc2 (=B/c/) | d2 c _B2 A | G3 d2 | A |"
+      "abc": "G3 d2 A | B2 B B2 G | c2 c c2 A | B2 B B2 G |"
     },
     {
       "label": "",
-      "abc": "B2 B B2 G | c2 c c2 A | B2 B B2 G | c3 A2 A |"
+      "abc": "c3 A2 A | B2 B B2 G | c2 c Hc2 (=B/c/) | d2 c _B2 A |"
     },
     {
       "label": "",
-      "abc": "B2 B B2 G | c2 c Hc2 (=B/c/) | d2 c _B2 A | G3 d2 |"
+      "abc": "G3 d2 A |"
     }
   ]
 };

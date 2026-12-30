@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AF)D D2 | G | F2D DFD | dAF (AF)D |"
+      "abc": "AF)D D2 G | F2D DFD | dAF (AF)D | (E/F/G)(E C)EG |"
     },
     {
       "label": "",
-      "abc": "(E/F/G)(E C)EG | cGE CEG | F2D DFD | dA(F AF)D |"
+      "abc": "cGE CEG | F2D DFD | dA(F AF)D | GBG E(FG |"
     },
     {
       "label": "B",
-      "abc": "GBG E(FG | AF)D D2 | g | f2d dfd |"
+      "abc": "AF)D D2 g | f2d dfd | af(d de)f | e2c cec |"
     },
     {
       "label": "",
-      "abc": "af(d de)f | e2c cec | gec (ef)g | f2d dfd |"
+      "abc": "gec (ef)g | f2d dfd | afd (ef)g | fdB Ad(e |"
     },
     {
       "label": "",
-      "abc": "afd (ef)g | fdB Ad(e | f)dd d2 | g |"
+      "abc": "f)dd d2 g | f2d dfd | af(d de)f | e2c cec |"
     },
     {
       "label": "",
-      "abc": "f2d dfd | af(d de)f | e2c cec | gec (ef)g |"
+      "abc": "gec (ef)g | afa geg | fdf ecA | GBG EF(G |"
     },
     {
       "label": "",
-      "abc": "afa geg | fdf ecA | GBG EF(G | A)FD D2 |"
+      "abc": "A)FD D2 |"
     }
   ]
 };

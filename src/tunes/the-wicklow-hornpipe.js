@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 D2 D2 | (FG) | A>BAF DEFG | AGFD c2 (3ABc |"
+      "abc": "F2 D2 D2 (FG) | A>BAF DEFG | AGFD c2 (3ABc | defd cAGF |"
     },
     {
       "label": "",
-      "abc": "defd cAGF | (D>G {A}(3GFG D)>GG z | A>BAF DEFG | AGFD c2 (3ABc |"
+      "abc": "(D>G {A}(3GFG D)>GG z | A>BAF DEFG | AGFD c2 (3ABc | defd (c<A)AG |"
     },
     {
       "label": "B",
-      "abc": "defd (c<A)AG | F2 D2 D2 | z2 | f2 ({g}f)d cAGF |"
+      "abc": "F2 D2 D2 z2 | f2 ({g}f)d cAGF | D2 g2 g2 af | d3e fdec |"
     },
     {
       "label": "",
-      "abc": "D2 g2 g2 af | d3e fdec | Addc Add z | efec ABcA |"
+      "abc": "Addc Add z | efec ABcA | dcAB c2 (3ABc | defd (c<A)AG |"
     },
     {
       "label": "",
-      "abc": "dcAB c2 (3ABc | defd (c<A)AG | F2 D2 D2 | z2 |"
+      "abc": "F2 D2 D2 z2 | f2 ({g}f)d cAGF | D2 g2 g2 af | d3e fdec |"
     },
     {
       "label": "",
-      "abc": "f2 ({g}f)d cAGF | D2 g2 g2 af | d3e fdec | Addc Add z |"
+      "abc": "Addc Add z | efec ABcA | dcAB c2 (3ABc | defd (c<A)AG |"
     },
     {
       "label": "",
-      "abc": "efec ABcA | dcAB c2 (3ABc | defd (c<A)AG | F2 D2 D2 |"
+      "abc": "F2 D2 D2 z2 |"
     }
   ]
 };

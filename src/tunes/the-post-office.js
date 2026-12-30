@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2GG G2 | (GA) | Bdde dBAG | Bcde d2BA |"
+      "abc": "G2GG G2 (GA) | Bdde dBAG | Bcde d2BA | Beef edBA |"
     },
     {
       "label": "",
-      "abc": "Beef edBA | Beef e2e2 | gabg fgaf | gfed e2ge |"
+      "abc": "Beef e2e2 | gabg fgaf | gfed e2ge | dBAB dBAB |"
     },
     {
       "label": "B",
-      "abc": "dBAB dBAB | G2GG G2 | (ga) | babg agag |"
+      "abc": "G2GG G2 (ga) | babg agag | gabg agef | gfge dBGB |"
     },
     {
       "label": "",
-      "abc": "gabg agef | gfge dBGB | BAAG A2 z2 | gabg fgaf gfed e2ge |"
+      "abc": "BAAG A2 z2 | gabg fgaf | gfed e2ge | dBAB dBAB |"
     },
     {
       "label": "",
-      "abc": "dBAB dBAB | G2GG G2 | (ga) | babg agag |"
+      "abc": "G2GG G2 (ga) | babg agag | gabg agef | gfge dBGB |"
     },
     {
       "label": "",
-      "abc": "gabg agef | gfge dBGB | BAAG A2 z2 | gabg fgaf gfed e2ge |"
+      "abc": "BAAG A2 z2 | gabg fgaf | gfed e2ge | dBAB dBAB |"
     },
     {
       "label": "",
-      "abc": "dBAB dBAB | G2GG G2 |"
+      "abc": "G2GG G2 (ga) |"
     }
   ]
 };

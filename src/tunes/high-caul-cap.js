@@ -36,35 +36,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G(FGA) B2d2 | cBA(G Bc)AB | G2E2 E2(DE) | G2E2 E2 |"
+      "abc": "G(FGA) B2d2 | cBA(G Bc)AB | G2E2 E2(DE) | G2E2 E2 D2 |"
     },
     {
       "label": "",
-      "abc": "D2 | G2 (GA) B2d2 | cBA(G BA)GA | B2A2 A2D2 |"
+      "abc": "G2 (GA) B2d2 | cBA(G BA)GA | B2A2 A2D2 | G(FGA) B2d2 |"
     },
     {
       "label": "",
-      "abc": "G(FGA) B2d2 | cBA(G Bc)AB | G2E2 E2(DE) | G2E2 E2 |"
+      "abc": "cBA(G Bc)AB | G2E2 E2(DE) | G2E2 E2 d2 | e2g2 d2e2 |"
     },
     {
       "label": "B",
-      "abc": "d2 | e2g2 d2e2 | cBA(G BA)GA | B2A2 A2(GA) |"
+      "abc": "cBA(G BA)GA | B2A2 A2(GA) | B2A2 A2d2 | e2g2 d2e2 |"
     },
     {
       "label": "",
-      "abc": "B2A2 A2d2 | e2g2 d2e2 | cBA(G Bc)AB | G2E2 G2(DE) |"
+      "abc": "cBA(G Bc)AB | G2E2 G2(DE) | G2E2 E2 d2 | e2g2 d2e2 |"
     },
     {
       "label": "",
-      "abc": "G2E2 E2 | d2 | e2g2 d2e2 | cBA(G BA)GA |"
+      "abc": "cBA(G BA)GA | B2A2 A2(GA) | B2A2 A2d2 | e(fge) dged |"
     },
     {
       "label": "",
-      "abc": "B2A2 A2(GA) | B2A2 A2d2 | e(fge) dged | BdA(c Bc)AB |"
-    },
-    {
-      "label": "",
-      "abc": "G2E2 E2(DE) | G2E2E2 |"
+      "abc": "BdA(c Bc)AB | G2E2 E2(DE) | G2E2E2 |"
     }
   ]
 };

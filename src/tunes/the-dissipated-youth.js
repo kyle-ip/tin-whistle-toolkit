@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(E2 F) G2 | (E/2F/2) | (G>AB) (BAB) | G3 (E2 F) |"
+      "abc": "(E2 F) G2 (E/2F/2) | (G>AB) (BAB) | G3 (E2 F) | (G>AB) (dBG) |"
     },
     {
       "label": "",
-      "abc": "(G>AB) (dBG) | (A3 A2) (B/2d/2) | e2 (e d2) (d | c2) (c B)(AG) |"
+      "abc": "(A3 A2) (B/2d/2) | e2 (e d2) (d | c2) (c B)(AG) | {c}(BAB GED) |"
     },
     {
       "label": "B",
-      "abc": "{c}(BAB GED) | (E2 F) G2 | (F/2E/2) | (DB,).D (DB,).D |"
+      "abc": "(E2 F) G2 (F/2E/2) | (DB,).D (DB,).D | G3 G2 z | (DB,).D (DB,).D |"
     },
     {
       "label": "",
-      "abc": "G3 G2 z | (DB,).D (DB,).D | A3 A2 z | e2 (e d)(ed |"
+      "abc": "A3 A2 z | e2 (e d)(ed | c2) (c B)AG | {c}(BAB GED) |"
     },
     {
       "label": "",
-      "abc": "c2) (c B)AG | {c}(BAB GED) | (E2 F) G2 | (F/2E/2) |"
+      "abc": "(E2 F) G2 (F/2E/2) | (DB,).D (DB,).D | G3 G2 z | (DB,).D (DB,).D |"
     },
     {
       "label": "",
-      "abc": "(DB,).D (DB,).D | G3 G2 z | (DB,).D (DB,).D | A3 A2 z |"
+      "abc": "A3 A2 z | e2 (e d)(ed | c2) (c B)AG | {c}(BAB GED) |"
     },
     {
       "label": "",
-      "abc": "e2 (e d)(ed | c2) (c B)AG | {c}(BAB GED) | (E2 F) G2 |"
+      "abc": "(E2 F) G2 (F/2E/2) |"
     }
   ]
 };

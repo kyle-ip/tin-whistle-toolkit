@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | F/2E/2 | D>ED D2 d | BAG FGE |"
+      "abc": "DED D2 F/2E/2 | D>ED D2 d | BAG FGE | AdB AFA |"
     },
     {
       "label": "",
-      "abc": "AdB AFA | EFE E2 A | DED D2 d | BAG FGE |"
+      "abc": "EFE E2 A | DED D2 d | BAG FGE | AdB AFA |"
     },
     {
       "label": "B",
-      "abc": "AdB AFA | DED D2 | d/4e/4f/4g/4 | a3 b3 |"
+      "abc": "DED D2 d/4e/4f/4g/4 | a3 b3 | a>ba afd | gag faf |"
     },
     {
       "label": "",
-      "abc": "a>ba afd | gag faf | ede fdB | a3 f3 |"
+      "abc": "ede fdB | a3 f3 | {f}ede fdB | AFA dAF |"
     },
     {
       "label": "",
-      "abc": "{f}ede fdB | AFA dAF | D>ED D2 | d/4e/4f/4g/4 |"
+      "abc": "D>ED D2 d/4e/4f/4g/4 | a3 b3 | a>ba afd | gag faf |"
     },
     {
       "label": "",
-      "abc": "a3 b3 | a>ba afd | gag faf | ede fdB |"
+      "abc": "ede fdB | a3 f3 | {f}ede fdB | AFA dAF |"
     },
     {
       "label": "",
-      "abc": "a3 f3 | {f}ede fdB | AFA dAF | D>ED D2 |"
+      "abc": "D>ED D2 d/4e/4f/4g/4 |"
     }
   ]
 };

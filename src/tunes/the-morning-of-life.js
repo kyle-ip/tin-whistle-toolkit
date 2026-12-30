@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A2^G>G A2 | d>c | (cB)(BA) (AFED) | D2dd d2(cB |"
+      "abc": "A2^G>G A2 d>c | (cB)(BA) (AFED) | D2dd d2(cB | A2)(FE) (GFED) |"
     },
     {
       "label": "",
-      "abc": "A2)(FE) (GFED) | (B,<D)(D>E) D2d>c | (cB)(BA) (AFED) | D2dd Hd2(cB |"
+      "abc": "(B,<D)(D>E) D2d>c | (cB)(BA) (AFED) | D2dd Hd2(cB | A2)(FE) (GFED) |"
     },
     {
       "label": "",
-      "abc": "A2)(FE) (GFED) | (B,<D)(D>E) HD2 |"
+      "abc": "(B,<D)(D>E) HD2 |"
     }
   ]
 };

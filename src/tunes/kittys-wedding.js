@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FAEA D2 | ({g}fe) | d2 (Bd) A2 (FA) | (3B/c/B/AFA D2 ((3E/F/E/D) |"
+      "abc": "FAEA D2 ({g}fe) | d2 (Bd) A2 (FA) | (3B/c/B/AFA D2 ((3E/F/E/D) | B,DA,D DFBF |"
     },
     {
       "label": "",
-      "abc": "B,DA,D DFBF | AADF E2 ((3f/g/f/e) | d2 (Bd) A2 (FA) | (3B/c/B/AFA D2 ((3E/F/E/D) |"
+      "abc": "AADF E2 ((3f/g/f/e) | d2 (Bd) A2 (FA) | (3B/c/B/AFA D2 ((3E/F/E/D) | B,DA,D DFBA |"
     },
     {
       "label": "B",
-      "abc": "B,DA,D DFBA | FAEA D2 | (fg) | afed bafd |"
+      "abc": "FAEA D2 (fg) | afed bafd | Adfd edBd | DFAd FAde |"
     },
     {
       "label": "",
-      "abc": "Adfd edBd | DFAd FAde | fadf e2 (fg) | afed bafd |"
+      "abc": "fadf e2 (fg) | afed bafd | Adfd edBd | DFAd FAdf |"
     },
     {
       "label": "",
-      "abc": "Adfd edBd | DFAd FAdf | eABc d2 | (fg) |"
+      "abc": "eABc d2 (fg) | afed bafd | Adfd edBd | DFAd FAde |"
     },
     {
       "label": "",
-      "abc": "afed bafd | Adfd edBd | DFAd FAde | fadf e2 (fg) |"
+      "abc": "fadf e2 (fg) | afed bafd | Adfd edBd | DFAd FAdf |"
     },
     {
       "label": "",
-      "abc": "afed bafd | Adfd edBd | DFAd FAdf | eABc d2 |"
+      "abc": "eABc d2 (fg) |"
     }
   ]
 };

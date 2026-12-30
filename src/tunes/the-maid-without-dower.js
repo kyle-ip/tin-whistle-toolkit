@@ -36,15 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 A2 A2 G>A | B3 A GEDE | G2 G2 G2 | B2 |"
+      "abc": "A2 A2 A2 G>A | B3 A GEDE | G2 G2 G2 B2 | (cBc).d e(fgf) |"
     },
     {
       "label": "B",
-      "abc": "(cBc).d e(fgf) | (edcB) c3 A | B2G2E2 DF | A2 A2 A2 (G>A) |"
+      "abc": "(edcB) c3 A | B2G2E2 DF | A2 A2 A2 (G>A) | B3 A (GE)(DE) |"
     },
     {
       "label": "",
-      "abc": "B3 A (GE)(DE) | G2 G2 G2 |"
+      "abc": "G2 G2 G2 B2 |"
     }
   ]
 };

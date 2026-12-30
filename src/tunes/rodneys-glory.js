@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "A4 A2 | zd | (ede^f) g2 e-d | c2 d2 c2 c-d |"
+      "abc": "A4 A2 zd | (ede^f) g2 e-d | c2 d2 c2 c-d | (ede^f) g=fed |"
     },
     {
       "label": "B",
-      "abc": "(ede^f) g=fed | dcBA G3 B | A2 A>B c2 d2 | e2 e2 a3 b |"
+      "abc": "dcBA G3 B | A2 A>B c2 d2 | e2 e2 a3 b | (aged) c2 A-c |"
     },
     {
       "label": "",
-      "abc": "(aged) c2 A-c | B2 B>-A G2 e>-d | c2 B>-c A2 A>-c | B2 B>-A G2 e>-d |"
+      "abc": "B2 B>-A G2 e>-d | c2 B>-c A2 A>-c | B2 B>-A G2 e>-d | c2 A2 B-AG-B |"
     },
     {
       "label": "",
-      "abc": "c2 A2 B-AG-B | A4 A2 |"
+      "abc": "A4 A2 zd |"
     }
   ]
 };

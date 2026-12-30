@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 F2 E/D/C/D/ | E2 E>D (5C/A,/G,/A,/C/ | D4 (CD) | D4 |"
+      "abc": "F2 F2 E/D/C/D/ | E2 E>D (5C/A,/G,/A,/C/ | D4 (CD) | D4 (CD) |"
     }
   ]
 };

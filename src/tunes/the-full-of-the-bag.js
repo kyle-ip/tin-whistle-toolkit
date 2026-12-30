@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAF G2 | D-F | GDB,D G,B,DG | BGAB cdef |"
+      "abc": "BGAF G2 D-F | GDB,D G,B,DG | BGAB cdef | afge dBAB |"
     },
     {
       "label": "",
-      "abc": "afge dBAB | cABG AGEF | GDB,D G,B,DG | BGAB cdef |"
+      "abc": "cABG AGEF | GDB,D G,B,DG | BGAB cdef | afge dgec |"
     },
     {
       "label": "",
-      "abc": "afge dgec | BGAF G2 | G-A | BcBAGABc |"
+      "abc": "BGAF G2 G-A | BcBAGABc | ded^c defg | BcBA GABd |"
     },
     {
       "label": "",
-      "abc": "ded^c defg | BcBA GABd | cBAG FGAc | BcBA GABc |"
-    },
-    {
-      "label": "",
-      "abc": "ded^c defg | afge dgec | BGAF G2 | G-A |"
+      "abc": "cBAG FGAc | BcBA GABc | ded^c defg | afge dgec |"
     },
     {
       "label": "B",
-      "abc": "BcBAGABc | ded^c defg | BcBA GABd | cBAG FGAc |"
+      "abc": "BGAF G2 G-A | BcBAGABc | ded^c defg | BcBA GABd |"
     },
     {
       "label": "",
-      "abc": "BcBA GABc | ded^c defg | afge dgec | BGAF G2 |"
+      "abc": "cBAG FGAc | BcBA GABc | ded^c defg | afge dgec |"
     },
     {
       "label": "",
-      "abc": "A2 | Beef e^def | gebe geag | fdd^c defg |"
+      "abc": "BGAF G2 A2 | Beef e^def | gebe geag | fdd^c defg |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAF E2 | A2 | Beef e^def | gebe geag |"
+      "abc": "dBAF E2 A2 | Beef e^def | gebe geag | fdd^c defg |"
     },
     {
       "label": "",
-      "abc": "fdd^c defg | afge dcBA | Beef e^def | gebe g2 ag |"
+      "abc": "afge dcBA | Beef e^def | gebe g2 ag | fe^dfe=dB^c |"
     },
     {
       "label": "",
-      "abc": "fe^dfe=dB^c | dBAF E2 |"
+      "abc": "dBAF E2 A2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BG)A(F GE)E | F | Eee^d e2(BA) | GBA(F GE)EF |"
+      "abc": "BG)A(F GE)E F | Eee^d e2(BA) | GBA(F GE)EF | D(dd^c) d2(AF) |"
     },
     {
       "label": "",
-      "abc": "D(dd^c) d2(AF) | GBA(G FD)DF | E(ee^d) efg(a | fe)df e(BBA) |"
+      "abc": "GBA(G FD)DF | E(ee^d) efg(a | fe)df e(BBA) | G2BG (FG)A(c |"
     },
     {
       "label": "B",
-      "abc": "G2BG (FG)A(c | BG)A(F GE)E | f | gfe(f ge)be |"
+      "abc": "BG)A(F GE)E f | gfe(f ge)be | geb(a ge)e^c | d(efg) a2(fd) |"
     },
     {
       "label": "",
-      "abc": "geb(a ge)e^c | d(efg) a2(fd) | gef(d e)dBA | (G2B)(G F2)AF |"
+      "abc": "gef(d e)dBA | (G2B)(G F2)AF | E(ee^d) e3(f | ge)f(d ed)B(^c |"
     },
     {
       "label": "",
-      "abc": "E(ee^d) e3(f | ge)f(d ed)B(^c | (3dcB) A(F GE)E | f |"
+      "abc": "(3dcB) A(F GE)E | f | gfe(f ge)be | geb(a ge)e^c |"
     },
     {
       "label": "",
-      "abc": "gfe(f ge)be | geb(a ge)e^c | d(efg) a2(fd) | gef(d e)dBA |"
+      "abc": "d(efg) a2(fd) | gef(d e)dBA | (G2B)(G F2)AF | E(ee^d) e3(f |"
     },
     {
       "label": "",
-      "abc": "(G2B)(G F2)AF | E(ee^d) e3(f | ge)f(d ed)B(^c | (3dcB) A(F GE)E |"
+      "abc": "ge)f(d ed)B(^c | (3dcB) A(F GE)E |"
     }
   ]
 };

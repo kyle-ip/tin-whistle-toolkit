@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "f2 f2 f2 | (fe) | d2 B2 BcdB | cBAG F2 (FE) |"
+      "abc": "f2 f2 f2 (fe) | d2 B2 BcdB | cBAG F2 (FE) | DFBF dedB |"
     },
     {
       "label": "",
-      "abc": "DFBF dedB | cBAG F2 (fe) | d2 B2 B2 (gf) | e2 c2 c2 cB |"
+      "abc": "cBAG F2 (fe) | d2 B2 B2 (gf) | e2 c2 c2 cB | Acfa gbg=e |"
     },
     {
       "label": "B",
-      "abc": "Acfa gbg=e | f2 f2 f2 | (fe) | .d(BAB) .d(BAB) |"
+      "abc": "f2 f2 f2 (fe) | .d(BAB) .d(BAB) | .G(EDE) .G(EDE) | cdec BcdB |"
     },
     {
       "label": "",
-      "abc": ".G(EDE) .G(EDE) | cdec BcdB | ABcA F2 (fg) | .f(BAB) .g(BAB) |"
+      "abc": "ABcA F2 (fg) | .f(BAB) .g(BAB) | .a(BAB) .b(BAB) | FGAB cdcA |"
     },
     {
       "label": "",
-      "abc": ".a(BAB) .b(BAB) | FGAB cdcA | B2 B2 B2 | (fe) |"
+      "abc": "B2 B2 B2 (fe) | .d(BAB) .d(BAB) | .G(EDE) .G(EDE) | cdec BcdB |"
     },
     {
       "label": "",
-      "abc": ".d(BAB) .d(BAB) | .G(EDE) .G(EDE) | cdec BcdB | ABcA F2 (fg) |"
+      "abc": "ABcA F2 (fg) | .f(BAB) .g(BAB) | .a(BAB) .b(BAB) | FGAB cdcA |"
     },
     {
       "label": "",
-      "abc": ".f(BAB) .g(BAB) | .a(BAB) .b(BAB) | FGAB cdcA | B2 B2 B2 |"
+      "abc": "B2 B2 B2 |"
     }
   ]
 };

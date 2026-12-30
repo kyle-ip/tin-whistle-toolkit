@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GFF F2 | c/2B/2 | AFF GAB | cff edB |"
+      "abc": "GFF F2 c/2B/2 | AFF GAB | cff edB | AFF GBB |"
     },
     {
       "label": "",
-      "abc": "AFF GBB | GEC GAB | AFF GAB | cff ecB |"
+      "abc": "GEC GAB | AFF GAB | cff ecB | A2 F GcB |"
     },
     {
       "label": "B",
-      "abc": "A2 F GcB | GFF F2 | f/2g/2 | aff fgf |"
+      "abc": "GFF F2 f/2g/2 | aff fgf | ecc c2 g/2a/2 | bge fga |"
     },
     {
       "label": "",
-      "abc": "ecc c2 g/2a/2 | bge fga | bge f2 g | agf gec |"
+      "abc": "bge f2 g | agf gec | def ecB | A2 F GcB |"
     },
     {
       "label": "",
-      "abc": "def ecB | A2 F GcB | GFF F2 | f/2g/2 |"
+      "abc": "GFF F2 f/2g/2 | aff fgf | ecc c2 g/2a/2 | bge fga |"
     },
     {
       "label": "",
-      "abc": "aff fgf | ecc c2 g/2a/2 | bge fga | bge f2 g |"
+      "abc": "bge f2 g | agf gec | def ecB | A2 F GcB |"
     },
     {
       "label": "",
-      "abc": "agf gec | def ecB | A2 F GcB | GFF F2 |"
+      "abc": "GFF F2 f/2g/2 |"
     }
   ]
 };

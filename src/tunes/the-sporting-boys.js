@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBgBc2 | (BA) | G2(BG) AcBA | G2(BG) GEDE |"
+      "abc": "dBgBc2 (BA) | G2(BG) AcBA | G2(BG) GEDE | G2(BG) ABce |"
     },
     {
       "label": "",
-      "abc": "G2(BG) ABce | dBgBc2(BA) | G2(BG) AcBA | G2(BG) GEDE |"
+      "abc": "dBgBc2(BA) | G2(BG) AcBA | G2(BG) GEDE | DEGB cBAe |"
     },
     {
       "label": "B",
-      "abc": "DEGB cBAe | dBgBc2 | BA | Bdgd edgd |"
+      "abc": "dBgBc2 BA | Bdgd edgd | Bdgde2dc | Bdgd edef |"
     },
     {
       "label": "",
-      "abc": "Bdgde2dc | Bdgd edef | gedBc2BA | Bdgd edgd |"
+      "abc": "gedBc2BA | Bdgd edgd | Bdgde2dc | Bdgd egfa |"
     },
     {
       "label": "",
-      "abc": "Bdgde2dc | Bdgd egfa | gedBc2 | BA |"
+      "abc": "gedBc2 BA | Bdgd edgd | Bdgde2dc | Bdgd edef |"
     },
     {
       "label": "",
-      "abc": "Bdgd edgd | Bdgde2dc | Bdgd edef | gedBc2BA |"
+      "abc": "gedBc2BA | Bdgd edgd | Bdgde2dc | Bdgd egfa |"
     },
     {
       "label": "",
-      "abc": "Bdgd edgd | Bdgde2dc | Bdgd egfa | gedBc2 |"
+      "abc": "gedBc2BA |"
     }
   ]
 };

@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "B>dd d2 | (d/2e/2) | f>dB A>GF | E>ee e2d/2e/2 |"
+      "abc": "B>dd d2 (d/2e/2) | f>dB A>GF | E>ee e2d/2e/2 | f>dB AFA |"
     },
     {
       "label": "B",
-      "abc": "f>dB AFA | B>dd d2 | (f/2e/2) | d>fa d>fa |"
+      "abc": "B>dd d2 (f/2e/2) | d>fa d>fa | d>fa a>(gf/2e/2) | d>fa d>fa |"
     },
     {
       "label": "",
-      "abc": "d>fa a>(gf/2e/2) | d>fa d>fa | bge e2(f/2e/2) | dfa dfa |"
-    },
-    {
-      "label": "",
-      "abc": "dd'b Ha2(a/2g/2) |"
+      "abc": "bge e2(f/2e/2) | dfa dfa | dd'b Ha2(a/2g/2) |"
     }
   ]
 };

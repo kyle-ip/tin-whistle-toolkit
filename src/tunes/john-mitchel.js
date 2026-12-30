@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G6 Hx[ | Bd | e2e>e d2g2 | B3A G2AB |"
+      "abc": "G6 z2 | Bd | e2e>e d2g2 | B3A G2AB |"
     },
     {
       "label": "",

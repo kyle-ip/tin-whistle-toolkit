@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | B | (B{cB}AB) {d}(cBc) | (dba) g2 d |"
+      "abc": "G3 G2 B | (B{cB}AB) {d}(cBc) | (dba) g2 d | ((3GFG) AGA |"
     },
     {
       "label": "",
-      "abc": "((3GFG) AGA | B{d}cB A2 A | ((3BAB) ((3cBc) | (dba) g2 d |"
+      "abc": "B{d}cB A2 A | ((3BAB) ((3cBc) | (dba) g2 d | ((3BGB) ((3AFA) |"
     },
     {
       "label": "B",
-      "abc": "((3BGB) ((3AFA) | G3 G2 | d | ((3dcA) (ABc) |"
+      "abc": "G3 G2 d | ((3dcA) (ABc) | ((3edB) G2 d | ((3dcA) (ABc) |"
     },
     {
       "label": "",
-      "abc": "((3edB) G2 d | ((3dcA) (ABc) | e3 (d2 d) | ((3ece) (gfe) |"
+      "abc": "e3 (d2 d) | ((3ece) (gfe) | (dba) g2 d | ((3BGB) ((3AFA) |"
     },
     {
       "label": "",
-      "abc": "(dba) g2 d | ((3BGB) ((3AFA) | G3 G2 | d |"
+      "abc": "G3 G2 d | ((3dcA) (ABc) | ((3edB) G2 d | ((3dcA) (ABc) |"
     },
     {
       "label": "",
-      "abc": "((3dcA) (ABc) | ((3edB) G2 d | ((3dcA) (ABc) | e3 (d2 d) |"
+      "abc": "e3 (d2 d) | ((3ece) (gfe) | (dba) g2 d | ((3BGB) ((3AFA) |"
     },
     {
       "label": "",
-      "abc": "((3ece) (gfe) | (dba) g2 d | ((3BGB) ((3AFA) | G3 G2 |"
+      "abc": "G3 G2 d |"
     }
   ]
 };

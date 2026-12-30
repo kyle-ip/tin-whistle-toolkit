@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D4 D2 | AB | c2cd cAGA | d2de f2ed |"
+      "abc": "D4 D2 AB | c2cd cAGA | d2de f2ed | d>cAG E2DE |"
     },
     {
       "label": "",
-      "abc": "d>cAG E2DE | CcGE C2DE | F2EF G2^FG | Ad{e}de f2ed |"
+      "abc": "CcGE C2DE | F2EF G2^FG | Ad{e}de f2ed | cAGE CDEC |"
     },
     {
       "label": "",
-      "abc": "cAGE CDEC | D4 D2 |"
+      "abc": "D4 D2 AB |"
     }
   ]
 };

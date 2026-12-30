@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | c | BcA BGE | GAG GBd |"
+      "abc": "BGG G2 c | BcA BGE | GAG GBd | efg ded |"
     },
     {
       "label": "",
-      "abc": "efg ded | BAA A2c | BcA BGE | GAG GBd |"
+      "abc": "BAA A2c | BcA BGE | GAG GBd | efg dec |"
     },
     {
       "label": "B",
-      "abc": "efg dec | BGG G2 | f | gfg efg |"
+      "abc": "BGG G2 f | gfg efg | fag fed | gfg efd |"
     },
     {
       "label": "",
-      "abc": "fag fed | gfg efd | eAA A2c | BcA BGE |"
+      "abc": "eAA A2c | BcA BGE | GAG GBd | efg dec |"
     },
     {
       "label": "",
-      "abc": "GAG GBd | efg dec | BGG G2 | f |"
+      "abc": "BGG G2 f | gfg efg | fag fed | gfg efd |"
     },
     {
       "label": "",
-      "abc": "gfg efg | fag fed | gfg efd | eAA A2c |"
+      "abc": "eAA A2c | BcA BGE | GAG GBd | efg dec |"
     },
     {
       "label": "",
-      "abc": "BcA BGE | GAG GBd | efg dec | BGG G2 |"
+      "abc": "BGG G2 f |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2d2d2 | A2 | dAFA dfaf | gece dcBA |"
+      "abc": "d2d2d2 A2 | dAFA dfaf | gece dcBA | BGAF E2(ef) |"
     },
     {
       "label": "",
-      "abc": "BGAF E2(ef) | gece dcBA | dAFA dfaf | gece dcBA |"
+      "abc": "gece dcBA | dAFA dfaf | gece dcBA | dfaf bgec |"
     },
     {
       "label": "B",
-      "abc": "dfaf bgec | d2d2d2 | (AG) | F>A (3AAA d>A (3AAA |"
+      "abc": "d2d2d2 (AG) | F>A (3AAA d>A (3AAA | fdcd BAGF | E>e (3eee g>e (3eee |"
     },
     {
       "label": "",
-      "abc": "fdcd BAGF | E>e (3eee g>e (3eee | cege dcBA | gbbg faaf |"
+      "abc": "cege dcBA | gbbg faaf | gece dcBA | dfaf bgec |"
     },
     {
       "label": "",
-      "abc": "gece dcBA | dfaf bgec | d2d2d2 | (AG) |"
+      "abc": "d2d2d2 (AG) | F>A (3AAA d>A (3AAA | fdcd BAGF | E>e (3eee g>e (3eee |"
     },
     {
       "label": "",
-      "abc": "F>A (3AAA d>A (3AAA | fdcd BAGF | E>e (3eee g>e (3eee | cege dcBA |"
+      "abc": "cege dcBA | gbbg faaf | gece dcBA | dfaf bgec |"
     },
     {
       "label": "",
-      "abc": "gbbg faaf | gece dcBA | dfaf bgec | d2d2d2 |"
+      "abc": "d2d2d2 (AG) |"
     }
   ]
 };

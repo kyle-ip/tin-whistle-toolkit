@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "def g2 | D | GBdg2 ({ag}d) | ed^c d2B |"
+      "abc": "def g2 D | GBdg2 ({ag}d) | ed^c d2B | ({d}c)BA BAG |"
     },
     {
       "label": "",
-      "abc": "({d}c)BA BAG | AB^c d2D | GBdg2 ({ag}d) | ed^c d2B |"
+      "abc": "AB^c d2D | GBdg2 ({ag}d) | ed^c d2B | cBA ABc |"
     },
     {
       "label": "B",
-      "abc": "cBA ABc | def g2 | B | dcA (3B/c/B/ c/4B/4-B/G |"
+      "abc": "def g2 B | dcA (3B/c/B/ c/4B/4-B/G | dcA (3B/c/B/ c/4B/4-B/G | def ({a}g)fe |"
     },
     {
       "label": "",
-      "abc": "dcA (3B/c/B/ c/4B/4-B/G | def ({a}g)fe | dcB A2B | c2e efg |"
+      "abc": "dcB A2B | c2e efg | B2d dBG | Aag {g}fef |"
     },
     {
       "label": "",
-      "abc": "B2d dBG | Aag {g}fef | gbg g2 | B |"
+      "abc": "gbg g2 B | dcA (3B/c/B/ c/4B/4-B/G | dcA (3B/c/B/ c/4B/4-B/G | def ({a}g)fe |"
     },
     {
       "label": "",
-      "abc": "dcA (3B/c/B/ c/4B/4-B/G | dcA (3B/c/B/ c/4B/4-B/G | def ({a}g)fe | dcB A2B |"
+      "abc": "dcB A2B | c2e efg | B2d dBG | Aag {g}fef |"
     },
     {
       "label": "",
-      "abc": "c2e efg | B2d dBG | Aag {g}fef | gbg g2 |"
+      "abc": "gbg g2 B |"
     }
   ]
 };

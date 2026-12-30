@@ -36,27 +36,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "1 afef d2 d | B | A2 AF ABdf | afef dBBd |"
+      "abc": "1 afef d2 d B | A2 AF ABdf | afef dBBd | ABAF ABdf |"
     },
     {
       "label": "",
-      "abc": "ABAF ABdf | 1 afef d2 d | 2 baef d2 d2 | (fa)a2 (gb)b2 |"
+      "abc": "1 afef d2 d B | 2 baef d2 d2 | (fa)a2 (gb)b2 | afef (dB)B2 |"
     },
     {
       "label": "B",
-      "abc": "afef (dB)B2 | (fa)a2 (gb)bc' | d'c'ba b2 b2 | (fa)a2 (gb)b2 |"
+      "abc": "(fa)a2 (gb)bc' | d'c'ba b2 b2 | (fa)a2 (gb)b2 | afef (dB)B2 |"
     },
     {
       "label": "",
-      "abc": "afef (dB)B2 | AFAB dcdf | afef d2 d2 | (fa)a2 (gb)b2 |"
+      "abc": "AFAB dcdf | afef d2 d2 | (fa)a2 (gb)b2 | afef (dB)B2 |"
     },
     {
       "label": "",
-      "abc": "afef (dB)B2 | (fa)a2 (gb)bc' | d'c'ba b2 bc' | d'c'ba ((3bc'd') c'b |"
+      "abc": "(fa)a2 (gb)bc' | d'c'ba b2 bc' | d'c'ba ((3bc'd') c'b | afef dBBd |"
     },
     {
       "label": "",
-      "abc": "afef dBBd | AFAB dcdf | baef d2 d2 |"
+      "abc": "AFAB dcdf | baef d2 d2 |"
     }
   ]
 };

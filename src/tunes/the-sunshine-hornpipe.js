@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A(aec) A2 | (cd) | (3(eae) (3(cec) (3(Aca) ED | (CE)Ac e(cAc) |"
+      "abc": "A(aec) A2 (cd) | (3(eae) (3(cec) (3(Aca) ED | (CE)Ac e(cAc) | (3(dfd) (3(cec) (3(BdB) (3(AcA) |"
     },
     {
       "label": "",
-      "abc": "(3(dfd) (3(cec) (3(BdB) (3(AcA) | GBFB E2(cd) | (e>a)c>e (A>c)E>D | C(EAc) e(cAc) |"
+      "abc": "GBFB E2(cd) | (e>a)c>e (A>c)E>D | C(EAc) e(cAc) | (3(dfd) (3(cec) (3(BdB) (3(GBG) |"
     },
     {
       "label": "B",
-      "abc": "(3(dfd) (3(cec) (3(BdB) (3(GBG) | A(aec) A2 | (Bc) | dBGB E(GBc) |"
+      "abc": "A(aec) A2 (Bc) | dBGB E(GBc) | d(BGB) d2(cd) | ec (3(AcA) (EA)cd |"
     },
     {
       "label": "",
-      "abc": "d(BGB) d2(cd) | ec (3(AcA) (EA)cd | ec (3Ace a2ga | f(dBd) (3(fed) (3(cBA) |"
+      "abc": "ec (3Ace a2ga | f(dBd) (3(fed) (3(cBA) | (3(GAB) (3(AGF) E2(cd) | eaf(d cA)BG |"
     },
     {
       "label": "",
-      "abc": "(3(GAB) (3(AGF) E2(cd) | eaf(d cA)BG | A(aec) A2 | (Bc) |"
+      "abc": "A(aec) A2 (Bc) | dBGB E(GBc) | d(BGB) d2(cd) | ec (3(AcA) (EA)cd |"
     },
     {
       "label": "",
-      "abc": "dBGB E(GBc) | d(BGB) d2(cd) | ec (3(AcA) (EA)cd | ec (3Ace a2ga |"
+      "abc": "ec (3Ace a2ga | f(dBd) (3(fed) (3(cBA) | (3(GAB) (3(AGF) E2(cd) | eaf(d cA)BG |"
     },
     {
       "label": "",
-      "abc": "f(dBd) (3(fed) (3(cBA) | (3(GAB) (3(AGF) E2(cd) | eaf(d cA)BG | A(aec) A2 |"
+      "abc": "A(aec) A2 (Bc) |"
     }
   ]
 };

@@ -36,23 +36,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "(~F>A) A | (E>G) | ~A>B cf | {def}e>d cA/B/ |"
+      "abc": "(~F>A) A e | (E>G) | ~A>B cf | {def}e>d cA/B/ |"
     },
     {
       "label": "",
-      "abc": "{B}c>B (~B/A/F/E/) | (~F>A) A | e | (f>e) (fg) |"
+      "abc": "{B}c>B (~B/A/F/E/) | (~F>A) A e | (f>e) (fg) | (a>g) fa |"
     },
     {
       "label": "B",
-      "abc": "(a>g) fa | ({fga}g>e) cB | ({B}cf) fe | ({g}f>e) (fg) |"
+      "abc": "({fga}g>e) cB | ({B}cf) fe | ({g}f>e) (fg) | (a>g) (fa) |"
     },
     {
       "label": "",
-      "abc": "(a>g) (fa) | ({fga}g>e) (cB) | (~ce) e E/>G/ | ~A>B (cf) |"
+      "abc": "({fga}g>e) (cB) | (~ce) e E/>G/ | ~A>B (cf) | ({def}e>d) .c(A/B/) |"
     },
     {
       "label": "",
-      "abc": "({def}e>d) .c(A/B/) | ({AB}c>B) (~B/A/F/E/) | (~FA) A2 |"
+      "abc": "({AB}c>B) (~B/A/F/E/) | (~FA) A2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dcA G2 | F | GAG GBd | gfe dBG |"
+      "abc": "dcA G2 F | GAG GBd | gfe dBG | cde dfg |"
     },
     {
       "label": "",
-      "abc": "cde dfg | abg fed | GAG GBd | gfe dBG |"
+      "abc": "abg fed | GAG GBd | gfe dBG | cde dgB |"
     },
     {
       "label": "B",
-      "abc": "cde dgB | dcA G2 | B | BcB Bef |"
+      "abc": "dcA G2 B | BcB Bef | gfe e^de | fdB fdB |"
     },
     {
       "label": "",
-      "abc": "gfe e^de | fdB fdB | ge^d eBG | BcB Bef |"
+      "abc": "ge^d eBG | BcB Bef | gfe e^de | fgf Bgf |"
     },
     {
       "label": "",
-      "abc": "gfe e^de | fgf Bgf | e3 d2 | B |"
+      "abc": "e3 d2 B | BcB Bef | gfe e^de | fdB fdB |"
     },
     {
       "label": "",
-      "abc": "BcB Bef | gfe e^de | fdB fdB | ge^d eBG |"
+      "abc": "ge^d eBG | BcB Bef | gfe e^de | fgf Bgf |"
     },
     {
       "label": "",
-      "abc": "BcB Bef | gfe e^de | fgf Bgf | e3 d2 |"
+      "abc": "e3 d2 B |"
     }
   ]
 };

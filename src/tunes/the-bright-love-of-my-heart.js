@@ -48,39 +48,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 | G3/4-A/4 | (B> cd/2=e/2) | f d f |"
+      "abc": "G2 G3/4-A/4 | (B> cd/2=e/2) | f d f | (g> ab/2a/2) |"
     },
     {
       "label": "",
-      "abc": "(g> ab/2a/2) | g f g/2-a/2 | (bag) | (fdc) |"
+      "abc": "g f g/2-a/2 | (bag) | (fdc) | d g {b}a |"
     },
     {
       "label": "B",
-      "abc": "d g {b}a | g2 b3/4-a/4 | .g/2.b/2.a/2.g/2.f/2.e/2 | d2 d/2-c/2 |"
+      "abc": "g2 b3/4-a/4 | .g/2.b/2.a/2.g/2.f/2.e/2 | d2 d/2-c/2 | (BAG) |"
     },
     {
       "label": "",
-      "abc": "(BAG) | F D G/2-A/2 | B> (c d/4=e/4^f/2) | g2 d/2c/2 |"
+      "abc": "F D G/2-A/2 | B> (c d/4=e/4^f/2) | g2 d/2c/2 | (BGG) |"
     },
     {
       "label": "",
-      "abc": "(BGG) | G2 | G3/4-A/4 | (B> cd/2=e/2) |"
+      "abc": "G2 G3/4-A/4 | (B> cd/2=e/2) | f d f | (g> ab/2a/2) |"
     },
     {
       "label": "",
-      "abc": "f d f | (g> ab/2a/2) | g f g/2-a/2 | (bag) |"
+      "abc": "g f g/2-a/2 | (bag) | (fdc) | d g {b}a |"
     },
     {
       "label": "",
-      "abc": "(fdc) | d g {b}a | g2 b3/4-a/4 | .g/2.b/2.a/2.g/2.f/2.e/2 |"
+      "abc": "g2 b3/4-a/4 | .g/2.b/2.a/2.g/2.f/2.e/2 | d2 d/2-c/2 | (BAG) |"
     },
     {
       "label": "",
-      "abc": "d2 d/2-c/2 | (BAG) | F D G/2-A/2 | B> (c d/4=e/4^f/2) |"
+      "abc": "F D G/2-A/2 | B> (c d/4=e/4^f/2) | g2 d/2c/2 | (BGG) |"
     },
     {
       "label": "",
-      "abc": "g2 d/2c/2 | (BGG) | G2 |"
+      "abc": "G2 G3/4-A/4 |"
     }
   ]
 };

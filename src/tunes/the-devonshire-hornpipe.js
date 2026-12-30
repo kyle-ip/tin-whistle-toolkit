@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 G2 G2 | d2 | g2 fe edcB | cecA GFED |"
+      "abc": "B2 G2 G2 d2 | g2 fe edcB | cecA GFED | B,DGD cBAG |"
     },
     {
       "label": "",
-      "abc": "B,DGD cBAG | F2 D2 D2 d2 | g2 fe edcB | cecA GFED |"
+      "abc": "F2 D2 D2 d2 | g2 fe edcB | cecA GFED | B,DGD EGcA |"
     },
     {
       "label": "B",
-      "abc": "B,DGD EGcA | B2 G2 G2 | d2 | dcBc de=fd |"
+      "abc": "B2 G2 G2 d2 | dcBc de=fd | egBd c2 z e | ed^cd e^fga |"
     },
     {
       "label": "",
-      "abc": "egBd c2 z e | ed^cd e^fga | fa^ce d2 z d | g2 g2 gdBd |"
+      "abc": "fa^ce d2 z d | g2 g2 gdBd | g2 g2 gece | gdBG EGcA |"
     },
     {
       "label": "",
-      "abc": "g2 g2 gece | gdBG EGcA | B2 G2 G2 | d2 |"
+      "abc": "B2 G2 G2 d2 | dcBc de=fd | egBd c2 z e | ed^cd e^fga |"
     },
     {
       "label": "",
-      "abc": "dcBc de=fd | egBd c2 z e | ed^cd e^fga | fa^ce d2 z d |"
+      "abc": "fa^ce d2 z d | g2 g2 gdBd | g2 g2 gece | gdBG EGcA |"
     },
     {
       "label": "",
-      "abc": "g2 g2 gdBd | g2 g2 gece | gdBG EGcA | B2 G2 G2 |"
+      "abc": "B2 G2 G2 |"
     }
   ]
 };

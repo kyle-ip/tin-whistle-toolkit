@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dgdB G2 | (GE) | DGGB AGGB | dGBG AGEG |"
+      "abc": "dgdB G2 (GE) | DGGB AGGB | dGBG AGEG | DGGB AGGg |"
     },
     {
       "label": "",
-      "abc": "DGGB AGGg | dgdB AGEG | DGGB AGGB | dGBG AGEG |"
+      "abc": "dgdB AGEG | DGGB AGGB | dGBG AGEG | DGGB AGGg |"
     },
     {
       "label": "B",
-      "abc": "DGGB AGGg | dgdB G2 | (ef) | g2 (ge) dgge |"
+      "abc": "dgdB G2 (ef) | g2 (ge) dgge | dBGB (AG) E2 | g2 (ge) degb |"
     },
     {
       "label": "",
-      "abc": "dBGB (AG) E2 | g2 (ge) degb | agab a2 (ga) | bagb ageg |"
+      "abc": "agab a2 (ga) | bagb ageg | dGBG AGEG | DGGB AGGg |"
     },
     {
       "label": "",
-      "abc": "dGBG AGEG | DGGB AGGg | egdB G2 | (ef) |"
+      "abc": "egdB G2 (ef) | g2 (ge) dgge | dBGB (AG) E2 | g2 (ge) degb |"
     },
     {
       "label": "",
-      "abc": "g2 (ge) dgge | dBGB (AG) E2 | g2 (ge) degb | agab a2 (ga) |"
+      "abc": "agab a2 (ga) | bagb ageg | dGBG AGEG | DGGB AGGg |"
     },
     {
       "label": "",
-      "abc": "bagb ageg | dGBG AGEG | DGGB AGGg | egdB G2 |"
+      "abc": "egdB G2 (ef) |"
     }
   ]
 };

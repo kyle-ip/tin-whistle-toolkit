@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cABG A2 | a2 | a2(AB) cBAB | cdec A2(ef) |"
+      "abc": "cABG A2 a2 | a2(AB) cBAB | cdec A2(ef) | =g2(=GA) BAGA |"
     },
     {
       "label": "",
-      "abc": "=g2(=GA) BAGA | BcdB =GBd=g | a2(AB) cBcd | edef =gedB |"
+      "abc": "BcdB =GBd=g | a2(AB) cBcd | edef =gedB | cdeg aefd |"
     },
     {
       "label": "B",
-      "abc": "cdeg aefd | cABG A2 | AB | ceef edcA |"
+      "abc": "cABG A2 AB | ceef edcA | ceef e2dc | Bdde dcBd |"
     },
     {
       "label": "",
-      "abc": "ceef e2dc | Bdde dcBd | Bcde dcBd | ceec BddB |"
+      "abc": "Bcde dcBd | ceec BddB | caBG ABcB | Aceg aefd |"
     },
     {
       "label": "",
-      "abc": "caBG ABcB | Aceg aefd | cABG A2 | AB |"
+      "abc": "cABG A2 AB | ceef edcA | ceef e2dc | Bdde dcBd |"
     },
     {
       "label": "",
-      "abc": "ceef edcA | ceef e2dc | Bdde dcBd | Bcde dcBd |"
+      "abc": "Bcde dcBd | ceec BddB | caBG ABcB | Aceg aefd |"
     },
     {
       "label": "",
-      "abc": "ceec BddB | caBG ABcB | Aceg aefd | cABG A2 |"
+      "abc": "cABG A2 AB |"
     }
   ]
 };

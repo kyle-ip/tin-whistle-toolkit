@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Be({f}e)d e2 | Bd | (3(efg) dB G2({A}(G)F) | DG ({A}(3(G)FG) DGGB |"
+      "abc": "Be({f}e)d e2 Bd | (3(efg) dB G2({A}(G)F) | DG ({A}(3(G)FG) DGGB | dBAB G2GA |"
     },
     {
       "label": "",
-      "abc": "dBAB G2GA | Be({f}e)d efge | dBAB G2({A}(G)F) | DG ({A}(3G)FG DGGB |"
+      "abc": "Be({f}e)d efge | dBAB G2({A}(G)F) | DG ({A}(3G)FG DGGB | dBAB G2GA |"
     },
     {
       "label": "B",
-      "abc": "dBAB G2GA | Be({f}e)d e2 | z e | dB ({c}(3(B)AB) dBge |"
+      "abc": "Be({f}e)d e2 z e | dB ({c}(3(B)AB) dBge | dB ({c}(3(B)AB) d2g2 | dB ({c}(3BAB) g2fg |"
     },
     {
       "label": "",
-      "abc": "dB ({c}(3(B)AB) d2g2 | dB ({c}(3BAB) g2fg | (3(efg) dB A2Bc | dB ({c}(3BAB) dBgf |"
+      "abc": "(3(efg) dB A2Bc | dB ({c}(3BAB) dBgf | edef g2ga | (3(bag) af gefd |"
     },
     {
       "label": "",
-      "abc": "edef g2ga | (3(bag) af gefd | edef g2 | z e |"
+      "abc": "edef g2 z e | dB ({c}(3(B)AB) dBge | dB ({c}(3(B)AB) d2g2 | dB ({c}(3BAB) g2fg |"
     },
     {
       "label": "",
-      "abc": "dB ({c}(3(B)AB) dBge | dB ({c}(3(B)AB) d2g2 | dB ({c}(3BAB) g2fg | (3(efg) dB A2Bc |"
+      "abc": "(3(efg) dB A2Bc | dB ({c}(3BAB) dBgf | edef g2ga | (3(bag) af gefd |"
     },
     {
       "label": "",
-      "abc": "dB ({c}(3BAB) dBgf | edef g2ga | (3(bag) af gefd | edef g2 |"
+      "abc": "edef g2ga |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 B2 B2 | fe | dcde fedc | BABd F2 FE |"
+      "abc": "B2 B2 B2 fe | dcde fedc | BABd F2 FE | DFBd edcB |"
     },
     {
       "label": "",
-      "abc": "DFBd edcB | A2 c2 c2 fe | dcde fedc | BABd F2 FE |"
+      "abc": "A2 c2 c2 fe | dcde fedc | BABd F2 FE | DFBd ceAc |"
     },
     {
       "label": "B",
-      "abc": "DFBd ceAc | B2 B2 B2 | AB | cBAG FGAB |"
+      "abc": "B2 B2 B2 AB | cBAG FGAB | c2 c2 c2 Bc | dcBA GABc |"
     },
     {
       "label": "",
-      "abc": "c2 c2 c2 Bc | dcBA GABc | d2 d2 d2 FE | DF B2 EG c2 |"
+      "abc": "d2 d2 d2 FE | DF B2 EG c2 | FB d2 GB e2 | d2 cB FBAc |"
     },
     {
       "label": "",
-      "abc": "FB d2 GB e2 | d2 cB FBAc | B2 B2 B2 | AB |"
+      "abc": "B2 B2 B2 AB | cBAG FGAB | c2 c2 c2 Bc | dcBA GABc |"
     },
     {
       "label": "",
-      "abc": "cBAG FGAB | c2 c2 c2 Bc | dcBA GABc | d2 d2 d2 FE |"
+      "abc": "d2 d2 d2 FE | DF B2 EG c2 | FB d2 GB e2 | d2 cB FBAc |"
     },
     {
       "label": "",
-      "abc": "DF B2 EG c2 | FB d2 GB e2 | d2 cB FBAc | B2 B2 B2 |"
+      "abc": "B2 B2 B2 AB |"
     }
   ]
 };

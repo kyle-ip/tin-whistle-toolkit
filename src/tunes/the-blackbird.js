@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "T(F2 D2) D2 | (D/E/F/G/) | (A<d)(~d>e) fd (e3/2f/4g/4) | (fd)(ec) (dc)(A>G) |"
+      "abc": "T(F2 D2) D2 (D/E/F/G/) | (A<d)(~d>e) fd (e3/2f/4g/4) | (fd)(ec) (dc)(A>G) | (A<d)(~d>e) (fd) (ef/{a}g/) |"
     },
     {
       "label": "",
-      "abc": "(A<d)(~d>e) (fd) (ef/{a}g/) | f2 d2 defg | (ag)(f<a) (3g2 (fe) | (d>c)(de) (3f2 {a}(gf/e/) |"
+      "abc": "f2 d2 defg | (ag)(f<a) (3g2 (fe) | (d>c)(de) (3f2 {a}(gf/e/) | (dc A/G/F) (G>BA>)G |"
     },
     {
       "label": "",
-      "abc": "(dc A/G/F) (G>BA>)G | T(F2 D2) D2 |"
+      "abc": "T(F2 D2) D2 (D/E/F/G/) |"
     }
   ]
 };

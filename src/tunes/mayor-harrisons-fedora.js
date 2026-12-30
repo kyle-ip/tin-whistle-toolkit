@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3GFE) (FD) E2 | (EF) | GE(EG B2)AF | (GFG)(A BA)GE |"
+      "abc": "(3GFE) (FD) E2 (EF) | GE(EG B2)AF | (GFG)(A BA)GE | FDD(F A2)FA |"
     },
     {
       "label": "",
-      "abc": "FDD(F A2)FA | d(cdB) AGFA | GE (3(EFG) B2AF | (GFG)(A B2)Bc |"
+      "abc": "d(cdB) AGFA | GE (3(EFG) B2AF | (GFG)(A B2)Bc | de (3(dcB) AGF(A |"
     },
     {
       "label": "B",
-      "abc": "de (3(dcB) AGF(A | (3GFE) (FD) E2 | (Ac) | Bcd(f e2)ef |"
+      "abc": "(3GFE) (FD) E2 (Ac) | Bcd(f e2)ef | ede(f ed)BA | GAB(c d2)de |"
     },
     {
       "label": "",
-      "abc": "ede(f ed)BA | GAB(c d2)de | (3dcB (gf) edBA | Bcd(f ed)e(f |"
+      "abc": "(3dcB (gf) edBA | Bcd(f ed)e(f | ga)g(e dcB)c | d(e (3dcB A)GFA |"
     },
     {
       "label": "",
-      "abc": "ga)g(e dcB)c | d(e (3dcB A)GFA | (3GFE (FD)E2 | (Ac) |"
+      "abc": "(3GFE (FD)E2 (Ac) | Bcd(f e2)ef | ede(f ed)BA | GAB(c d2)de |"
     },
     {
       "label": "",
-      "abc": "Bcd(f e2)ef | ede(f ed)BA | GAB(c d2)de | (3dcB (gf) edBA |"
+      "abc": "(3dcB (gf) edBA | Bcd(f ed)e(f | ga)g(e dcB)c | d(e (3dcB A)GFA |"
     },
     {
       "label": "",
-      "abc": "Bcd(f ed)e(f | ga)g(e dcB)c | d(e (3dcB A)GFA | (3GFE (FD)E2 |"
+      "abc": "(3GFE (FD)E2 (Ac) |"
     }
   ]
 };

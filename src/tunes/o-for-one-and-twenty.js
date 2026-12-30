@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2D D2 | f | cAF GAc | d2G G2f |"
+      "abc": "d2D D2 f | cAF GAc | d2G G2f | cAF GA^c |"
     },
     {
       "label": "",
-      "abc": "cAF GA^c | d2D D2f | cAF GAc | dcB AGF |"
+      "abc": "d2D D2f | cAF GAc | dcB AGF | BAG A=B^c |"
     },
     {
       "label": "B",
-      "abc": "BAG A=B^c | d2D D2 | e | f>gf fed |"
+      "abc": "d2D D2 e | f>gf fed | g>ag gfe | f>ed g>fe |"
     },
     {
       "label": "",
-      "abc": "g>ag gfe | f>ed g>fe | a2d d2e | f>gf fed |"
+      "abc": "a2d d2e | f>gf fed | gag gfe | f>ed A=B^c |"
     },
     {
       "label": "",
-      "abc": "gag gfe | f>ed A=B^c | d2D D2 | e |"
+      "abc": "d2D D2 e | f>gf fed | g>ag gfe | f>ed g>fe |"
     },
     {
       "label": "",
-      "abc": "f>gf fed | g>ag gfe | f>ed g>fe | a2d d2e |"
+      "abc": "a2d d2e | f>gf fed | gag gfe | f>ed A=B^c |"
     },
     {
       "label": "",
-      "abc": "f>gf fed | gag gfe | f>ed A=B^c | d2D D2 |"
+      "abc": "d2D D2 e |"
     }
   ]
 };

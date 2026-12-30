@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "eage d2 | (ed) | cAAB AGEF | GEAE GEDF |"
+      "abc": "eage d2 (ed) | cAAB AGEF | GEAE GEDF | EAAB cBcd |"
     },
     {
       "label": "",
-      "abc": "EAAB cBcd | eage dfed | cAAB AGEF | GEAF GFED |"
+      "abc": "eage dfed | cAAB AGEF | GEAF GFED | EAAB cBcd |"
     },
     {
       "label": "B",
-      "abc": "EAAB cBcd | eage d2 | (cd) | eaab agef |"
+      "abc": "eage d2 (cd) | eaab agef | geae gede | c2ce d2df |"
     },
     {
       "label": "",
-      "abc": "geae gede | c2ce d2df | eage d2(cd) | eaag agef |"
+      "abc": "eage d2(cd) | eaag agef | geae gede | cBcd efgb |"
     },
     {
       "label": "",
-      "abc": "geae gede | cBcd efgb | afge dfed | (cd) |"
+      "abc": "afge dfed | (cd) | eaab agef | geae gede |"
     },
     {
       "label": "",
-      "abc": "eaab agef | geae gede | c2ce d2df | eage d2(cd) |"
+      "abc": "c2ce d2df | eage d2(cd) | eaag agef | geae gede |"
     },
     {
       "label": "",
-      "abc": "eaag agef | geae gede | cBcd efgb | afge dfed |"
+      "abc": "cBcd efgb | afge dfed |"
     }
   ]
 };

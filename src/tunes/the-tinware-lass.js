@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G2G2 | (BA) | GABc d2(ef) | gfaf gedc |"
+      "abc": "B2G2G2 (BA) | GABc d2(ef) | gfaf gedc | BABc dBGA |"
     },
     {
       "label": "",
-      "abc": "BABc dBGA | B2A2 AcBA | GABc d2(3def | gfaf gedc |"
+      "abc": "B2A2 AcBA | GABc d2(3def | gfaf gedc | BABc dBAc |"
     },
     {
       "label": "B",
-      "abc": "BABc dBAc | B2G2G2 | (3efg | a2d2 d2(3def |"
+      "abc": "B2G2G2 (3efg | a2d2 d2(3def | g2G2 G2(3def | gfge dBGA |"
     },
     {
       "label": "",
-      "abc": "g2G2 G2(3def | gfge dBGA | B2A2 Ac(BA) | GABc d2(3def |"
+      "abc": "B2A2 Ac(BA) | GABc d2(3def | gfaf gedc | BABc dBAc |"
     },
     {
       "label": "",
-      "abc": "gfaf gedc | BABc dBAc | B2G2G2 | (3efg |"
+      "abc": "B2G2G2 (3efg | a2d2 d2(3def | g2G2 G2(3def | gfge dBGA |"
     },
     {
       "label": "",
-      "abc": "a2d2 d2(3def | g2G2 G2(3def | gfge dBGA | B2A2 Ac(BA) |"
+      "abc": "B2A2 Ac(BA) | GABc d2(3def | gfaf gedc | BABc dBAc |"
     },
     {
       "label": "",
-      "abc": "GABc d2(3def | gfaf gedc | BABc dBAc | B2G2G2 |"
+      "abc": "B2G2G2 (3efg |"
     }
   ]
 };

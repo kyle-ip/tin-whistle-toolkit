@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GAG G2 | D | GAG GBd | gfe d2c |"
+      "abc": "GAG G2 D | GAG GBd | gfe d2c | Bdg dBG |"
     },
     {
       "label": "",
-      "abc": "Bdg dBG | FAA A2D | GAG GBd | gfe d2c |"
+      "abc": "FAA A2D | GAG GBd | gfe d2c | BdB cAF |"
     },
     {
       "label": "B",
-      "abc": "BdB cAF | GAG G2 | c | Bdg dBG |"
+      "abc": "GAG G2 c | Bdg dBG | Bdg d2c | Bdg dBG |"
     },
     {
       "label": "",
-      "abc": "Bdg d2c | Bdg dBG | FAA A2c | Bdd def |"
+      "abc": "FAA A2c | Bdd def | gfe fdc | BdB cAF |"
     },
     {
       "label": "",
-      "abc": "gfe fdc | BdB cAF | GAG G2 | c |"
+      "abc": "GAG G2 c | Bdg dBG | Bdg d2c | Bdg dBG |"
     },
     {
       "label": "",
-      "abc": "Bdg dBG | Bdg d2c | Bdg dBG | FAA A2c |"
+      "abc": "FAA A2c | Bdd def | gfe fdc | BdB cAF |"
     },
     {
       "label": "",
-      "abc": "Bdd def | gfe fdc | BdB cAF | GAG G2 |"
+      "abc": "GAG G2 c |"
     }
   ]
 };

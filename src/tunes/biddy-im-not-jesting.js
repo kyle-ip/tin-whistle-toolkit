@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 G>G G2 | D2 | DEGA B2 (AG) | AGAB d2 (BG) |"
+      "abc": "B2 G>G G2 D2 | DEGA B2 (AG) | AGAB d2 (BG) | E2 (DB,) DEGA |"
     },
     {
       "label": "",
-      "abc": "E2 (DB,) DEGA | B2 A>A A2 D2 | DEGA B2 (AG) | AGAB d2 (BG) |"
+      "abc": "B2 A>A A2 D2 | DEGA B2 (AG) | AGAB d2 (BG) | E2 (DB,) DEGA |"
     },
     {
       "label": "B",
-      "abc": "E2 (DB,) DEGA | B2 G>G G2 | D2 | GABd e2 (ge) |"
+      "abc": "B2 G>G G2 D2 | GABd e2 (ge) | dBGE c2 (Bc) | dBGE DEGA |"
     },
     {
       "label": "",
-      "abc": "dBGE c2 (Bc) | dBGE DEGA | B2 A>A A2 D2 | DEGA B2 (AG) |"
+      "abc": "B2 A>A A2 D2 | DEGA B2 (AG) | AGAB d2 (BG) | E2 (DB,) DEGA |"
     },
     {
       "label": "",
-      "abc": "AGAB d2 (BG) | E2 (DB,) DEGA | B2 G>G G2 | D2 |"
+      "abc": "B2 G>G G2 D2 | GABd e2 (ge) | dBGE c2 (Bc) | dBGE DEGA |"
     },
     {
       "label": "",
-      "abc": "GABd e2 (ge) | dBGE c2 (Bc) | dBGE DEGA | B2 A>A A2 D2 |"
+      "abc": "B2 A>A A2 D2 | DEGA B2 (AG) | AGAB d2 (BG) | E2 (DB,) DEGA |"
     },
     {
       "label": "",
-      "abc": "DEGA B2 (AG) | AGAB d2 (BG) | E2 (DB,) DEGA | B2 G>G G2 |"
+      "abc": "B2 G>G G2 |"
     }
   ]
 };

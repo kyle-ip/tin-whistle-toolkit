@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 z2 | G | E>FG BHe^d | e3 z2(e/f/) |"
+      "abc": "G3 z2 G | E>FG BHe^d | e3 z2(e/f/) | g>fe Be^d |"
     },
     {
       "label": "B",
-      "abc": "g>fe Be^d | e3 z2(e/f/) | g>fe d>cB | eHez zef |"
+      "abc": "e3 z2(e/f/) | g>fe d>cB | eHez zef | gdB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "gdB {d}cAF | G3 z2 | (b/c/) | d>ed d>cB |"
+      "abc": "G3 z2 (b/c/) | d>ed d>cB | d3 zge | d>ed d>cB |"
     },
     {
       "label": "",
-      "abc": "d3 zge | d>ed d>cB | {B}A3 z2c | B>cd de=f |"
+      "abc": "{B}A3 z2c | B>cd de=f | He3 z(e>f) | gdB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "He3 z(e>f) | gdB {d}cAF | G3 z2 |"
+      "abc": "G3 z2 (b/c/) |"
     }
   ]
 };

@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "Beed B^cdB | AD (3(FED) AD (3(FED) | E^DEF GFGA | Bee^d e2 |"
+      "abc": "Beed B^cdB | AD (3(FED) AD (3(FED) | E^DEF GFGA | Bee^d e2 (ef) |"
     },
     {
       "label": "B",
-      "abc": "(ef) | gfga bgeg | fefg afdf | gfga bgeg |"
+      "abc": "gfga bgeg | fefg afdf | gfga bgeg | fe^df e2(ef) |"
     },
     {
       "label": "",
-      "abc": "fe^df e2(ef) | gfga bgeg | fefg afdf | g2((3g/a/g/e) f2((3f/g/f/d) |"
-    },
-    {
-      "label": "",
-      "abc": "e^def gfed |"
+      "abc": "gfga bgeg | fefg afdf | g2((3g/a/g/e) f2((3f/g/f/d) | e^def gfed |"
     }
   ]
 };

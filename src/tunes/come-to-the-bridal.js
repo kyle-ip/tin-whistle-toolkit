@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABc BAG E2 | D | GAG Gge dBG | ABA ABd e2 g |"
+      "abc": "ABc BAG E2 D | GAG Gge dBG | ABA ABd e2 g | GAG gfe dBG |"
     },
     {
       "label": "B",
-      "abc": "GAG gfe dBG | ABc BAG E2 | d | gdg gag fed |"
+      "abc": "ABc BAG E2 d | gdg gag fed | edB gab a2 b | gab abg fed |"
     },
     {
       "label": "",
-      "abc": "edB gab a2 b | gab abg fed | efg dBG A2 | d |"
+      "abc": "efg dBG A2 d | gdg gag fed | edB gab a2 b | gab abg fed |"
     },
     {
       "label": "",
-      "abc": "gdg gag fed | edB gab a2 b | gab abg fed | efg dBG A2 |"
+      "abc": "efg dBG A2 d |"
     }
   ]
 };

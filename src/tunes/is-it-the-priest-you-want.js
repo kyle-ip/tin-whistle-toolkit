@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | e | edB d2B | {^c}d2B B2e |"
+      "abc": "BGG G2 e | edB d2B | {^c}d2B B2e | {f}edB d2B |"
     },
     {
       "label": "",
-      "abc": "{f}edB d2B | {d}c2A A2e | edB d2B | {^c}d2B B2e |"
+      "abc": "{d}c2A A2e | edB d2B | {^c}d2B B2e | {f}edB {a}gfg |"
     },
     {
       "label": "B",
-      "abc": "{f}edB {a}gfg | BGG G2 | f | g2g (f/g/a)f |"
+      "abc": "BGG G2 f | g2g (f/g/a)f | {a}g2e e2g | a2a {b}aga |"
     },
     {
       "label": "",
-      "abc": "{a}g2e e2g | a2a {b}aga | b2e e2f | g2g (f/g/a)f |"
+      "abc": "b2e e2f | g2g (f/g/a)f | g2e e2f | {f}edB {a}gfg |"
     },
     {
       "label": "",
-      "abc": "g2e e2f | {f}edB {a}gfg | BGG G2 | f |"
+      "abc": "BGG G2 f | g2g (f/g/a)f | {a}g2e e2g | a2a {b}aga |"
     },
     {
       "label": "",
-      "abc": "g2g (f/g/a)f | {a}g2e e2g | a2a {b}aga | b2e e2f |"
+      "abc": "b2e e2f | g2g (f/g/a)f | g2e e2f | {f}edB {a}gfg |"
     },
     {
       "label": "",
-      "abc": "g2g (f/g/a)f | g2e e2f | {f}edB {a}gfg | BGG G2 |"
+      "abc": "BGG G2 f |"
     }
   ]
 };

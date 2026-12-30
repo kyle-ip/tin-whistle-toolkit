@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D>ED D2 | (A/G/) | FDD FDD | F>GF FED |"
+      "abc": "D>ED D2 (A/G/) | FDD FDD | F>GF FED | AFF dFF |"
     },
     {
       "label": "",
-      "abc": "AFF dFF | E>FE DAG | FDD FDD | FGF FED |"
+      "abc": "E>FE DAG | FDD FDD | FGF FED | AFF dFF |"
     },
     {
       "label": "B",
-      "abc": "AFF dFF | D>ED D2 | (a/g/) | fdd ecc |"
+      "abc": "D>ED D2 (a/g/) | fdd ecc | BdB AGF | fda eca |"
     },
     {
       "label": "",
-      "abc": "BdB AGF | fda eca | dB^g a(a=g) | fdd ecc |"
+      "abc": "dB^g a(a=g) | fdd ecc | BdB AGF | AFF dFF |"
     },
     {
       "label": "",
-      "abc": "BdB AGF | AFF dFF | D>ED D2 | (a/g/) |"
+      "abc": "D>ED D2 (a/g/) | fdd ecc | BdB AGF | fda eca |"
     },
     {
       "label": "",
-      "abc": "fdd ecc | BdB AGF | fda eca | dB^g a(a=g) |"
+      "abc": "dB^g a(a=g) | fdd ecc | BdB AGF | AFF dFF |"
     },
     {
       "label": "",
-      "abc": "fdd ecc | BdB AGF | AFF dFF | D>ED D2 |"
+      "abc": "D>ED D2 (a/g/) |"
     }
   ]
 };

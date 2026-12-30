@@ -40,27 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G>A G2 | GA | B2 B>A B2 ((3Bcd) | B2 B>A B2 AG |"
+      "abc": "G2 G>A G2 GA | B2 B>A B2 ((3Bcd) | B2 B>A B2 AG | Bdge dBAG |"
     },
     {
       "label": "",
-      "abc": "Bdge dBAG | A2 A>B A2 GA | B2 B>A B2 B/c/d/c/ | B2 B>A B2 AG |"
+      "abc": "A2 A>B A2 GA | B2 B>A B2 B/c/d/c/ | B2 B>A B2 AG | Bdge dBAB |"
     },
     {
       "label": "B",
-      "abc": "Bdge dBAB | G2 G>A G2 | ef | g2 f{a}g e2 ag |"
+      "abc": "G2 G>A G2 ef | g2 f{a}g e2 ag | fefd B2 G/A/B/c/ | d3 e dBAG |"
     },
     {
       "label": "",
-      "abc": "fefd B2 G/A/B/c/ | d3 e dBAG | g2 g>a g2 ((3fga) | e2 ((3efg) d2 ((3efg) |"
+      "abc": "g2 g>a g2 ((3fga) | e2 ((3efg) d2 ((3efg) | dBAG A2 Bd | ef{a}ge dBAB |"
     },
     {
       "label": "",
-      "abc": "dBAG A2 Bd | ef{a}ge dBAB | G2 G>A G2 | e2 ((3efg) d2 ((3efg) |"
+      "abc": "G2 G>A G2 ef | e2 ((3efg) d2 ((3efg) | dBAG A2 Bd | ef{a}ge dBAB |"
     },
     {
       "label": "",
-      "abc": "dBAG A2 Bd | ef{a}ge dBAB | G2 G>A G2 |"
+      "abc": "G2 G>A G2 ef |"
     }
   ]
 };

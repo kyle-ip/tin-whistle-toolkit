@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "1 BedBA2 | ge | ~dBGBd2(ef) | g2af gfed |"
+      "abc": "1 BedBA2 ge | ~dBGBd2(ef) | g2af gfed | bgaf gfed |"
     },
     {
       "label": "B",
-      "abc": "bgaf gfed | 1 BedBA2 | 2 egfag2 | (GA) |"
+      "abc": "1 BedBA2 ge | 2 egfag2 (GA) | B2(dB)A2(BA) | GABG AGFD |"
     },
     {
       "label": "",
-      "abc": "B2(dB)A2(BA) | GABG AGFD | B2(dB)A2(BA) | GABGA2(ge) |"
+      "abc": "B2(dB)A2(BA) | GABGA2(ge) | dBGBd2(ef) | g2~af gfed |"
     },
     {
       "label": "",
-      "abc": "dBGBd2(ef)g2~af gfed | bgaf gfed | egfag2 |"
+      "abc": "bgaf gfed | egfag2 |"
     }
   ]
 };

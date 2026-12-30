@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | B | Bed cBA | GFE B,EG |"
+      "abc": "GEE E2 B | Bed cBA | GFE B,EG | FBB {d}cBB |"
     },
     {
       "label": "",
-      "abc": "FBB {d}cBB | eBB {d}cBA | Bed {d}cBA | GFE B,EG |"
+      "abc": "eBB {d}cBA | Bed {d}cBA | GFE B,EG | FBB {d}cBA |"
     },
     {
       "label": "B",
-      "abc": "FBB {d}cBA | GEE E2 | g | {a}gec Gce |"
+      "abc": "GEE E2 g | {a}gec Gce | gaf {a}gec | {d}cBA EAc |"
     },
     {
       "label": "",
-      "abc": "gaf {a}gec | {d}cBA EAc | Be^d eBG | FBB GBB |"
+      "abc": "Be^d eBG | FBB GBB | FBA GFE | B,EG cBA |"
     },
     {
       "label": "",
-      "abc": "FBA GFE | B,EG cBA | GEE E2 | g |"
+      "abc": "GEE E2 g | {a}gec Gce | gaf {a}gec | {d}cBA EAc |"
     },
     {
       "label": "",
-      "abc": "{a}gec Gce | gaf {a}gec | {d}cBA EAc | Be^d eBG |"
+      "abc": "Be^d eBG | FBB GBB | FBA GFE | B,EG cBA |"
     },
     {
       "label": "",
-      "abc": "FBB GBB | FBA GFE | B,EG cBA | GEE E2 |"
+      "abc": "GEE E2 g |"
     }
   ]
 };

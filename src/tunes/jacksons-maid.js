@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGG G2 | D | DGA B2d | cAG FGA |"
+      "abc": "DGG G2 D | DGA B2d | cAG FGA | BdB AFD |"
     },
     {
       "label": "",
-      "abc": "BdB AFD | GBG AFD | DGA Bcd | cAG FGA |"
+      "abc": "GBG AFD | DGA Bcd | cAG FGA | (B/c/d)B AFD |"
     },
     {
       "label": "B",
-      "abc": "(B/c/d)B AFD | DGG G2 | (B/c/) | ded dcB |"
+      "abc": "DGG G2 (B/c/) | ded dcB | cdc cBc | ded fef |"
     },
     {
       "label": "",
-      "abc": "cdc cBc | ded fef | dgg g2a | bag fed |"
+      "abc": "dgg g2a | bag fed | cAG FGA | (B/c/d)B AFD |"
     },
     {
       "label": "",
-      "abc": "cAG FGA | (B/c/d)B AFD | DGG G2 | (B/c/) |"
+      "abc": "DGG G2 (B/c/) | ded dcB | cdc cBc | ded fef |"
     },
     {
       "label": "",
-      "abc": "ded dcB | cdc cBc | ded fef | dgg g2a |"
+      "abc": "dgg g2a | bag fed | cAG FGA | (B/c/d)B AFD |"
     },
     {
       "label": "",
-      "abc": "bag fed | cAG FGA | (B/c/d)B AFD | DGG G2 |"
+      "abc": "DGG G2 (B/c/) |"
     }
   ]
 };

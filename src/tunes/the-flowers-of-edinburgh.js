@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G2G2 | (GE) | D2(DE) G2G2 | BGBd cBAG |"
+      "abc": "B2G2G2 (GE) | D2(DE) G2G2 | BGBd cBAG | FGEF DEFG |"
     },
     {
       "label": "",
-      "abc": "FGEF DEFG | AFcF E2(GE) | D2(DE) G2G2 | BGBd efge |"
+      "abc": "AFcF E2(GE) | D2(DE) G2G2 | BGBd efge | dcBA GFGA |"
     },
     {
       "label": "B",
-      "abc": "dcBA GFGA | B2G2G2 | (3def | g2(gf) gbag |"
+      "abc": "B2G2G2 (3def | g2(gf) gbag | f2(fe) fagf | edef gfed |"
     },
     {
       "label": "",
-      "abc": "f2(fe) fagf | edef gfed | B2e2 e2(ge) | dBGB d2(Bd) |"
+      "abc": "B2e2 e2(ge) | dBGB d2(Bd) | (3(efg) (fa) g2(ge) | dcBA GFGA |"
     },
     {
       "label": "",
-      "abc": "(3(efg) (fa) g2(ge) | dcBA GFGA | B2G2G2 | (3def |"
+      "abc": "B2G2G2 (3def | g2(gf) gbag | f2(fe) fagf | edef gfed |"
     },
     {
       "label": "",
-      "abc": "g2(gf) gbag | f2(fe) fagf | edef gfed | B2e2 e2(ge) |"
+      "abc": "B2e2 e2(ge) | dBGB d2(Bd) | (3(efg) (fa) g2(ge) | dcBA GFGA |"
     },
     {
       "label": "",
-      "abc": "dBGB d2(Bd) | (3(efg) (fa) g2(ge) | dcBA GFGA | B2G2G2 |"
+      "abc": "B2G2G2 (3def |"
     }
   ]
 };

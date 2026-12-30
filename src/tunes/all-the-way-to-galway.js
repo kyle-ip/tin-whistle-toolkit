@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "BG(AF) D2D | A | d>ef(d cA)A>c | BGG(A/B/) cAA>c |"
+      "abc": "BG(AF) D2D A | d>ef(d cA)A>c | BGG(A/B/) cAA>c | d>ef(d cA)A>c |"
     },
     {
       "label": "B",
-      "abc": "d>ef(d cA)A>c | BG(AF) D2D | G | A>BAG A(BcA) |"
+      "abc": "BG(AF) D2D G | A>BAG A(BcA) | G>(AGF) EFGE | A>BA(G ABc)d |"
     },
     {
       "label": "",
-      "abc": "G>(AGF) EFGE | A>BA(G ABc)d | c(AGE) D2(DG) | A>BAG A(BcA) |"
+      "abc": "c(AGE) D2(DG) | A>BAG A(BcA) | G>(AGF) EFGE | A>BAG AddB |"
     },
     {
       "label": "",
-      "abc": "G>(AGF) EFGE | A>BAG AddB | c(AGE)D2D |"
+      "abc": "c(AGE)D2D |"
     }
   ]
 };

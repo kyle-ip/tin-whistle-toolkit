@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "faecd2 | (AG) | FGAF DEFD | .E(A,{B,}A,G,)A,2(AG) |"
+      "abc": "faecd2 (AG) | FGAF DEFD | .E(A,{B,}A,G,)A,2(AG) | FGAF DEFA |"
     },
     {
       "label": "",
-      "abc": "FGAF DEFA | (3fga ec dBAG | FGAF DEFD | E>(A,{B,}(3A,G,A,) E>(A,{B,}(3A,G,A,) |"
+      "abc": "(3fga ec dBAG | FGAF DEFD | E>(A,{B,}(3A,G,A,) E>(A,{B,}(3A,G,A,) | FGAF DEFA |"
     },
     {
       "label": "B",
-      "abc": "FGAF DEFA | faecd2 | (ag) | fd{e}dc ~(dcd).f |"
+      "abc": "faecd2 (ag) | fd{e}dc ~(dcd).f | edcd efge | fd{e}dc dfaf |"
     },
     {
       "label": "",
-      "abc": "edcd efge | fd{e}dc dfaf | ec (3ABcd2(ag) | fd{e}dc dfaf |"
+      "abc": "ec (3ABcd2(ag) | fd{e}dc dfaf | edcd efge | fdef gbag |"
     },
     {
       "label": "",
-      "abc": "edcd efge | fdef gbag | (3fga (ec) dBAG | (ag) |"
+      "abc": "(3fga (ec) dBAG | (ag) | fd{e}dc ~(dcd).f | edcd efge |"
     },
     {
       "label": "",
-      "abc": "fd{e}dc ~(dcd).f | edcd efge | fd{e}dc dfaf | ec (3ABcd2(ag) |"
+      "abc": "fd{e}dc dfaf | ec (3ABcd2(ag) | fd{e}dc dfaf | edcd efge |"
     },
     {
       "label": "",
-      "abc": "fd{e}dc dfaf | edcd efge | fdef gbag | (3fga (ec) dBAG |"
+      "abc": "fdef gbag | (3fga (ec) dBAG |"
     }
   ]
 };

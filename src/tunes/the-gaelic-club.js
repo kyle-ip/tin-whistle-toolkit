@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/B/) | cBA AGE | ABA ABc |"
+      "abc": "cAA A2 (A/B/) | cBA AGE | ABA ABc | BAG BdG |"
     },
     {
       "label": "",
-      "abc": "BAG BdG | Bdg GAB | cBA AGE | ABA c2d |"
+      "abc": "Bdg GAB | cBA AGE | ABA c2d | efe dcB |"
     },
     {
       "label": "B",
-      "abc": "efe dcB | cAA A2 | B | ceg gec |"
+      "abc": "cAA A2 B | ceg gec | ceg dBG | ceg gec |"
     },
     {
       "label": "",
-      "abc": "ceg dBG | ceg gec | BGG G2 (A/B/) | cBA AGE |"
+      "abc": "BGG G2 (A/B/) | cBA AGE | ABA c2d | efe dcB |"
     },
     {
       "label": "",
-      "abc": "ABA c2d | efe dcB | cAA A2 | B |"
+      "abc": "cAA A2 B | ceg gec | ceg dBG | ceg gec |"
     },
     {
       "label": "",
-      "abc": "ceg gec | ceg dBG | ceg gec | BGG G2 (A/B/) |"
+      "abc": "BGG G2 (A/B/) | cBA AGE | ABA c2d | efe dcB |"
     },
     {
       "label": "",
-      "abc": "cBA AGE | ABA c2d | efe dcB | cAA A2 |"
+      "abc": "cAA A2 B |"
     }
   ]
 };

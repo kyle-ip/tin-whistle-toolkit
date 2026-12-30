@@ -40,31 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "GBAF G2 | (GF) | DGGF GABG | AFDE F2(3(ABc) |"
+      "abc": "GBAF G2 (GF) | DGGF GABG | AFDE F2(3(ABc) | defd cAGF |"
     },
     {
       "label": "",
-      "abc": "defd cAGF | DEFE FGAF | DGGF GABG | AFDE F2(3(ABc) |"
+      "abc": "DEFE FGAF | DGGF GABG | AFDE F2(3(ABc) | dfeg fdcA |"
     },
     {
       "label": "B",
-      "abc": "dfeg fdcA | GBAF G2 | (3(ABc) | dedB c2(Bc) |"
+      "abc": "GBAF G2 (3(ABc) | dedB c2(Bc) | dgfa g2(ga) | bgag fdde |"
     },
     {
       "label": "",
-      "abc": "dgfa g2(ga) | bgag fdde | fdcA GBAF | DGGF GABG |"
+      "abc": "fdcA GBAF | DGGF GABG | AFDE F2(3(ABc) | dfeg fdcA GBAF G2 |"
     },
     {
       "label": "",
-      "abc": "AFDE F2(3(ABc) | dfeg fdcA GBAF G2 | (3(ABc) | dedB c2(Bc) |"
+      "abc": "(3(ABc) | dedB c2(Bc) | dgfa g2(ga) | bgag fdde |"
     },
     {
       "label": "",
-      "abc": "dgfa g2(ga) | bgag fdde | fdcA GBAF | DGGF GABG |"
-    },
-    {
-      "label": "",
-      "abc": "AFDE F2(3(ABc) | dfeg fdcA GBAF G2 |"
+      "abc": "fdcA GBAF | DGGF GABG | AFDE F2(3(ABc) | dfeg fdcA GBAF G2 |"
     }
   ]
 };

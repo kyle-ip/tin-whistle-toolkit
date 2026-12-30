@@ -48,39 +48,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "c3 c2 | G | G2c cdc | B2c d2f |"
+      "abc": "c3 c2 G | G2c cdc | B2c d2f | e2A AcA |"
     },
     {
       "label": "",
-      "abc": "e2A AcA | d2G GBG | c2G cBA | G3 g3 |"
+      "abc": "d2G GBG | c2G cBA | G3 g3 | ece ece |"
     },
     {
       "label": "B",
-      "abc": "ece ece | f3 a3 | g>ag ece | f>gf dBd |"
+      "abc": "f3 a3 | g>ag ece | f>gf dBd | e>fe cAc |"
     },
     {
       "label": "",
-      "abc": "e>fe cAc | d>ed BGB | c2G cBA | G3 g3 |"
+      "abc": "d>ed BGB | c2G cBA | G3 g3 | fed cdB |"
     },
     {
       "label": "",
-      "abc": "fed cdB | c3 c2 | c | (.g2.c) (.g2.c) |"
+      "abc": "c3 c2 c | (.g2.c) (.g2.c) | agf edc | Bdd ded |"
     },
     {
       "label": "",
-      "abc": "agf edc | Bdd ded | Bdd ded | cee efe |"
+      "abc": "Bdd ded | cee efe | ABc BAG | ABc Bcd |"
     },
     {
       "label": "",
-      "abc": "ABc BAG | ABc Bcd | ABc dBG | g2g a2a |"
+      "abc": "ABc dBG | g2g a2a | b2b c'3 | c'2g c'2f |"
     },
     {
       "label": "",
-      "abc": "b2b c'3 | c'2g c'2f | c'2e dd'c' | bag gag |"
+      "abc": "c'2e dd'c' | bag gag | gfe dgf | edc dcB |"
     },
     {
       "label": "",
-      "abc": "gfe dgf | edc dcB | c3 Hc2 |"
+      "abc": "c3 Hc2 |"
     }
   ]
 };

@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "A4 A2 | (AB) | c2(BA G2)(AB) | c2(BA G2)(cd) |"
+      "abc": "A4 A2 (AB) | c2(BA G2)(AB) | c2(BA G2)(cd) | e2(de) c2(BA) |"
     },
     {
       "label": "B",
-      "abc": "e2(de) c2(BA) | (A4G2) (de) | f2(fg) e2(ef) | (d^cde) (a3^g) |"
+      "abc": "(A4G2) (de) | f2(fg) e2(ef) | (d^cde) (a3^g) | (a=g)(ed (c)A)(B^G) |"
     },
     {
       "label": "",
-      "abc": "(a=g)(ed (c)A)(B^G) | A4 A2 | e2 | (gede) (g2(ga)) |"
+      "abc": "A4 A2 e2 | (gede) (g2(ga)) | (ge)(de) g2e2 | (a^gab) (a=geg) |"
     },
     {
       "label": "",
-      "abc": "(ge)(de) g2e2 | (a^gab) (a=geg) | b4 (ab)(ag) | ^f2(fg) e2(e=f) |"
+      "abc": "b4 (ab)(ag) | ^f2(fg) e2(e=f) | (d^cde) (a3^g) | (a=g)(ed (c)A)(B^G) |"
     },
     {
       "label": "",
-      "abc": "(d^cde) (a3^g) | (a=g)(ed (c)A)(B^G) | A4 A2 |"
+      "abc": "A4 A2 e2 |"
     }
   ]
 };

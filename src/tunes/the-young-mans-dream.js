@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | (G>A) | B2 d>e dB | A2 G>E GA |"
+      "abc": "G4 (G>A) | B2 d>e dB | A2 G>E GA | B3G (B/2A/2)(G/2A/2) |"
     },
     {
       "label": "B",
-      "abc": "B3G (B/2A/2)(G/2A/2) | G4 | (d/2e/2f) | g2 (gf) (f/2e/2d/2f/2) |"
+      "abc": "G4 (d/2e/2f) | g2 (gf) (f/2e/2d/2f/2) | (e2 dB) (d/2e/2f) | g2 (g>f) ed |"
     },
     {
       "label": "",
-      "abc": "(e2 dB) (d/2e/2f) | g2 (g>f) ed | e3 (e/2f/2) gf | (e2 d)B (e/2d/2)(B/2A/2) |"
+      "abc": "e3 (e/2f/2) gf | (e2 d)B (e/2d/2)(B/2A/2) | HG2 (A/2G/2)(E/2D/2) HG>A | B3G (B/2A/2)(G/2A/2) |"
     },
     {
       "label": "",
-      "abc": "HG2 (A/2G/2)(E/2D/2) HG>A | B3G (B/2A/2)(G/2A/2) | G4 |"
+      "abc": "G4 (d/2e/2f) |"
     }
   ]
 };

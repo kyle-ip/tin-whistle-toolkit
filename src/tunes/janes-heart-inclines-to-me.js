@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(~GE).E E2 | (G/F/) | .E(E>F) {A}GFE | .e(e>f) {a}gfe |"
+      "abc": "(~GE).E E2 (G/F/) | .E(E>F) {A}GFE | .e(e>f) {a}gfe | (d<g).d (~dB).G |"
     },
     {
       "label": "",
-      "abc": "(d<g).d (~dB).G | FDF {B}AGF | .E(E>F) {A}GFE | .e(e>f) Hg2 (g/a/) |"
+      "abc": "FDF {B}AGF | .E(E>F) {A}GFE | .e(e>f) Hg2 (g/a/) | .b.g.e (~dB).A |"
     },
     {
       "label": "B",
-      "abc": ".b.g.e (~dB).A | (~GE).E E2 | (e/f/) | .g2 (f/4g/4a/4b/4) afd |"
+      "abc": "(~GE).E E2 (e/f/) | .g2 (f/4g/4a/4b/4) afd | {a}gfe dBd | (e/f/g/f/g/a/ g).d.B |"
     },
     {
       "label": "",
-      "abc": "{a}gfe dBd | (e/f/g/f/g/a/ g).d.B | .D.A.G .F.E.^D | (E2 e) (g2 f) |"
+      "abc": ".D.A.G .F.E.^D | (E2 e) (g2 f) | .b.a.g .f.g.a | g(a/g/f/e/) (~dB).A |"
     },
     {
       "label": "",
-      "abc": ".b.a.g .f.g.a | g(a/g/f/e/) (~dB).A | (~GE).E E2 | (e/f/) |"
+      "abc": "(~GE).E E2 (e/f/) | .g2 (f/4g/4a/4b/4) afd | {a}gfe dBd | (e/f/g/f/g/a/ g).d.B |"
     },
     {
       "label": "",
-      "abc": ".g2 (f/4g/4a/4b/4) afd | {a}gfe dBd | (e/f/g/f/g/a/ g).d.B | .D.A.G .F.E.^D |"
+      "abc": ".D.A.G .F.E.^D | (E2 e) (g2 f) | .b.a.g .f.g.a | g(a/g/f/e/) (~dB).A |"
     },
     {
       "label": "",
-      "abc": "(E2 e) (g2 f) | .b.a.g .f.g.a | g(a/g/f/e/) (~dB).A | (~GE).E E2 |"
+      "abc": "(~GE).E E2 (e/f/) |"
     }
   ]
 };

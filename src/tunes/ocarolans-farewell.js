@@ -19,14 +19,14 @@ export default {
     "credit": "O'Neill《The Music of Ireland》（1903）第 699 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
     "keyLabel": "G 小调",
     "level": "进阶",
-    "why": "一首慢板，G 小调，4/4 拍，音域 D4–C6。反复没有用反复记号，每一遍都写在谱上。",
+    "why": "一首慢板，G 小调，4/4 拍，音域 D4–Bb5。反复没有用反复记号，每一遍都写在谱上。",
     "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
   },
   "en": {
     "credit": "O'Neill, The Music of Ireland (1903), no. 699. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
     "keyLabel": "G minor",
     "level": "Intermediate",
-    "why": "An air in G minor, 4/4, spanning D4–C6. Repeats are written out, so each pass is on the page.",
+    "why": "An air in G minor, 4/4, spanning D4–Bb5. Repeats are written out, so each pass is on the page.",
     "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
   },
   "lines": [
@@ -36,23 +36,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "(G^F)(GA) (BA)(BG) | A2(f<a) Hg3f | (d3f) (c3d) | (B{cB}A)G^F G3 |"
+      "abc": "(G^F)(GA) (BA)(BG) | A2(f<a) Hg3f | (d3f) (c3d) | (B{cB}A)G^F G3 d |"
     },
     {
       "label": "",
-      "abc": "d | (g3a) (g^f)(ga) | (g^f)(ga) g2(d=e) | f4 (f=e)(fg) |"
+      "abc": "(g3a) (g^f)(ga) | (g^f)(ga) g2(d=e) | f4 (f=e)(fg) | ((fg)(fg)) f2d2 |"
     },
     {
       "label": "B",
-      "abc": "((fg)(fg)) f2d2 | (g3a) ({c'}ba)(g^f) | (g^f)(ga) g2(d=e) | (f=e)(fg) {b}a2(^fg) |"
+      "abc": "(g3a) ({c'}ba)(g^f) | (g^f)(ga) g2(d=e) | (f=e)(fg) {b}a2(^fg) | g>gfd fdcA |"
     },
     {
       "label": "",
-      "abc": "g>gfd fdcA | d>cAG F2D2 | (G^F)(GA) (BA)(BG) | A2(f<a) Hg3f |"
+      "abc": "d>cAG F2D2 | (G^F)(GA) (BA)(BG) | A2(f<a) Hg3f | d2(df) c2(cd) |"
     },
     {
       "label": "",
-      "abc": "d2(df) c2(cd) | (B{cB}A)G^F G3z |"
+      "abc": "(B{cB}A)G^F G3z |"
     }
   ]
 };

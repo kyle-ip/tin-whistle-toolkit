@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3-d2 | d | d2z/2A/2 A2z/2G/2 | F D3zA |"
+      "abc": "d3-d2 d | d2z/2A/2 A2z/2G/2 | F D3zA | AGF GAc |"
     },
     {
       "label": "",
-      "abc": "AGF GAc | d3-d2z/2d/2 | dAA A<AG | F D3zA |"
+      "abc": "d3-d2z/2d/2 | dAA A<AG | F D3zA | AGF GAc |"
     },
     {
       "label": "B",
-      "abc": "AGF GAc | d3-d2 | d/2-e/2 | fef g>(fe/2d/2) |"
+      "abc": "d3-d2 d/2-e/2 | fef g>(fe/2d/2) | c G3zf | fef g>fe |"
     },
     {
       "label": "",
-      "abc": "c G3zf | fef g>fe | d3-d(3(e/2f/2g/2) | a>gf gfe |"
+      "abc": "d3-d(3(e/2f/2g/2) | a>gf gfe | f A3zA | A>GF GAc |"
     },
     {
       "label": "",
-      "abc": "f A3zA | A>GF GAc | d3-d2 | d/2-e/2 |"
+      "abc": "d3-d2 d/2-e/2 | fef g>(fe/2d/2) | c G3zf | fef g>fe |"
     },
     {
       "label": "",
-      "abc": "fef g>(fe/2d/2) | c G3zf | fef g>fe | d3-d(3(e/2f/2g/2) |"
+      "abc": "d3-d(3(e/2f/2g/2) | a>gf gfe | f A3zA | A>GF GAc |"
     },
     {
       "label": "",
-      "abc": "a>gf gfe | f A3zA | A>GF GAc | d3-d2 |"
+      "abc": "d3-d2 d/2-e/2 |"
     }
   ]
 };

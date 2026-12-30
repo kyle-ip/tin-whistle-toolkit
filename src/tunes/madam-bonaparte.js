@@ -40,39 +40,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2A2A2 | (ed) | c2(cB) cecA | d2(dc) dfdB |"
+      "abc": "A2A2A2 (ed) | c2(cB) cecA | d2(dc) dfdB | Aceg agaf |"
     },
     {
       "label": "",
-      "abc": "Aceg agaf | e2(ef) edcB | c2(cB) cecA | dcde fgaf |"
+      "abc": "e2(ef) edcB | c2(cB) cecA | dcde fgaf | ecAc dBGB |"
     },
     {
       "label": "",
-      "abc": "ecAc dBGB | A2A2A2 | (cB) | Aceg agaf |"
+      "abc": "A2A2A2 (cB) | Aceg agaf | e2(ef) edcB | Aceg agaf |"
     },
     {
       "label": "B",
-      "abc": "e2(ef) edcB | Aceg agaf | e2ef edcB | ceAe ceAe |"
+      "abc": "e2ef edcB | ceAe ceAe | dfBf dfBf | ceAe ceAe |"
     },
     {
       "label": "",
-      "abc": "dfBf dfBf | ceAe ceAe | GBEB GBEB | ceAe ceAe |"
+      "abc": "GBEB GBEB | ceAe ceAe | dcde fgaf | ecAc dBGB A2A2A2 |"
     },
     {
       "label": "",
-      "abc": "dcde fgaf | ecAc dBGB A2A2A2 | (cB) | Aceg agaf |"
+      "abc": "(cB) | Aceg agaf | e2(ef) edcB | Aceg agaf |"
     },
     {
       "label": "",
-      "abc": "e2(ef) edcB | Aceg agaf | e2ef edcB | ceAe ceAe |"
+      "abc": "e2ef edcB | ceAe ceAe | dfBf dfBf | ceAe ceAe |"
     },
     {
       "label": "",
-      "abc": "dfBf dfBf | ceAe ceAe | GBEB GBEB | ceAe ceAe |"
-    },
-    {
-      "label": "",
-      "abc": "dcde fgaf | ecAc dBGB A2A2A2 |"
+      "abc": "GBEB GBEB | ceAe ceAe | dcde fgaf | ecAc dBGB A2A2A2 |"
     }
   ]
 };

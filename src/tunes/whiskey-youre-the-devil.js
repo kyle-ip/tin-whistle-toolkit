@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2A2A2 | E2 | A>cB>c A>FF>E | A>ce>a f2(3(efg) |"
+      "abc": "B2A2A2 E2 | A>cB>c A>FF>E | A>ce>a f2(3(efg) | a>gf>e f>ec>A |"
     },
     {
       "label": "",
-      "abc": "a>gf>e f>ec>A | B>cB>A F3E | A>cB>c A>FF>E | A>ce>a f2(3(efg) |"
+      "abc": "B>cB>A F3E | A>cB>c A>FF>E | A>ce>a f2(3(efg) | a>gf>e f>ec>A |"
     },
     {
       "label": "B",
-      "abc": "a>gf>e f>ec>A | B2A2A2 | c>d | e>ag>a f>ec>e |"
+      "abc": "B2A2A2 c>d | e>ag>a f>ec>e | e>ag>a f2(3(efg) | a>gf>e f>ec>A |"
     },
     {
       "label": "",
-      "abc": "e>ag>a f2(3(efg) | a>gf>e f>ec>A | B>cB>A F2E2 | A>cB>c A>FF>E |"
+      "abc": "B>cB>A F2E2 | A>cB>c A>FF>E | A>ce>a f2(3(efg) | a>gf>e f>ec>A |"
     },
     {
       "label": "",
-      "abc": "A>ce>a f2(3(efg) | a>gf>e f>ec>A | B2A2A2 | c>d |"
+      "abc": "B2A2A2 c>d | e>ag>a f>ec>e | e>ag>a f2(3(efg) | a>gf>e f>ec>A |"
     },
     {
       "label": "",
-      "abc": "e>ag>a f>ec>e | e>ag>a f2(3(efg) | a>gf>e f>ec>A | B>cB>A F2E2 |"
+      "abc": "B>cB>A F2E2 | A>cB>c A>FF>E | A>ce>a f2(3(efg) | a>gf>e f>ec>A |"
     },
     {
       "label": "",
-      "abc": "A>cB>c A>FF>E | A>ce>a f2(3(efg) | a>gf>e f>ec>A | B2A2A2 |"
+      "abc": "B2A2A2 c>d |"
     }
   ]
 };

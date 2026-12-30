@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "(B2 B) | D | G2 (GE | G2) AB |"
+      "abc": "(B2 B) D | G2 (GE | G2) AB | c2 (d/2c/2)(B/2A/2) |"
     },
     {
       "label": "B",
-      "abc": "c2 (d/2c/2)(B/2A/2) | (c/2B/2)(A/2G/2) E/2 z/2 z | G2 (GE | G2) AB |"
+      "abc": "(c/2B/2)(A/2G/2) E/2 z/2 z | G2 (GE | G2) AB | c2 (d/2c/2)(B/2A/2) |"
     },
     {
       "label": "",
-      "abc": "c2 (d/2c/2)(B/2A/2) | (B2 B) | A | (G>A) .B.c |"
+      "abc": "(B2 B) A | (G>A) .B.c | d>d (ef) | g>f (a/2g/2)(f/2e/2) |"
     },
     {
       "label": "",
-      "abc": "d>d (ef) | g>f (a/2g/2)(f/2e/2) | d>B (e/2d/2)(c/2B/2) | c>A (d/2c/2)(B/2A/2) |"
+      "abc": "d>B (e/2d/2)(c/2B/2) | c>A (d/2c/2)(B/2A/2) | (G/2D/2E/2F/2) (~GG/2B/2) | {B}(A/2G/2A/2B/2) (.G .G) |"
     },
     {
       "label": "",
-      "abc": "(G/2D/2E/2F/2) (~GG/2B/2) | {B}(A/2G/2A/2B/2) (.G .G) | (G2 HG) |"
+      "abc": "(G2 HG) |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "2afge fdec | Bfed cAA2 | a2af ecAc1aecfe2(3efg | a2af ecAc |"
+      "abc": "2afge fdec | Bfed cAA2 | a2af ecAc1 | aecfe2(3efg |"
     },
     {
       "label": "",
-      "abc": "Bcdef2(3efg | abaf ecAc | aecfe2(3efg | afge fdec |"
+      "abc": "a2af ecAc | Bcdef2(3efg | abaf ecAc | aecfe2(3efg |"
     },
     {
       "label": "",
-      "abc": "Bfed cAA2 |"
+      "abc": "afge fdec | Bfed cAA2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 | G | GBd | d>BG |"
+      "abc": "D2 G | GBd | d>BG | cee |"
     },
     {
       "label": "",
-      "abc": "cee | e2d/c/ | Bdg | dBG |"
+      "abc": "e2d/c/ | Bdg | dBG | (A/F/) DD |"
     },
     {
       "label": "B",
-      "abc": "(A/F/) DD | D2 | D | G>FG |"
+      "abc": "D2 D | G>FG | EFG | (A/B/) (c/d/) (e/f/) |"
     },
     {
       "label": "",
-      "abc": "EFG | (A/B/) (c/d/) (e/f/) | g2 (f/e/) | deg |"
+      "abc": "g2 (f/e/) | deg | (a/g/) (f/e/) (d/c/) | BGG |"
     },
     {
       "label": "",
-      "abc": "(a/g/) (f/e/) (d/c/) | BGG | (G>Bd/B/) | (A/F/) DD |"
+      "abc": "(G>Bd/B/) | (A/F/) DD | D2 (F/G/) | (A/B/) (c/d/) (e/f/) |"
     },
     {
       "label": "",
-      "abc": "D2 (F/G/) | (A/B/) (c/d/) (e/f/) | g2 (f/e/) | dg (f/g/) |"
+      "abc": "g2 (f/e/) | dg (f/g/) | (a/g/) (f/e/) (d/c/) | BGG |"
     },
     {
       "label": "",
-      "abc": "(a/g/) (f/e/) (d/c/) | BGG | G2 |"
+      "abc": "G2 |"
     }
   ]
 };

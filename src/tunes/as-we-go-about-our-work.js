@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4 z | (F ED) | (EGce) d2dd | gedB G2(.G.G) |"
+      "abc": "G4 z (F ED) | (EGce) d2dd | gedB G2(.G.G) | (Gcea) f2e>d |"
     },
     {
       "label": "",
-      "abc": "(Gcea) f2e>d | d4 z(def) | g(.G.G.G) G(.D.D.D) | (EA)(AB) c3c |"
+      "abc": "d4 z(def) | g(.G.G.G) G(.D.D.D) | (EA)(AB) c3c | (BG)(cA) E2F2 |"
     },
     {
       "label": "",
-      "abc": "(BG)(cA) E2F2 | G4 z |"
+      "abc": "G4 z (F ED) |"
     }
   ]
 };

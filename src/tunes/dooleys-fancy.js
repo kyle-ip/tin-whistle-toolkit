@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "edcB A2 | e2 | cAEA ceae | dcBA GABd |"
+      "abc": "edcB A2 e2 | cAEA ceae | dcBA GABd | cAce agaf |"
     },
     {
       "label": "",
-      "abc": "cAce agaf | eagb afed | cAEA ceae | dcBA GABd |"
+      "abc": "eagb afed | cAEA ceae | dcBA GABd | cAce a2(af) |"
     },
     {
       "label": "B",
-      "abc": "cAce a2(af) | edcB A2 | (fg) | a2ge fecA |"
+      "abc": "edcB A2 (fg) | a2ge fecA | dcBA GAfg | a2(ge) fece |"
     },
     {
       "label": "",
-      "abc": "dcBA GAfg | a2(ge) fece | fagb aefg | agag fedc |"
+      "abc": "fagb aefg | agag fedc | dcBA GABd | (3(cBA) (eA) fagb |"
     },
     {
       "label": "",
-      "abc": "dcBA GABd | (3(cBA) (eA) fagb | afed ceae | (fg) |"
+      "abc": "afed ceae | (fg) | a2ge fecA | dcBA GAfg |"
     },
     {
       "label": "",
-      "abc": "a2ge fecA | dcBA GAfg | a2(ge) fece | fagb aefg |"
+      "abc": "a2(ge) fece | fagb aefg | agag fedc | dcBA GABd |"
     },
     {
       "label": "",
-      "abc": "agag fedc | dcBA GABd | (3(cBA) (eA) fagb | afed ceae |"
+      "abc": "(3(cBA) (eA) fagb | afed ceae |"
     }
   ]
 };

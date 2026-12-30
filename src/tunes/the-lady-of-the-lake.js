@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2H | A | (B/c/BA) G2D | (E2D) G2A |"
+      "abc": "BGG G2H A | (B/c/BA) G2D | (E2D) G2A | (B/c/BA) G2A |"
     },
     {
       "label": "",
-      "abc": "(B/c/BA) G2A | Bcd edc | (B/c/BA) G2D | (E2D) G2A |"
+      "abc": "Bcd edc | (B/c/BA) G2D | (E2D) G2A | B2d A2c |"
     },
     {
       "label": "B",
-      "abc": "B2d A2c | BGG G2H | A | B3 (B/c/BA) |"
+      "abc": "BGG G2H A | B3 (B/c/BA) | Bdd def | g2f e2d |"
     },
     {
       "label": "",
-      "abc": "Bdd def | g2f e2d | dBG ABc | B3 (B/c/BA) |"
+      "abc": "dBG ABc | B3 (B/c/BA) | Bdd def | g2e a2g |"
     },
     {
       "label": "",
-      "abc": "Bdd def | g2e a2g | fdd d2 | A |"
+      "abc": "fdd d2 A | B3 (B/c/BA) | Bdd def | g2f e2d |"
     },
     {
       "label": "",
-      "abc": "B3 (B/c/BA) | Bdd def | g2f e2d | dBG ABc |"
+      "abc": "dBG ABc | B3 (B/c/BA) | Bdd def | g2e a2g |"
     },
     {
       "label": "",
-      "abc": "B3 (B/c/BA) | Bdd def | g2e a2g | fdd d2 |"
+      "abc": "fdd d2 |"
     }
   ]
 };

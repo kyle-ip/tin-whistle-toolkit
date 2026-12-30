@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "Beed e2 | e2 | defg afdf | edef edBe |"
+      "abc": "Beed e2 e2 | defg afdf | edef edBe | defg afdf |"
     },
     {
       "label": "",
-      "abc": "defg afdf | edef d2d2 | defg afdf | fdef edBf |"
+      "abc": "edef d2d2 | defg afdf | fdef edBf | g2ge f2fd |"
     },
     {
       "label": "",
-      "abc": "g2ge f2fd | efed efgf |"
+      "abc": "efed efgf |"
     }
   ]
 };

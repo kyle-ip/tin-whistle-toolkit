@@ -40,35 +40,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGF G2 | d/2c/2 | BGB BGB | AFA ABc |"
+      "abc": "AGF G2 d/2c/2 | BGB BGB | AFA ABc | ded cAF |"
     },
     {
       "label": "",
-      "abc": "ded cAF | GBd g2 d/2c/2 | BGB BGB | AFA ABc |"
+      "abc": "GBd g2 d/2c/2 | BGB BGB | AFA ABc | d/2e/2fd cAF |"
     },
     {
       "label": "",
-      "abc": "d/2e/2fd cAF | AGF G2 | B/2c/2 | def gag |"
+      "abc": "AGF G2 B/2c/2 | def gag | fed cBc | def gag |"
     },
     {
       "label": "B",
-      "abc": "fed cBc | def gag | fef g2 B/2c/2 | 1def gag |"
+      "abc": "fef g2 B/2c/2 | 1def gag | fed cAG | B/2c/2dB cAF |"
     },
     {
       "label": "",
-      "abc": "fed cAG | B/2c/2dB cAF | AGF G2 | B/2c/2 |"
+      "abc": "AGF G2 B/2c/2 | def gag | fed cBc | def gag |"
     },
     {
       "label": "",
-      "abc": "def gag | fed cBc | def gag | fef g2 B/2c/2 |"
+      "abc": "fef g2 B/2c/2 | 1def gag | fed cAG | B/2c/2dB cAF |"
     },
     {
       "label": "",
-      "abc": "1def gag | fed cAG | B/2c/2dB cAF | AGF G2 |"
+      "abc": "AGF G2 B/2c/2 | 2dgb afd | e/2f/2ge dBG | B/2c/2dB cAF |"
     },
     {
       "label": "",
-      "abc": "2dgb afd | e/2f/2ge dBG | B/2c/2dB cAF | AGF G2 |"
+      "abc": "AGF G2 B/2c/2 |"
     }
   ]
 };

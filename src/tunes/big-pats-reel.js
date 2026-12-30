@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "egfge2 | (dc) | BGEFG2(BG) | G2(BG) (FA)D2 |"
+      "abc": "egfge2 (dc) | BGEFG2(BG) | G2(BG) (FA)D2 | BGEFG2(Bd) |"
     },
     {
       "label": "",
-      "abc": "BGEFG2(Bd) | g2(fg)e2(dc) | BGEFG2(BG) | G2(BG) (FA)D2 |"
+      "abc": "g2(fg)e2(dc) | BGEFG2(BG) | G2(BG) (FA)D2 | BGEF GAB^d |"
     },
     {
       "label": "B",
-      "abc": "BGEF GAB^d | egfge2 | (ef) | gfga bgag |"
+      "abc": "egfge2 (ef) | gfga bgag | (fa)ag (fd) dz | gfga bgag |"
     },
     {
       "label": "",
-      "abc": "(fa)ag (fd) dz | gfga bgag | fe^dfe2(ef) | gfga bgag |"
+      "abc": "fe^dfe2(ef) | gfga bgag | (fa)ag (fd) dz | g2(ge)f2(fd) |"
     },
     {
       "label": "",
-      "abc": "(fa)ag (fd) dz | g2(ge)f2(fd) | egfge2 | (ef) |"
+      "abc": "egfge2 (ef) | gfga bgag | (fa)ag (fd) dz | gfga bgag |"
     },
     {
       "label": "",
-      "abc": "gfga bgag | (fa)ag (fd) dz | gfga bgag | fe^dfe2(ef) |"
+      "abc": "fe^dfe2(ef) | gfga bgag | (fa)ag (fd) dz | g2(ge)f2(fd) |"
     },
     {
       "label": "",
-      "abc": "gfga bgag | (fa)ag (fd) dz | g2(ge)f2(fd) | egfge2 |"
+      "abc": "egfge2 (ef) |"
     }
   ]
 };

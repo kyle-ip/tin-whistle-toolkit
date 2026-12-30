@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 | a | fdd fdd | ecc g2e |"
+      "abc": "fdd d2 a | fdd fdd | ecc g2e | fdd fdd |"
     },
     {
       "label": "",
-      "abc": "fdd fdd | fdd a2f | gee fdd | ece g2e |"
+      "abc": "fdd a2f | gee fdd | ece g2e | faf g2e |"
     },
     {
       "label": "B",
-      "abc": "faf g2e | fdd d2 | g | fed c2A |"
+      "abc": "fdd d2 g | fed c2A | ecc c2g | fed c2A |"
     },
     {
       "label": "",
-      "abc": "ecc c2g | fed c2A | fdd d2e | fed d2A |"
+      "abc": "fdd d2e | fed d2A | ccc g2e2 | faf {f}g2e |"
     },
     {
       "label": "",
-      "abc": "ccc g2e2 | faf {f}g2e | fdd d2 | g |"
+      "abc": "fdd d2 g | fed c2A | ecc c2g | fed c2A |"
     },
     {
       "label": "",
-      "abc": "fed c2A | ecc c2g | fed c2A | fdd d2e |"
+      "abc": "fdd d2e | fed d2A | ccc g2e2 | faf {f}g2e |"
     },
     {
       "label": "",
-      "abc": "fed d2A | ccc g2e2 | faf {f}g2e | fdd d2 |"
+      "abc": "fdd d2e |"
     }
   ]
 };

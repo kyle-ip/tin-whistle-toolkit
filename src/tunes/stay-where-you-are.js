@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c3 | ABc | dcd ABc | d2A AGE |"
+      "abc": "c3 ABc | dcd ABc | d2A AGE | dcd ABc |"
     },
     {
       "label": "",
-      "abc": "dcd ABc | def gfe | dcd ABc | d2A AGE |"
+      "abc": "def gfe | dcd ABc | d2A AGE | GAG EDE |"
     },
     {
       "label": "",
-      "abc": "GAG EDE | c3 | ABc | d2e fed |"
+      "abc": "c3 ABc | d2e fed | ecA AcA | d2e fed |"
     },
     {
       "label": "",
-      "abc": "ecA AcA | d2e fed | (f<a)f gfe | d2e fed |"
-    },
-    {
-      "label": "",
-      "abc": "ecA AGF | GFG EDE | c3 | ABc |"
+      "abc": "(f<a)f gfe | d2e fed | ecA AGF | GFG EDE |"
     },
     {
       "label": "B",
-      "abc": "d2e fed | ecA AcA | d2e fed | (f<a)f gfe |"
+      "abc": "c3 ABc | d2e fed | ecA AcA | d2e fed |"
     },
     {
       "label": "",
-      "abc": "d2e fed | ecA AGF | GFG EDE | c3 |"
+      "abc": "(f<a)f gfe | d2e fed | ecA AGF | GFG EDE |"
     },
     {
       "label": "",
-      "abc": "ABc | ((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) | ((3d/e/d/ c/d/A) ABc | ((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) |"
+      "abc": "c3 ABc | ((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) | ((3d/e/d/ c/d/A) ABc | ((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "c3 | ABc | ((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) | ((3d/e/d/ c/d/A) ABc |"
+      "abc": "c3 ABc | ((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) | ((3d/e/d/ c/d/A) ABc | ((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) |"
     },
     {
       "label": "",
-      "abc": "((3d/e/d/ c/d/A) ((3c/d/c/ B/c/A) | def gfe | ((3d/e/d/ c/d/B) ((3c/d/c/ B/c/A) | ((3B/c/B/ A/B/G) ((3A/B/A/ G/A/F) |"
+      "abc": "def gfe | ((3d/e/d/ c/d/B) ((3c/d/c/ B/c/A) | ((3B/c/B/ A/B/G) ((3A/B/A/ G/A/F) | GAG EDE |"
     },
     {
       "label": "",
-      "abc": "GAG EDE | c3 |"
+      "abc": "c3 |"
     }
   ]
 };

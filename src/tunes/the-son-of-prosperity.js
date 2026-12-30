@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 D2 D2 | (AG) | FDFA dABG | (F<A) D2 D2 (AG) |"
+      "abc": "F2 D2 D2 (AG) | FDFA dABG | (F<A) D2 D2 (AG) | FDFA dABG |"
     },
     {
       "label": "",
-      "abc": "FDFA dABG | (F<A) D2 D2 (AG) | FDFA dABG | (F<A) D2 D2 (AG) |"
+      "abc": "(F<A) D2 D2 (AG) | FDFA dABG | (F<A) D2 D2 (AG) | FDAD (3EFG CE |"
     },
     {
       "label": "B",
-      "abc": "FDAD (3EFG CE | F2 D2 D2 | (3ABc | dedc AGAB |"
+      "abc": "F2 D2 D2 (3ABc | dedc AGAB | cdcA (3ABc | dedc AGEF |"
     },
     {
       "label": "",
-      "abc": "cdcA (3ABc | dedc AGEF | (E<G) C2 C2 (3ABc | dedc ABAG |"
+      "abc": "(E<G) C2 C2 (3ABc | dedc ABAG | FEFG ABAG | FDAD (3EFG CE |"
     },
     {
       "label": "",
-      "abc": "FEFG ABAG | FDAD (3EFG CE | F2 D2 D2 | (3ABc |"
+      "abc": "F2 D2 D2 (3ABc | dedc AGAB | cdcA (3ABc | dedc AGEF |"
     },
     {
       "label": "",
-      "abc": "dedc AGAB | cdcA (3ABc | dedc AGEF | (E<G) C2 C2 (3ABc |"
+      "abc": "(E<G) C2 C2 (3ABc | dedc ABAG | FEFG ABAG | FDAD (3EFG CE |"
     },
     {
       "label": "",
-      "abc": "dedc ABAG | FEFG ABAG | FDAD (3EFG CE | F2 D2 D2 |"
+      "abc": "F2 D2 D2 (3ABc |"
     }
   ]
 };

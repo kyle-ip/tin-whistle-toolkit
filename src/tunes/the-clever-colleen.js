@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "afec A2 | E | A2 (3cBA BEEB | A2 (3cBA ceac |"
+      "abc": "afec A2 E2 | E | A2 (3cBA BEEB | A2 (3cBA ceac |"
     },
     {
       "label": "",
@@ -48,7 +48,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A2 (3cBA BEEe | afec A2 | (3efg | a2 eg fece |"
+      "abc": "A2 (3cBA BEEe | afec A2 (3efg | a2 eg fece | a2 ga bgeg |"
+    },
+    {
+      "label": "",
+      "abc": "a2 eg fece | afec A2 (3efg | agfe fedc | dcBA GABd |"
+    },
+    {
+      "label": "",
+      "abc": "ceAa gbeg | agbg agec | (3efg | a2 eg fece |"
     },
     {
       "label": "",
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "dcBA GABd | ceAa gbeg | agbg agec | (3efg |"
-    },
-    {
-      "label": "",
-      "abc": "a2 eg fece | a2 ga bgeg | a2 eg fece | afec A2 (3efg |"
-    },
-    {
-      "label": "",
-      "abc": "agfe fedc | dcBA GABd | ceAa gbeg | agbg agec |"
+      "abc": "dcBA GABd | ceAa gbeg | agbg agec |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 | A | dFF AFA | dFF AFA |"
+      "abc": "fdd d2 A | dFF AFA | dFF AFA | BEE BEE |"
     },
     {
       "label": "",
-      "abc": "BEE BEE | BdB AFA | dFF AFA | dFF AFA |"
+      "abc": "BdB AFA | dFF AFA | dFF AFA | ABd efg |"
     },
     {
       "label": "B",
-      "abc": "ABd efg | fdd d2 | A | dfd cec |"
+      "abc": "fdd d2 A | dfd cec | BdB AFA | BEE BEE |"
     },
     {
       "label": "",
-      "abc": "BdB AFA | BEE BEE | BdB AFA | dfd cec |"
+      "abc": "BdB AFA | dfd cec | BdB AFA | ABd efg |"
     },
     {
       "label": "",
-      "abc": "BdB AFA | ABd efg | fdd d2 | A |"
+      "abc": "fdd d2 A | dfd cec | BdB AFA | BEE BEE |"
     },
     {
       "label": "",
-      "abc": "dfd cec | BdB AFA | BEE BEE | BdB AFA |"
+      "abc": "BdB AFA | dfd cec | BdB AFA | ABd efg |"
     },
     {
       "label": "",
-      "abc": "dfd cec | BdB AFA | ABd efg | fdd d2 |"
+      "abc": "fdd d2 |"
     }
   ]
 };

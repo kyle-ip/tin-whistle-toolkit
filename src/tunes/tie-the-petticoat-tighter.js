@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2A A2 | B | c2A BGE | c2A BGE |"
+      "abc": "A2A A2 B | c2A BGE | c2A BGE | G2G G2d |"
     },
     {
       "label": "",
-      "abc": "G2G G2d | G2G G2B | c2A BGE | c2A BGE |"
+      "abc": "G2G G2B | c2A BGE | c2A BGE | A2A A2e |"
     },
     {
       "label": "B",
-      "abc": "A2A A2e | A2A A2 | B | cde dcB |"
+      "abc": "A2A A2 B | cde dcB | cBA BGE | g>ag gdB |"
     },
     {
       "label": "",
-      "abc": "cBA BGE | g>ag gdB | g>ag gdB | cde dcB |"
+      "abc": "g>ag gdB | cde dcB | cBA BGE | aba aec |"
     },
     {
       "label": "",
-      "abc": "cBA BGE | aba aec | aba aec | B |"
+      "abc": "aba aec | B | cde dcB | cBA BGE |"
     },
     {
       "label": "",
-      "abc": "cde dcB | cBA BGE | g>ag gdB | g>ag gdB |"
+      "abc": "g>ag gdB | g>ag gdB | cde def | edc BAG |"
     },
     {
       "label": "",
-      "abc": "cde def | edc BAG | A2A A2e | A2A A2 |"
+      "abc": "A2A A2e | A2A A2e |"
     }
   ]
 };

@@ -40,27 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | g/f/W | edc BAB | GEF G2A |"
-    },
-    {
-      "label": "",
-      "abc": "Bdd Bee | Bdd dge | dBG AGE | DEG G2A |"
+      "abc": "BGG G2 g/f/W | edc BAB | GEF G2A | Bdd Bee |"
     },
     {
       "label": "B",
-      "abc": "Bed B2A | BGG G2 | e/f/ | gag fed |"
+      "abc": "Bdd dge | dBG AGE | DEG G2A | Bed B2A |"
     },
     {
       "label": "",
-      "abc": "Bdd def | gag fed | Bee e2f | gag gfe |"
+      "abc": "BGG G2 e/f/ | gag fed | Bdd def | gag fed |"
     },
     {
       "label": "",
-      "abc": "dBd g2 [ef | dBG AGE | DEG G2 | gfg eag |"
+      "abc": "Bee e2f | gag gfe | dBd g2 f | dBG AGE |"
     },
     {
       "label": "",
-      "abc": "fef gfeW |"
+      "abc": "DEG G2A | gfg eag | fef gfeW |"
     }
   ]
 };

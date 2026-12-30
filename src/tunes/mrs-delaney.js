@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "c(AGF) G2(AF) | DGBd c2(BA) | FGAB c(d (3efg) | f(dcA)d2 |"
+      "abc": "c(AGF) G2(AF) | DGBd c2(BA) | FGAB c(d (3efg) | f(dcA)d2 (cA) |"
     },
     {
       "label": "B",
-      "abc": "(cA) | G(ggf g2(ag) | f)d (3def (fd)cA | G(ggf) g2 (3efg |"
+      "abc": "G(ggf g2(ag) | f)d (3def (fd)cA | G(ggf) g2 (3efg | fdc(A BG)AF |"
     },
     {
       "label": "",
-      "abc": "fdc(A BG)AF | G(ggf) g2(fg) | aba(f g2)fg | (3agf (3gfe (3fed (fd) |"
-    },
-    {
-      "label": "",
-      "abc": "cAGA f2(ed) |"
+      "abc": "G(ggf) g2(fg) | aba(f g2)fg | (3agf (3gfe (3fed (fd) | cAGA f2(ed) |"
     }
   ]
 };

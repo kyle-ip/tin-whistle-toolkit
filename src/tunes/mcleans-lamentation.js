@@ -52,11 +52,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "(DFA) (DFA) | .G.A.B ((3BAF) | (DFA) (DFA) | .G.E.c |"
+      "abc": "(DFA) (DFA) | .G.A.B ((3BAF) | (DFA) (DFA) | .G.E.c CDE |"
     },
     {
       "label": "",
-      "abc": "CDE | ((3AGE) ((3cBA) | ((3GED) D2 |"
+      "abc": "((3AGE) ((3cBA) | ((3GED) D2 |"
     }
   ]
 };

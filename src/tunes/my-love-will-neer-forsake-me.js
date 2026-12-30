@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d4 | (cd) | ec A2 ag | f2 d3 A |"
+      "abc": "d4 (cd) | ec A2 ag | f2 d3 A | d(AGFE)D |"
     },
     {
       "label": "",
-      "abc": "d(AGFE)D | A4 AF | D>(EFGA)B | A2 d2 z d |"
+      "abc": "A4 AF | D>(EFGA)B | A2 d2 z d | c>(decA)c |"
     },
     {
       "label": "",
-      "abc": "c>(decA)c | d4 |"
+      "abc": "d4 (cd) |"
     }
   ]
 };

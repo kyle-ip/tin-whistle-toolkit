@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4- Gz | ((3Bcd) | (e3f) (edBA) | (G3B) (d2gf) |"
+      "abc": "G4- Gz ((3Bcd) | (e3f) (edBA) | (G3B) (d2gf) | e2(dB) G2A2 |"
     },
     {
       "label": "",
-      "abc": "e2(dB) G2A2 | E4- Ez ((3DEF) | (G3A) (GFED) | (d3{f}e) (d2Bd) |"
+      "abc": "E4- Ez ((3DEF) | (G3A) (GFED) | (d3{f}e) (d2Bd) | e2(dB) G2A2 |"
     },
     {
       "label": "",
-      "abc": "e2(dB) G2A2 | G4- Gz |"
+      "abc": "G4- Gz ((3Bcd) |"
     }
   ]
 };

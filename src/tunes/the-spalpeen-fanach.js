@@ -56,15 +56,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "GABG E(DEG)FGA(F DE)F(A | G3)G2 | (GA) | Bde(fg2)fg |"
+      "abc": "GABG E(DEG) | FGA(F DE)F(A | G3)G2 | (GA) |"
     },
     {
       "label": "",
-      "abc": "ag(fe)d2(Bd) | ede(f gf)ed | e2f2g2(fg) | efe(d Bc)BA |"
+      "abc": "Bde(fg2)fg | ag(fe)d2(Bd) | ede(f gf)ed | e2f2g2(fg) |"
     },
     {
       "label": "",
-      "abc": "GABG E(DEG)FGA(F DE)F(A | G3)G2 |"
+      "abc": "efe(d Bc)BA | GABG E(DEG) | FGA(F DE)F(A | G3)G2 |"
     }
   ]
 };

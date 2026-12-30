@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAF G2 | (BA) | GE2 F EDB,C | DEDB, DEGA |"
+      "abc": "BGAF G2 (BA) | GE2 F EDB,C | DEDB, DEGA | T(BA)Bc dBGA |"
     },
     {
       "label": "",
-      "abc": "T(BA)Bc dBGA | BA2G AcBA | GE2 F EDB,C | DEDB, DEGA |"
+      "abc": "BA2G AcBA | GE2 F EDB,C | DEDB, DEGA | Bd2e dBGA |"
     },
     {
       "label": "B",
-      "abc": "Bd2e dBGA | BGAF G2 | GA | Bd2e dBGA |"
+      "abc": "BGAF G2 GA | Bd2e dBGA | Bdde dcBA | Bdef gfed |"
     },
     {
       "label": "",
-      "abc": "Bdde dcBA | Bdef gfed | BA ((3Bcd)e2 ef | (3gfge dged |"
+      "abc": "BA ((3Bcd)e2 ef | (3gfge dged | BdAG E2 GA | BdAG EDB,D |"
     },
     {
       "label": "",
-      "abc": "BdAG E2 GA | BdAG EDB,D | EG2 AG2 | GA |"
+      "abc": "EG2 AG2 GA | Bd2e dBGA | Bdde dcBA | Bdef gfed |"
     },
     {
       "label": "",
-      "abc": "Bd2e dBGA | Bdde dcBA | Bdef gfed | BA ((3Bcd)e2 ef |"
+      "abc": "BA ((3Bcd)e2 ef | (3gfge dged | BdAG E2 GA | BdAG EDB,D |"
     },
     {
       "label": "",
-      "abc": "(3gfge dged | BdAG E2 GA | BdAG EDB,D | EG2 AG2 |"
+      "abc": "EG2 AG2 GA |"
     }
   ]
 };

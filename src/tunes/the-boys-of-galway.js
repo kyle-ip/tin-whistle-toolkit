@@ -19,14 +19,14 @@ export default {
     "credit": "O'Neill《The Dance Music of Ireland》（1907）第 596 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
     "keyLabel": "C 大调",
     "level": "进阶",
-    "why": "一首里尔，C 大调，2/2 拍，音域 C4–B5。反复没有用反复记号，每一遍都写在谱上。",
+    "why": "一首里尔，C 大调，2/2 拍，音域 C4–A5。反复没有用反复记号，每一遍都写在谱上。",
     "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
   },
   "en": {
     "credit": "O'Neill, The Dance Music of Ireland (1907), no. 596. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
     "keyLabel": "C major",
     "level": "Intermediate",
-    "why": "A reel in C major, 2/2, spanning C4–B5. Repeats are written out, so each pass is on the page.",
+    "why": "A reel in C major, 2/2, spanning C4–A5. Repeats are written out, so each pass is on the page.",
     "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
   },
   "lines": [
@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDGF EC C | B | cded cBAG | Addc dcAB |"
+      "abc": "FDGF EC C B | cded cBAG | Addc dcAB | cded cBAG |"
     },
     {
       "label": "",
-      "abc": "cded cBAG | AcGE EDDB | cded cBAG | Addc dcAB |"
+      "abc": "AcGE EDDB | cded cBAG | Addc dcAB | cABG AFGE |"
     },
     {
       "label": "B",
-      "abc": "cABG AFGE | FDGF EC C | f | gage ({d}c)Bcd |"
+      "abc": "FDGF EC C f | gage ({d}c)Bcd | ea({b}a)g agef | gage ({d}c)Bcd |"
     },
     {
       "label": "",
-      "abc": "ea({b}a)g agef | gage ({d}c)Bcd | eaag edde | gage ({d}c)Bcd |"
+      "abc": "eaag edde | gage ({d}c)Bcd | ea({b}a)g agef | gefd ecdc |"
     },
     {
       "label": "",
-      "abc": "ea({b}a)g agef | gefd ecdc | Bcdf ec c | f |"
+      "abc": "Bcdf ec c f | gage ({d}c)Bcd | ea({b}a)g agef | gage ({d}c)Bcd |"
     },
     {
       "label": "",
-      "abc": "gage ({d}c)Bcd | ea({b}a)g agef | gage ({d}c)Bcd | eaag edde |"
+      "abc": "eaag edde | gage ({d}c)Bcd | ea({b}a)g agef | gefd ecdc |"
     },
     {
       "label": "",
-      "abc": "gage ({d}c)Bcd | ea({b}a)g agef | gefd ecdc | Bcdf ec c |"
+      "abc": "Bcdf ec c f |"
     }
   ]
 };

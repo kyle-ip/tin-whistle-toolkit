@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EDD D2 | (A/G/) | FDD FDD | FAG FED |"
+      "abc": "EDD D2 (A/G/) | FDD FDD | FAG FED | ABA AGF |"
     },
     {
       "label": "",
-      "abc": "ABA AGF | GAG GFG | ABA cAG | Ade fed |"
+      "abc": "GAG GFG | ABA cAG | Ade fed | cAF EAG |"
     },
     {
       "label": "B",
-      "abc": "cAF EAG | EDD D2 | (d/e/) | fdd add |"
+      "abc": "EDD D2 (d/e/) | fdd add | fdd ded | fdd add |"
     },
     {
       "label": "",
-      "abc": "fdd ded | fdd add | ged cde | fdd add |"
+      "abc": "ged cde | fdd add | (f/g/a)f ecA | cAF EAG |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)f ecA | cAF EAG | EDD D2 | (d/e/) |"
+      "abc": "EDD D2 (d/e/) | fdd add | fdd ded | fdd add |"
     },
     {
       "label": "",
-      "abc": "fdd add | fdd ded | fdd add | ged cde |"
+      "abc": "ged cde | fdd add | (f/g/a)f ecA | cAF EAG |"
     },
     {
       "label": "",
-      "abc": "fdd add | (f/g/a)f ecA | cAF EAG | EDD D2 |"
+      "abc": "EDD D2 (d/e/) |"
     }
   ]
 };

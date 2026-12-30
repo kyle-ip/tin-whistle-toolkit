@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/B/) | cAF FEC | EAc ecA |"
+      "abc": "cAA A2 (A/B/) | cAF FEC | EAc ecA | def edc |"
     },
     {
       "label": "",
-      "abc": "def edc | cBB Bed | cea ecA | daf ecA |"
+      "abc": "cBB Bed | cea ecA | daf ecA | dfd ced |"
     },
     {
       "label": "B",
-      "abc": "dfd ced | cAA A2 | (c/d/) | eaa agf |"
+      "abc": "cAA A2 (c/d/) | eaa agf | ecA Ace | fbb b2a |"
     },
     {
       "label": "",
-      "abc": "ecA Ace | fbb b2a | gee efg | aba gag |"
+      "abc": "gee efg | aba gag | fgf efg | aec Bed |"
     },
     {
       "label": "",
-      "abc": "fgf efg | aec Bed | cAA A2 | (c/d/) |"
+      "abc": "cAA A2 (c/d/) | eaa agf | ecA Ace | fbb b2a |"
     },
     {
       "label": "",
-      "abc": "eaa agf | ecA Ace | fbb b2a | gee efg |"
+      "abc": "gee efg | aba gag | fgf efg | aec Bed |"
     },
     {
       "label": "",
-      "abc": "aba gag | fgf efg | aec Bed | cAA A2 |"
+      "abc": "cAA A2 (c/d/) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG A2 | g | aed cBA | ecA A2g |"
+      "abc": "dBG A2 g | aed cBA | ecA A2g | aed cBA |"
     },
     {
       "label": "",
-      "abc": "aed cBA | dBG G2g | aed cBA | def efg |"
+      "abc": "dBG G2g | aed cBA | def efg | agf gfe |"
     },
     {
       "label": "B",
-      "abc": "agf gfe | dBG A2 | B | A2a aec |"
+      "abc": "dBG A2 B | A2a aec | aec ABA | G2g gdB |"
     },
     {
       "label": "",
-      "abc": "aec ABA | G2g gdB | gdB G2B | A2a aec |"
+      "abc": "gdB G2B | A2a aec | def efg | agf gfe |"
     },
     {
       "label": "",
-      "abc": "def efg | agf gfe | dBG A2 | B |"
+      "abc": "dBG A2 B | A2a aec | aec ABA | G2g gdB |"
     },
     {
       "label": "",
-      "abc": "A2a aec | aec ABA | G2g gdB | gdB G2B |"
+      "abc": "gdB G2B | A2a aec | def efg | agf gfe |"
     },
     {
       "label": "",
-      "abc": "A2a aec | def efg | agf gfe | dBG A2 |"
+      "abc": "dBG A2 B |"
     }
   ]
 };

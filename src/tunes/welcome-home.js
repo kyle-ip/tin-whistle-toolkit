@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fd)ec d2 | (AG) | FEFG AFD(c | BAG)B AGFD |"
+      "abc": "fd)ec d2 (AG) | FEFG AFD(c | BAG)B AGFD | FEFG A3(g |"
     },
     {
       "label": "",
-      "abc": "FEFG A3(g | fd)ec dcAG | FEFG AFDc | BAGB AGFD |"
+      "abc": "fd)ec dcAG | FEFG AFDc | BAGB AGFD | FEFG A3(g |"
     },
     {
       "label": "B",
-      "abc": "FEFG A3(g | fd)ec d2 | (de) | fedf edce |"
+      "abc": "fd)ec d2 (de) | fedf edce | dcAB cAGg | fedf edcA |"
     },
     {
       "label": "",
-      "abc": "dcAB cAGg | fedf edcA | Adce d2(de) | fedf edce |"
+      "abc": "Adce d2(de) | fedf edce | dcAB cAFE | FEFG A3(g |"
     },
     {
       "label": "",
-      "abc": "dcAB cAFE | FEFG A3(g | fd)ec d2 | (de) |"
+      "abc": "fd)ec d2 (de) | fedf edce | dcAB cAGg | fedf edcA |"
     },
     {
       "label": "",
-      "abc": "fedf edce | dcAB cAGg | fedf edcA | Adce d2(de) |"
+      "abc": "Adce d2(de) | fedf edce | dcAB cAFE | FEFG A3(g |"
     },
     {
       "label": "",
-      "abc": "fedf edce | dcAB cAFE | FEFG A3(g | fd)ec d2 |"
+      "abc": "fd)ec d2 (de) |"
     }
   ]
 };

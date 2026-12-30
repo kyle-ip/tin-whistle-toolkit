@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAGB A2 | cd | efed c2 A2 | BAGA c2 d2 |"
+      "abc": "BAGB A2 cd | efed c2 A2 | BAGA c2 d2 | efed c2 A2 |"
     },
     {
       "label": "",
-      "abc": "efed c2 A2 | BAGB A2 cd | efed c2 A2 | BAGA c2 d2 |"
+      "abc": "BAGB A2 cd | efed c2 A2 | BAGA c2 d2 | aged c2 A2 |"
     },
     {
       "label": "B",
-      "abc": "aged c2 A2 | BAGB A2 | cd | efed c2 d2 |"
+      "abc": "BAGB A2 cd | efed c2 d2 | ef g2 ea a2 | efed c2 d2 |"
     },
     {
       "label": "",
-      "abc": "ef g2 ea a2 | efed c2 d2 | eaag a2 ag | efed c2 d2 |"
+      "abc": "eaag a2 ag | efed c2 d2 | ef g2 ea a2 | aged c2 d2 |"
     },
     {
       "label": "",
-      "abc": "ef g2 ea a2 | aged c2 d2 | eaag a2 | cd |"
+      "abc": "eaag a2 cd | efed c2 d2 | ef g2 ea a2 | efed c2 d2 |"
     },
     {
       "label": "",
-      "abc": "efed c2 d2 | ef g2 ea a2 | efed c2 d2 | eaag a2 ag |"
+      "abc": "eaag a2 ag | efed c2 d2 | ef g2 ea a2 | aged c2 d2 |"
     },
     {
       "label": "",
-      "abc": "efed c2 d2 | ef g2 ea a2 | aged c2 d2 | eaag a2 |"
+      "abc": "eaag a2 ag |"
     }
   ]
 };

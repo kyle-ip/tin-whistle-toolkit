@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABA A2 | c/B/ | ABA cBA | cde a2 f |"
+      "abc": "ABA A2 c/B/ | ABA cBA | cde a2 f | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "ecA BAF | BcB B2 c | ABA cBA | cde a2 f |"
+      "abc": "BcB B2 c | ABA cBA | cde a2 f | ecA BAF |"
     },
     {
       "label": "B",
-      "abc": "ecA BAF | ABA A2 | (f/g/) | aba afe |"
+      "abc": "ABA A2 (f/g/) | aba afe | fef agf | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "fef agf | ecA BAF | BcB Bfg | aba age |"
+      "abc": "BcB Bfg | aba age | fdf a2 f | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "fdf a2 f | ecA BAF | ABA A2 | (f/g/) |"
+      "abc": "ABA A2 (f/g/) | aba afe | fef agf | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "aba afe | fef agf | ecA BAF | BcB Bfg |"
+      "abc": "BcB Bfg | aba age | fdf a2 f | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "aba age | fdf a2 f | ecA BAF | ABA A2 |"
+      "abc": "ABA A2 (f/g/) |"
     }
   ]
 };

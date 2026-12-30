@@ -36,31 +36,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBGB A2 A | B | c2 sBcs A2 a2 | sefsge dBGB |"
+      "abc": "dBGB A2 A B | c2 sBcs A2 a2 | sefsge dBGB | c2 Bc A2 ge |"
     },
     {
       "label": "",
-      "abc": "c2 Bc A2 ge | dBGB A2 A | B | cecA (3cde cA |"
-    },
-    {
-      "label": "",
-      "abc": "BdBG (3Bcd BG | cecA cege | dBGB A2 A | B |"
+      "abc": "dBGB A2 A B | cecA (3cde cA | BdBG (3Bcd BG | cecA cege |"
     },
     {
       "label": "B",
-      "abc": "cecA (3cde cA | BdBG (3Bcd BG | cecA cege | dBGB A2 A |"
+      "abc": "dBGB A2 A B | cecA (3cde cA | BdBG (3Bcd BG | cecA cege |"
     },
     {
       "label": "",
-      "abc": "B | cdef sgasge | gage dBGB | cdef gbge |"
+      "abc": "dBGB A2 A B | cdef sgasge | gage dBGB | cdef gbge |"
     },
     {
       "label": "",
-      "abc": "dBGB A2 A | B | cdef sgasge | gage dBGB |"
+      "abc": "dBGB A2 A B | cdef sgasge | gage dBGB | cdef gbge |"
     },
     {
       "label": "",
-      "abc": "cdef gbge | dBGB A2 A |"
+      "abc": "dBGB A2 A |"
     }
   ]
 };

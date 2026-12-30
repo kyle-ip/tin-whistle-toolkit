@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A,>G,A,>B, G,2 | D>B, | G,>B,A,>C B,>DC>E | D>GF>A G>BA>c |"
+      "abc": "A,>G,A,>B, G,2 D>B, | G,>B,A,>C B,>DC>E | D>GF>A G>BA>c | B>AG>E D>B,G,>B, |"
     },
     {
       "label": "",
-      "abc": "B>AG>E D>B,G,>B, | A,>G,A,>B, A,2 D>B, | G,>B,A,>C B,>DC>E | D>GF>A G>BA>c |"
+      "abc": "A,>G,A,>B, A,2 D>B, | G,>B,A,>C B,>DC>E | D>GF>A G>BA>c | B>AG>E D>B,G,>B, |"
     },
     {
       "label": "B",
-      "abc": "B>AG>E D>B,G,>B, | A,>G,A,>B, G,2 | d'>c' | (3bc'b (3aba g>ag>e |"
+      "abc": "A,>G,A,>B, G,2 d'>c' | (3bc'b (3aba g>ag>e | d>Bg>e d>BG>B | cbcb BaBa |"
     },
     {
       "label": "",
-      "abc": "d>Bg>e d>BG>B | cbcb BaBa | A>GA>B A2 d'>c' | (3bc'b (3aba g>ag>e |"
+      "abc": "A>GA>B A2 d'>c' | (3bc'b (3aba g>ag>e | d>Bg>e d>BG>B | (3cag (3fed c>AF>A |"
     },
     {
       "label": "",
-      "abc": "d>Bg>e d>BG>B | (3cag (3fed c>AF>A | G2 G,2 G,2 | d'>c' |"
+      "abc": "G2 G,2 G,2 d'>c' | (3bc'b (3aba g>ag>e | d>Bg>e d>BG>B | cbcb BaBa |"
     },
     {
       "label": "",
-      "abc": "(3bc'b (3aba g>ag>e | d>Bg>e d>BG>B | cbcb BaBa | A>GA>B A2 d'>c' |"
+      "abc": "A>GA>B A2 d'>c' | (3bc'b (3aba g>ag>e | d>Bg>e d>BG>B | (3cag (3fed c>AF>A |"
     },
     {
       "label": "",
-      "abc": "(3bc'b (3aba g>ag>e | d>Bg>e d>BG>B | (3cag (3fed c>AF>A | G2 G,2 G,2 |"
+      "abc": "G2 G,2 G,2 d'>c' |"
     }
   ]
 };

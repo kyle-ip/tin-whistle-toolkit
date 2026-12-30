@@ -52,19 +52,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "(f/g/a)f gab | afd cBA | Bcd efg | fddd2 |"
+      "abc": "(f/g/a)f gab | afd cBA | Bcd efg | fddd2 g |"
     },
     {
       "label": "",
-      "abc": "g | fdd fdf | ecA efg | fdd d.ef |"
+      "abc": "fdd fdf | ecA efg | fdd d.ef | {a}gfg efg |"
     },
     {
       "label": "",
-      "abc": "{a}gfg efg | (f/g/a)f gab | afd cBA | Bcd edc |"
-    },
-    {
-      "label": "",
-      "abc": "dAG FED |"
+      "abc": "(f/g/a)f gab | afd cBA | Bcd edc | dAG FED |"
     }
   ]
 };

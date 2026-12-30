@@ -32,15 +32,15 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "|: B G {/A}G D G {/A}G | B G B d c B | c A {/B}A E A {/B}A | c A c e d \"^@b\"c | B G {/A}G D G {/A}G | B G B d c B | c B c A d c | |1 B G F G \"^@b\"A2 :|2 B G F G \"^@b\"d2 |"
+      "abc": ": B G {/A}G D G {/A}G | B G B d c B | c A {/B}A E A {/B}A | c A c e d \"^@b\"c | B G {/A}G D G {/A}G | B G B d c B | c B c A d c | 1 B G F G \"^@b\"A2 : | 2 B G F G \"^@b\"d2 |"
     },
     {
       "label": "B",
-      "abc": "|: g d g {/a}g d g | g d g b a g | f d f {/g}f d f | f d f a g \"^@b\"f | e g {/a}g d g {/a}g | c g {/a}g B g {/a}g | c B c A d c | |1 B G F G \"^@b\"d2 :|2 B G F G \"^@b\"A2 |"
+      "abc": ": g d g {/a}g d g | g d g b a g | f d f {/g}f d f | f d f a g \"^@b\"f | e g {/a}g d g {/a}g | c g {/a}g B g {/a}g | c B c A d c | 1 B G F G \"^@b\"d2 : | 2 B G F G \"^@b\"A2 |"
     },
     {
       "label": "Coda",
-      "abc": "B G F ~G3 |]"
+      "abc": "B G F ~G3 |"
     }
   ]
 };

@@ -36,31 +36,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE EFA B2 | A | (F/G/A>G) G2 B AFD | FAF G2 A B2 E |"
+      "abc": "EFE EFA B2 A | (F/G/A>G) G2 B AFD | FAF G2 A B2 E | (F/G/A>G) G2 B AFD |"
     },
     {
       "label": "",
-      "abc": "(F/G/A>G) G2 B AFD | EFE EFA B2 | d | gag fdB BAF |"
-    },
-    {
-      "label": "",
-      "abc": "gfe fdB B2A | gag fdB AFd | EFE EFA B2 | d |"
+      "abc": "EFE EFA B2 d | gag fdB BAF | gfe fdB B2A | gag fdB AFd |"
     },
     {
       "label": "B",
-      "abc": "gag fdB BAF | gfe fdB B2A | gag fdB AFd | EFE EFA B2 |"
+      "abc": "EFE EFA B2 d | gag fdB BAF | gfe fdB B2A | gag fdB AFd |"
     },
     {
       "label": "",
-      "abc": "c | dFd FdB AFD | ded def g2e | ded fdB AFD |"
+      "abc": "EFE EFA B2 c | dFd FdB AFD | ded def g2e | ded fdB AFD |"
     },
     {
       "label": "",
-      "abc": "EFE EFA B2 | c | dFd FdB AFD | ded def g2e |"
+      "abc": "EFE EFA B2 c | dFd FdB AFD | ded def g2e | ded fdB AFD |"
     },
     {
       "label": "",
-      "abc": "ded fdB AFD | EFE EFA B2 |"
+      "abc": "EFE EFA B2 c |"
     }
   ]
 };

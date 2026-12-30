@@ -76,7 +76,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "B6 | \"^@f\"B4 z2 |]"
+      "abc": "B6 | \"^@f\"B4 z2 |"
     }
   ]
 };

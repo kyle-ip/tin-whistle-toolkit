@@ -32,11 +32,11 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "|: G3/2 A/2 B G | A G B G | G3/2 A/2 B G | A G \"^@b\"E2 | G3/2 A/2 B G | A G B d | G3/2 A/2 G E | \"^@t\"D2 \"^@tb\"D2 :|"
+      "abc": ": G3/2 A/2 B G | A G B G | G3/2 A/2 B G | A G \"^@b\"E2 | G3/2 A/2 B G | A G B d | G3/2 A/2 G E | \"^@t\"D2 \"^@tb\"D2 : |"
     },
     {
       "label": "B",
-      "abc": "|: d3/2 e/2 d B | A G A B | d3/2 e/2 d B | A G \"^@b\"E2 | d3/2 e/2 d B | A G A B | G3/2 A/2 G E | \"^@t\"D2 \"^@tb\"D2 :|"
+      "abc": ": d3/2 e/2 d B | A G A B | d3/2 e/2 d B | A G \"^@b\"E2 | d3/2 e/2 d B | A G A B | G3/2 A/2 G E | \"^@t\"D2 \"^@tb\"D2 : |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G)EE E2 | D | (EF)E G2(A | B)AB G2E |"
+      "abc": "G)EE E2 D | (EF)E G2(A | B)AB G2E | DED FEF |"
     },
     {
       "label": "",
-      "abc": "DED FEF | (A/B/d)(B A)FD | (EF)E G2(A | B)AB (gf)e |"
+      "abc": "(A/B/d)(B A)FD | (EF)E G2(A | B)AB (gf)e | dBA GB(A |"
     },
     {
       "label": "B",
-      "abc": "dBA GB(A | G)EE E2 | f | ggg eee |"
+      "abc": "G)EE E2 f | ggg eee | gfg efg | fff ddd |"
     },
     {
       "label": "",
-      "abc": "gfg efg | fff ddd | fef def | ggg eee |"
+      "abc": "fef def | ggg eee | gfg edB | dBA GB(A |"
     },
     {
       "label": "",
-      "abc": "gfg edB | dBA GB(A | G)EE E2 | f |"
+      "abc": "G)EE E2 f | ggg eee | gfg efg | fff ddd |"
     },
     {
       "label": "",
-      "abc": "ggg eee | gfg efg | fff ddd | fef def |"
+      "abc": "fef def | gfg aga | bge edB | dBA GB(A |"
     },
     {
       "label": "",
-      "abc": "gfg aga | bge edB | dBA GB(A | G)EEE2 |"
+      "abc": "G)EEE2 |"
     }
   ]
 };

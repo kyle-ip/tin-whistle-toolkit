@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2f2d2 | ({g}f)e | dAFA DAFA | dAFA DAFA |"
+      "abc": "d2f2d2 ({g}f)e | dAFA DAFA | dAFA DAFA | (3(Bcd) ef gefd |"
     },
     {
       "label": "",
-      "abc": "(3(Bcd) ef gefd | edcB Agfe | dAFA DAFA | dAFA D2FA |"
+      "abc": "edcB Agfe | dAFA DAFA | dAFA D2FA | B>ged cABc |"
     },
     {
       "label": "B",
-      "abc": "B>ged cABc | d2f2d2 | (fg) | a(fdf) .A(dcd) |"
+      "abc": "d2f2d2 (fg) | a(fdf) .A(dcd) | .F(dcd) .A(dcd) | (3(Bcd) ef gefd |"
     },
     {
       "label": "",
-      "abc": ".F(dcd) .A(dcd) | (3(Bcd) ef gefd | cdef e2(bg) | afdf .A(dcd) |"
+      "abc": "cdef e2(bg) | afdf .A(dcd) | .F(dcd) .A(dcd) | B>ged cABc |"
     },
     {
       "label": "",
-      "abc": ".F(dcd) .A(dcd) | B>ged cABc | d2f2d2 | (fg) |"
+      "abc": "d2f2d2 (fg) | a(fdf) .A(dcd) | .F(dcd) .A(dcd) | (3(Bcd) ef gefd |"
     },
     {
       "label": "",
-      "abc": "a(fdf) .A(dcd) | .F(dcd) .A(dcd) | (3(Bcd) ef gefd | cdef e2(bg) |"
+      "abc": "cdef e2(bg) | afdf .A(dcd) | .F(dcd) .A(dcd) | B>ged cABc |"
     },
     {
       "label": "",
-      "abc": "afdf .A(dcd) | .F(dcd) .A(dcd) | B>ged cABc | d2f2d2 |"
+      "abc": "d2f2d2 (fg) |"
     }
   ]
 };

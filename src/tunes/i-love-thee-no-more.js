@@ -48,15 +48,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 z2 | d2 | F3 G E2 | D2 z2 GF |"
+      "abc": "G2 z2 d2 | F3 G E2 | D2 z2 GF | ED EC AG |"
     },
     {
       "label": "",
-      "abc": "ED EC AG | FE FD BA | GF GE cB | AF D2 zD |"
+      "abc": "FE FD BA | GF GE cB | AF D2 zD | E3 F GA |"
     },
     {
       "label": "",
-      "abc": "E3 F GA | d2 B2 cA | G3 A F2 | G2 z2 |"
+      "abc": "d2 B2 cA | G3 A F2 | G2 z2 d2 |"
     }
   ]
 };

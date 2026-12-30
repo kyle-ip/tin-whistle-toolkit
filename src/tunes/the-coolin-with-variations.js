@@ -48,111 +48,107 @@ export default {
     },
     {
       "label": "",
-      "abc": "(fedc) (B3G) (A3G) | G4 | (de/f/) | gz g2(ag) |"
+      "abc": "(fedc) (B3G) (A3G) | G4 | [L:1/8] (de/f/) | gz g2(ag) | fz ed (de/f/) |"
     },
     {
       "label": "",
-      "abc": "fz ed (de/f/) | gz g2 (ba/g/) | fz f2 ({a}gf) | {^d}e4 (=dB) |"
+      "abc": "gz g2 (ba/g/) | fz f2 ({a}gf) | {^d}e4 (=dB) | {^c}d4 (Bd/e/) |"
     },
     {
       "label": "",
-      "abc": "{^c}d4 (Bd/e/) | (gd).c.B A>G | G4 (de/f/) | gz g2 (ba/g/) |"
+      "abc": "(gd).c.B A>G | G4 (de/f/) | gz g2 (ba/g/) | fz (ed) (d/e/f) |"
     },
     {
       "label": "",
-      "abc": "fz (ed) (d/e/f) | gz g2 (ba/g/) | fz f2 ({f}ed) | ez {^d}e2 ({e}=dB) |"
+      "abc": "gz g2 (ba/g/) | fz f2 ({f}ed) | ez {^d}e2 ({e}=dB) | dz {^c}d2 (Bd/e/) |"
     },
     {
       "label": "",
-      "abc": "dz {^c}d2 (Bd/e/) | (gd).c.B A>G | G4 (GA/B/) | dz {c}d2 (e/d/B) |"
+      "abc": "(gd).c.B A>G | G4 (GA/B/) | dz {c}d2 (e/d/B) | dz {c}d2 (d/e/f) |"
     },
     {
       "label": "",
-      "abc": "dz {c}d2 (d/e/f) | gz {f}g2 (ag) | fz f2 gf | {^d}e4 (=dB) |"
+      "abc": "gz {f}g2 (ag) | fz f2 gf | {^d}e4 (=dB) | {^c}d4 (Bd/e/) |"
     },
     {
       "label": "",
-      "abc": "{^c}d4 (Bd/e/) | (gd).c.B (3A>G | G4 (GA/B/) | dz e2 ({e}d>B) |"
+      "abc": "(gd).c.B (3A>G | G4 (GA/B/) | dz e2 ({e}d>B) | dz ({c}B/A/G) G2 |"
     },
     {
       "label": "",
-      "abc": "dz ({c}B/A/G) G2 | gz (ga/b/) (ag) | fz f2 ({f}ed) | ez e2 .d.B |"
+      "abc": "gz (ga/b/) (ag) | fz f2 ({f}ed) | ez e2 .d.B | (.d.B) G2 (.B.d) |"
     },
     {
       "label": "",
-      "abc": "(.d.B) G2 (.B.d) | edcB (A>G) | G4 | (d2ef) |"
+      "abc": "edcB (A>G) | G4 | [M:3/8] [L:1/16] (d2ef) | ({a}gfgaga) | ({g}fedefd) |"
     },
     {
       "label": "",
-      "abc": "({a}gfgaga) | ({g}fedefd) | ({a}gfgbag) | ({g}fefagf) |"
+      "abc": "({a}gfgbag) | ({g}fefagf) | ({f}edegeg) | ({e}dBABde) |"
     },
     {
       "label": "",
-      "abc": "({f}edegeg) | ({e}dBABde) | (gdeBAG) | (.G2 .G2) |"
+      "abc": "(gdeBAG) | (.G2 .G2) | (G2AB) | ({e}dBdede) |"
     },
     {
       "label": "B",
-      "abc": "(G2AB) | ({e}dBdede) | ({e}dBdedG) | (gfgbgb) |"
+      "abc": "({e}dBdedG) | (gfgbgb) | ({g}fefagf) | ({f}edegeg) |"
     },
     {
       "label": "",
-      "abc": "({g}fefagf) | ({f}edegeg) | ({e}dBABde) | (gdeBAG) |"
+      "abc": "({e}dBABde) | (gdeBAG) | (.G2 .G2) | [M:3/4] [L:1/8] D2 |"
     },
     {
       "label": "",
-      "abc": "(.G2 .G2) | D2 | G7/ (G/ F>E) | F7/ (F/ (3E>D) |"
+      "abc": "G7/ (G/ F>E) | F7/ (F/ (3E>D) | G2 (G/A/B) ((3A>G) | Fz ({F}E>D) B,z |"
     },
     {
       "label": "",
-      "abc": "G2 (G/A/B) ((3A>G) | Fz ({F}E>D) B,z | Ez {E}D>B, A,z | (D>B,) G,2 (B,>D) |"
+      "abc": "Ez {E}D>B, A,z | (D>B,) G,2 (B,>D) | Ez (D<B,) (A,>G,) | G,4 |"
     },
     {
       "label": "",
-      "abc": "Ez (D<B,) (A,>G,) | G,4 | (G,A,/B,/) | (D2 E2) ({E}D<B,) |"
+      "abc": "(G,A,/B,/) | (D2 E2) ({E}D<B,) | Dz D2 z2 | G2 (AB) (AG) |"
     },
     {
       "label": "",
-      "abc": "Dz D2 z2 | G2 (AB) (AG) | Fz F({F}E/D/) B,z | Ez E{E}D/B,/ A,z |"
+      "abc": "Fz F({F}E/D/) B,z | Ez E{E}D/B,/ A,z | (D>D) (E/D/B,/A,/) (B,D) | Ez (D<B,) (A,>G,) |"
     },
     {
       "label": "",
-      "abc": "(D>D) (E/D/B,/A,/) (B,D) | Ez (D<B,) (A,>G,) | G,4 | (D2EF) |"
+      "abc": "G,4 | [M:3/8] [L:1/16] (D2EF) | (GFGAGA) | (.F.G.F.E.F.A) |"
     },
     {
       "label": "",
-      "abc": "(GFGAGA) | (.F.G.F.E.F.A) | (GFGBAG) | (.F.G.F.E.F.D) |"
+      "abc": "(GFGBAG) | (.F.G.F.E.F.D) | (EFEDEB,) | (.D.B,.A,.B,.D.E) |"
     },
     {
       "label": "",
-      "abc": "(EFEDEB,) | (.D.B,.A,.B,.D.E) | (GDEB,A,B,) | G,4 |"
+      "abc": "(GDEB,A,B,) | G,4 | (B,2A,B,) | (DB,DEDE) |"
     },
     {
       "label": "",
-      "abc": "(B,2A,B,) | (DB,DEDE) | (.D.B,.D.E.D.B,) | (GFGBAG) |"
+      "abc": "(.D.B,.D.E.D.B,) | (GFGBAG) | (.F.G.F.E.D.B,) | ({F}EDEFEF) |"
     },
     {
       "label": "",
-      "abc": "(.F.G.F.E.D.B,) | ({F}EDEFEF) | (.D.B,.A,.B,.D.E) | (GDEB,A,B,) |"
+      "abc": "(.D.B,.A,.B,.D.E) | (GDEB,A,B,) | G,4 | [M:3/4] [L:1/8] D2 |"
     },
     {
       "label": "",
-      "abc": "G,4 | D2 | G4 z(B | A4) z (c |"
+      "abc": "G4 z(B | A4) z (c | B4) z(B | A4) z(F |"
     },
     {
       "label": "",
-      "abc": "B4) z(B | A4) z(F | E4) ({E}D>B,) | (D2 E)(DB,D) |"
+      "abc": "E4) ({E}D>B,) | (D2 E)(DB,D) | (ED)(CB,) (A,>G,) | G,4 (G,A,/B,/) |"
     },
     {
       "label": "",
-      "abc": "(ED)(CB,) (A,>G,) | G,4 (G,A,/B,/) | {C}(3D6 | {C}(3D6 |"
+      "abc": "{C}(3D6 | {C}(3D6 | G2 (GA/B/) (A>G) | F2 F2 (D>B,) |"
     },
     {
       "label": "",
-      "abc": "G2 (GA/B/) (A>G) | F2 F2 (D>B,) | E2 E2 ({D}C>A,) | Dz D2 (G>F) |"
-    },
-    {
-      "label": "",
-      "abc": "EDCB, (A,>G,) | G,4 |"
+      "abc": "E2 E2 ({D}C>A,) | Dz D2 (G>F) | EDCB, (A,>G,) | G,4 |"
     }
   ]
 };

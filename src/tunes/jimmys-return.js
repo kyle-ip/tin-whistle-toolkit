@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "fdec dB B | c | Bbfd BcdB | cAec aecA |"
+      "abc": "fdec dB B c | Bbfd BcdB | cAec aecA | Bbfd BcdB |"
     },
     {
       "label": "",
-      "abc": "Bbfd BcdB | cAec dBBc | Bbfd BcdB | cAcA aecA |"
+      "abc": "cAec dBBc | Bbfd BcdB | cAcA aecA | Baga fgef |"
     },
     {
       "label": "",
-      "abc": "Baga fgef | dfec dB B |"
+      "abc": "dfec dB B |"
     }
   ]
 };

@@ -40,35 +40,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "GED D2 | B | DFD G2 B | AGE G2 B |"
+      "abc": "GED D2 B | DFD G2 B | AGE G2 B | DFD G2 B |"
     },
     {
       "label": "",
-      "abc": "DFD G2 B | AGE E2 G | DFD G2 B | AGE G2 A |"
+      "abc": "AGE E2 G | DFD G2 B | AGE G2 A | Bdc B2 A |"
     },
     {
       "label": "",
-      "abc": "Bdc B2 A | GED D2 | B | dcd BAG |"
+      "abc": "GED D2 B | dcd BAG | BdG BAG | dcd BAG |"
     },
     {
       "label": "B",
-      "abc": "BdG BAG | dcd BAG | BAA A2 B/2c/2 | 1dcd BAG |"
+      "abc": "BAA A2 B/2c/2 | 1dcd BAG | BdG BAG | ABc B2 A |"
     },
     {
       "label": "",
-      "abc": "BdG BAG | ABc B2 A | GED D2 | B |"
+      "abc": "GED D2 B | dcd BAG | BdG BAG | dcd BAG |"
     },
     {
       "label": "",
-      "abc": "dcd BAG | BdG BAG | dcd BAG | BAA A2 B/2c/2 |"
+      "abc": "BAA A2 B/2c/2 | 1dcd BAG | BdG BAG | ABc B2 A |"
     },
     {
       "label": "",
-      "abc": "1dcd BAG | BdG BAG | ABc B2 A | GED D2 |"
+      "abc": "GED D2 B | 2dcd efg | afd edB | cdc B2 A |"
     },
     {
       "label": "",
-      "abc": "2dcd efg | afd edB | cdc B2 A | GED D2 |"
+      "abc": "GED D2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | d | gdd edc | BGG G2A |"
+      "abc": "BGG G2 d | gdd edc | BGG G2A | BGB BdB |"
     },
     {
       "label": "",
-      "abc": "BGB BdB | ({d}c)AA A2d | gdd edc | BGG GAB |"
+      "abc": "({d}c)AA A2d | gdd edc | BGG GAB | ({d}c)Bc Adc |"
     },
     {
       "label": "B",
-      "abc": "({d}c)Bc Adc | BGG G2 | B | def ({a}g)fg |"
+      "abc": "BGG G2 B | def ({a}g)fg | eaa a2(g/a/) | bge edB |"
     },
     {
       "label": "",
-      "abc": "eaa a2(g/a/) | bge edB | ({c}B)AA A2d | gdd edc |"
+      "abc": "({c}B)AA A2d | gdd edc | BGG GAB | ({d}c)Bc Adc |"
     },
     {
       "label": "",
-      "abc": "BGG GAB | ({d}c)Bc Adc | BGG G2 | B |"
+      "abc": "BGG G2 B | def ({a}g)fg | eaa a2(g/a/) | bge edB |"
     },
     {
       "label": "",
-      "abc": "def ({a}g)fg | eaa a2(g/a/) | bge edB | ({c}B)AA A2d |"
+      "abc": "({c}B)AA A2d | gdd edc | BGG GAB | ({d}c)Bc Adc |"
     },
     {
       "label": "",
-      "abc": "gdd edc | BGG GAB | ({d}c)Bc Adc | BGG G2 |"
+      "abc": "BGG G2 B |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G G2 | (G/F/) | DGG Bcd/=e/ | f2F FAc |"
+      "abc": "B2G G2 (G/F/) | DGG Bcd/=e/ | f2F FAc | (~d2c) (~B2A) |"
     },
     {
       "label": "",
-      "abc": "(~d2c) (~B2A) | (~G2F) DCC | DGG Bcd/=e/ | fed cBA |"
+      "abc": "(~G2F) DCC | DGG Bcd/=e/ | fed cBA | BAG (^F>GA/c/) |"
     },
     {
       "label": "B",
-      "abc": "BAG (^F>GA/c/) | B2G G2 | (A/G/) | Fff fa/g/f/d/ |"
+      "abc": "B2G G2 (A/G/) | Fff fa/g/f/d/ | cAG F>GA | Gg^f gab |"
     },
     {
       "label": "",
-      "abc": "cAG F>GA | Gg^f gab | g>f=e/f/ d2(d/=e/^f/g/) | a2F FAc |"
+      "abc": "g>f=e/f/ d2(d/=e/^f/g/) | a2F FAc | fed cBA | BAG (^F>GA/c/) |"
     },
     {
       "label": "",
-      "abc": "fed cBA | BAG (^F>GA/c/) | B2G G2 | (A/G/) |"
+      "abc": "B2G G2 (A/G/) | Fff fa/g/f/d/ | cAG F>GA | Gg^f gab |"
     },
     {
       "label": "",
-      "abc": "Fff fa/g/f/d/ | cAG F>GA | Gg^f gab | g>f=e/f/ d2(d/=e/^f/g/) |"
+      "abc": "g>f=e/f/ d2(d/=e/^f/g/) | a2F FAc | fed cBA | BAG (^F>GA/c/) |"
     },
     {
       "label": "",
-      "abc": "a2F FAc | fed cBA | BAG (^F>GA/c/) | B2G G2 |"
+      "abc": "B2G G2 (A/G/) |"
     }
   ]
 };

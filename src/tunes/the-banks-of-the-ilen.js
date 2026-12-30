@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecAF G2 | (AG) | FDFA d2 (fe) | d2 (fd) ecAG |"
+      "abc": "ecAF G2 (AG) | FDFA d2 (fe) | d2 (fd) ecAG | FDFA d2 (fd) |"
     },
     {
       "label": "",
-      "abc": "FDFA d2 (fd) | ecAF GBAG | FDFA d2 (fe) | d2 (fd) ecAG |"
+      "abc": "ecAF GBAG | FDFA d2 (fe) | d2 (fd) ecAG | FDFA d2 (fd) |"
     },
     {
       "label": "B",
-      "abc": "FDFA d2 (fd) | ecAF G2 | (de) | f2 (fd) g2 (ge) |"
+      "abc": "ecAF G2 (de) | f2 (fd) g2 (ge) | abag fdde | f2 (fd) g2 (ge) |"
     },
     {
       "label": "",
-      "abc": "abag fdde | f2 (fd) g2 (ge) | abaf g2 (fg) | abaf gage |"
+      "abc": "abaf g2 (fg) | abaf gage | fgfd ecAG | FDFA defd |"
     },
     {
       "label": "",
-      "abc": "fgfd ecAG | FDFA defd | ecAF G2 | (de) |"
+      "abc": "ecAF G2 (de) | f2 (fd) g2 (ge) | abag fdde | f2 (fd) g2 (ge) |"
     },
     {
       "label": "",
-      "abc": "f2 (fd) g2 (ge) | abag fdde | f2 (fd) g2 (ge) | abaf g2 (fg) |"
+      "abc": "abaf g2 (fg) | abaf gage | fgfd ecAG | FDFA defd |"
     },
     {
       "label": "",
-      "abc": "abaf gage | fgfd ecAG | FDFA defd | ecAF G2 |"
+      "abc": "ecAF G2 (de) |"
     }
   ]
 };

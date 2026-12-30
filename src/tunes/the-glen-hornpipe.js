@@ -56,15 +56,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "b>dc>dg>dc>d | e>dc>da>dc>d | e>dc>d g2 | Bc |"
+      "abc": "b>dc>dg>dc>d | e>dc>da>dc>d | e>dc>d g2 Bc | d>gf>g b>gf>g |"
     },
     {
       "label": "",
-      "abc": "d>gf>g b>gf>g | B>dc>d g>dc>d | e>dc>da>dc>d | e>dc>d b>gf>g |"
+      "abc": "B>dc>d g>dc>d | e>dc>da>dc>d | e>dc>d b>gf>g | d>gf>g b>gf>g |"
     },
     {
       "label": "",
-      "abc": "d>gf>g b>gf>g | b>dc>dg>dc>d | e>dc>da>dc>d | e>dc>d g2 |"
+      "abc": "b>dc>dg>dc>d | e>dc>da>dc>d | e>dc>d g2 Bc |"
     }
   ]
 };

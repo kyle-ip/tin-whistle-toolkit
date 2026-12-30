@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE E2 | D | DFF FED | FAA A2 d/c/ |"
+      "abc": "EFE E2 D | DFF FED | FAA A2 d/c/ | Bdd Add |"
     },
     {
       "label": "",
-      "abc": "Bdd Add | Bdd AFE | DFF FED | FAA A2c |"
+      "abc": "Bdd AFE | DFF FED | FAA A2c | (B/c/d)B AGF |"
     },
     {
       "label": "B",
-      "abc": "(B/c/d)B AGF | EFE D2 | e | fgf fed |"
+      "abc": "EFE D2 e | fgf fed | faa a2f | efe edB |"
     },
     {
       "label": "",
-      "abc": "faa a2f | efe edB | def g2g | fgf efe |"
+      "abc": "def g2g | fgf efe | ded cBA | (B/c/d)B AGF |"
     },
     {
       "label": "",
-      "abc": "ded cBA | (B/c/d)B AGF | EFE E2 | e |"
+      "abc": "EFE E2 e | fgf fed | faa a2f | efe edB |"
     },
     {
       "label": "",
-      "abc": "fgf fed | faa a2f | efe edB | def g2g |"
+      "abc": "def g2g | fgf efe | ded cBA | (B/c/d)B AGF |"
     },
     {
       "label": "",
-      "abc": "fgf efe | ded cBA | (B/c/d)B AGF | EFE D2 |"
+      "abc": "EFE D2 e |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | (c/B/) | AFD DED | AGA cBA |"
+      "abc": "DED D2 (c/B/) | AFD DED | AGA cBA | GEC CDC |"
     },
     {
       "label": "",
-      "abc": "GEC CDC | EDC EFG | AFD DED | AGA cde |"
+      "abc": "EDC EFG | AFD DED | AGA cde | dcA GEC |"
     },
     {
       "label": "B",
-      "abc": "dcA GEC | DED D2 | A | ded dcA |"
+      "abc": "DED D2 A | ded dcA | dcd fed | cdc cBA |"
     },
     {
       "label": "",
-      "abc": "dcd fed | cdc cBA | GAB cGE | ded dcA |"
+      "abc": "GAB cGE | ded dcA | def fed | cBA GEC |"
     },
     {
       "label": "",
-      "abc": "def fed | cBA GEC | DED D2 | A |"
+      "abc": "DED D2 A | ded dcA | dcd fed | cdc cBA |"
     },
     {
       "label": "",
-      "abc": "ded dcA | dcd fed | cdc cBA | GAB cGE |"
+      "abc": "GAB cGE | ded dcA | def fed | cBA GEC |"
     },
     {
       "label": "",
-      "abc": "ded dcA | def fed | cBA GEC | DED D2 |"
+      "abc": "DED D2 A |"
     }
   ]
 };

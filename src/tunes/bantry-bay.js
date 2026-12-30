@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G>G G2 | (dc) | BGAG EGDE | G2 G>G G3 B |"
+      "abc": "G2 G>G G2 (dc) | BGAG EGDE | G2 G>G G3 B | AGAB cBAG |"
     },
     {
       "label": "",
-      "abc": "AGAB cBAG | Bdde d3d | edef gage | dedB A2 (GA) |"
+      "abc": "Bdde d3d | edef gage | dedB A2 (GA) | BGAG EGDE |"
     },
     {
       "label": "B",
-      "abc": "BGAG EGDE | G2 G>G G2 | (Bc) | dBGB dBGB |"
+      "abc": "G2 G>G G2 (Bc) | dBGB dBGB | e2 e>d e2 de | f2 fe defd |"
     },
     {
       "label": "",
-      "abc": "e2 e>d e2 de | f2 fe defd | g2 gf g2 z2 | d2ef gage |"
+      "abc": "g2 gf g2 z2 | d2ef gage | dedB A2 (GA) | BGAG EGDE |"
     },
     {
       "label": "",
-      "abc": "dedB A2 (GA) | BGAG EGDE | G2 G>G G2 | (Bc) |"
+      "abc": "G2 G>G G2 (Bc) | dBGB dBGB | e2 e>d e2 de | f2 fe defd |"
     },
     {
       "label": "",
-      "abc": "dBGB dBGB | e2 e>d e2 de | f2 fe defd | g2 gf g2 z2 |"
+      "abc": "g2 gf g2 z2 | d2ef gage | dedB A2 (GA) | BGAG EGDE |"
     },
     {
       "label": "",
-      "abc": "d2ef gage | dedB A2 (GA) | BGAG EGDE | G2 G>G G2 |"
+      "abc": "G2 G>G G2 (Bc) |"
     }
   ]
 };

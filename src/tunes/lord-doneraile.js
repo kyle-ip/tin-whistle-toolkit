@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "(B<G)G G2 | d | g>dg gab | (a<f).f f2 a |"
+      "abc": "(B<G)G G2 d | g>dg gab | (a<f).f f2 a | g>ag gfe |"
     },
     {
       "label": "B",
-      "abc": "g>ag gfe | (f<d).d d2 =e | f>gf (3fed | cdB ABc |"
+      "abc": "(f<d).d d2 =e | f>gf (3fed | cdB ABc | d>ed {e}dzc |"
     },
     {
       "label": "",
-      "abc": "d>ed {e}dzc | (B<G)G G2 | D | G3 c3 |"
+      "abc": "(B<G)G G2 D | G3 c3 | (A<F)F F2 A | G3 g2 e |"
     },
     {
       "label": "",
-      "abc": "(A<F)F F2 A | G3 g2 e | (f<d)d d2 =e | f>gf (3fed |"
+      "abc": "(f<d)d d2 =e | f>gf (3fed | cdB ABc | d>ed {e}dzc |"
     },
     {
       "label": "",
-      "abc": "cdB ABc | d>ed {e}dzc | (B<G)G G2 |"
+      "abc": "(B<G)G G2 |"
     }
   ]
 };

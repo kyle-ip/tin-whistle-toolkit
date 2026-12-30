@@ -32,7 +32,7 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "ed | cA AG | E2 DF | EA AA |"
+      "abc": "ed ce | cA AG | E2 DF | EA AA |"
     },
     {
       "label": "",
@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 |"
+      "abc": "A2 AE |"
     }
   ]
 };

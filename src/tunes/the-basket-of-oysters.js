@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "e3 e2 | (3def | gag gab | abg fga |"
+      "abc": "e3 e2 g | (3def | gag gab | abg fga |"
     },
     {
       "label": "",
@@ -48,35 +48,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "gfe afd | e3 e2 | g | dec BcA |"
+      "abc": "gfe afd | e3 e2 g | dec BcA | GBd gfe |"
     },
     {
       "label": "",
-      "abc": "GBd gfe | dec BcA | BGE E3 | dec BcA |"
+      "abc": "dec BcA | BGE E3 | dec BcA | GBd g2 a |"
     },
     {
       "label": "",
-      "abc": "GBd g2 a | bge afd | e3 e2 | g |"
+      "abc": "bge afd | e3 e2 g | dec BcA | GBd gfe |"
     },
     {
       "label": "",
-      "abc": "dec BcA | GBd gfe | dec BcA | BGE E3 |"
-    },
-    {
-      "label": "",
-      "abc": "dec BcA | GBd g2 a | bge afd | e3 e2 |"
+      "abc": "dec BcA | BGE E3 | dec BcA | GBd g2 a |"
     },
     {
       "label": "B",
-      "abc": "g/2a/2 | bgg dgg | af/2g/2a/2f/2 dfa | gfg efg |"
-    },
-    {
-      "label": "",
-      "abc": "fdB B2 g | bgg dgg | af/2g/2a/2f/2 dfa | gfe afd |"
-    },
-    {
-      "label": "",
-      "abc": "e3 e2 | g/2a/2 | bgg dgg | af/2g/2a/2f/2 dfa |"
+      "abc": "bge afd | e3 e2 g/2a/2 | bgg dgg | af/2g/2a/2f/2 dfa |"
     },
     {
       "label": "",
@@ -84,23 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gfe afd | e3 e2 | g | dBB GBB |"
+      "abc": "gfe afd | e3 e2 g/2a/2 | bgg dgg | af/2g/2a/2f/2 dfa |"
     },
     {
       "label": "",
-      "abc": "dBB gBB | dBB GBA | BGE E2 e | dec BcA |"
+      "abc": "gfg efg | fdB B2 g | bgg dgg | af/2g/2a/2f/2 dfa |"
     },
     {
       "label": "",
-      "abc": "GBd g2 a | bc'b agf | e3 e2 | g |"
+      "abc": "gfe afd | e3 e2 g | dBB GBB | dBB gBB |"
     },
     {
       "label": "",
-      "abc": "dBB GBB | dBB gBB | dBB GBA | BGE E2 e |"
+      "abc": "dBB GBA | BGE E2 e | dec BcA | GBd g2 a |"
     },
     {
       "label": "",
-      "abc": "dec BcA | GBd g2 a | bc'b agf | e3 e2 |"
+      "abc": "bc'b agf | e3 e2 g | dBB GBB | dBB gBB |"
+    },
+    {
+      "label": "",
+      "abc": "dBB GBA | BGE E2 e | dec BcA | GBd g2 a |"
+    },
+    {
+      "label": "",
+      "abc": "bc'b agf | e3 e2 g |"
     }
   ]
 };

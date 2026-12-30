@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | (d/c/) | B2 B Bgf | e2 e efg |"
+      "abc": "AGG G2 (d/c/) | B2 B Bgf | e2 e efg | d>ed dcB |"
     },
     {
       "label": "",
-      "abc": "d>ed dcB | BAA A2 (d/c/) | B2 B Bgf | e2 e efg |"
+      "abc": "BAA A2 (d/c/) | B2 B Bgf | e2 e efg | ded cBA |"
     },
     {
       "label": "B",
-      "abc": "ded cBA | AGG G2 | (g/a/) | b2 g a2 f |"
+      "abc": "AGG G2 (g/a/) | b2 g a2 f | gfe dcB | cde dgB |"
     },
     {
       "label": "",
-      "abc": "gfe dcB | cde dgB | BAA A2 (g/a/) | b2 g a2 f |"
+      "abc": "BAA A2 (g/a/) | b2 g a2 f | gfe agf | bag fge |"
     },
     {
       "label": "",
-      "abc": "gfe agf | bag fge | dgf edc | (g/a/) |"
+      "abc": "dgf edc | (g/a/) | b2 g a2 f | gfe dcB |"
     },
     {
       "label": "",
-      "abc": "b2 g a2 f | gfe dcB | cde dgB | BAA A2 (g/a/) |"
+      "abc": "cde dgB | BAA A2 (g/a/) | b2 g a2 f | gfe agf |"
     },
     {
       "label": "",
-      "abc": "b2 g a2 f | gfe agf | bag fge | dgf edc |"
+      "abc": "bag fge | dgf edc |"
     }
   ]
 };

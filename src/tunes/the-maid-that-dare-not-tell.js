@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "B)dAF D2D | (G | F)AA(F G)BB(G | F)AA(F G)FE(D |"
+      "abc": "B)dAF D2D (G | F)AA(F G)BB(G | F)AA(F G)FE(D | F)AA(F G)FF(A |"
     },
     {
       "label": "B",
-      "abc": "F)AA(F G)FF(A | B)dAF D2D | (g | f)(de)(g f)(de)(f |"
+      "abc": "B)dAF D2D (g | f)(de)(g f)(de)(f | g)fed B2Ag | f(de)(g f)(de)g |"
     },
     {
       "label": "",
-      "abc": "g)fed B2Ag | f(de)(g f)(de)g | faef d2d(g | f)(de)(g f)(de)f |"
+      "abc": "faef d2d(g | f)(de)(g f)(de)f | ({a}g)fed B2A2 | (FA)(FA) GFGA |"
     },
     {
       "label": "",
-      "abc": "({a}g)fed B2A2 | (FA)(FA) GFGA | (Bd)AF D2D |"
+      "abc": "(Bd)AF D2D |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(A<d)d d2 | (d/e/) | fef ded | cAB c2d |"
+      "abc": "(A<d)d d2 (d/e/) | fef ded | cAB c2d | cAF GFG |"
     },
     {
       "label": "",
-      "abc": "cAF GFG | Ade f2a | gec ded | cAB c2d |"
+      "abc": "Ade f2a | gec ded | cAB c2d | cAF GFG |"
     },
     {
       "label": "B",
-      "abc": "cAF GFG | (A<d)d d2 | A | dfg afd |"
+      "abc": "(A<d)d d2 A | dfg afd | dfg a2d | cde ged |"
     },
     {
       "label": "",
-      "abc": "dfg a2d | cde ged | cde f2a | gec ded |"
+      "abc": "cde f2a | gec ded | cAB c2d | cAF GFG |"
     },
     {
       "label": "",
-      "abc": "cAB c2d | cAF GFG | Add d2A | dfg afd |"
+      "abc": "Add d2A | dfg afd | dfg a2c' | bgb afd |"
     },
     {
       "label": "",
-      "abc": "dfg a2c' | bgb afd | cde f2a | gec ded |"
+      "abc": "cde f2a | gec ded | cAB c2d | cAF GFG |"
     },
     {
       "label": "",
-      "abc": "cAB c2d | cAF GFG | (A<d)d d2 |"
+      "abc": "(A<d)d d2 A |"
     }
   ]
 };

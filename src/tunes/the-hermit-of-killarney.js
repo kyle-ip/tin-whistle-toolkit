@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "(B<d)A>B G2 z | B/A/ | G>AGE D>EGA | BdBG A2 (d/c/)(B/A/) |"
+      "abc": "(B<d)A>B G2 z B/A/ | G>AGE D>EGA | BdBG A2 (d/c/)(B/A/) | G>AGE D>EGA |"
     },
     {
       "label": "B",
-      "abc": "G>AGE D>EGA | (B<d)A>B G2 z | D | G>Bdd e>dBd |"
+      "abc": "(B<d)A>B G2 z D | G>Bdd e>dBd | e>d (c/B/)(A/G/) A2 (d/c/B/A/) | G>AGE D>EGz/A/ |"
     },
     {
       "label": "",
-      "abc": "e>d (c/B/)(A/G/) A2 (d/c/B/A/) | G>AGE D>EGz/A/ | Bd (A/G/)(A/B/) G3 | D |"
+      "abc": "Bd (A/G/)(A/B/) G3 D | G>Bdd e>dBd | e>d (c/B/)(A/G/) A2 (d/c/B/A/) | G>AGE D>EGz/A/ |"
     },
     {
       "label": "",
-      "abc": "G>Bdd e>dBd | e>d (c/B/)(A/G/) A2 (d/c/B/A/) | G>AGE D>EGz/A/ | Bd (A/G/)(A/B/) G3 |"
+      "abc": "Bd (A/G/)(A/B/) G3 D |"
     }
   ]
 };

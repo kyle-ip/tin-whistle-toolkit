@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "B2 e>f e2 z | g | dega b2 (a>g) | (ag)(ab) d2 (ga) |"
+      "abc": "B2 e>f e2 z g | dega b2 (a>g) | (ag)(ab) d2 (ga) | (g/a/b) ag e2 ge |"
     },
     {
       "label": "",
-      "abc": "(g/a/b) ag e2 ge | dB A>G G2 |"
+      "abc": "dB A>G G2 |"
     }
   ]
 };

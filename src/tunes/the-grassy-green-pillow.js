@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D4 z2 | A2 | d2 de f3/2(g/4f/4) ef | gfed (c<A) G3/2(F/4G/4) |"
+      "abc": "D4 z2 A2 | d2 de f3/2(g/4f/4) ef | gfed (c<A) G3/2(F/4G/4) | Adde fdcA |"
     },
     {
       "label": "",
-      "abc": "Adde fdcA | d6 dc | B2 {d}cB A2 DE | FGA=B cef{gf}e |"
+      "abc": "d6 dc | B2 {d}cB A2 DE | FGA=B cef{gf}e | dcAF GFD>D |"
     },
     {
       "label": "",
-      "abc": "dcAF GFD>D | D4 z2 |"
+      "abc": "D4 z2 A2 |"
     }
   ]
 };

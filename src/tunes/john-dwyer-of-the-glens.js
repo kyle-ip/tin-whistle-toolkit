@@ -36,39 +36,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "c(Bcd) edc(e | dc)A(F G2)GB | A2A2A2 | (de) |"
+      "abc": "c(Bcd) edc(e | dc)A(F G2)GB | A2A2A2 (de) | f(efg) aba(g |"
     },
     {
       "label": "",
-      "abc": "f(efg) aba(g | f)gec d(cde) | fde(d cBA)B | c(Bcd) edc(e |"
+      "abc": "f)gec d(cde) | fde(d cBA)B | c(Bcd) edc(e | dc)A(F G2)GB |"
     },
     {
       "label": "",
-      "abc": "dc)A(F G2)GB | A2A2A2 | (AB) | cBA(B cd)e(f |"
+      "abc": "A2A2A2 (AB) | cBA(B cd)e(f | g2)fg a2(ag) | aba(g f2)ed |"
     },
     {
       "label": "",
-      "abc": "g2)fg a2(ag) | aba(g f2)ed | f(efg) aba(g | fg)ec d(edc) |"
+      "abc": "f(efg) aba(g | fg)ec d(edc) | A2A2A2 (de) | f(efg) aba(g |"
     },
     {
       "label": "B",
-      "abc": "A2A2A2 (de) | f(efg) aba(g | fg)ec d(edc) | ABA(G A2)AB |"
+      "abc": "fg)ec d(edc) | ABA(G A2)AB | c(Bcd) edc(e | dc)A(F G2)GB |"
     },
     {
       "label": "",
-      "abc": "c(Bcd) edc(e | dc)A(F G2)GB | A2A2A2 | (AB) |"
+      "abc": "A2A2A2 (AB) | cBA(B cd)e(f | g2)fg a2(ag) | aba(g f2)ed |"
     },
     {
       "label": "",
-      "abc": "cBA(B cd)e(f | g2)fg a2(ag) | aba(g f2)ed | f(efg) aba(g |"
+      "abc": "f(efg) aba(g | fg)ec d(edc) | A2A2A2 (de) | f(efg) aba(g |"
     },
     {
       "label": "",
-      "abc": "fg)ec d(edc) | A2A2A2 (de) | f(efg) aba(g | fg)ec d(edc) |"
+      "abc": "fg)ec d(edc) | ABA(G A2)AB | c(Bcd) edc(e | dc)A(F G2)GB |"
     },
     {
       "label": "",
-      "abc": "ABA(G A2)AB | c(Bcd) edc(e | dc)A(F G2)GB | A2A2A2 |"
+      "abc": "A2A2A2 |"
     }
   ]
 };

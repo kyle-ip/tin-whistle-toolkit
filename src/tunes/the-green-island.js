@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "f2 d2 d2 | A2 | dcdA Bcde | gfed cBAG |"
+      "abc": "f2 d2 d2 A2 | dcdA Bcde | gfed cBAG | FAdf gfed |"
     },
     {
       "label": "",
-      "abc": "FAdf gfed | cedB A2 (Bc) | dAeA fAgA | agfe dcBA |"
+      "abc": "cedB A2 (Bc) | dAeA fAgA | agfe dcBA | dfeg faeg |"
     },
     {
       "label": "B",
-      "abc": "dfeg faeg | f2 d2 d2 | fg | agfe defg |"
+      "abc": "f2 d2 d2 fg | agfe defg | bagf e2 ed | cAeA gfed |"
     },
     {
       "label": "",
-      "abc": "bagf e2 ed | cAeA gfed | cedB A2 (Bc) | dAeA fAgA |"
+      "abc": "cedB A2 (Bc) | dAeA fAgA | agfe dcBA | Bdce dgeg |"
     },
     {
       "label": "",
-      "abc": "agfe dcBA | Bdce dgeg | f2 d2 d2 | fg |"
+      "abc": "f2 d2 d2 fg | agfe defg | bagf e2 ed | cAeA gfed |"
     },
     {
       "label": "",
-      "abc": "agfe defg | bagf e2 ed | cAeA gfed | cedB A2 (Bc) |"
+      "abc": "cedB A2 (Bc) | dAeA fAgA | agfe dcBA | Bdce dgeg |"
     },
     {
       "label": "",
-      "abc": "dAeA fAgA | agfe dcBA | Bdce dgeg | f2 d2 d2 |"
+      "abc": "f2 d2 d2 fg |"
     }
   ]
 };

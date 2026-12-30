@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "F4 z2Hx | c2 | f>g(af) d>e(fd) | (c>A)(G>A) F2AB |"
+      "abc": "F4 z4 | c2 | f>g(af) d>e(fd) | (c>A)(G>A) F2AB |"
     },
     {
       "label": "B",
-      "abc": "(cd)e>f dABA | F4 z2Hx | c2 | cdef g3f |"
+      "abc": "(cd)e>f dABA | F4 z4 | c2 | cdef g3f |"
     },
     {
       "label": "",

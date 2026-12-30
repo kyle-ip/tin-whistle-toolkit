@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | B | AFD DFD | DFD ((3B/c/B/ c/4B/4-B/A) |"
+      "abc": "FDD D2 B | AFD DFD | DFD ((3B/c/B/ c/4B/4-B/A) | Bcd AFA |"
     },
     {
       "label": "",
-      "abc": "Bcd AFA | BEE E2(d/B/) | AFD DFD | DFD ((3B/c/B/ c/4B/4-B/A) |"
+      "abc": "BEE E2(d/B/) | AFD DFD | DFD ((3B/c/B/ c/4B/4-B/A) | Bcd AFA |"
     },
     {
       "label": "B",
-      "abc": "Bcd AFA | FDD D2 | g | fef d2e |"
+      "abc": "FDD D2 g | fef d2e | fga ((3B/c/B/ c/4B/4-B/A) | Bcd AFA |"
     },
     {
       "label": "",
-      "abc": "fga ((3B/c/B/ c/4B/4-B/A) | Bcd AFA | BEE E2g | fef d2e |"
+      "abc": "BEE E2g | fef d2e | fga ((3B/c/B/ c/4B/4-B/A) | Bcd AFA |"
     },
     {
       "label": "",
-      "abc": "fga ((3B/c/B/ c/4B/4-B/A) | Bcd AFA | FDD D2g | fef d2e |"
+      "abc": "FDD D2g | fef d2e | fga ((3B/c/B/ c/4B/4-B/A) | Bcd AFA |"
     },
     {
       "label": "",
-      "abc": "fga ((3B/c/B/ c/4B/4-B/A) | Bcd AFA | BEE E2g | fga efg |"
+      "abc": "BEE E2g | fga efg | fea ((3B/c/B/ c/4B/4-B/A) | Bcd ((3F/G/F/ G/4F/4-F/E) |"
     },
     {
       "label": "",
-      "abc": "fea ((3B/c/B/ c/4B/4-B/A) | Bcd ((3F/G/F/ G/4F/4-F/E) | FDD D2 |"
+      "abc": "FDD D2g |"
     }
   ]
 };

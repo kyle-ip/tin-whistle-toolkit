@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2A2A2(dc) | BAGE D(EFA) | G2G2G2 |"
+      "abc": "A2A2A2(dc) | BAGE D(EFA) | G2G2G2(Bd) |"
     }
   ]
 };

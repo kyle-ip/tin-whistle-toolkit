@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | G2 G (G^FD) | (GA).G (G^F).D |"
+      "abc": "G3 G2 D | G2 G (G^FD) | (GA).G (G^F).D | (=FGF) B2 D |"
     },
     {
       "label": "",
-      "abc": "(=FGF) B2 D | F3 (D2 ^F) | (G2 A) (B2 A) | {A}(c2 B) (AG^F) |"
+      "abc": "F3 (D2 ^F) | (G2 A) (B2 A) | {A}(c2 B) (AG^F) | G2 (A/B/) (AG).^F |"
     },
     {
       "label": "B",
-      "abc": "G2 (A/B/) (AG).^F | G3 G2 | z | d2 d (dc).B |"
+      "abc": "G3 G2 z | d2 d (dc).B | d3 f2 z | (FGF) B2 D |"
     },
     {
       "label": "",
-      "abc": "d3 f2 z | (FGF) B2 D | F3 (D2 ^F) | (G2 A) (B2 A) |"
+      "abc": "F3 (D2 ^F) | (G2 A) (B2 A) | {A}(c2 B) (AG^F) | (GA).B (AG).^F |"
     },
     {
       "label": "",
-      "abc": "{A}(c2 B) (AG^F) | (GA).B (AG).^F | G3 G2 | z |"
+      "abc": "G3 G2 z | d2 d (dc).B | d3 f2 z | (FGF) B2 D |"
     },
     {
       "label": "",
-      "abc": "d2 d (dc).B | d3 f2 z | (FGF) B2 D | F3 (D2 ^F) |"
+      "abc": "F3 (D2 ^F) | (G2 A) (B2 A) | {A}(c2 B) (AG^F) | (GA).B (AG).^F |"
     },
     {
       "label": "",
-      "abc": "(G2 A) (B2 A) | {A}(c2 B) (AG^F) | (GA).B (AG).^F | G3 G2 |"
+      "abc": "G3 G2 z |"
     }
   ]
 };

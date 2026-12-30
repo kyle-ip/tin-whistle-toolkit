@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2d2d2 | A2 | DAFA DAFA | BcdB BAFA |"
+      "abc": "d2d2d2 A2 | DAFA DAFA | BcdB BAFA | DAFA DAFA |"
     },
     {
       "label": "",
-      "abc": "DAFA DAFA | A,ECE A,ECE | DAFA DAFA | BcdB BAFA |"
+      "abc": "A,ECE A,ECE | DAFA DAFA | BcdB BAFA | fgaf bgec |"
     },
     {
       "label": "B",
-      "abc": "fgaf bgec | d2d2d2 | A2 | defe dcBA |"
+      "abc": "d2d2d2 A2 | defe dcBA | Bcdc BAGF | E2(gf) edcB |"
     },
     {
       "label": "",
-      "abc": "Bcdc BAGF | E2(gf) edcB | Acdc dBAG | AGAB cBcd |"
+      "abc": "Acdc dBAG | AGAB cBcd | edef gfge | fgaf bgec |"
     },
     {
       "label": "",
-      "abc": "edef gfge | fgaf bgec | d2d2d2 | A2 |"
+      "abc": "d2d2d2 A2 | defe dcBA | Bcdc BAGF | E2(gf) edcB |"
     },
     {
       "label": "",
-      "abc": "defe dcBA | Bcdc BAGF | E2(gf) edcB | Acdc dBAG |"
+      "abc": "Acdc dBAG | AGAB cBcd | edef gfge | fgaf bgec |"
     },
     {
       "label": "",
-      "abc": "AGAB cBcd | edef gfge | fgaf bgec | d2d2d2 |"
+      "abc": "d2d2d2 |"
     }
   ]
 };

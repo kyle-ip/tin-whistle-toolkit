@@ -40,39 +40,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "A^GAB =G2 | G-A | BcBA B2g2 | dcBd B2A-G |"
+      "abc": "A^GAB =G2 G-A | BcBA B2g2 | dcBd B2A-G | ded^c d2g-f |"
     },
     {
       "label": "",
-      "abc": "ded^c d2g-f | e^deg A2g-f | edcB dcBA | cBAG A2GE |"
+      "abc": "e^deg A2g-f | edcB dcBA | cBAG A2GE | GFGA BGdB |"
     },
     {
       "label": "",
-      "abc": "GFGA BGdB | A^GAB =G2 | d2 | e^def g2G2 |"
+      "abc": "A^GAB =G2 d2 | e^def g2G2 | gabg e3d | B2d2 efgf |"
     },
     {
       "label": "B",
-      "abc": "gabg e3d | B2d2 efgf | ed^ce d2B-d | efga gfef |"
+      "abc": "ed^ce d2B-d | efga gfef | gabg e3d | BABc dcde |"
     },
     {
       "label": "",
-      "abc": "gabg e3d | BABc dcde | fdef g2e-f | g2d-g edeg |"
+      "abc": "fdef g2e-f | g2d-g edeg | dBde dcBA | G2g-e dgdB |"
     },
     {
       "label": "",
-      "abc": "dBde dcBA | G2g-e dgdB | A^GAB =G2 | d2 |"
+      "abc": "A^GAB =G2 d2 | e^def g2G2 | gabg e3d | B2d2 efgf |"
     },
     {
       "label": "",
-      "abc": "e^def g2G2 | gabg e3d | B2d2 efgf | ed^ce d2B-d |"
+      "abc": "ed^ce d2B-d | efga gfef | gabg e3d | BABc dcde |"
     },
     {
       "label": "",
-      "abc": "efga gfef | gabg e3d | BABc dcde | fdef g2e-f |"
+      "abc": "fdef g2e-f | g2d-g edeg | dBde dcBA | G2g-e dgdB |"
     },
     {
       "label": "",
-      "abc": "g2d-g edeg | dBde dcBA | G2g-e dgdB | A^GAB =G2 |"
+      "abc": "A^GAB =G2 d2 |"
     }
   ]
 };

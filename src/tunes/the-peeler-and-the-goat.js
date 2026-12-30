@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "e2A A2 | (A/B/) | (c2A) BAG | (A2B) (c2d) |"
+      "abc": "e2A A2 (A/B/) | (c2A) BAG | (A2B) (c2d) | efe (d2c) |"
     },
     {
       "label": "",
-      "abc": "efe (d2c) | (B2G) GAB | (c2A) BAG | (A2B) (c2d) |"
+      "abc": "(B2G) GAB | (c2A) BAG | (A2B) (c2d) | e^fg =fed |"
     },
     {
       "label": "B",
-      "abc": "e^fg =fed | e2A A2 | ^f | (g2e) dcd |"
+      "abc": "e2A A2 ^f | (g2e) dcd | e^f^g (a2b) | age (d2g) |"
     },
     {
       "label": "",
-      "abc": "e^f^g (a2b) | age (d2g) | (B2G) GAB | (c2A) BAG |"
+      "abc": "(B2G) GAB | (c2A) BAG | (A2B) (c2d) | e^fg =fed |"
     },
     {
       "label": "",
-      "abc": "(A2B) (c2d) | e^fg =fed | e2A A2 | ^f |"
+      "abc": "e2A A2 ^f | (g2e) dcd | e^f^g (a2b) | age (d2g) |"
     },
     {
       "label": "",
-      "abc": "(g2e) dcd | e^f^g (a2b) | age (d2g) | (B2G) GAB |"
+      "abc": "(B2G) GAB | (c2A) BAG | (A2B) (c2d) | e^fg =fed |"
     },
     {
       "label": "",
-      "abc": "(c2A) BAG | (A2B) (c2d) | e^fg =fed | e2A A2 |"
+      "abc": "e2A A2 ^f |"
     }
   ]
 };

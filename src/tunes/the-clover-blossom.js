@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "E2A2A2 | (3(efg) | a(ece) Ace(a | f)dBG A2(Bc) |"
+      "abc": "E2A2A2 (3(efg) | a(ece) Ace(a | f)dBG A2(Bc) | def(e d)cBA |"
     },
     {
       "label": "",
-      "abc": "def(e d)cBA | GBAF E2(3(efg) | a(ece) Ace(a | f)dBG A2(Bc) |"
+      "abc": "GBAF E2(3(efg) | a(ece) Ace(a | f)dBG A2(Bc) | df(ed c)ABG |"
     },
     {
       "label": "B",
-      "abc": "df(ed c)ABG | E2A2A2 | (ed) | ceA(e ce)Ae |"
+      "abc": "E2A2A2 (ed) | ceA(e ce)Ae | dfB(f df)Bf | ceA(e ce)Ac |"
     },
     {
       "label": "",
-      "abc": "dfB(f df)Bf | ceA(e ce)Ac | B(AGF) E2(ed) | ceA(e ce)Ac |"
+      "abc": "B(AGF) E2(ed) | ceA(e ce)Ac | d(cde) fgaf | eae(d c)ABG |"
     },
     {
       "label": "",
-      "abc": "d(cde) fgaf | eae(d c)ABG | E2A2A2 | (ed) |"
+      "abc": "E2A2A2 (ed) | ceA(e ce)Ae | dfB(f df)Bf | ceA(e ce)Ac |"
     },
     {
       "label": "",
-      "abc": "ceA(e ce)Ae | dfB(f df)Bf | ceA(e ce)Ac | B(AGF) E2(ed) |"
+      "abc": "B(AGF) E2(ed) | ceA(e ce)Ac | d(cde) fgaf | eae(d c)ABG |"
     },
     {
       "label": "",
-      "abc": "ceA(e ce)Ac | d(cde) fgaf | eae(d c)ABG | E2A2A2 |"
+      "abc": "E2A2A2 (ed) |"
     }
   ]
 };

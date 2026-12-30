@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecBd cA A | g | a2(ec) defg | afec dBBg |"
+      "abc": "ecBd cA A g | a2(ec) defg | afec dBBg | a2(ec)defg |"
     },
     {
       "label": "",
-      "abc": "a2(ec)defg | afec (3(AAA) Ag | a2(ec) defg | afec dBBc |"
+      "abc": "afec (3(AAA) Ag | a2(ec) defg | afec dBBc | Ac (3(efg) (ab)af |"
     },
     {
       "label": "B",
-      "abc": "Ac (3(efg) (ab)af | ecBd cA A | B | c2cA d2dB |"
+      "abc": "ecBd cA A B | c2cA d2dB | efec dBBd | c2(cA) defg |"
     },
     {
       "label": "",
-      "abc": "efec dBBd | c2(cA) defg | afed cAAB | c2cA d2dB |"
+      "abc": "afed cAAB | c2cA d2dB | efec dBBd | Ac (3(efg) (ab)af |"
     },
     {
       "label": "",
-      "abc": "efec dBBd | Ac (3(efg) (ab)af | ecBd cA A | B |"
+      "abc": "ecBd cA A B | c2cA d2dB | efec dBBd | c2(cA) defg |"
     },
     {
       "label": "",
-      "abc": "c2cA d2dB | efec dBBd | c2(cA) defg | afed cAAB |"
+      "abc": "afed cAAB | c2cA d2dB | efec dBBd | Ac (3(efg) (ab)af |"
     },
     {
       "label": "",
-      "abc": "c2cA d2dB | efec dBBd | Ac (3(efg) (ab)af | ecBd cA A |"
+      "abc": "ecBd cA A B |"
     }
   ]
 };

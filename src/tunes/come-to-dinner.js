@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(c<A)A A2 | e | (c<A)A A2A | EAB cBA |"
+      "abc": "(c<A)A A2 e | (c<A)A A2A | EAB cBA | (B<G)G G2G |"
     },
     {
       "label": "",
-      "abc": "(B<G)G G2G | BGB gdB | (c<A)A A2B | cde agf |"
-    },
-    {
-      "label": "",
-      "abc": "gec Bed | (c<A)A A2 | K:A | e |"
+      "abc": "BGB gdB | (c<A)A A2B | cde agf | gec Bed |"
     },
     {
       "label": "B",
-      "abc": "aga bag | aec Ace | dBG EGB | Acf efg |"
+      "abc": "(c<A)A A2 K:A | e | aga bag | aec Ace |"
     },
     {
       "label": "",
-      "abc": "aga bag | aec Ace | dBG EGB | (c<A)A A2 |"
+      "abc": "dBG EGB | Acf efg | aga bag | aec Ace |"
     },
     {
       "label": "",
-      "abc": "e | aga bag | aec Ace | dBG EGB |"
+      "abc": "dBG EGB | (c<A)A A2 e | aga bag | aec Ace |"
     },
     {
       "label": "",
-      "abc": "Acf efg | aga bag | aec Ace | dBG EGB |"
+      "abc": "dBG EGB | Acf efg | aga bag | aec Ace |"
     },
     {
       "label": "",
-      "abc": "(c<A)A A2 |"
+      "abc": "dBG EGB | (c<A)A A2 |"
     }
   ]
 };

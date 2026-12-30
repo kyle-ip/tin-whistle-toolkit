@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GB (3AGF G2 | (3DEF | GFGA BAGF | E2 e2 (3efe dc |"
+      "abc": "GB (3AGF G2 (3DEF | GFGA BAGF | E2 e2 (3efe dc | BGdB AB (3cBA |"
     },
     {
       "label": "",
-      "abc": "BGdB AB (3cBA | (3GFG BG DCB,D | GFGA BAGF | E2 e2 (3efe dc |"
-    },
-    {
-      "label": "",
-      "abc": "BGdB AB (3cBA | GB (3AGF G2 | ba | gafg egba |"
+      "abc": "(3GFG BG DCB,D | GFGA BAGF | E2 e2 (3efe dc | BGdB AB (3cBA |"
     },
     {
       "label": "B",
-      "abc": "(3gag (3fgf e2 ag | fgef dfag | (3fgf (3efe d2 ba | gafg egba |"
+      "abc": "GB (3AGF G2 ba | gafg egba | (3gag (3fgf e2 ag | fgef dfag |"
     },
     {
       "label": "",
-      "abc": "(3gag (3fgf e2 (3Bcd | 1edef gfga | b2 e2 e2 | ba |"
+      "abc": "(3fgf (3efe d2 ba | gafg egba | (3gag (3fgf e2 (3Bcd | 1edef gfga |"
     },
     {
       "label": "",
-      "abc": "gafg egba | (3gag (3fgf e2 ag | fgef dfag | (3fgf (3efe d2 ba |"
+      "abc": "b2 e2 e2 ba | gafg egba | (3gag (3fgf e2 ag | fgef dfag |"
     },
     {
       "label": "",
-      "abc": "gafg egba | (3gag (3fgf e2 (3Bcd | 1edef gfga | b2 e2 e2 |"
+      "abc": "(3fgf (3efe d2 ba | gafg egba | (3gag (3fgf e2 (3Bcd | 1edef gfga |"
     },
     {
       "label": "",
-      "abc": "2edef gfga | bagf edBA |"
+      "abc": "b2 e2 e2 ba | 2edef gfga | bagf edBA |"
     }
   ]
 };

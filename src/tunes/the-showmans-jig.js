@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "1cAA A2 | c/2d/2 | eaa fec | dfe dcB |"
+      "abc": "1cAA A2 c/2d/2 | eaa fec | dfe dcB | AAA cBA |"
     },
     {
       "label": "",
-      "abc": "AAA cBA | GBB Bcd | eaa fec | dfe dcB |"
+      "abc": "GBB Bcd | eaa fec | dfe dcB | AAA Bcd |"
     },
     {
       "label": "B",
-      "abc": "AAA Bcd | 1cAA A2 | 2cAA AGF | EAA cAA |"
+      "abc": "1cAA A2 c/2d/2 | 2cAA AGF | EAA cAA | eAA cAA |"
     },
     {
       "label": "",
-      "abc": "eAA cAA | EAA cBA | GBB Bcd | EAA cAA |"
+      "abc": "EAA cBA | GBB Bcd | EAA cAA | eAA cAA |"
     },
     {
       "label": "",
-      "abc": "eAA cAA | DAA Bcd | 1cAA AGF | EAA cAA |"
+      "abc": "DAA Bcd | 1cAA AGF | EAA cAA | eAA cAA |"
     },
     {
       "label": "",
-      "abc": "eAA cAA | EAA cBA | GBB Bcd | EAA cAA |"
+      "abc": "EAA cBA | GBB Bcd | EAA cAA | eAA cAA |"
     },
     {
       "label": "",
-      "abc": "eAA cAA | DAA Bcd | 1cAA AGF | 2cAA A2 |"
+      "abc": "DAA Bcd | 1cAA AGF | 2cAA A2 |"
     }
   ]
 };

@@ -32,7 +32,7 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "z D G A B2 {/c}B A |: B A B c d2 \"^@s\"{c}d e | B2 {/c}B ^d e2 f2 | e2 B A G f G B | e2 \"^@s\"{d}e f \"^@b\"G4 |"
+      "abc": "z D G A B2 {/c}B A | : B A B c d2 \"^@s\"{c}d e | B2 {/c}B ^d e2 f2 | e2 B A G f G B | e2 \"^@s\"{d}e f \"^@b\"G4 |"
     },
     {
       "label": "",
@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 B c d4 | d B ^d f a g f g | e2 g b a4 | a g e g f \"^@s\"{e}f2 g | a2 d A B2 {/c}B \"^@b\"A :|"
+      "abc": "A2 B c d4 | d B ^d f a g f g | e2 g b a4 | a g e g f \"^@s\"{e}f2 g | a2 d A B2 {/c}B \"^@b\"A : |"
     }
   ]
 };

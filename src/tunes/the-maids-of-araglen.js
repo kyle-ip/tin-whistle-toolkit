@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "B2 G2 G2 z | d | edef g2 fe | dBAG A2 Bd |"
+      "abc": "B2 G2 G2 z d | edef g2 fe | dBAG A2 Bd | edef g2 fe |"
     },
     {
       "label": "",
-      "abc": "edef g2 fe | fagf e3 d | edef gage | dBAG A2 (BA) |"
+      "abc": "fagf e3 d | edef gage | dBAG A2 (BA) | GEDB, DEGA |"
     },
     {
       "label": "",
-      "abc": "GEDB, DEGA | B2 G2 G2 z |"
+      "abc": "B2 G2 G2 z d |"
     }
   ]
 };

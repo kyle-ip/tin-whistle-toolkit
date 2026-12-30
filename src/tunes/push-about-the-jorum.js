@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "FGEF D2 | (dB) | AD (3(FED) CEEG | FDAD BcdB |"
+      "abc": "FGEF D2 (dB) | AD (3(FED) CEEG | FDAD BcdB | AD (3(FED) CEEG |"
     },
     {
       "label": "B",
-      "abc": "AD (3(FED) CEEG | FGEF D2 | K:A (ed | (3cBA) (eA) fAeA |"
+      "abc": "FGEF D2 (dB) | K:A (ed | (3cBA) (eA) fAeA | (3(fga) (ec) dcBA |"
     },
     {
       "label": "",
-      "abc": "(3(fga) (ec) dcBA | (3(cBA) (eA) fAeA | (3(fga) (ec) d2(ed | (3cBA) eA fAeA |"
+      "abc": "(3(cBA) (eA) fAeA | (3(fga) (ec) d2(ed | (3cBA) eA fAeA | (3(fga) (ec) dcBA |"
     },
     {
       "label": "",
-      "abc": "(3(fga) (ec) dcBA | dfdB cecA | Bcde fdBd |"
+      "abc": "dfdB cecA | Bcde fdBd |"
     }
   ]
 };

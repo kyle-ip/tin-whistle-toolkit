@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3F/G/F/EF G2 H | (DW | G3) (BGB) | def (gdB) |"
+      "abc": "(3F/G/F/EF G2 H (DW | G3) (BGB) | def (gdB) | ecA (dBG) |"
     },
     {
       "label": "",
-      "abc": "ecA (dBG) | FAG (FED) | .G2 (.G BGB) | def (gdB) |"
+      "abc": "FAG (FED) | .G2 (.G BGB) | def (gdB) | ecA (dBG) |"
     },
     {
       "label": "B",
-      "abc": "ecA (dBG) | (3F/G/F/EF G2 H | B- | Bee (edB) |"
+      "abc": "(3F/G/F/EF G2 H B- | Bee (edB) | def .g2 (.a | b)gb (afa) |"
     },
     {
       "label": "",
-      "abc": "def .g2 (.a | b)gb (afa) | geg (fdB) | Bee (edB) |"
+      "abc": "geg (fdB) | Bee (edB) | def .g2 (.a | b)gb afa |"
     },
     {
       "label": "",
-      "abc": "def .g2 (.a | b)gb afa | gee e2 | B- |"
+      "abc": "gee e2 B- | Bee (edB) | def .g2 (.a | b)gb (afa) |"
     },
     {
       "label": "",
-      "abc": "Bee (edB) | def .g2 (.a | b)gb (afa) | geg (fdB) |"
+      "abc": "geg (fdB) | Bee (edB) | def .g2 (.a | b)gb afa |"
     },
     {
       "label": "",
-      "abc": "Bee (edB) | def .g2 (.a | b)gb afa | .g2 (.g g)dBW |"
+      "abc": ".g2 (.g g)dBW |"
     }
   ]
 };

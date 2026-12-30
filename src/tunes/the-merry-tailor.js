@@ -36,27 +36,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "dcB A2D D2 | G- | FDF G2E E2G- | FDF A2D D2E- |"
+      "abc": "dcB A2D D2 G- | FDF G2E E2G- | FDF A2D D2E- | FDF G2E E2c |"
     },
     {
       "label": "",
-      "abc": "FDF G2E E2c | dcB A2D D2 | G | F2A ABc |"
+      "abc": "dcB A2D D2 | [M:6/8] G | F2A ABc | ded cBA |"
     },
     {
       "label": "B",
-      "abc": "ded cBA | BcB BAF | B2E E2G | F2A ABc |"
+      "abc": "B2E E2G | F2A ABc | ded cBA | BcB BAF |"
     },
     {
       "label": "",
-      "abc": "ded cBA | BcB BAF | A2D D2 | G |"
+      "abc": "A2D D2 | G | F2A ABc | ded cBA |"
     },
     {
       "label": "",
-      "abc": "F2A ABc | ded cBA | BcB BAF | B2E E2G |"
+      "abc": "BcB BAF | B2E E2G | F2A ABc | ded cBA |"
     },
     {
       "label": "",
-      "abc": "F2A ABc | ded cBA | BcB BAF | A2D D2 |"
+      "abc": "BcB BAF | A2D D2 |"
     }
   ]
 };

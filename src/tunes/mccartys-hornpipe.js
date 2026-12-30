@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Aagf edcB | A2A2 A2 | (E2 | A2)Ac ecAc |"
+      "abc": "Aagf edcB | A2A2 A2 (E2 | A2)Ac ecAc | d2(fd) ecAc |"
     },
     {
       "label": "",
-      "abc": "d2(fd) ecAc | d2(fd) ecAc | d2fd c2ec | BAGA BdcB |"
-    },
-    {
-      "label": "",
-      "abc": "A2Ac ecAc | dcdf edcB | Aagf edcB | A2A2 A2 |"
+      "abc": "d2(fd) ecAc | d2fd c2ec | BAGA BdcB | A2Ac ecAc |"
     },
     {
       "label": "B",
-      "abc": "(3(efg) | aece fece | Aece fece | defd cdec |"
+      "abc": "dcdf edcB | Aagf edcB | A2A2 A2 (3(efg) | aece fece |"
     },
     {
       "label": "",
-      "abc": "BAGA BdcB | A2(Ac) ecAc | dcdf edcB | Aagf edcB |"
+      "abc": "Aece fece | defd cdec | BAGA BdcB | A2(Ac) ecAc |"
     },
     {
       "label": "",
-      "abc": "A2A2 A2 | (3(efg) | aece fece | Aece fece |"
+      "abc": "dcdf edcB | Aagf edcB | A2A2 A2 (3(efg) | aece fece |"
     },
     {
       "label": "",
-      "abc": "defd cdec | BAGA BdcB | A2(Ac) ecAc | dcdf edcB |"
+      "abc": "Aece fece | defd cdec | BAGA BdcB | A2(Ac) ecAc |"
     },
     {
       "label": "",
-      "abc": "Aagf edcB | A2A2 A2 |"
+      "abc": "dcdf edcB | Aagf edcB | A2A2 A2 (3(efg) |"
     }
   ]
 };

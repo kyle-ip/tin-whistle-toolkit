@@ -56,7 +56,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 G Bdg | ed^c d2 B | GBA G2 | b2 g {b}agf |"
+      "abc": "B2 G Bdg | ed^c d2 B | GBA G2 d | b2 g {b}agf |"
     },
     {
       "label": "",
@@ -64,7 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 G BdB | B2 G Bdg | ed^c d2 B | GBA G2 |"
+      "abc": "B2 G BdB | B2 G Bdg | ed^c d2 B | GBA G2 d |"
     }
   ]
 };

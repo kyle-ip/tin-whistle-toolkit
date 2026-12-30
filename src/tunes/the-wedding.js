@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FD)EFG2 | (dc) | (B2A)(G BG)AF | (G2B)(d ge)dc |"
+      "abc": "FD)EFG2 (dc) | (B2A)(G BG)AF | (G2B)(d ge)dc | BGA(G BG)AG |"
     },
     {
       "label": "",
-      "abc": "BGA(G BG)AG | F(DEF) G2 dc | B2(AG) BGAF | G2 (Bd) g(edc) |"
+      "abc": "F(DEF) G2 dc | B2(AG) BGAF | G2 (Bd) g(edc) | BGA(G BG)A(G |"
     },
     {
       "label": "B",
-      "abc": "BGA(G BG)A(G | FD)EFG2 | (ef) | g2(ge) fga(f |"
+      "abc": "FD)EFG2 (ef) | g2(ge) fga(f | g2)ge fdd(f | g2)ge fgaf |"
     },
     {
       "label": "",
-      "abc": "g2)ge fdd(f | g2)ge fgaf | bgef g2 (3def | g2 (ge) fga(f |"
+      "abc": "bgef g2 (3def | g2 (ge) fga(f | gf)g(e fd)dg | bga(g bg)a(g |"
     },
     {
       "label": "",
-      "abc": "gf)g(e fd)dg | bga(g bg)a(g | fd)efg2 | (ef) |"
+      "abc": "fd)efg2 (ef) | g2(ge) fga(f | g2)ge fdd(f | g2)ge fgaf |"
     },
     {
       "label": "",
-      "abc": "g2(ge) fga(f | g2)ge fdd(f | g2)ge fgaf | bgef g2 (3def |"
+      "abc": "bgef g2 (3def | g2 (ge) fga(f | gf)g(e fd)dg | bga(g bg)a(g |"
     },
     {
       "label": "",
-      "abc": "g2 (ge) fga(f | gf)g(e fd)dg | bga(g bg)a(g | fd)efg2 |"
+      "abc": "fd)efg2 (ef) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DFE D2 | F | D2d ^cde | f2d dcB |"
+      "abc": "DFE D2 F | D2d ^cde | f2d dcB | ABA AGF |"
     },
     {
       "label": "",
-      "abc": "ABA AGF | cAf cAF | D2d ^cde | f2d ecA |"
+      "abc": "cAf cAF | D2d ^cde | f2d ecA | BA^G AFE |"
     },
     {
       "label": "B",
-      "abc": "BA^G AFE | DFE D2 | F | DAA AGF |"
+      "abc": "DFE D2 F | DAA AGF | Ecc cA^G | A2(A/^G/) A2(=B/^c/) |"
     },
     {
       "label": "",
-      "abc": "Ecc cA^G | A2(A/^G/) A2(=B/^c/) | ded cAG | Aff (f/g/a)g |"
+      "abc": "ded cAG | Aff (f/g/a)g | fed ecA | BA^G AFE |"
     },
     {
       "label": "",
-      "abc": "fed ecA | BA^G AFE | DFE D2 | F |"
+      "abc": "DFE D2 F | DAA AGF | Ecc cA^G | A2(A/^G/) A2(=B/^c/) |"
     },
     {
       "label": "",
-      "abc": "DAA AGF | Ecc cA^G | A2(A/^G/) A2(=B/^c/) | ded cAG |"
+      "abc": "ded cAG | Aff (f/g/a)g | fed ecA | BA^G AFE |"
     },
     {
       "label": "",
-      "abc": "Aff (f/g/a)g | fed ecA | BA^G AFE | DFE D2 |"
+      "abc": "DFE D2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "{d}cAAA2 | (c/d/) | ecA ecA | ecA ABc |"
+      "abc": "{d}cAAA2 (c/d/) | ecA ecA | ecA ABc | dB=G dBG |"
     },
     {
       "label": "",
-      "abc": "dB=G dBG | dB=G GAB | cBc dcd | efg a z a |"
+      "abc": "dB=G GAB | cBc dcd | efg a z a | age edB |"
     },
     {
       "label": "B",
-      "abc": "age edB | {d}cAAA2 | (c/d/) | e3 efd |"
+      "abc": "{d}cAAA2 (c/d/) | e3 efd | ecA ABc | d2d d=ge |"
     },
     {
       "label": "",
-      "abc": "ecA ABc | d2d d=ge | dB=G GAB | cBc dcd |"
+      "abc": "dB=G GAB | cBc dcd | efg a2a | age edB |"
     },
     {
       "label": "",
-      "abc": "efg a2a | age edB | {d}cAA A2 | (c/d/) |"
+      "abc": "{d}cAA A2 (c/d/) | e3 efd | ecA ABc | d2d d=ge |"
     },
     {
       "label": "",
-      "abc": "e3 efd | ecA ABc | d2d d=ge | dB=G GAB |"
+      "abc": "dB=G GAB | cBc dcd | efg a2a | age edB |"
     },
     {
       "label": "",
-      "abc": "cBc dcd | efg a2a | age edB | {d}cAA A2 |"
+      "abc": "{d}cAA A2 |"
     }
   ]
 };

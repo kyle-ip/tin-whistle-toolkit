@@ -40,19 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "dgg g2 | g | GBd dBd | geg dBd |"
+      "abc": "dgg g2 g | GBd dBd | geg dBd | ece dBG |"
     },
     {
       "label": "",
-      "abc": "ece dBG | FAA A2 A | GBd dBd | gag gdB |"
+      "abc": "FAA A2 A | GBd dBd | gag gdB | 1dgb c'af |"
     },
     {
       "label": "",
-      "abc": "1dgb c'af | dgg g2 | 2dgb afd | dgg g2 |"
+      "abc": "dgg g2 g | 2dgb afd | dgg g2 c' | bgb afd |"
     },
     {
       "label": "B",
-      "abc": "c' | bgb afd | g/2a/2bg dBG | ece dBg |"
+      "abc": "g/2a/2bg dBG | ece dBg | FAA A2 c' | bgb afd |"
+    },
+    {
+      "label": "",
+      "abc": "ege dBG | 1B/2c/2dA AFD | DGG G2 | 2dgb afd |"
+    },
+    {
+      "label": "",
+      "abc": "dgg g2 c' | bgb afd | g/2a/2bg dBG | ece dBg |"
     },
     {
       "label": "",
@@ -60,19 +68,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGG G2 | 2dgb afd | dgg g2 | c' |"
-    },
-    {
-      "label": "",
-      "abc": "bgb afd | g/2a/2bg dBG | ece dBg | FAA A2 c' |"
-    },
-    {
-      "label": "",
-      "abc": "bgb afd | ege dBG | 1B/2c/2dA AFD | DGG G2 |"
-    },
-    {
-      "label": "",
-      "abc": "2B/2c/2dg edc | BGG G2 |"
+      "abc": "DGG G2 | 2B/2c/2dg edc | BGG G2 |"
     }
   ]
 };

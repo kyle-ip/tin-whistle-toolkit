@@ -19,14 +19,14 @@ export default {
     "credit": "O'Neill《The Dance Music of Ireland》（1907）第 97 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
     "keyLabel": "D 大调",
     "level": "进阶",
-    "why": "一首吉格，D 大调，6/8 拍，音域 C4–F5。反复没有用反复记号，每一遍都写在谱上。",
+    "why": "一首吉格，D 大调，6/8 拍，音域 C#4–E5。反复没有用反复记号，每一遍都写在谱上。",
     "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
   },
   "en": {
     "credit": "O'Neill, The Dance Music of Ireland (1907), no. 97. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
     "keyLabel": "D major",
     "level": "Intermediate",
-    "why": "A jig in D major, 6/8, spanning C4–F5. Repeats are written out, so each pass is on the page.",
+    "why": "A jig in D major, 6/8, spanning C#4–E5. Repeats are written out, so each pass is on the page.",
     "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
   },
   "lines": [
@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | (3A/B/c/ | d2d ded | {d2}cBA ABc |"
+      "abc": "GEE E2 (3A/B/c/ | d2d ded | {d2}cBA ABc | d2d de_f |"
     },
     {
       "label": "",
-      "abc": "d2d de_f | ecA A2 B/A/ | d2d ded | {d}cBA ABc |"
+      "abc": "ecA A2 B/A/ | d2d ded | {d}cBA ABc | dB/c/d =cBA |"
     },
     {
       "label": "B",
-      "abc": "dB/c/d =cBA | GEE E2 | (A/G/) | FDF ABA |"
+      "abc": "GEE E2 (A/G/) | FDF ABA | FDF ABA | ECE GAG |"
     },
     {
       "label": "",
-      "abc": "FDF ABA | ECE GAG | ECE GAG | FDF ABA |"
+      "abc": "ECE GAG | FDF ABA | FDF ABc | d(B/c/d) =cBA |"
     },
     {
       "label": "",
-      "abc": "FDF ABc | d(B/c/d) =cBA | GED D2 | (A/G/) |"
+      "abc": "GED D2 (A/G/) | FDF ABA | FDF ABA | ECE GAG |"
     },
     {
       "label": "",
-      "abc": "FDF ABA | FDF ABA | ECE GAG | ECE GAG |"
+      "abc": "ECE GAG | FDF ABA | FDF ABc | d(B/c/d) =cBA |"
     },
     {
       "label": "",
-      "abc": "FDF ABA | FDF ABc | d(B/c/d) =cBA | GED D2 |"
+      "abc": "GED D2 (A/G/) |"
     }
   ]
 };

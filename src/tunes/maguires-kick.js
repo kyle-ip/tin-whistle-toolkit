@@ -40,39 +40,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "B3 d2 | (d/A/) | F2E EDE | F2D DCD |"
+      "abc": "B3 d2 (d/A/) | F2E EDE | F2D DCD | F2E EFA |"
     },
     {
       "label": "",
-      "abc": "F2E EFA | (3d/e/d/ c/d/e fdA | F2E EDE | F2D DCD |"
+      "abc": "(3d/e/d/ c/d/e fdA | F2E EDE | F2D DCD | F2E EDE |"
     },
     {
       "label": "",
-      "abc": "F2E EDE | B3 d2 | A | ABd e2f |"
+      "abc": "B3 d2 A | ABd e2f | ({e}d2)B A2F | ABd e2f |"
     },
     {
       "label": "B",
-      "abc": "({e}d2)B A2F | ABd e2f | d3 B2A | ABd ede |"
+      "abc": "d3 B2A | ABd ede | fdB BAF | AFE EFA |"
     },
     {
       "label": "",
-      "abc": "fdB BAF | AFE EFA | d3 fdA | A |"
+      "abc": "d3 fdA | A | ABd e2f | ({e}d2)B A2F |"
     },
     {
       "label": "",
-      "abc": "ABd e2f | ({e}d2)B A2F | ABd e2f | d3 B2A |"
+      "abc": "ABd e2f | d3 B2A | ABd ede | fdB BAF |"
     },
     {
       "label": "",
-      "abc": "ABd ede | fdB BAF | AFE EFA | d3 fdA |"
+      "abc": "AFE EFA | d3 fdA | F2E EDE | F2D DCD |"
     },
     {
       "label": "",
-      "abc": "F2E EDE | F2D DCD | F2E EFA | ({e}d2)e fdB |"
+      "abc": "F2E EFA | ({e}d2)e fdB | F2E EDE | F2D D2F |"
     },
     {
       "label": "",
-      "abc": "F2E EDE | F2D D2F | A>FD DFA | B3 d2 |"
+      "abc": "A>FD DFA | B3 d2 A |"
     }
   ]
 };

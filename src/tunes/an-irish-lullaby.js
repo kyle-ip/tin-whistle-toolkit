@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G{c}B A | G | (GA) (Bc/d/) | ec dB |"
+      "abc": "G{c}B A G | (GA) (Bc/d/) | ec dB | (cd) B2 |"
     },
     {
       "label": "",
-      "abc": "(cd) B2 | (cd) B2 | (GA) (Bc/d/) | (ed/c/) dB |"
+      "abc": "(cd) B2 | (GA) (Bc/d/) | (ed/c/) dB | GB A2 |"
     },
     {
       "label": "B",
-      "abc": "GB A2 | G{c}B A | (de/f/) (gf/g/) | ag ed |"
+      "abc": "G{c}B A G | (de/f/) (gf/g/) | ag ed | BG A2 |"
     },
     {
       "label": "",
-      "abc": "BG A2 | B(G/B/ A2) | (de/f/) (gf/g/) | ag ed |"
+      "abc": "B(G/B/ A2) | (de/f/) (gf/g/) | ag ed | DE G2 |"
     },
     {
       "label": "",
-      "abc": "DE G2 | (DE/F/) G | (de/f/) (gf/g/) | ag ed |"
+      "abc": "(DE/F/) G | (de/f/) (gf/g/) | ag ed | BG A2 |"
     },
     {
       "label": "",
-      "abc": "BG A2 | B(G/B/ A2) | (de/f/) (gf/g/) | ag ed |"
+      "abc": "B(G/B/ A2) | (de/f/) (gf/g/) | ag ed | DE G2 |"
     },
     {
       "label": "",
-      "abc": "DE G2 | (DE/F/) G |"
+      "abc": "(DE/F/) G |"
     }
   ]
 };

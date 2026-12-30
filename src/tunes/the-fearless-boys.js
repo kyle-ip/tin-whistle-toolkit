@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 G2 G2 | (BA) | (G>B) D2 D2 EF | GFGA G2 B2 |"
+      "abc": "B2 G2 G2 (BA) | (G>B) D2 D2 EF | GFGA G2 B2 | A^GAB cBA=G |"
     },
     {
       "label": "",
-      "abc": "A^GAB cBA=G | B2 E2 E2 (BA) | (G>B) D2 D2 EF | GFGA G2 d2 |"
+      "abc": "B2 E2 E2 (BA) | (G>B) D2 D2 EF | GFGA G2 d2 | e^def ge=dc |"
     },
     {
       "label": "B",
-      "abc": "e^def ge=dc | B2 G2 G2 | (AB) | cBcd e2 dc |"
+      "abc": "B2 G2 G2 (AB) | cBcd e2 dc | B^ABc d2 cB | A^GAB cBA=G |"
     },
     {
       "label": "",
-      "abc": "B^ABc d2 cB | A^GAB cBA=G | B2 E2 E2 (BA) | (G>B) D2 D2 EF |"
+      "abc": "B2 E2 E2 (BA) | (G>B) D2 D2 EF | GFGA G2 d2 | e^def ge=dc |"
     },
     {
       "label": "",
-      "abc": "GFGA G2 d2 | e^def ge=dc | B2 G2 G2 | (AB) |"
+      "abc": "B2 G2 G2 (AB) | cBcd e2 dc | B^ABc d2 cB | A^GAB cBA=G |"
     },
     {
       "label": "",
-      "abc": "cBcd e2 dc | B^ABc d2 cB | A^GAB cBA=G | B2 E2 E2 (BA) |"
+      "abc": "B2 E2 E2 (BA) | (G>B) D2 D2 EF | GFGA G2 d2 | e^def ge=dc |"
     },
     {
       "label": "",
-      "abc": "(G>B) D2 D2 EF | GFGA G2 d2 | e^def ge=dc | B2 G2 G2 |"
+      "abc": "B2 G2 G2 (AB) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABc d2 | A | Add d>cd | c>ee e2g |"
+      "abc": "ABc d2 A | Add d>cd | c>ee e2g | fed dfd |"
     },
     {
       "label": "",
-      "abc": "fed dfd | e>cA A2A | Add d>cd | c>ee e2g |"
+      "abc": "e>cA A2A | Add d>cd | c>ee e2g | fed (f<a)A |"
     },
     {
       "label": "B",
-      "abc": "fed (f<a)A | ABc d2 | a | afd dfa |"
+      "abc": "ABc d2 a | afd dfa | agf g2a | afd dfd |"
     },
     {
       "label": "",
-      "abc": "agf g2a | afd dfd | ecA A(B/c/) | dcd e^de |"
+      "abc": "ecA A(B/c/) | dcd e^de | f^ef g2(a/g/) | f>ed (f<a)A |"
     },
     {
       "label": "",
-      "abc": "f^ef g2(a/g/) | f>ed (f<a)A | ABc d2 | a |"
+      "abc": "ABc d2 a | afd dfa | agf g2a | afd dfd |"
     },
     {
       "label": "",
-      "abc": "afd dfa | agf g2a | afd dfd | ecA A(B/c/) |"
+      "abc": "ecA A(B/c/) | dcd e^de | f^ef g2(a/g/) | f>ed (f<a)A |"
     },
     {
       "label": "",
-      "abc": "dcd e^de | f^ef g2(a/g/) | f>ed (f<a)A | ABc d2 |"
+      "abc": "ABc d2 a |"
     }
   ]
 };

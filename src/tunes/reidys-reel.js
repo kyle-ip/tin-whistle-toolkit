@@ -40,15 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "Add^c d2 | d2 | cAGB AD (3DDD | FDAD FDAB |"
+      "abc": "Add^c d2 d2 | cAGB AD (3DDD | FDAD FDAB | cAGB AGFG |"
     },
     {
       "label": "",
-      "abc": "cAGB AGFG | Adde fefd | cAGB AD (3DDD) | FDAD FDAB |"
+      "abc": "Adde fefd | cAGB AD (3DDD) | FDAD FDAB | cAGB AGFG |"
     },
     {
       "label": "B",
-      "abc": "cAGB AGFG | Add^c d2 | K:D de | f2 fd ecAc |"
+      "abc": "Add^c d2 d2 | K:D de | f2 fd ecAc | d2 ed cA A2 |"
+    },
+    {
+      "label": "",
+      "abc": "gfgd edcd | eaag ed d2 | eaag efge | fefd cAGB |"
+    },
+    {
+      "label": "",
+      "abc": "Ad (3dcd Ad (3dcd | Adde fefd | K:D de | f2 fd ecAc |"
     },
     {
       "label": "",
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "fefd cAGB | Ad (3dcd Ad (3dcd | Adde fefd | K:D de |"
-    },
-    {
-      "label": "",
-      "abc": "f2 fd ecAc | d2 ed cA A2 | gfgd edcd | eaag ed d2 |"
-    },
-    {
-      "label": "",
-      "abc": "eaag efge | fefd cAGB | Ad (3dcd Ad (3dcd | Adde fefd |"
+      "abc": "fefd cAGB | Ad (3dcd Ad (3dcd | Adde fefd |"
     }
   ]
 };

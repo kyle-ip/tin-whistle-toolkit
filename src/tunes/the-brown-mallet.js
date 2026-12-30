@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 | D | GG B>G | B d3 |"
+      "abc": "G3 D | GG B>G | B d3 | GG (BA/G/) |"
     },
     {
       "label": "",
-      "abc": "GG (BA/G/) | F A3 | GG (B>G) | B d3 |"
+      "abc": "F A3 | GG (B>G) | B d3 | ed/B/ GA |"
     },
     {
       "label": "B",
-      "abc": "ed/B/ GA | G3 | (3d/e/f/ | gf e.f |"
+      "abc": "G3 (3d/e/f/ | gf e.f | ed z (3d/e/f/ | .g.f .e.f |"
     },
     {
       "label": "",
-      "abc": "ed z (3d/e/f/ | .g.f .e.f | d3 (3d/e/f/ | gf ed |"
+      "abc": "d3 (3d/e/f/ | gf ed | B e3 | d>B G>A |"
     },
     {
       "label": "",
-      "abc": "B e3 | d>B G>A | HG3 | (3d/e/f/ |"
+      "abc": "HG3 (3d/e/f/ | gf e.f | ed z (3d/e/f/ | .g.f .e.f |"
     },
     {
       "label": "",
-      "abc": "gf e.f | ed z (3d/e/f/ | .g.f .e.f | d3 (3d/e/f/ |"
+      "abc": "d3 (3d/e/f/ | gf ed | B e3 | d>B G>A |"
     },
     {
       "label": "",
-      "abc": "gf ed | B e3 | d>B G>A | HG3 |"
+      "abc": "HG3 (3d/e/f/ |"
     }
   ]
 };

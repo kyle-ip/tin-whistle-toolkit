@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 G2 G2 | (GA) | BABc dcd^f | g^fga gabg |"
+      "abc": "B2 G2 G2 (GA) | BABc dcd^f | g^fga gabg | fdbg fdcd |"
     },
     {
       "label": "",
-      "abc": "fdbg fdcd | BAG^F GFDF | G2 (GA) BABG | F2 FG AGFD |"
+      "abc": "BAG^F GFDF | G2 (GA) BABG | F2 FG AGFD | GABc dcBA |"
     },
     {
       "label": "B",
-      "abc": "GABc dcBA | B2 G2 G2 | g2 | gfd^f gabg |"
+      "abc": "B2 G2 G2 g2 | gfd^f gabg | gfdf GFDF | BABc dcd=e |"
     },
     {
       "label": "",
-      "abc": "gfdf GFDF | BABc dcd=e | fcdB AGFD | G^FGA BABc |"
+      "abc": "fcdB AGFD | G^FGA BABc | BFdB AFec | d^fga bag=f |"
     },
     {
       "label": "",
-      "abc": "BFdB AFec | d^fga bag=f | d2 g2 g2 | g2 |"
+      "abc": "d2 g2 g2 g2 | gfd^f gabg | gfdf GFDF | BABc dcd=e |"
     },
     {
       "label": "",
-      "abc": "gfd^f gabg | gfdf GFDF | BABc dcd=e | fcdB AGFD |"
+      "abc": "fcdB AGFD | G^FGA BABc | BFdB AFec | d^fga bag=f |"
     },
     {
       "label": "",
-      "abc": "G^FGA BABc | BFdB AFec | d^fga bag=f | d2 g2 g2 |"
+      "abc": "d2 g2 g2 g2 |"
     }
   ]
 };

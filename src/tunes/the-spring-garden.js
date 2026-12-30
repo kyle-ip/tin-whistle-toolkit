@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2G2G2 | (3(ABc) | dfdf ecAF | GFGB AFDC |"
+      "abc": "G2G2G2 (3(ABc) | dfdf ecAF | GFGB AFDC | B,DGF E2(cB) |"
     },
     {
       "label": "",
-      "abc": "B,DGF E2(cB) | (3(ABG) (3(FGE) D2(3(ABc) | dfdf ecAF | GFGB AFDC |"
+      "abc": "(3(ABG) (3(FGE) D2(3(ABc) | dfdf ecAF | GFGB AFDC | B,DGF EcAF |"
     },
     {
       "label": "B",
-      "abc": "B,DGF EcAF | G2G2G2 | (cB) | AGAB cBcd |"
+      "abc": "G2G2G2 (cB) | AGAB cBcd | edef g2(3(def) | gfed cBAG |"
     },
     {
       "label": "",
-      "abc": "edef g2(3(def) | gfed cBAG | Add^c d2(3(ABc) | dfdf ecAF |"
+      "abc": "Add^c d2(3(ABc) | dfdf ecAF | GFGB AFDC | B,DGF EcAF |"
     },
     {
       "label": "",
-      "abc": "GFGB AFDC | B,DGF EcAF | G2G2G2 | (cB) |"
+      "abc": "G2G2G2 (cB) | AGAB cBcd | edef g2(3(def) | gfed cBAG |"
     },
     {
       "label": "",
-      "abc": "AGAB cBcd | edef g2(3(def) | gfed cBAG | Add^c d2(3(ABc) |"
+      "abc": "Add^c d2(3(ABc) | dfdf ecAF | GFGB AFDC | B,DGF EcAF |"
     },
     {
       "label": "",
-      "abc": "dfdf ecAF | GFGB AFDC | B,DGF EcAF | G2G2G2 |"
+      "abc": "G2G2G2 (cB) |"
     }
   ]
 };

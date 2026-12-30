@@ -44,15 +44,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D4 | fg | f2 e2 ga | g2 f2 ba |"
+      "abc": "D4 fg | f2 e2 ga | g2 f2 ba | gf ed cd |"
     },
     {
       "label": "",
-      "abc": "gf ed cd | d2 c2 A2 | Bc de fg | a2 f2 g2 |"
+      "abc": "d2 c2 A2 | Bc de fg | a2 f2 g2 | f2 d'2 c'2 |"
     },
     {
       "label": "",
-      "abc": "f2 d'2 c'2 | d'4 |"
+      "abc": "d'4 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B)GG G2 | g | dBG GFG | (GB)(d e)fg |"
+      "abc": "B)GG G2 g | dBG GFG | (GB)(d e)fg | dBG GB(d |"
     },
     {
       "label": "",
-      "abc": "dBG GB(d | e)cA (AB)c | dBG EF(G | D)G(B A)Bc |"
+      "abc": "e)cA (AB)c | dBG EF(G | D)G(B A)Bc | dec Bc(A |"
     },
     {
       "label": "B",
-      "abc": "dec Bc(A | B)GG G2 | B | gfg GB(d |"
+      "abc": "B)GG G2 B | gfg GB(d | g)bg (af)d | gfg GB(d |"
     },
     {
       "label": "",
-      "abc": "g)bg (af)d | gfg GB(d | e)cA A2d | gfe de(d |"
+      "abc": "e)cA A2d | gfe de(d | c)Bc (AB)c | dec Bc(A |"
     },
     {
       "label": "",
-      "abc": "c)Bc (AB)c | dec Bc(A | B)GG G2 | B |"
+      "abc": "B)GG G2 B | gfg GB(d | g)bg (af)d | gfg GB(d |"
     },
     {
       "label": "",
-      "abc": "gfg GB(d | g)bg (af)d | gfg GB(d | e)cA A2d |"
+      "abc": "e)cA A2d | gfe de(d | c)Bc (AB)c | dec Bc(A |"
     },
     {
       "label": "",
-      "abc": "gfe de(d | c)Bc (AB)c | dec Bc(A | B)GG G2 |"
+      "abc": "B)GG G2 B |"
     }
   ]
 };

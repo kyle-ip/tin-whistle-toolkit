@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3- d2 |"
+      "abc": "d3- d2 g |"
     }
   ]
 };

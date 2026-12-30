@@ -32,7 +32,7 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "a [A3c3g3 | fdf ecA | d2 f ecA | d2f ecA |"
+      "abc": "a3 g3 | fdf ecA | d2 f ecA | d2f ecA |"
     },
     {
       "label": "",
@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "a [A3c3g3 | fdf ecA | d2 f ecA | d2f ecA |"
+      "abc": "a3 g3 | fdf ecA | d2 f ecA | d2f ecA |"
     },
     {
       "label": "",

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGdc BGG | e | (3a/b/a/ g/a/(ea) cAAd | cAeA cAAe |"
+      "abc": "BGdc BGG e | (3a/b/a/ g/a/(ea) cAAd | cAeA cAAe | (3a/b/a/ g/a/(ea) cAAd |"
     },
     {
       "label": "",
-      "abc": "(3a/b/a/ g/a/(ea) cAAd | BGdc BGBd | (3a/b/a/ g/a/(ea) cAAd | cAeA cAAe |"
+      "abc": "BGdc BGBd | (3a/b/a/ g/a/(ea) cAAd | cAeA cAAe | (3g/a/g/ f/g/(fg) ({b}a)efd |"
     },
     {
       "label": "B",
-      "abc": "(3g/a/g/ f/g/(fg) ({b}a)efd | BGdc BGG | e | cAeA fAeA |"
+      "abc": "BGdc BGG e | cAeA fAeA | cAeA cAAd | cAeA fAeA |"
     },
     {
       "label": "",
-      "abc": "cAeA cAAd | cAeA fAeA | BGdc BGGd | cAeA fAeA |"
+      "abc": "BGdc BGGd | cAeA fAeA | cAeA cAAe | (3g/a/g/ f/g/(fg) ({b}a)efd |"
     },
     {
       "label": "",
-      "abc": "cAeA cAAe | (3g/a/g/ f/g/(fg) ({b}a)efd | BGdc BG G | e |"
+      "abc": "BGdc BG G e | cAeA fAeA | cAeA cAAd | cAeA fAeA |"
     },
     {
       "label": "",
-      "abc": "cAeA fAeA | cAeA cAAd | cAeA fAeA | BGdc BGGd |"
+      "abc": "BGdc BGGd | cAeA fAeA | cAeA cAAe | (3g/a/g/ f/g/(fg) ({b}a)efd |"
     },
     {
       "label": "",
-      "abc": "cAeA fAeA | cAeA cAAe | (3g/a/g/ f/g/(fg) ({b}a)efd | BGdc BG G |"
+      "abc": "BGdc BG G |"
     }
   ]
 };

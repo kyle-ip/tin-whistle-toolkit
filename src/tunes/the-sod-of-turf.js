@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "g2G G2 | d | dcA AGE | c2A ABc |"
+      "abc": "g2G G2 d | dcA AGE | c2A ABc | dcA AGF |"
     },
     {
       "label": "",
-      "abc": "dcA AGF | DGG GBc | dcA AGE | c2A ABc |"
+      "abc": "DGG GBc | dcA AGE | c2A ABc | dcA fga |"
     },
     {
       "label": "B",
-      "abc": "dcA fga | g2G G2 | d | dcA f2g |"
+      "abc": "g2G G2 d | dcA f2g | aag f2d | dcA fga |"
     },
     {
       "label": "",
-      "abc": "aag f2d | dcA fga | g2G GBc | dcA f2g |"
+      "abc": "g2G GBc | dcA f2g | aag f2d | dcA fga |"
     },
     {
       "label": "",
-      "abc": "aag f2d | dcA fga | g2G G2 | d |"
+      "abc": "g2G G2 d | dcA f2g | aag f2d | dcA fga |"
     },
     {
       "label": "",
-      "abc": "dcA f2g | aag f2d | dcA fga | g2G GBc |"
+      "abc": "g2G GBc | dcA f2g | aag f2d | dcA fga |"
     },
     {
       "label": "",
-      "abc": "dcA f2g | aag f2d | dcA fga | g2G G2 |"
+      "abc": "g2G G2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecA A2 | e | c2A Aca | ecA AB=c |"
+      "abc": "ecA A2 e | c2A Aca | ecA AB=c | B2=G GBG |"
     },
     {
       "label": "",
-      "abc": "B2=G GBG | dBG Bcd | c2A AcA | ecA ABc |"
+      "abc": "dBG Bcd | c2A AcA | ecA ABc | ded Bcd |"
     },
     {
       "label": "B",
-      "abc": "ded Bcd | ecA A2 | d | c2a aga |"
+      "abc": "ecA A2 d | c2a aga | efe edc | B2=g gfg |"
     },
     {
       "label": "",
-      "abc": "efe edc | B2=g gfg | ded dcB | c2a aga |"
+      "abc": "ded dcB | c2a aga | efe edc | ded Bcd |"
     },
     {
       "label": "",
-      "abc": "efe edc | ded Bcd | ecA A2 | d |"
+      "abc": "ecA A2 d | c2a aga | efe edc | B2=g gfg |"
     },
     {
       "label": "",
-      "abc": "c2a aga | efe edc | B2=g gfg | ded dcB |"
+      "abc": "ded dcB | cBA dcB | edc fed | cBA Bcd |"
     },
     {
       "label": "",
-      "abc": "cBA dcB | edc fed | cBA Bcd | ecA A2 |"
+      "abc": "ecA A2 d |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3 {ed}c2 | c/2-d/2 | efe dcB | cde GcB |"
+      "abc": "d3 {ed}c2 c/2-d/2 | efe dcB | cde GcB | Aag fed |"
     },
     {
       "label": "",
-      "abc": "Aag fed | c2 d/2-c/2 Bzc/2-d/2 | efe ded | cde Gzc/2-B/2 |"
+      "abc": "c2 d/2-c/2 Bzc/2-d/2 | efe ded | cde Gzc/2-B/2 | Aag fdB |"
     },
     {
       "label": "B",
-      "abc": "Aag fdB | d3 {ed}c2 | c/2-d/2 | efg dgf |"
+      "abc": "d3 {ed}c2 c/2-d/2 | efg dgf | efg ccB | ABc edc |"
     },
     {
       "label": "",
-      "abc": "efg ccB | ABc edc | B3 dzg/2-f/2 | efg dgf |"
+      "abc": "B3 dzg/2-f/2 | efg dgf | efg ccB | Aag fdB |"
     },
     {
       "label": "",
-      "abc": "efg ccB | Aag fdB | d3 {ed}c2 | c/2-d/2 |"
+      "abc": "d3 {ed}c2 c/2-d/2 | efg dgf | efg ccB | ABc edc |"
     },
     {
       "label": "",
-      "abc": "efg dgf | efg ccB | ABc edc | B3 dzg/2-f/2 |"
+      "abc": "B3 dzg/2-f/2 | efg dgf | efg ccB | Aag fdB |"
     },
     {
       "label": "",
-      "abc": "efg dgf | efg ccB | Aag fdB | d3 {ed}c2 |"
+      "abc": "d3 {ed}c2 |"
     }
   ]
 };

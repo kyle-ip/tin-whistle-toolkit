@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2D B,A,B, G,2D | G2G GAB cAF | BAG AG^F G2(G/2A/2) | BAG DGF ^G2 |"
+      "abc": "G2D B,A,B, G,2D | G2G GAB cAF | BAG AG^F G2(G/2A/2) | BAG DGF ^G2 c |"
     },
     {
       "label": "B",
-      "abc": "c | B2B B2d fdB | A2F FcB ABc | BAG G2D G2G |"
+      "abc": "B2B B2d fdB | A2F FcB ABc | BAG G2D G2G | dBG GAG Bcd |"
     },
     {
       "label": "",
-      "abc": "dBG GAG Bcd | B2B BBd f2B | A2F FcB ABc | BAG G2D/2D/2 G2(G/2A/2) |"
-    },
-    {
-      "label": "",
-      "abc": "BAG DG^F G2 |"
+      "abc": "B2B BBd f2B | A2F FcB ABc | BAG G2D/2D/2 G2(G/2A/2) | BAG DG^F G2 |"
     }
   ]
 };

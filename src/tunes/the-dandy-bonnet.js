@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABA A2 | e | cAA A2E | Ace f2d |"
+      "abc": "ABA A2 e | cAA A2E | Ace f2d | cAA Ace |"
     },
     {
       "label": "",
-      "abc": "cAA Ace | fdf e2 (f/g/) | afa gec | fdf ecA |"
+      "abc": "fdf e2 (f/g/) | afa gec | fdf ecA | cAF EGG |"
     },
     {
       "label": "B",
-      "abc": "cAF EGG | ABA A2 | e | cAF ECE |"
+      "abc": "ABA A2 e | cAF ECE | AEA ecA | dBG GBc |"
     },
     {
       "label": "",
-      "abc": "AEA ecA | dBG GBc | dBf fed | cAF ECE |"
+      "abc": "dBf fed | cAF ECE | AEA def | (e<a)c (B<d)G |"
     },
     {
       "label": "",
-      "abc": "AEA def | (e<a)c (B<d)G | ABA A2 | e |"
+      "abc": "ABA A2 e | cAF ECE | AEA ecA | dBG GBc |"
     },
     {
       "label": "",
-      "abc": "cAF ECE | AEA ecA | dBG GBc | dBf fed |"
+      "abc": "dBf fed | cAF ECE | AEA def | (e<a)c (B<d)G |"
     },
     {
       "label": "",
-      "abc": "cAF ECE | AEA def | (e<a)c (B<d)G | ABA A2 |"
+      "abc": "ABA A2 |"
     }
   ]
 };

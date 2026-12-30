@@ -19,14 +19,14 @@ export default {
     "credit": "O'Neill《The Music of Ireland》（1903）第 10 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
     "keyLabel": "G 大调",
     "level": "入门",
-    "why": "一首慢板，G 大调，3/4 拍，音域 D4–G5。反复没有用反复记号，每一遍都写在谱上。",
+    "why": "一首慢板，G 大调，3/4 拍，音域 D4–F#5。反复没有用反复记号，每一遍都写在谱上。",
     "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
   },
   "en": {
     "credit": "O'Neill, The Music of Ireland (1903), no. 10. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
     "keyLabel": "G major",
     "level": "Beginner",
-    "why": "An air in G major, 3/4, spanning D4–G5. Repeats are written out, so each pass is on the page.",
+    "why": "An air in G major, 3/4, spanning D4–F#5. Repeats are written out, so each pass is on the page.",
     "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
   },
   "lines": [
@@ -48,39 +48,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2z2 | Bc | .d2 .e2 .d2 | .B2 .A2 .B2 |"
+      "abc": "G2z2 Bc | .d2 .e2 .d2 | .B2 .A2 .B2 | .c2 .B2 .c2 |"
     },
     {
       "label": "",
-      "abc": ".c2 .B2 .c2 | (A2 B2 c2) | d2 e2 d2 | {c}B2 G2 B2 |"
+      "abc": "(A2 B2 c2) | d2 e2 d2 | {c}B2 G2 B2 | A4 F2 |"
     },
     {
       "label": "B",
-      "abc": "A4 F2 | D4 B-c | d2 e2 d2 | B2 A2 B2 |"
+      "abc": "D4 B-c | d2 e2 d2 | B2 A2 B2 | {d}(c2 B2 c2) |"
     },
     {
       "label": "",
-      "abc": "{d}(c2 B2 c2) | A2 B2 c2 | {g}f2 e2 d2 | ~c2 A2 F2 |"
+      "abc": "A2 B2 c2 | {g}f2 e2 d2 | ~c2 A2 F2 | G6 |"
     },
     {
       "label": "",
-      "abc": "G6 | G2z2 | Bc | .d2 .e2 .d2 |"
+      "abc": "G2z2 Bc | .d2 .e2 .d2 | .B2 .A2 .B2 | .c2 .B2 .c2 |"
     },
     {
       "label": "",
-      "abc": ".B2 .A2 .B2 | .c2 .B2 .c2 | (A2 B2 c2) | d2 e2 d2 |"
+      "abc": "(A2 B2 c2) | d2 e2 d2 | {c}B2 G2 B2 | A4 F2 |"
     },
     {
       "label": "",
-      "abc": "{c}B2 G2 B2 | A4 F2 | D4 B-c | d2 e2 d2 |"
+      "abc": "D4 B-c | d2 e2 d2 | B2 A2 B2 | {d}(c2 B2 c2) |"
     },
     {
       "label": "",
-      "abc": "B2 A2 B2 | {d}(c2 B2 c2) | A2 B2 c2 | {g}f2 e2 d2 |"
+      "abc": "A2 B2 c2 | {g}f2 e2 d2 | ~c2 A2 F2 | G6 |"
     },
     {
       "label": "",
-      "abc": "~c2 A2 F2 | G6 | G2z2 |"
+      "abc": "G2z2 Bc |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | D2 G {A}GFG | ABc d2e |"
+      "abc": "G3 G2 D | D2 G {A}GFG | ABc d2e | =fef ded |"
     },
     {
       "label": "",
-      "abc": "=fef ded | cAG F2D | DGG {A}GFG | ABc d2e |"
+      "abc": "cAG F2D | DGG {A}GFG | ABc d2e | =fed cA^F |"
     },
     {
       "label": "B",
-      "abc": "=fed cA^F | G3 G2 | d | {a}gfg def |"
+      "abc": "G3 G2 d | {a}gfg def | gfg a2g | =fef ded |"
     },
     {
       "label": "",
-      "abc": "gfg a2g | =fef ded | cAG F2d | {a}gfg def |"
+      "abc": "cAG F2d | {a}gfg def | gfg a2g | =fed cA^F |"
     },
     {
       "label": "",
-      "abc": "gfg a2g | =fed cA^F | G3 G2 | d |"
+      "abc": "G3 G2 d | {a}gfg def | gfg a2g | =fef ded |"
     },
     {
       "label": "",
-      "abc": "{a}gfg def | gfg a2g | =fef ded | cAG F2d |"
+      "abc": "cAG F2d | {a}gfg def | gfg a2g | =fed cA^F |"
     },
     {
       "label": "",
-      "abc": "{a}gfg def | gfg a2g | =fed cA^F | G3 G2 |"
+      "abc": "G3 G2 d |"
     }
   ]
 };

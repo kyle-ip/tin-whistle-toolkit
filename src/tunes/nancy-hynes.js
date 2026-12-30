@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ded d2 | G | A3 cAG | A2d cAG |"
+      "abc": "ded d2 G | A3 cAG | A2d cAG | F2D DED |"
     },
     {
       "label": "",
-      "abc": "F2D DED | FAF GED | A3 cAG | A2G Ade |"
+      "abc": "FAF GED | A3 cAG | A2G Ade | fed ecA |"
     },
     {
       "label": "",
-      "abc": "fed ecA | ded d2 | (d/e/) | fgf fed |"
+      "abc": "ded d2 (d/e/) | fgf fed | efe edc | ded dcd |"
     },
     {
       "label": "",
-      "abc": "efe edc | ded dcd | ecA A2 (a/g/) | fgf fed |"
-    },
-    {
-      "label": "",
-      "abc": "efe edc | faf gec | ded d2 | (d/e/) |"
+      "abc": "ecA A2 (a/g/) | fgf fed | efe edc | faf gec |"
     },
     {
       "label": "B",
-      "abc": "fgf fed | efe edc | ded dcd | ecA A2 (a/g/) |"
+      "abc": "ded d2 (d/e/) | fgf fed | efe edc | ded dcd |"
     },
     {
       "label": "",
-      "abc": "f2d edc | ded cAG | A2d cAG | Add d2 |"
+      "abc": "ecA A2 (a/g/) | f2d edc | ded cAG | A2d cAG |"
     },
     {
       "label": "",
-      "abc": "(3A/B/c/ | ded cdc | BAB cAG | F2D DED |"
+      "abc": "Add d2 (3A/B/c/ | ded cdc | BAB cAG | F2D DED |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "ded d2 | (3A/B/c/ | ded cdc | BAB cAG |"
+      "abc": "ded d2 (3A/B/c/ | ded cdc | BAB cAG | F2D DED |"
     },
     {
       "label": "",
-      "abc": "F2D DED | FAF GED | A3 cAG | A2G Ade |"
+      "abc": "FAF GED | A3 cAG | A2G Ade | f2d ecA |"
     },
     {
       "label": "",
-      "abc": "f2d ecA | ded d2 |"
+      "abc": "ded d2 (3A/B/c/ |"
     }
   ]
 };

@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G/2A/2BG AGE G2 | D/2E/2 | G/2A/2BG AGE EDE | G/2A/2BG AGE c2 e |"
+      "abc": "G/2A/2BG AGE G2 D/2E/2 | G/2A/2BG AGE EDE | G/2A/2BG AGE c2 e | dBG AGE EDE |"
     },
     {
       "label": "B",
-      "abc": "dBG AGE EDE | G/2A/2BG AGE G2 | e | dBG GAG e/2f/2ge |"
+      "abc": "G/2A/2BG AGE G2 e | dBG GAG e/2f/2ge | dBG GAG A2 e | dBG GAG e/2f/2ge |"
     },
     {
       "label": "",
-      "abc": "dBG GAG A2 e | dBG GAG e/2f/2ge | dBG AGE G2 e | dBG GAG e/2f/2ge |"
+      "abc": "dBG AGE G2 e | dBG GAG e/2f/2ge | dBG GBG A2 e | dBG gBB AGE |"
     },
     {
       "label": "",
-      "abc": "dBG GBG A2 e | dBG gBB AGE | G/2A/2BG AGE G2 |"
+      "abc": "G/2A/2BG AGE G2 e |"
     }
   ]
 };

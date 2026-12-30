@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "e3 d2 | A | (d>ed) (f>gf) | e>de d2 d |"
+      "abc": "e3 d2 A | (d>ed) (f>gf) | e>de d2 d | f>ef dfa |"
     },
     {
       "label": "",
-      "abc": "f>ef dfa | b3 a2 (b/c'/) | d'>c'b (ad')f | e>de fdB |"
+      "abc": "b3 a2 (b/c'/) | d'>c'b (ad')f | e>de fdB | A>BA Adf |"
     },
     {
       "label": "B",
-      "abc": "A>BA Adf | e3 d2 | a | afd dd'c' |"
+      "abc": "e3 d2 a | afd dd'c' | baf a2a | f>ed dcd |"
     },
     {
       "label": "",
-      "abc": "baf a2a | f>ed dcd | e3-e2 a | afd dd'c' |"
+      "abc": "e3-e2 a | afd dd'c' | baf a2A | A>BA Adf |"
     },
     {
       "label": "",
-      "abc": "baf a2A | A>BA Adf | e3 d2 | a |"
+      "abc": "e3 d2 a | afd dd'c' | baf a2a | f>ed dcd |"
     },
     {
       "label": "",
-      "abc": "afd dd'c' | baf a2a | f>ed dcd | e3-e2 a |"
+      "abc": "e3-e2 a | afd dd'c' | baf a2A | A>BA Adf |"
     },
     {
       "label": "",
-      "abc": "afd dd'c' | baf a2A | A>BA Adf | e3 d2 |"
+      "abc": "e3 d2 a |"
     }
   ]
 };

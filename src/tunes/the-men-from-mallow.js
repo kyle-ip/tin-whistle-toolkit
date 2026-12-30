@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 DD D2 | (AG) | F2 (EF) D2 (3ABc | d2 (=cB) ABcG |"
+      "abc": "D2 DD D2 (AG) | F2 (EF) D2 (3ABc | d2 (=cB) ABcG | E2 (DE) =C2 (C=F) |"
     },
     {
       "label": "",
-      "abc": "E2 (DE) =C2 (C=F) | EDEF G2 (AG) | F2 (EF) D2 (3ABc | d2 (=cB) ABcG |"
+      "abc": "EDEF G2 (AG) | F2 (EF) D2 (3ABc | d2 (=cB) ABcG | FDFA GECE |"
     },
     {
       "label": "B",
-      "abc": "FDFA GECE | D2 DD D2 | (3ABc | d2 (cd) AFDA |"
+      "abc": "D2 DD D2 (3ABc | d2 (cd) AFDA | d2 (cd) A2 (AB) | =cBcA GECE |"
     },
     {
       "label": "",
-      "abc": "d2 (cd) A2 (AB) | =cBcA GECE | =cBcA G2 (3ABc | d2 (cd) AFDA |"
+      "abc": "=cBcA G2 (3ABc | d2 (cd) AFDA | d2 (cd) ABcG | FDFA GECE |"
     },
     {
       "label": "",
-      "abc": "d2 (cd) ABcG | FDFA GECE | D2 DD D2 (3ABc | d2 (cd) AFDA |"
+      "abc": "D2 DD D2 (3ABc | d2 (cd) AFDA | d2 (cd) A2 (AB) | =cBcA GECE |"
     },
     {
       "label": "",
-      "abc": "d2 (cd) A2 (AB) | =cBcA GECE | =cBcA G2 (3ABc | dcBd cBAc |"
+      "abc": "=cBcA G2 (3ABc | dcBd cBAc | BAGB A2 D2 | FDFA GECE |"
     },
     {
       "label": "",
-      "abc": "BAGB A2 D2 | FDFA GECE | D2 DD D2 |"
+      "abc": "D2 DD D2 (3ABc |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EF)G(E FDD) | G | (3(FED) (FG) A2(AB) | cAd(B cAG)c |"
+      "abc": "EF)G(E FDD) G | (3(FED) (FG) A2(AB) | cAd(B cAG)c | Add(c d2)de |"
     },
     {
       "label": "",
-      "abc": "Add(c d2)de | fd(ec dc)AG | F(EFG) A2(AB) | cAd(B cAG)c |"
+      "abc": "fd(ec dc)AG | F(EFG) A2(AB) | cAd(B cAG)c | Add(c A2)A(G |"
     },
     {
       "label": "B",
-      "abc": "Add(c A2)A(G | EF)G(E FDD) | g | fde(g fd)ec |"
+      "abc": "EF)G(E FDD) g | fde(g fd)ec | Add(c Add)g | fde(g f)dec |"
     },
     {
       "label": "",
-      "abc": "Add(c Add)g | fde(g f)dec | ABcd e2(fg) | agf(a gf)eg |"
+      "abc": "ABcd e2(fg) | agf(a gf)eg | fde(d cA)Gc | Add(c A2)A(G |"
     },
     {
       "label": "",
-      "abc": "fde(d cA)Gc | Add(c A2)A(G | EF)G(E FDD) | g |"
+      "abc": "EF)G(E FDD) g | fde(g fd)ec | Add(c Add)g | fde(g f)dec |"
     },
     {
       "label": "",
-      "abc": "fde(g fd)ec | Add(c Add)g | fde(g f)dec | ABcd e2(fg) |"
+      "abc": "ABcd e2(fg) | agf(a gf)eg | fde(d cA)Gc | Add(c A2)A(G |"
     },
     {
       "label": "",
-      "abc": "agf(a gf)eg | fde(d cA)Gc | Add(c A2)A(G | EF)G(E FDD) |"
+      "abc": "EF)G(E FDD) g |"
     }
   ]
 };

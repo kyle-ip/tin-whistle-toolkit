@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B)GG G2 | E | DEF GB(G | A)EF G2E |"
+      "abc": "B)GG G2 E | DEF GB(G | A)EF G2E | DGA GB(c |"
     },
     {
       "label": "",
-      "abc": "DGA GB(c | d)ec (Bc)d | (e/f/g)(e d)Bd | cBA BGE |"
+      "abc": "d)ec (Bc)d | (e/f/g)(e d)Bd | cBA BGE | DcB AG(A |"
     },
     {
       "label": "",
-      "abc": "DcB AG(A | B)GG G2 | B | dBd gd(B |"
+      "abc": "B)GG G2 B | dBd gd(B | c)AG (FG)A | dBd gdB |"
     },
     {
       "label": "",
-      "abc": "c)AG (FG)A | dBd gdB | d(ef) g2f | (e/f/g)(e d)BG |"
+      "abc": "d(ef) g2f | (e/f/g)(e d)BG | cBA BGE | DcB AG(A |"
     },
     {
       "label": "",
-      "abc": "cBA BGE | DcB AG(A | B)GG G2 | B |"
+      "abc": "B)GG G2 B | dBd gd(B | c)AG (FG)A | dBd gdB |"
     },
     {
       "label": "",
-      "abc": "dBd gd(B | c)AG (FG)A | dBd gdB | d(ef) g2f |"
-    },
-    {
-      "label": "",
-      "abc": "(e/f/g)(e d)BG | cBA BGE | DcB AG(A | B)GG G2 |"
+      "abc": "d(ef) g2f | (e/f/g)(e d)BG | cBA BGE | DcB AG(A |"
     },
     {
       "label": "B",
-      "abc": "E | DGB cd(e | d)g(e d)BG | c(e/f/g) dBG |"
+      "abc": "B)GG G2 E | DGB cd(e | d)g(e d)BG | c(e/f/g) dBG |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B)GG G2 | E | DGB cd(e | d)g(e d)BG |"
+      "abc": "B)GG G2 E | DGB cd(e | d)g(e d)BG | c(e/f/g) dBG |"
     },
     {
       "label": "",
-      "abc": "c(e/f/g) dBG | EFG A2d | gfe afd | (e/f/g)(e d)BG |"
+      "abc": "EFG A2d | gfe afd | (e/f/g)(e d)BG | EcB AG(A |"
     },
     {
       "label": "",
-      "abc": "EcB AG(A | B)GG G2 | c | BAG AF(D |"
+      "abc": "B)GG G2 c | BAG AF(D | G)DC (B,A,)G, | G,GF GDB, |"
     },
     {
       "label": "",
-      "abc": "G)DC (B,A,)G, | G,GF GDB, | A,AA (A2a) | bgb af(a |"
+      "abc": "A,AA (A2a) | bgb af(a | g)fe (dB)G | EcB AG(A |"
     },
     {
       "label": "",
-      "abc": "g)fe (dB)G | EcB AG(A | B)GG G2 | c |"
+      "abc": "B)GG G2 c | BAG AF(D | G)DC (B,A,)G, | G,GF GDB, |"
     },
     {
       "label": "",
-      "abc": "BAG AF(D | G)DC (B,A,)G, | G,GF GDB, | A,AA (A2a) |"
+      "abc": "A,AA (A2a) | bgb af(a | g)fe (dB)G | EcB AG(A |"
     },
     {
       "label": "",
-      "abc": "bgb af(a | g)fe (dB)G | EcB AG(A | B)GG G2 |"
+      "abc": "B)GG G2 c |"
     }
   ]
 };

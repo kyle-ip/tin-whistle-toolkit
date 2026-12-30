@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GAG G2 | (d/c/) | B2d dBd | ece dBG |"
+      "abc": "GAG G2 (d/c/) | B2d dBd | ece dBG | Bcd de=f |"
     },
     {
       "label": "",
-      "abc": "Bcd de=f | AFA ABc | B2d dBd | ece dBG |"
+      "abc": "AFA ABc | B2d dBd | ece dBG | BdB cAF |"
     },
     {
       "label": "B",
-      "abc": "BdB cAF | GAG G2 | d | geg fdf |"
+      "abc": "GAG G2 d | geg fdf | ece dBG | geg fdf |"
     },
     {
       "label": "",
-      "abc": "ece dBG | geg fdf | ece d2d | geg fdf |"
+      "abc": "ece d2d | geg fdf | ece dBG | BdB cAF |"
     },
     {
       "label": "",
-      "abc": "ece dBG | BdB cAF | GAG G2 | d |"
+      "abc": "GAG G2 d | geg fdf | ece dBG | geg fdf |"
     },
     {
       "label": "",
-      "abc": "geg fdf | ece dBG | geg fdf | ece d2d |"
+      "abc": "ece d2d | geg fdf | ece dBG | BdB cAF |"
     },
     {
       "label": "",
-      "abc": "geg fdf | ece dBG | BdB cAF | GAG G2 |"
+      "abc": "GAG G2 d |"
     }
   ]
 };

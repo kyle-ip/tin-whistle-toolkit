@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | (G/A/) | BdB cAc | (B<G)G G2A |"
+      "abc": "BGG G2 (G/A/) | BdB cAc | (B<G)G G2A | BdB caB |"
     },
     {
       "label": "",
-      "abc": "BdB caB | (A<F)F F2A | B>AB cBc | d2g gfe |"
+      "abc": "(A<F)F F2A | B>AB cBc | d2g gfe | d>cB (A/B/c)A |"
     },
     {
       "label": "B",
-      "abc": "d>cB (A/B/c)A | BGG G2 | A | Bdg fdB |"
+      "abc": "BGG G2 A | Bdg fdB | fdB fdB | Acf cAF |"
     },
     {
       "label": "",
-      "abc": "fdB fdB | Acf cAF | cAF cAF | Bdg fdB |"
+      "abc": "cAF cAF | Bdg fdB | bag fdB | (c/d/e)c (A/B/c)A |"
     },
     {
       "label": "",
-      "abc": "bag fdB | (c/d/e)c (A/B/c)A | BGG G2 | A |"
+      "abc": "BGG G2 A | Bdg fdB | fdB fdB | Acf cAF |"
     },
     {
       "label": "",
-      "abc": "Bdg fdB | fdB fdB | Acf cAF | cAF cAF |"
+      "abc": "cAF cAF | Bdg fdB | bag fdB | (c/d/e)c (A/B/c)A |"
     },
     {
       "label": "",
-      "abc": "Bdg fdB | bag fdB | (c/d/e)c (A/B/c)A | BGG G2 |"
+      "abc": "BGG G2 A |"
     }
   ]
 };

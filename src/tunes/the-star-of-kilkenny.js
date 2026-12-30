@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "({a}g)efd e2 | d | BcAF G2GA | B2Ac Beed |"
+      "abc": "({a}g)efd e2 (ef) | d | BcAF G2GA | B2Ac Beed |"
     },
     {
       "label": "",
@@ -48,7 +48,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "BcAF G2ef | ({a}g)efd e2 | (ef) | ((3g/a/g/f)ga gdBd |"
+      "abc": "BcAF G2ef | ({a}g)efd e2 (ef) | ((3g/a/g/f)ga gdBd | gefd Beef |"
+    },
+    {
+      "label": "",
+      "abc": "((3g/a/g/f)ga bgaf | gefd Beef | ((3g/a/g/f)ga gdBd | gefd Beef |"
+    },
+    {
+      "label": "",
+      "abc": "gfga bgaf | gefd Be e | (ef) | ((3g/a/g/f)ga gdBd |"
     },
     {
       "label": "",
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "gefd Beef | gfga bgaf | gefd Be e | (ef) |"
-    },
-    {
-      "label": "",
-      "abc": "((3g/a/g/f)ga gdBd | gefd Beef | ((3g/a/g/f)ga bgaf | gefd Beef |"
-    },
-    {
-      "label": "",
-      "abc": "((3g/a/g/f)ga gdBd | gefd Beef | gfga bgaf | gefd Be e |"
+      "abc": "gefd Beef | gfga bgaf | gefd Be e |"
     }
   ]
 };

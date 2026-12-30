@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "B2 T(A2 {GA}G2) | d^f | g2 dB G3 B | (F<D) (CD) F3 ^f |"
+      "abc": "B2 T(A2 {GA}G2) d^f | g2 dB G3 B | (F<D) (CD) F3 ^f | g2 G2 G2(=FG/A/) |"
     },
     {
       "label": "",
-      "abc": "g2 G2 G2(=FG/A/) | B>ABc d3 d | {d}e2 ({e}dc) {c}d2 ({d}cB) | ({d}cB) (AG) F3 B |"
+      "abc": "B>ABc d3 d | {d}e2 ({e}dc) {c}d2 ({d}cB) | ({d}cB) (AG) F3 B | G>ABc d>edc |"
     },
     {
       "label": "",
-      "abc": "G>ABc d>edc | B2 T(A2 {GA}G2) |"
+      "abc": "B2 T(A2 {GA}G2) d^f |"
     }
   ]
 };

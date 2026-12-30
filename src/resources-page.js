@@ -1,6 +1,10 @@
 import { WhistleI18n } from "./i18n.js";
 import { RESOURCE_SECTIONS } from "./resources.js";
 
+function siteUrl(path) {
+  return (import.meta.env.BASE_URL || "/") + path;
+}
+
 function lang() {
   return WhistleI18n.get();
 }
@@ -63,11 +67,11 @@ function render() {
   header.innerHTML =
     '<div class="toolbar-top">' +
       '<div class="brand">' +
-        '<a class="wordmark" id="resources-home" href="index.html"></a>' +
+        '<a class="wordmark" id="resources-home" href="' + siteUrl("index.html") + '"></a>' +
         '<p class="brand-sub" id="resources-brand-sub"></p>' +
       "</div>" +
       '<div class="end-actions">' +
-        '<a class="ghost" id="resources-tunes" href="index.html#library"></a>' +
+        '<a class="ghost" id="resources-tunes" href="' + siteUrl("index.html") + '#library"></a>' +
       "</div>" +
     "</div>";
   root.appendChild(header);

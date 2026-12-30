@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "df)ed cAA | G | AGA(B cAG)B | Ad(de fde)c |"
+      "abc": "df)ed cAA G | AGA(B cAG)B | Ad(de fde)c | (3AAA (AB) cAG(c |"
     },
     {
       "label": "",
-      "abc": "(3AAA (AB) cAG(c | df)e(d cAG)B | AD (3DDD (cAG)(B | Add)e f2(fg) |"
+      "abc": "df)e(d cAG)B | AD (3DDD (cAG)(B | Add)e f2(fg) | (3(agf) (3(gfe) fde(c |"
     },
     {
       "label": "B",
-      "abc": "(3(agf) (3(gfe) fde(c | df)ed cAA | f | g2(ge) c(3c/d/c/ B/c/(e |"
+      "abc": "df)ed cAA f | g2(ge) c(3c/d/c/ B/c/(e | g2)(ge) d(3d/e/d/ c/d/e | f2(fd) e2(ec) |"
     },
     {
       "label": "",
-      "abc": "g2)(ge) d(3d/e/d/ c/d/e | f2(fd) e2(ec) | dfe(d cA)Af | g2(ge) a2(af) |"
+      "abc": "dfe(d cA)Af | g2(ge) a2(af) | g(fge) a(bag) | f2(fd) efe(c |"
     },
     {
       "label": "",
-      "abc": "g(fge) a(bag) | f2(fd) efe(c | df)ed cAA | f |"
+      "abc": "df)ed cAA f | g2(ge) c(3c/d/c/ B/c/(e | g2)(ge) d(3d/e/d/ c/d/e | f2(fd) e2(ec) |"
     },
     {
       "label": "",
-      "abc": "g2(ge) c(3c/d/c/ B/c/(e | g2)(ge) d(3d/e/d/ c/d/e | f2(fd) e2(ec) | dfe(d cA)Af |"
+      "abc": "dfe(d cA)Af | g2(ge) a2(af) | g(fge) a(bag) | f2(fd) efe(c |"
     },
     {
       "label": "",
-      "abc": "g2(ge) a2(af) | g(fge) a(bag) | f2(fd) efe(c | df)ed cAA |"
+      "abc": "df)ed cAA f |"
     }
   ]
 };

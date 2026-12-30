@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G6 | (GA) | .B.c.d.=e f2 (ef) | g2 d2 c2 (Bc) |"
+      "abc": "G6 (GA) | .B.c.d.=e f2 (ef) | g2 d2 c2 (Bc) | d2 c2 (.d.=e.f.d) |"
     },
     {
       "label": "",
-      "abc": "d2 c2 (.d.=e.f.d) | g6 (g=e) | (f2 g2) (d2 {ed}cB) | (c2 d2) (F2 GA) |"
+      "abc": "g6 (g=e) | (f2 g2) (d2 {ed}cB) | (c2 d2) (F2 GA) | (BGcB) (.G2 .G2) |"
     },
     {
       "label": "",
-      "abc": "(BGcB) (.G2 .G2) | G6 |"
+      "abc": "G6 (GA) |"
     }
   ]
 };

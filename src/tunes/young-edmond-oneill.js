@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>DB,>D G,2 | D2 | (3GAB D2 G>FE>D | E2 e e A>G |"
+      "abc": "G>DB,>D G,2 D2 | (3GAB D2 G>FE>D | E2 e2 e2 A>G | (3FGA A,2 F>EB,>C |"
     },
     {
       "label": "",
-      "abc": "(3FGA A,2 F>EB,>C | D2 d d D2 | (3GAB D2 G>FE>D | Ee d c |"
+      "abc": "D2 d2 d2 D2 | (3GAB D2 G>FE>D | E2 e2 d2 c2 | (3Bge (3dBG (3DCB, |"
     },
     {
       "label": "B",
-      "abc": "(3Bge (3dBG (3DCB, | G,2 G2 G2 | (3DEF | G2 F<G G2 F<G |"
+      "abc": "G,2 G2 G2 (3DEF | G2 F<G G2 F<G | G>FG>e d>BA>^G | A>Bc>d e>bg>e |"
     },
     {
       "label": "",
-      "abc": "G>FG>e d>BA>^G | A>Bc>d e>bg>e | d>^df>e d>^c=c>A | G2 F<G G2 F<G |"
+      "abc": "d>^df>e d>^c=c>A | G2 F<G G2 F<G | G>FG>e d>BA>^G | A>Bc>d (3fed (3cBA |"
     },
     {
       "label": "",
-      "abc": "G>FG>e d>BA>^G | A>Bc>d (3fed (3cBA | G>DB,>D G,2 | D2 |"
+      "abc": "G>DB,>D G,2 D2 | (3GAB D2 G>FE>D | E2 e2 e2 A>G | (3FGA A,2 F>EB,>C |"
     },
     {
       "label": "",
-      "abc": "(3GAB D2 G>FE>D | E2 e e A>G | (3FGA A,2 F>EB,>C | D2 d d D2 |"
+      "abc": "D2 d2 d2 D2 | (3GAB D2 G>FE>D | E2 e2 d2 c2 | (3Bge (3dBG (3DCB, |"
     },
     {
       "label": "",
-      "abc": "(3GAB D2 G>FE>D | Ee d c | (3Bge (3dBG (3DCB, | G,2 G2 G2 |"
+      "abc": "G,2 G2 G2 |"
     }
   ]
 };

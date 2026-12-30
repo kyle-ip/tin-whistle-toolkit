@@ -32,11 +32,15 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "G>G (AB/2c/2) dB | c>d (ec) (dB) | G2 (AB/2c/2) (BA) | G4 z2 Hx |"
+      "abc": "G>G (AB/2c/2) dB | c>d (ec) (dB) | G2 (AB/2c/2) (BA) | G4 z2 |"
     },
     {
-      "label": "",
+      "label": "B",
       "abc": "g>g (fefg) | (f>g) (fe) (ed) | (dc) (BA) (Bd) | (e>f) (gb/2a/2) g2 |"
+    },
+    {
+      "label": "A",
+      "abc": "G>G (AB/2c/2) dB | c>d (ec) (dB) | G2 (AB/2c/2) (BA) | G4 z2 |"
     }
   ]
 };

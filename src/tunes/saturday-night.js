@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | (G/B/) | de=f edB | AGG G2B |"
+      "abc": "AGG G2 (G/B/) | de=f edB | AGG G2B | def gag |"
     },
     {
       "label": "",
-      "abc": "def gag | =fdB c2B/c/ | def gag | =fdB c2(B/c/) |"
+      "abc": "=fdB c2B/c/ | def gag | =fdB c2(B/c/) | de=f edB |"
     },
     {
       "label": "B",
-      "abc": "de=f edB | AGG G2 | B | BGB gag |"
+      "abc": "AGG G2 B | BGB gag | =fdB c2(B/c/) | de=f edB |"
     },
     {
       "label": "",
-      "abc": "=fdB c2(B/c/) | de=f edB | BAG A2(B/c/) | def gag |"
+      "abc": "BAG A2(B/c/) | def gag | =fdB c2(B/c/) | de=f edB |"
     },
     {
       "label": "",
-      "abc": "=fdB c2(B/c/) | de=f edB | AGG G2 | B |"
+      "abc": "AGG G2 B | BGB gag | =fdB c2(B/c/) | de=f edB |"
     },
     {
       "label": "",
-      "abc": "BGB gag | =fdB c2(B/c/) | de=f edB | BAG A2(B/c/) |"
+      "abc": "BAG A2(B/c/) | def gag | =fdB c2(B/c/) | de=f edB |"
     },
     {
       "label": "",
-      "abc": "def gag | =fdB c2(B/c/) | de=f edB | AGG G2 |"
+      "abc": "AGG G2 B |"
     }
   ]
 };

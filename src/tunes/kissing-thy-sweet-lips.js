@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D4 z2 | (3ABc | d3 c B>A (B/2c/2d) | e2 f2 A2 (A/2B/2c) |"
+      "abc": "D4 z2 (3ABc | d3 c B>A (B/2c/2d) | e2 f2 A2 (A/2B/2c) | d3 c A2 G2 |"
     },
     {
       "label": "",
-      "abc": "d3 c A2 G2 | A2 Bc Hd2 (d>A G/2F/2E/2D/2 C/2D/2E/2F/2 G/2F/2E/2F/2 G/2A/2B/2c/2) d2 | B3 A A3 G | F3 D B,2 DE |"
+      "abc": "A2 Bc Hd2 (d>A G/2F/2E/2D/2 C/2D/2E/2F/2 G/2F/2E/2F/2 G/2A/2B/2c/2) d2 | B3 A A3 G | F3 D B,2 DE | F2 AG F2 {F}E>D |"
     },
     {
       "label": "",
-      "abc": "F2 AG F2 {F}E>D | D4 z2 |"
+      "abc": "D4 z2 (3ABc |"
     }
   ]
 };

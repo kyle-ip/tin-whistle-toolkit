@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 B G2 | D | GAB Bcd | d2 c ABc |"
+      "abc": "G2 B G2 D | GAB Bcd | d2 c ABc | dBG dBG |"
     },
     {
       "label": "",
-      "abc": "dBG dBG | AFD DEF | GAB Bcd | d2 c ABc |"
+      "abc": "AFD DEF | GAB Bcd | d2 c ABc | dBG cAF |"
     },
     {
       "label": "",
-      "abc": "dBG cAF | G2 B G2 | B | ABA A2 d |"
+      "abc": "G2 B G2 B | ABA A2 d | c2 e dcd | e2 c ABA |"
     },
     {
       "label": "",
-      "abc": "c2 e dcd | e2 c ABA | FBA GFG | A2 d c2 e |"
-    },
-    {
-      "label": "",
-      "abc": "dfe dcB | BAF AGE | E3 D2 | B |"
+      "abc": "FBA GFG | A2 d c2 e | dfe dcB | BAF AGE |"
     },
     {
       "label": "B",
-      "abc": "ABA A2 d | c2 e dcd | e2 c ABA | FBA GFG |"
+      "abc": "E3 D2 B | ABA A2 d | c2 e dcd | e2 c ABA |"
     },
     {
       "label": "",
-      "abc": "A2 d c2 e | dfe dcB | BAF AGE | E3 D2 |"
+      "abc": "FBA GFG | A2 d c2 e | dfe dcB | BAF AGE |"
     },
     {
       "label": "",
-      "abc": "(G/F/) | E2 E GBd | g3 gfe | dcB AGF |"
+      "abc": "E3 D2 (G/F/) | E2 E GBd | g3 gfe | dcB AGF |"
     },
     {
       "label": "",

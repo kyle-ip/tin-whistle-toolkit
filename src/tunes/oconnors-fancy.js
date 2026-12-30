@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2D2D2 | A>G | F>AD>D D>FE>D | C>DE>F G2F>E |"
+      "abc": "F2D2D2 A>G | F>AD>D D>FE>D | C>DE>F G2F>E | F>AB>c d>AB>G |"
     },
     {
       "label": "",
-      "abc": "F>AB>c d>AB>G | F2E2E2A>G | F>AD>D D>FE>D | C>DE>F G2F>E |"
+      "abc": "F2E2E2A>G | F>AD>D D>FE>D | C>DE>F G2F>E | F>AB>c d>AB>G |"
     },
     {
       "label": "B",
-      "abc": "F>AB>c d>AB>G | F2D2D2 | c2 | d>AF>A d>fe>d |"
+      "abc": "F2D2D2 c2 | d>AF>A d>fe>d | e>dc>d e>fg>e | f>de>c d>fe>d |"
     },
     {
       "label": "",
-      "abc": "e>dc>d e>fg>e | f>de>c d>fe>d | c2A2A2 d>c | B>AG>A d>fe>d |"
+      "abc": "c2A2A2 d>c | B>AG>A d>fe>d | e>dc>A B>AG>F | G>AB>c d>AB>G |"
     },
     {
       "label": "",
-      "abc": "e>dc>A B>AG>F | G>AB>c d>AB>G | F2D2D2 | c2 |"
+      "abc": "F2D2D2 c2 | d>AF>A d>fe>d | e>dc>d e>fg>e | f>de>c d>fe>d |"
     },
     {
       "label": "",
-      "abc": "d>AF>A d>fe>d | e>dc>d e>fg>e | f>de>c d>fe>d | c2A2A2 d>c |"
+      "abc": "c2A2A2 d>c | B>AG>A d>fe>d | e>dc>A B>AG>F | G>AB>c d>AB>G |"
     },
     {
       "label": "",
-      "abc": "B>AG>A d>fe>d | e>dc>A B>AG>F | G>AB>c d>AB>G | F2D2D2 |"
+      "abc": "F2D2D2 c2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(AF)(dF) FEE | d | cAeA E(AcA) | c(Bce) f(edc) |"
+      "abc": "(AF)(dF) FEE d | cAeA E(AcA) | c(Bce) f(edc) | dBfB (GA)Bc |"
     },
     {
       "label": "",
-      "abc": "dBfB (GA)Bc | d(cdf) gfed | cAEA cAeA | c(Bce) f(efg) |"
+      "abc": "d(cdf) gfed | cAEA cAeA | c(Bce) f(efg) | agf(e fe)d(c |"
     },
     {
       "label": "B",
-      "abc": "agf(e fe)d(c | df)e(d cA) A | d | cBA(c BAF)A |"
+      "abc": "df)e(d cA) A d | cBA(c BAF)A | d((3F/G/F/F2 A)FDd | cBA(c BA)FA |"
     },
     {
       "label": "",
-      "abc": "d((3F/G/F/F2 A)FDd | cBA(c BA)FA | B(EEF) =GABd | cBA(c BA)FA |"
+      "abc": "B(EEF) =GABd | cBA(c BA)FA | DFAB A(Bde) | f(edc) Bc (3(dcB) |"
     },
     {
       "label": "",
-      "abc": "DFAB A(Bde) | f(edc) Bc (3(dcB) | (AF)(dF) FEE | d |"
+      "abc": "(AF)(dF) FEE d | cAEA e(Ace) | fga(f ed)ce | d(BGB) f(Bde) |"
     },
     {
       "label": "",
-      "abc": "cAEA e(Ace) | fga(f ed)ce | d(BGB) f(Bde) | f(efg) afed |"
+      "abc": "f(efg) afed | cA (3AAA eA (3AAA | fAa(A cd)ea | f(ede) fg (3(agf) |"
     },
     {
       "label": "",
-      "abc": "cA (3AAA eA (3AAA | fAa(A cd)ea | f(ede) fg (3(agf) | (ec)dB cA A |"
+      "abc": "(ec)dB cA A |"
     }
   ]
 };

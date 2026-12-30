@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEF^D E2 E | B | GEEF GAB^c | dedA F2 DF |"
+      "abc": "GEF^D E2 E B | GEEF GAB^c | dedA F2 DF | GEEF GABe |"
     },
     {
       "label": "B",
-      "abc": "GEEF GABe | GEF^D E2 E | B | efeB efeB |"
+      "abc": "GEF^D E2 E B | efeB efeB | dedA F2 Dd | efeB efeB |"
     },
     {
       "label": "",
-      "abc": "dedA F2 Dd | efeB efeB | efgf {f}e2 dc | defd ecdc |"
+      "abc": "efgf {f}e2 dc | defd ecdc | AFdA F2 DF | GEBE GABe |"
     },
     {
       "label": "",
-      "abc": "AFdA F2 DF | GEBE GABe | GEF^D E2 E |"
+      "abc": "GEF^D E2 E |"
     }
   ]
 };

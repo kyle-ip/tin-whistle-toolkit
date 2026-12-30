@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFD D2 | d/B/ | AFD DFD | AFD D2d/B/ |"
+      "abc": "AFD D2 d/B/ | AFD DFD | AFD D2d/B/ | AFD DFD |"
     },
     {
       "label": "",
-      "abc": "AFD DFD | GEE E2 d/B/ | AFD DFD | AFA d2e |"
+      "abc": "GEE E2 d/B/ | AFD DFD | AFA d2e | fed BdB |"
     },
     {
       "label": "B",
-      "abc": "fed BdB | AFD D2 | f/g/ | afd dfd |"
+      "abc": "AFD D2 f/g/ | afd dfd | afd d2 f/g/ | afd dfd |"
     },
     {
       "label": "",
-      "abc": "afd d2 f/g/ | afd dfd | gee e2 f/g/ | agf bag |"
+      "abc": "gee e2 f/g/ | agf bag | agf edc | fdB ABG |"
     },
     {
       "label": "",
-      "abc": "agf edc | fdB ABG | FDD D2 | f/g/ |"
+      "abc": "FDD D2 f/g/ | afd dfd | afd d2 f/g/ | afd dfd |"
     },
     {
       "label": "",
-      "abc": "afd dfd | afd d2 f/g/ | afd dfd | gee e2 f/g/ |"
+      "abc": "gee e2 f/g/ | agf bag | agf edc | fdB ABG |"
     },
     {
       "label": "",
-      "abc": "agf bag | agf edc | fdB ABG | FDD D2 |"
+      "abc": "FDD D2 f/g/ |"
     }
   ]
 };

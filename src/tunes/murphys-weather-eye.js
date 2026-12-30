@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 | d/2e/2 | fgf edc | fdB BAF |"
+      "abc": "fdd d2 d/2e/2 | fgf edc | fdB BAF | Add dcd |"
     },
     {
       "label": "",
-      "abc": "Add dcd | fee e2 d/2e/2 | fgf edc | fdB BAF |"
+      "abc": "fee e2 d/2e/2 | fgf edc | fdB BAF | Add cde |"
     },
     {
       "label": "B",
-      "abc": "Add cde | fdd d2 | A | FAA BAA |"
+      "abc": "fdd d2 A | FAA BAA | dAA BAG | FAd {f}dcd |"
     },
     {
       "label": "",
-      "abc": "dAA BAG | FAd {f}dcd | fee e2 A | FAA BAA |"
+      "abc": "fee e2 A | FAA BAA | dAA BAG | FAd {f}ede |"
     },
     {
       "label": "",
-      "abc": "dAA BAG | FAd {f}ede | fdd d2 | A |"
+      "abc": "fdd d2 A | FAA BAA | dAA BAG | FAd {f}dcd |"
     },
     {
       "label": "",
-      "abc": "FAA BAA | dAA BAG | FAd {f}dcd | fee e2 A |"
+      "abc": "fee e2 A | FAA BAA | dAA BAG | FAd {f}ede |"
     },
     {
       "label": "",
-      "abc": "FAA BAA | dAA BAG | FAd {f}ede | fdd d2 |"
+      "abc": "fdd d2 A |"
     }
   ]
 };

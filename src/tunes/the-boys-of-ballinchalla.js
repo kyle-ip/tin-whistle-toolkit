@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGGFG2 | (dc) | B>G (3GGG BGdc | B>G (3GGG d2cB |"
+      "abc": "DGGFG2 (dc) | B>G (3GGG BGdc | B>G (3GGG d2cB | c>A (3AAA cAeA |"
     },
     {
       "label": "",
-      "abc": "c>A (3AAA cAeA | c>A (3AAA e2dc | B>G (3GGG BGdc | B>G (3GGG d2cB |"
+      "abc": "c>A (3AAA e2dc | B>G (3GGG BGdc | B>G (3GGG d2cB | cedc BGAF |"
     },
     {
       "label": "B",
-      "abc": "cedc BGAF | DGGFG2 | (BA) | Gggf gedB |"
+      "abc": "DGGFG2 (BA) | Gggf gedB | Gggf gedB | Aaa^g aecB |"
     },
     {
       "label": "",
-      "abc": "Gggf gedB | Aaa^g aecB | Aaa^g aecA | Gggf gedB |"
+      "abc": "Aaa^g aecA | Gggf gedB | Gggf gfga | gfef gfeg |"
     },
     {
       "label": "",
-      "abc": "Gggf gfga | gfef gfeg | bgaf gedB | (BA) |"
+      "abc": "bgaf gedB | (BA) | Gggf gedB | Gggf gedB |"
     },
     {
       "label": "",
-      "abc": "Gggf gedB | Gggf gedB | Aaa^g aecB | Aaa^g aecA |"
+      "abc": "Aaa^g aecB | Aaa^g aecA | Gggf gedB | Gggf gfga |"
     },
     {
       "label": "",
-      "abc": "Gggf gedB | Gggf gfga | gfef gfeg | bgaf gedB |"
+      "abc": "gfef gfeg | bgaf gedB |"
     }
   ]
 };

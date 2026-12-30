@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A3 | (d/e/) | f>e fa | =gf ec |"
+      "abc": "A3 (d/e/) | f>e fa | =gf ec | dc AF |"
     },
     {
       "label": "",
-      "abc": "dc AF | =G2 (3EF^G | A>G AB | cd ec |"
+      "abc": "=G2 (3EF^G | A>G AB | cd ec | dc A>A |"
     },
     {
       "label": "",
-      "abc": "dc A>A | A3 |"
+      "abc": "A3 (d/e/) |"
     }
   ]
 };

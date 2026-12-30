@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3- G2 | (G/A/) | (B>AG) (AGE) | D3 (E2G) |"
+      "abc": "G3- G2 (G/A/) | (B>AG) (AGE) | D3 (E2G) | (GAB) c2B |"
     },
     {
       "label": "",
-      "abc": "(GAB) c2B | A3- A2(G/A/) | (B>AG) (AGE) | D3 (E2G) |"
+      "abc": "A3- A2(G/A/) | (B>AG) (AGE) | D3 (E2G) | (G>AB) (BA>G) |"
     },
     {
       "label": "B",
-      "abc": "(G>AB) (BA>G) | G3- G2 | G | (B.cd) (def) |"
+      "abc": "G3- G2 G | (B.cd) (def) | g3 (f2e) | (edB) ({Bc}BAG) |"
     },
     {
       "label": "",
-      "abc": "g3 (f2e) | (edB) ({Bc}BAG) | A3- A2(G/A/) | (B>AG) (AGE) |"
+      "abc": "A3- A2(G/A/) | (B>AG) (AGE) | D3 (E2G) | (G>AB) ({B}AG)G |"
     },
     {
       "label": "",
-      "abc": "D3 (E2G) | (G>AB) ({B}AG)G | G3- G2 | G |"
+      "abc": "G3- G2 G | (B.cd) (def) | g3 (f2e) | (edB) ({Bc}BAG) |"
     },
     {
       "label": "",
-      "abc": "(B.cd) (def) | g3 (f2e) | (edB) ({Bc}BAG) | A3- A2(G/A/) |"
+      "abc": "A3- A2(G/A/) | (B>AG) (AGE) | D3 (E2G) | (G>AB) ({B}AG)G |"
     },
     {
       "label": "",
-      "abc": "(B>AG) (AGE) | D3 (E2G) | (G>AB) ({B}AG)G | G3- G2 |"
+      "abc": "G3- G2 G |"
     }
   ]
 };

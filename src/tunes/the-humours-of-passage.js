@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BEE E2 | e/f/ | G2 G GEG | A2 A AGA |"
+      "abc": "BEE E2 e/f/ | G2 G GEG | A2 A AGA | BcB BAG |"
     },
     {
       "label": "",
-      "abc": "BcB BAG | B2 E EEF | GAG GEG | ABA AGA |"
+      "abc": "B2 E EEF | GAG GEG | ABA AGA | BcB cBA |"
     },
     {
       "label": "B",
-      "abc": "BcB cBA | BEE E2 | f | g2 e faf |"
+      "abc": "BEE E2 f | g2 e faf | g2 e e2 f | gfg ege |"
     },
     {
       "label": "",
-      "abc": "g2 e e2 f | gfg ege | f2 d d2 f | g2 e faf |"
+      "abc": "f2 d d2 f | g2 e faf | gfg efg | fdB cBA |"
     },
     {
       "label": "",
-      "abc": "gfg efg | fdB cBA | BEE E2 | f |"
+      "abc": "BEE E2 f | g2 e faf | g2 e e2 f | gfg ege |"
     },
     {
       "label": "",
-      "abc": "g2 e faf | g2 e e2 f | gfg ege | f2 d d2 f |"
+      "abc": "f2 d d2 f | g2 e faf | gfg efg | fdB cBA |"
     },
     {
       "label": "",
-      "abc": "g2 e faf | gfg efg | fdB cBA | BEE E2 |"
+      "abc": "BEE E2 f |"
     }
   ]
 };

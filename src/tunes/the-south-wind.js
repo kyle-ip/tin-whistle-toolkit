@@ -32,11 +32,31 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "c2 | B3 A2 G | B3 c2 \"^@b\"d | A3 B2 A | \"^@b\"A4 c2 | B3 A2 G | ~e3 d2 \"^@b\"e | G3 A2 G | \"^@b\"G4 |"
+      "abc": "c2 | B3 A2 G | B3 c2 \"^@b\"d | A3 B2 A |"
+    },
+    {
+      "label": "",
+      "abc": "\"^@b\"A4 c2 | B3 A2 G | ~e3 d2 \"^@b\"e | G3 A2 G |"
+    },
+    {
+      "label": "",
+      "abc": "\"^@b\"G4 d2 | ~g3 a2 g | g3 f2 \"^@b\"e | d3 e2 d |"
     },
     {
       "label": "B",
-      "abc": "d2 | ~g3 a2 g | g3 f2 \"^@b\"e | d3 e2 d | d4 \"^@b\"c2 | B3 A2 G | B3 c2 \"^@b\"d | A3 B2 A | \"^@b\"A4 d2 | g3 a2 g | g3 f2 \"^@b\"e | d3 e2 d | d4 \"^@b\"c2 | B3 A2 G | A B c \"^@b\"d3 | G3 A2 G | \"^@f\"G4 |]"
+      "abc": "d4 \"^@b\"c2 | B3 A2 G | B3 c2 \"^@b\"d | A3 B2 A |"
+    },
+    {
+      "label": "",
+      "abc": "\"^@b\"A4 d2 | g3 a2 g | g3 f2 \"^@b\"e | d3 e2 d |"
+    },
+    {
+      "label": "",
+      "abc": "d4 \"^@b\"c2 | B3 A2 G | A B c \"^@b\"d3 | G3 A2 G |"
+    },
+    {
+      "label": "",
+      "abc": "\"^@f\"G4 |"
     }
   ]
 };

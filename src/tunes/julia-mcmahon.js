@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>AG G2 | D | G>AG GAB | dBd g2d |"
+      "abc": "G>AG G2 D | G>AG GAB | dBd g2d | B>AG GAB |"
     },
     {
       "label": "",
-      "abc": "B>AG GAB | dBG FGA | G>AG GAB | dBd g2d |"
+      "abc": "dBG FGA | G>AG GAB | dBd g2d | B>cd ecA |"
     },
     {
       "label": "B",
-      "abc": "B>cd ecA | G>AG G2 | d | g>ag fed |"
+      "abc": "G>AG G2 d | g>ag fed | efe d2d | g>dB GAB |"
     },
     {
       "label": "",
-      "abc": "efe d2d | g>dB GAB | dBG FGA | g>ag fed |"
+      "abc": "dBG FGA | g>ag fed | def g2d | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "def g2d | Bcd ecA | G>AG G2 | d |"
+      "abc": "G>AG G2 d | g>ag fed | efe d2d | g>dB GAB |"
     },
     {
       "label": "",
-      "abc": "g>ag fed | efe d2d | g>dB GAB | dBG FGA |"
+      "abc": "dBG FGA | B>AB c>Bc | d>cd g2d | B>cd ecA |"
     },
     {
       "label": "",
-      "abc": "B>AB c>Bc | d>cd g2d | B>cd ecA | G>AG G2 |"
+      "abc": "G>AG G2 d |"
     }
   ]
 };

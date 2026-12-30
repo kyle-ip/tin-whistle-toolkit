@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | B | dBG GBG | AFD DFD |"
+      "abc": "G3 G2 B | dBG GBG | AFD DFD | EFG ABc |"
     },
     {
       "label": "",
-      "abc": "EFG ABc | BAG FED | dBG GBG | AFD D/E/FD |"
+      "abc": "BAG FED | dBG GBG | AFD D/E/FD | EFG AFD |"
     },
     {
       "label": "B",
-      "abc": "EFG AFD | G3 G2 | B | d2d dBd |"
+      "abc": "G3 G2 B | d2d dBd | gfg dBG | cec BdB |"
     },
     {
       "label": "",
-      "abc": "gfg dBG | cec BdB | ABG AFD | dBd dBd |"
+      "abc": "ABG AFD | dBd dBd | gfg dBG | EFG AFD |"
     },
     {
       "label": "",
-      "abc": "gfg dBG | EFG AFD | G3 G2 | B |"
+      "abc": "G3 G2 B | d2d dBd | gfg dBG | cec BdB |"
     },
     {
       "label": "",
-      "abc": "d2d dBd | gfg dBG | cec BdB | ABG AFD |"
+      "abc": "ABG AFD | dBd def | gba gdB | EFG AFD |"
     },
     {
       "label": "",
-      "abc": "dBd def | gba gdB | EFG AFD | G3 G2 |"
+      "abc": "G3 G2 |"
     }
   ]
 };

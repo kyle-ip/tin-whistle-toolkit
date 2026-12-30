@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "efg faf g2 | D | G2c BAG Bcd | ecA ABG FED |"
+      "abc": "efg faf g2 D | G2c BAG Bcd | ecA ABG FED | G2c BAG Bcd |"
     },
     {
       "label": "B",
-      "abc": "G2c BAG Bcd | efg faf g2 | g | fed d2g fed |"
+      "abc": "efg faf g2 g | fed d2g fed | ecA ABG FED | fed d2g fed |"
     },
     {
       "label": "",
-      "abc": "ecA ABG FED | fed d2g fed | efg faf g2g | fed d2g fed |"
+      "abc": "efg faf g2g | fed d2g fed | ecA ABG FED | G2c BAG Bcd |"
     },
     {
       "label": "",
-      "abc": "ecA ABG FED | G2c BAG Bcd | efg faf g2 |"
+      "abc": "efg faf g2g |"
     }
   ]
 };

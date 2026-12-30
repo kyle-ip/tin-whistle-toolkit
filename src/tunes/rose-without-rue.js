@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "BGA>F G2 | (GA) | B>GEE E2 (FG) | A>FDD D2 (DC) |"
+      "abc": "BGA>F G2 (GA) | B>GEE E2 (FG) | A>FDD D2 (DC) | B,>DE>F {A}G>FGA |"
     },
     {
       "label": "",
-      "abc": "B,>DE>F {A}G>FGA | B2 A>G A2 GA | B>GEE E2 (FG) | A>FDD D3 C |"
+      "abc": "B2 A>G A2 GA | B>GEE E2 (FG) | A>FDD D3 C | B,>DE>F {A}G>FG>A |"
     },
     {
       "label": "",
-      "abc": "B,>DE>F {A}G>FG>A | BGA>F G3 |"
+      "abc": "BGA>F G3 |"
     }
   ]
 };

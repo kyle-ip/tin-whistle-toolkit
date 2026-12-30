@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G G2 | D | GBG AGE | c2 c B2 A |"
+      "abc": "G2 G G2 D | GBG AGE | c2 c B2 A | GBG AGE |"
     },
     {
       "label": "",
-      "abc": "GBG AGE | G2 G G2 D | GBG AGE | AEA ABc |"
+      "abc": "G2 G G2 D | GBG AGE | AEA ABc | BAG AGE |"
     },
     {
       "label": "",
-      "abc": "BAG AGE | G2 G G2 | (B/c/) | dBB dBB |"
+      "abc": "G2 G G2 (B/c/) | dBB dBB | A2 A A2 (B/c/) | dBB dBB |"
     },
     {
       "label": "",
-      "abc": "A2 A A2 (B/c/) | dBB dBB | G2 G G2 (B/c/) | dBB dBB |"
-    },
-    {
-      "label": "",
-      "abc": "AEA ABc | BAG AGE | G2 G G2 | (B/c/) |"
+      "abc": "G2 G G2 (B/c/) | dBB dBB | AEA ABc | BAG AGE |"
     },
     {
       "label": "B",
-      "abc": "dBB dBB | A2 A A2 (B/c/) | dBB dBB | G2 G G2 (B/c/) |"
+      "abc": "G2 G G2 (B/c/) | dBB dBB | A2 A A2 (B/c/) | dBB dBB |"
     },
     {
       "label": "",
-      "abc": "dBB dBB | AEA ABc | BAG AGE | G2 G G2 |"
+      "abc": "G2 G G2 (B/c/) | dBB dBB | AEA ABc | BAG AGE |"
     },
     {
       "label": "",
-      "abc": "(d/e/) | f2d edB | A2 A A2 (d/e/) | f2d edB |"
+      "abc": "G2 G G2 (d/e/) | f2d edB | A2 A A2 (d/e/) | f2d edB |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G G2 | (d/e/) | f2d edB | A2 A A2 (d/e/) |"
+      "abc": "G2 G G2 (d/e/) | f2d edB | A2 A A2 (d/e/) | f2d edB |"
     },
     {
       "label": "",
-      "abc": "f2d edB | G2 G G2 (d/e/) | f2d edB | AEA ABc |"
+      "abc": "G2 G G2 (d/e/) | f2d edB | AEA ABc | BAG AGE |"
     },
     {
       "label": "",
-      "abc": "BAG AGE | G2 G G2 |"
+      "abc": "G2 G G2 (d/e/) |"
     }
   ]
 };

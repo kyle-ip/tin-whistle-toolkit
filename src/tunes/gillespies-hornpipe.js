@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "a2A2A2 | (ed) | cBAc BAGB | Aaga fecA |"
+      "abc": "a2A2A2 (ed) | cBAc BAGB | Aaga fecA | GBEB Bcdf |"
     },
     {
       "label": "",
-      "abc": "GBEB Bcdf | edcd B2(ed) | cBAB BAGB | Aaga fecA |"
+      "abc": "edcd B2(ed) | cBAB BAGB | Aaga fecA | GABc defg |"
     },
     {
       "label": "B",
-      "abc": "GABc defg | a2A2A2 | (cd) | eaga eaga |"
+      "abc": "a2A2A2 (cd) | eaga eaga | eaga fecA | GABc dcde |"
     },
     {
       "label": "",
-      "abc": "eaga fecA | GABc dcde | fedc B2(cd) | eaga eaga |"
+      "abc": "fedc B2(cd) | eaga eaga | eaga fecA | GABc defg |"
     },
     {
       "label": "",
-      "abc": "eaga fecA | GABc defg | a2A2A2 | (cd) |"
+      "abc": "a2A2A2 (cd) | eaga eaga | eaga fecA | GABc dcde |"
     },
     {
       "label": "",
-      "abc": "eaga eaga | eaga fecA | GABc dcde | fedc B2(cd) |"
+      "abc": "fedc B2(cd) | eaga eaga | eaga fecA | GABc defg |"
     },
     {
       "label": "",
-      "abc": "eaga eaga | eaga fecA | GABc defg | a2A2A2 |"
+      "abc": "a2A2A2 (cd) |"
     }
   ]
 };

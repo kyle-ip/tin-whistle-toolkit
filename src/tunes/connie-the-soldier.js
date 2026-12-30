@@ -40,31 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "EDD D2 | A/G/ | EAA A2d | cAG E2D |"
+      "abc": "EDD D2 A/G/ | EAA A2d | cAG E2D | DGG DEE |"
     },
     {
       "label": "",
-      "abc": "DGG DEE | DGG GED | EAA A2d | cAG E2D |"
+      "abc": "DGG GED | EAA A2d | cAG E2D | EFG A2G |"
     },
     {
       "label": "B",
-      "abc": "EFG A2G | EDD D2 | d/e/ | fdd Add |"
+      "abc": "EDD D2 d/e/ | fdd Add | fdd d2e | fef ged |"
     },
     {
       "label": "",
-      "abc": "fdd d2e | fef ged | ^cAA A2 z | fdd Add |"
+      "abc": "^cAA A2 z | fdd Add | fed A2G | EFG A2G |"
     },
     {
       "label": "",
-      "abc": "fed A2G | EFG A2G | EDD D2 | d/e/ |"
+      "abc": "EDD D2 d/e/ | fdd Add | fdd d2e | fef ged |"
     },
     {
       "label": "",
-      "abc": "fdd Add | fdd d2e | fef ged | ^cAA A2 z |"
-    },
-    {
-      "label": "",
-      "abc": "(3fga f gfe | fed A2G | EDD D2 |"
+      "abc": "^cAA A2 z | (3fga f gfe | fed A2G | EDD D2 d/e/ |"
     }
   ]
 };

@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3GGG (GA) (BE) E2 | BEdE BEE(F | G)(FG)A BAB^d | (3(efg) (f^d)e2 |"
+      "abc": "(3GGG (GA) (BE) E2 | BEdE BEE(F | G)(FG)A BAB^d | (3(efg) (f^d)e2 (ef) |"
     },
     {
       "label": "B",
-      "abc": "(ef) | (3(gag) (3(fgf) edB^c | d2(ed) (Bd)d2 | (3(gag) (3(fgf) edB^d |"
+      "abc": "(3(gag) (3(fgf) edB^c | d2(ed) (Bd)d2 | (3(gag) (3(fgf) edB^d | (3(efg) (f^d) e2(ef) |"
     },
     {
       "label": "",
-      "abc": "(3(efg) (f^d) e2(ef) | (3(gag) (3(fgf) edB^d | d2(ed) (Bd)d2 | bgaf gfe^d |"
-    },
-    {
-      "label": "",
-      "abc": "(3(efg) (f^d)e2g2 |"
+      "abc": "(3(gag) (3(fgf) edB^d | d2(ed) (Bd)d2 | bgaf gfe^d | (3(efg) (f^d)e2g2 |"
     }
   ]
 };

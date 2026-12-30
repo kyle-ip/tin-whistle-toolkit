@@ -52,7 +52,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 A2 B2 c2 | B4 A4 | \"^@f\"G8 |]"
+      "abc": "G2 A2 B2 c2 | B4 A4 | \"^@f\"G8 |"
     }
   ]
 };

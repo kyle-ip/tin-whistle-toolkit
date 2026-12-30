@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "cABG A2 | (A/B) | cE-F/4E/D/4E cded | cEEF G2 (AB) |"
+      "abc": "cABG A2 (AB) | (A/B) | cE-F/4E/D/4E cded | cEEF G2 (AB) |"
     },
     {
       "label": "",
@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "cEEG cded | cABG A2 | (cd) | eaag efed |"
+      "abc": "cEEG cded | cABG A2 (cd) | eaag efed | ^cdef g2fg |"
     },
     {
       "label": "",
-      "abc": "^cdef g2fg | eaag efed | cABG A2 (^cd) | eaag efed |"
+      "abc": "eaag efed | cABG A2 (^cd) | eaag efed | cdef g2(fg) |"
     },
     {
       "label": "",
-      "abc": "cdef g2(fg) | afge fded | cABG A2 | (cd) |"
+      "abc": "afge fded | cABG A2 (cd) | eaag efed | ^cdef g2fg |"
     },
     {
       "label": "",
-      "abc": "eaag efed | ^cdef g2fg | eaag efed | cABG A2 (^cd) |"
+      "abc": "eaag efed | cABG A2 (^cd) | eaag efed | cdef g2(fg) |"
     },
     {
       "label": "",
-      "abc": "eaag efed | cdef g2(fg) | afge fded | cABG A2 |"
+      "abc": "afge fded | cABG A2 (^cd) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FEE E2 | d/c/ | BEE dEE | BAG FEF |"
+      "abc": "FEE E2 d/c/ | BEE dEE | BAG FEF | DED FDF |"
     },
     {
       "label": "",
-      "abc": "DED FDF | ABc ded | BEE BAB | def gfe |"
+      "abc": "ABc ded | BEE BAB | def gfe | fdB AdF |"
     },
     {
       "label": "B",
-      "abc": "fdB AdF | FEE E2 | B | efe edB |"
+      "abc": "FEE E2 B | efe edB | e/f/ge fdB | ded dAF |"
     },
     {
       "label": "",
-      "abc": "e/f/ge fdB | ded dAF | DFA def | efe edB |"
+      "abc": "DFA def | efe edB | ede g2a | bgb afa |"
     },
     {
       "label": "",
-      "abc": "ede g2a | bgb afa | gee e2 | B |"
+      "abc": "gee e2 B | efe edB | e/f/ge fdB | ded dAF |"
     },
     {
       "label": "",
-      "abc": "efe edB | e/f/ge fdB | ded dAF | DFA def |"
+      "abc": "DFA def | edB def | gba gfe | fdB AdF |"
     },
     {
       "label": "",
-      "abc": "edB def | gba gfe | fdB AdF | FEE E2 |"
+      "abc": "FEE E2 B |"
     }
   ]
 };

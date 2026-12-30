@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2AAA2 | E2 | E>A (3AAA (Ac)BA | GABc d2(cd) |"
+      "abc": "B2AAA2 E2 | E>A (3AAA (Ac)BA | GABc d2(cd) | efge dBAG |"
     },
     {
       "label": "",
-      "abc": "efge dBAG | EDEF GBAG | E>A (3AAA (Ac)BA | GABc d2(cd) |"
+      "abc": "EDEF GBAG | E>A (3AAA (Ac)BA | GABc d2(cd) | efge dBGA |"
     },
     {
       "label": "B",
-      "abc": "efge dBGA | B2AAA2 | (cd) | (3eee ed cAce |"
+      "abc": "B2AAA2 (cd) | (3eee ed cAce | dcBc d2(cd) | (3efg fd edce |"
     },
     {
       "label": "",
-      "abc": "dcBc d2(cd) | (3efg fd edce | dcBA GBAG | E>A (3AAA (Ac)BA |"
+      "abc": "dcBA GBAG | E>A (3AAA (Ac)BA | GABc d2(cd) | efge dBGA |"
     },
     {
       "label": "",
-      "abc": "GABc d2(cd) | efge dBGA | B2AAA2 | (cd) |"
+      "abc": "B2AAA2 (cd) | (3eee ed cAce | dcBc d2(cd) | (3efg fd edce |"
     },
     {
       "label": "",
-      "abc": "(3eee ed cAce | dcBc d2(cd) | (3efg fd edce | dcBA GBAG |"
+      "abc": "dcBA GBAG | E>A (3AAA (Ac)BA | GABc d2(cd) | efge dBGA |"
     },
     {
       "label": "",
-      "abc": "E>A (3AAA (Ac)BA | GABc d2(cd) | efge dBGA | B2AAA2 |"
+      "abc": "B2AAA2 (cd) |"
     }
   ]
 };

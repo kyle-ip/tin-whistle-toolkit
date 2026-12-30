@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D3 D2 | (F/2G/2) | (A>Bc) (d2e) | (f2d) (ecA) |"
+      "abc": "D3 D2 (F/2G/2) | (A>Bc) (d2e) | (f2d) (ecA) | (A>GE) (GAB) |"
     },
     {
       "label": "",
-      "abc": "(A>GE) (GAB) | =c3 A2G | (A>Bc) d>(e/2f/2g/2) | f2d (ecA) |"
+      "abc": "=c3 A2G | (A>Bc) d>(e/2f/2g/2) | f2d (ecA) | (A>GE) (GAE) |"
     },
     {
       "label": "B",
-      "abc": "(A>GE) (GAE) | D3 D2 | G | (AGE) (GAB) |"
+      "abc": "D3 D2 G | (AGE) (GAB) | =c2B A2G | (AGE) (GAB) |"
     },
     {
       "label": "",
-      "abc": "=c2B A2G | (AGE) (GAB) | =c3 A2G | (A>Bc) d>(e/2f/2g/2) |"
+      "abc": "=c3 A2G | (A>Bc) d>(e/2f/2g/2) | f2d (ecA) | (A>GE) (GAE) |"
     },
     {
       "label": "",
-      "abc": "f2d (ecA) | (A>GE) (GAE) | D3 D2 | G |"
+      "abc": "D3 D2 G | (AGE) (GAB) | =c2B A2G | (AGE) (GAB) |"
     },
     {
       "label": "",
-      "abc": "(AGE) (GAB) | =c2B A2G | (AGE) (GAB) | =c3 A2G |"
+      "abc": "=c3 A2G | (A>Bc) d>(e/2f/2g/2) | f2d (ecA) | (A>GE) (GAE) |"
     },
     {
       "label": "",
-      "abc": "(A>Bc) d>(e/2f/2g/2) | f2d (ecA) | (A>GE) (GAE) | D3 D2 |"
+      "abc": "D3 D2 G |"
     }
   ]
 };

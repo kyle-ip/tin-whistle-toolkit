@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EGG G2 | d/c/ | BAG EGE | EGD EGD |"
+      "abc": "EGG G2 d/c/ | BAG EGE | EGD EGD | BAG EGD |"
     },
     {
       "label": "",
-      "abc": "BAG EGD | EAA ABc | BAG EGD | EGD EGD |"
+      "abc": "EAA ABc | BAG EGD | EGD EGD | BAG EGD |"
     },
     {
       "label": "B",
-      "abc": "BAG EGD | EGG G2 | D | GBd (3e/f/e/ f/4e/4-e/d |"
+      "abc": "EGG G2 D | GBd (3e/f/e/ f/4e/4-e/d | dgd (3B/c/B/ c/4B/4-B/A | GBd (3e/f/e/ f/4e/4-e/d |"
     },
     {
       "label": "",
-      "abc": "dgd (3B/c/B/ c/4B/4-B/A | GBd (3e/f/e/ f/4e/4-e/d | eaa aga | bag agf |"
+      "abc": "eaa aga | bag agf | gfe dBG | BAG EGD |"
     },
     {
       "label": "",
-      "abc": "gfe dBG | BAG EGD | EGG G2 | D |"
+      "abc": "EGG G2 D | GBd (3e/f/e/ f/4e/4-e/d | dgd (3B/c/B/ c/4B/4-B/A | GBd (3e/f/e/ f/4e/4-e/d |"
     },
     {
       "label": "",
-      "abc": "GBd (3e/f/e/ f/4e/4-e/d | dgd (3B/c/B/ c/4B/4-B/A | GBd (3e/f/e/ f/4e/4-e/d | eaa aga |"
+      "abc": "eaa aga | bag agf | gfe dBG | BAG EGD |"
     },
     {
       "label": "",
-      "abc": "bag agf | gfe dBG | BAG EGD | EGG G2 |"
+      "abc": "EGG G2 D |"
     }
   ]
 };

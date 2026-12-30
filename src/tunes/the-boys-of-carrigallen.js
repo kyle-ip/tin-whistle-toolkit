@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecA A2 | E | A2E A>(Bc/d/) | e>de (A2B/A/) |"
+      "abc": "ecA A2 E | A2E A>(Bc/d/) | e>de (A2B/A/) | G2D G>(AB/c/) |"
     },
     {
       "label": "",
-      "abc": "G2D G>(AB/c/) | d>cd G2B | A2E ABd | e2^f g>fg |"
+      "abc": "d>cd G2B | A2E ABd | e2^f g>fg | edc Bcd |"
     },
     {
       "label": "B",
-      "abc": "edc Bcd | ecA A2 | a | a^ga A2a |"
+      "abc": "ecA A2 a | a^ga A2a | a^ga A2g | g^fg G2=g |"
     },
     {
       "label": "",
-      "abc": "a^ga A2g | g^fg G2=g | g^fg G2B | c2c d2d |"
+      "abc": "g^fg G2B | c2c d2d | e^fg a3 | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "e^fg a3 | edc Bcd | ecA A2 | a |"
+      "abc": "ecA A2 a | a^ga A2a | a^ga A2g | g^fg G2=g |"
     },
     {
       "label": "",
-      "abc": "a^ga A2a | a^ga A2g | g^fg G2=g | g^fg G2B |"
+      "abc": "g^fg G2B | c2c d2d | e^fg a3 | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "c2c d2d | e^fg a3 | edc Bcd | ecA A2 |"
+      "abc": "ecA A2 a |"
     }
   ]
 };

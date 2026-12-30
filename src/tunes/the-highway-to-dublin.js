@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | g | fed cBA | ecA A2g |"
+      "abc": "cAA A2 g | fed cBA | ecA A2g | fed cBc |"
     },
     {
       "label": "",
-      "abc": "fed cBc | dBG G2g | f>ed c>BA | def efg |"
+      "abc": "dBG G2g | f>ed c>BA | def efg | agf efd |"
     },
     {
       "label": "B",
-      "abc": "agf efd | cAA A2 | g | faf {a}g2f |"
+      "abc": "cAA A2 g | faf {a}g2f | ecA A2g | faf {a}g2e |"
     },
     {
       "label": "",
-      "abc": "ecA A2g | faf {a}g2e | dBG G2g | faf geg |"
+      "abc": "dBG G2g | faf geg | fdf efg | agf efd |"
     },
     {
       "label": "",
-      "abc": "fdf efg | agf efd | cAAA2 | g |"
+      "abc": "cAAA2 g | faf {a}g2f | ecA A2g | faf {a}g2e |"
     },
     {
       "label": "",
-      "abc": "faf {a}g2f | ecA A2g | faf {a}g2e | dBG G2g |"
+      "abc": "dBG G2g | faf geg | fdf efg | agf efd |"
     },
     {
       "label": "",
-      "abc": "faf geg | fdf efg | agf efd | cAAA2 |"
+      "abc": "cAAA2 |"
     }
   ]
 };

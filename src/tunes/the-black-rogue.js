@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | g | dBB BAB | dBB B2g |"
+      "abc": "GEE E2 g | dBB BAB | dBB B2g | dBB BAB |"
     },
     {
       "label": "",
-      "abc": "dBB BAB | GEE E2g | dBB BAB | dBB BAG |"
+      "abc": "GEE E2g | dBB BAB | dBB BAG | ABc BAB |"
     },
     {
       "label": "B",
-      "abc": "ABc BAB | GEE E2 | d | gfg aga |"
+      "abc": "GEE E2 d | gfg aga | bge edB | gfg aga |"
     },
     {
       "label": "",
-      "abc": "bge edB | gfg aga | bge (e>fg/a/) | bag agf |"
+      "abc": "bge (e>fg/a/) | bag agf | gef g2e | dBB BAB |"
     },
     {
       "label": "",
-      "abc": "gef g2e | dBB BAB | GEE E2 | d |"
+      "abc": "GEE E2 d | gfg aga | bge edB | gfg aga |"
     },
     {
       "label": "",
-      "abc": "gfg aga | bge edB | gfg aga | bge (e>fg/a/) |"
+      "abc": "bge (e>fg/a/) | bag agf | gef g2e | dBB BAB |"
     },
     {
       "label": "",
-      "abc": "bag agf | gef g2e | dBB BAB | GEE E2 |"
+      "abc": "GEE E2 d |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G2 G2 | (3DEF | GFGA BGdB | AGAB cAFA |"
+      "abc": "B2G2 G2 (3DEF | GFGA BGdB | AGAB cAFA | GFGA BGdB |"
     },
     {
       "label": "",
-      "abc": "GFGA BGdB | AGAB A2(3DEF | GFGA BGdB | AGAB Agfa |"
+      "abc": "AGAB A2(3DEF | GFGA BGdB | AGAB Agfa | gdec dBcA |"
     },
     {
       "label": "B",
-      "abc": "gdec dBcA | B2G2 G2 | (3def) | gfga gfed |"
+      "abc": "B2G2 G2 (3def) | gfga gfed | cBAB cdef | gfga gfed |"
     },
     {
       "label": "",
-      "abc": "cBAB cdef | gfga gfed | e2a2 a2(3def | gfga gfed |"
+      "abc": "e2a2 a2(3def | gfga gfed | cBAB cdef | gdec dBcA |"
     },
     {
       "label": "",
-      "abc": "cBAB cdef | gdec dBcA | B2G2 G2 | (3def) |"
+      "abc": "B2G2 G2 (3def) | gfga gfed | cBAB cdef | gfga gfed |"
     },
     {
       "label": "",
-      "abc": "gfga gfed | cBAB cdef | gfga gfed | e2a2 a2(3def |"
+      "abc": "e2a2 a2(3def | gfga gfed | cBAB cdef | gdec dBcA |"
     },
     {
       "label": "",
-      "abc": "gfga gfed | cBAB cdef | gdec dBcA | B2G2 G2 |"
+      "abc": "B2G2 G2 (3def) |"
     }
   ]
 };

@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cABc d2 | (AG) | FD (3DDD DEFG | A^GAB cBAc |"
+      "abc": "cABc d2 (AG) | FD (3DDD DEFG | A^GAB cBAc | dcde fged |"
     },
     {
       "label": "",
-      "abc": "dcde fged | cABc dcAG | FDDE FEFG | A^GAB cBAc |"
+      "abc": "cABc dcAG | FDDE FEFG | A^GAB cBAc | dcde fged |"
     },
     {
       "label": "",
-      "abc": "dcde fged | cABc d2 | (de) | fd (3ddd dfaf |"
+      "abc": "cABc d2 (de) | fd (3ddd dfaf | gfed cdeg | fedc dfaf |"
     },
     {
       "label": "",
-      "abc": "gfed cdeg | fedc dfaf | gece dcde | fd (3ddd dfaf |"
-    },
-    {
-      "label": "",
-      "abc": "gfed cdeg | fgaf gbag | fgec d2 | (de) |"
+      "abc": "gece dcde | fd (3ddd dfaf | gfed cdeg | fgaf gbag |"
     },
     {
       "label": "B",
-      "abc": "fd (3ddd dfaf | gfed cdeg | fedc dfaf | gece dcde |"
+      "abc": "fgec d2 (de) | fd (3ddd dfaf | gfed cdeg | fedc dfaf |"
     },
     {
       "label": "",
-      "abc": "fd (3ddd dfaf | gfed cdeg | fgaf gbag | fgec d2 |"
+      "abc": "gece dcde | fd (3ddd dfaf | gfed cdeg | fgaf gbag |"
     },
     {
       "label": "",
-      "abc": "(de) | fged efec | dcAB cAGA | FD (3DDD DEFG |"
+      "abc": "fgec d2 (de) | fged efec | dcAB cAGA | FD (3DDD DEFG |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "gece d2 | (de) | fged efec | dcAB cAGA |"
+      "abc": "gece d2 (de) | fged efec | dcAB cAGA | FD (3DDD DEFG |"
     },
     {
       "label": "",
-      "abc": "FD (3DDD DEFG | ABcA dcde | fdef dcAB | cBcA GFEF |"
+      "abc": "ABcA dcde | fdef dcAB | cBcA GFEF | Dddc defa |"
     },
     {
       "label": "",
-      "abc": "Dddc defa | gece d2 |"
+      "abc": "gece d2 (de) |"
     }
   ]
 };

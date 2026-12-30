@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBcA (BG)G | D | G2 (BG) DGBG | ABcA BGGB |"
+      "abc": "dBcA (BG)G D | G2 (BG) DGBG | ABcA BGGB | A^FAB cBcA |"
     },
     {
       "label": "",
-      "abc": "A^FAB cBcA | EAAG FDEF | G2 (BG) DGBd | cBAB cdef |"
+      "abc": "EAAG FDEF | G2 (BG) DGBd | cBAB cdef | gedB c2 (Bc) |"
     },
     {
       "label": "B",
-      "abc": "gedB c2 (Bc) | dBcA (BG)G | f | g2 (bg) dgbg |"
+      "abc": "dBcA (BG)G f | g2 (bg) dgbg | gbag fdde | f2af dfaf |"
     },
     {
       "label": "",
-      "abc": "gbag fdde | f2af dfaf | gbag fddf | g2 (bg) dgbg |"
+      "abc": "gbag fddf | g2 (bg) dgbg | dbag fdef | ({a}g)edB c2 (Bc) |"
     },
     {
       "label": "",
-      "abc": "dbag fdef | ({a}g)edB c2 (Bc) | dB({d}c)A (BG)G | f |"
+      "abc": "dB({d}c)A (BG)G f | g2 (bg) dgbg | gbag fdde | f2af dfaf |"
     },
     {
       "label": "",
-      "abc": "g2 (bg) dgbg | gbag fdde | f2af dfaf | gbag fddf |"
+      "abc": "gbag fddf | g2 (bg) dgbg | dbag fdef | ({a}g)edB c2 (Bc) |"
     },
     {
       "label": "",
-      "abc": "g2 (bg) dgbg | dbag fdef | ({a}g)edB c2 (Bc) | dB({d}c)A (BG)G |"
+      "abc": "dB({d}c)A (BG)G f |"
     }
   ]
 };

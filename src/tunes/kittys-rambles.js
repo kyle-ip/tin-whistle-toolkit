@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Adc d2 | G | FED ({d}=c)BA | dcd efg |"
+      "abc": "Adc d2 G | FED ({d}=c)BA | dcd efg | fed ({d}=c)AF |"
     },
     {
       "label": "",
-      "abc": "fed ({d}=c)AF | GAF GFE | ({G}F)ED =c2A | dcd efg |"
+      "abc": "GAF GFE | ({G}F)ED =c2A | dcd efg | fed ({d}=c)AG |"
     },
     {
       "label": "",
-      "abc": "fed ({d}=c)AG | Adc d2 | A | dfa dfa |"
+      "abc": "Adc d2 A | dfa dfa | dfa afd | =ceg ceg |"
     },
     {
       "label": "",
-      "abc": "dfa afd | =ceg ceg | =ceg gfe | fef gfg |"
+      "abc": "=ceg gfe | fef gfg | afa gfe | fed ({d}=c)AG |"
     },
     {
       "label": "",
-      "abc": "afa gfe | fed ({d}=c)AG | Adc d2 | A |"
+      "abc": "Adc d2 A | dfa dfa | dfa afd | =ceg ceg |"
     },
     {
       "label": "",
-      "abc": "dfa dfa | dfa afd | =ceg ceg | =ceg gfe |"
-    },
-    {
-      "label": "",
-      "abc": "fef gfg | afa gfe | fed ({d}=c)AG | Adc d2 |"
+      "abc": "=ceg gfe | fef gfg | afa gfe | fed ({d}=c)AG |"
     },
     {
       "label": "B",
-      "abc": "e | fgf efe | ded =cAG | FGF EFE |"
+      "abc": "Adc d2 e | fgf efe | ded =cAG | FGF EFE |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Adc d2 | e | fgf efe | ded =cAG |"
+      "abc": "Adc d2 e | fgf efe | ded =cAG | FGF EFE |"
     },
     {
       "label": "",
-      "abc": "FGF EFE | DED GED | AGA =cAG | dcd efg |"
+      "abc": "DED GED | AGA =cAG | dcd efg | fed ({d}=c)AG |"
     },
     {
       "label": "",
-      "abc": "fed ({d}=c)AG | Adc d2 | f/g/ | afd ({e}d)cd |"
+      "abc": "Adc d2 f/g/ | afd ({e}d)cd | dfa agf | ge=c ({d}c)Bc |"
     },
     {
       "label": "",
-      "abc": "dfa agf | ge=c ({d}c)Bc | e=ce gfe | fdf ({a}g)eg |"
+      "abc": "e=ce gfe | fdf ({a}g)eg | agf efg | fed ({d}=c)AG |"
     },
     {
       "label": "",
-      "abc": "agf efg | fed ({d}=c)AG | Adc d2 | f/g/ |"
+      "abc": "Adc d2 f/g/ | afd ({e}d)cd | dfa agf | ge=c ({d}c)Bc |"
     },
     {
       "label": "",
-      "abc": "afd ({e}d)cd | dfa agf | ge=c ({d}c)Bc | e=ce gfe |"
+      "abc": "e=ce gfe | fdf ({a}g)eg | agf efg | fed ({d}=c)AG |"
     },
     {
       "label": "",
-      "abc": "fdf ({a}g)eg | agf efg | fed ({d}=c)AG | Adc d2 |"
+      "abc": "Adc d2 f/g/ |"
     }
   ]
 };

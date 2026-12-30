@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c)AF G2 | G | FDE F2d | cAA (BA)(G |"
+      "abc": "c)AF G2 G | FDE F2d | cAA (BA)(G | F)DE F2d |"
     },
     {
       "label": "",
-      "abc": "F)DE F2d | cAF (G/B/AG) | FDE F2d | cAB (cd)e |"
+      "abc": "cAF (G/B/AG) | FDE F2d | cAB (cd)e | fef (d/f/)e(d |"
     },
     {
       "label": "B",
-      "abc": "fef (d/f/)e(d | c)AF G2 | B | =cAA fe(d |"
+      "abc": "c)AF G2 B | =cAA fe(d | c)AG A2B | =cAA fe(d |"
     },
     {
       "label": "",
-      "abc": "c)AG A2B | =cAA fe(d | c)AF G2B | =cAA fe(d |"
+      "abc": "c)AF G2B | =cAA fe(d | c)AB (cd)e | fef (d/f/ed) |"
     },
     {
       "label": "",
-      "abc": "c)AB (cd)e | fef (d/f/ed) | c(AF) G2 | B |"
+      "abc": "c(AF) G2 B | =cAA fe(d | c)AG A2B | =cAA fe(d |"
     },
     {
       "label": "",
-      "abc": "=cAA fe(d | c)AG A2B | =cAA fe(d | c)AF G2B |"
+      "abc": "c)AF G2B | =cAA fe(d | c)AB (cd)e | fef (d/f/ed) |"
     },
     {
       "label": "",
-      "abc": "=cAA fe(d | c)AB (cd)e | fef (d/f/ed) | c(AF) G2 |"
+      "abc": "c(AF) G2 B |"
     }
   ]
 };

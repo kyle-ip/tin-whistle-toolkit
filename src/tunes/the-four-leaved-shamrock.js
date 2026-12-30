@@ -40,11 +40,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "dBB>A G3 | g | aefd gBcd | eABc HF3 d |"
+      "abc": "dBB>A G3 g | aefd gBcd | eABc HF3 d | dBce dgfg |"
     },
     {
       "label": "",
-      "abc": "dBce dgfg | gfef Hg3 e | dBA>G HG2 [b2B2 | BABA [g2G2 |"
+      "abc": "gfef Hg3 e | dBA>G HG2 b2 | baba g2 |"
     }
   ]
 };

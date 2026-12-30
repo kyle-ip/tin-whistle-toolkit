@@ -36,15 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "c4 z2 | (G>A) | B2(c>B)(B2{d}c>)B | e2g2- (3g^fe (3edc |"
+      "abc": "c4 z2 (G>A) | B2(c>B)(B2{d}c>)B | e2g2- (3g^fe (3edc | cB2G cB2A |"
     },
     {
       "label": "B",
-      "abc": "cB2G cB2A | G4 z2zG | G2(A>G) (GEGc) | (e2d)c Hf2(ga) |"
+      "abc": "G4 z2zG | G2(A>G) (GEGc) | (e2d)c Hf2(ga) | G2(c>d) cB2G |"
     },
     {
       "label": "",
-      "abc": "G2(c>d) cB2G | g4- g(f/e/ d/c/B/A/) | _A2HG2 e{fe}dHfe | c4 z2 |"
+      "abc": "g4- g(f/e/ d/c/B/A/) | _A2HG2 e{fe}dHfe | c4 z2 (G>A) |"
     }
   ]
 };

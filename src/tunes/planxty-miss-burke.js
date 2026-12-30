@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "a2f {a}gfe | dcB ABc | dFA dFA | d3 d2 |"
+      "abc": "a2f {a}gfe | dcB ABc | dFA dFA | d3 d2 A |"
     },
     {
       "label": "",
@@ -44,27 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "a2f {a}gfe | dcB ABc | dFA dFA | d3 d2 |"
+      "abc": "a2f {a}gfe | dcB ABc | dFA dFA | d3 d2 A |"
     },
     {
       "label": "B",
-      "abc": "A | (fa/b/).a {a}gfe | d2A d2A | bag fed |"
+      "abc": "(fa/b/).a {a}gfe | d2A d2A | bag fed | (c<e)z z2e |"
     },
     {
       "label": "",
-      "abc": "(c<e)z z2e | .a(f/g/a) .b(g/a/b) | .a(f/g/a) geg | {g}fed {B}cAc |"
+      "abc": ".a(f/g/a) .b(g/a/b) | .a(f/g/a) geg | {g}fed {B}cAc | d3 d2 A |"
     },
     {
       "label": "",
-      "abc": "d3 d2 | A | (fa/b/).a {a}gfe | d2A d2A |"
+      "abc": "(fa/b/).a {a}gfe | d2A d2A | bag fed | (c<e)z z2e |"
     },
     {
       "label": "",
-      "abc": "bag fed | (c<e)z z2e | .a(f/g/a) .b(g/a/b) | .a(f/g/a) geg |"
-    },
-    {
-      "label": "",
-      "abc": "{g}fed {B}cAc | d3 d2 |"
+      "abc": ".a(f/g/a) .b(g/a/b) | .a(f/g/a) geg | {g}fed {B}cAc | d3 d2 A |"
     }
   ]
 };

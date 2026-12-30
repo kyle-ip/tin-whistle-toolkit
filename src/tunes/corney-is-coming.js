@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "g)ec(d e)dd | c | Add(c de)f(d | c)AGF E(FGE) |"
+      "abc": "g)ec(d e)dd c | Add(c de)f(d | c)AGF E(FGE) | Ddd(c de)f(a |"
     },
     {
       "label": "",
-      "abc": "Ddd(c de)f(a | g)ece fdec | Add(c de)fd | c(AGF) EFGE |"
+      "abc": "g)ece fdec | Add(c de)fd | c(AGF) EFGE | Ddd(c de)f(a |"
     },
     {
       "label": "B",
-      "abc": "Ddd(c de)f(a | g)ec(d e)dd | c | d(efg) afd(B |"
+      "abc": "g)ec(d e)dd c | d(efg) afd(B | c)de(f g)ecA | d(efg) agf(a |"
     },
     {
       "label": "",
-      "abc": "c)de(f g)ecA | d(efg) agf(a | g)ecd edd(f | a)fd(f a)fd(f |"
+      "abc": "g)ecd edd(f | a)fd(f a)fd(f | g)ec(e g)fge | d(efg) aba(f |"
     },
     {
       "label": "",
-      "abc": "g)ec(e g)fge | d(efg) aba(f | g)ec(d e)dd | c |"
+      "abc": "g)ec(d e)dd c | d(efg) afd(B | c)de(f g)ecA | d(efg) agf(a |"
     },
     {
       "label": "",
-      "abc": "d(efg) afd(B | c)de(f g)ecA | d(efg) agf(a | g)ecd edd(f |"
+      "abc": "g)ecd edd(f | a)fd(f a)fd(f | g)ec(e g)fge | d(efg) aba(f |"
     },
     {
       "label": "",
-      "abc": "a)fd(f a)fd(f | g)ec(e g)fge | d(efg) aba(f | g)ec(d e)dd |"
+      "abc": "g)ec(d e)dd |"
     }
   ]
 };

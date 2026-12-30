@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>AG G2 | D | G2 G A>GA | B2 g gdB |"
+      "abc": "G>AG G2 D | G2 G A>GA | B2 g gdB | c2 A BGE |"
     },
     {
       "label": "",
-      "abc": "c2 A BGE | G>AG GED | G2 G A>GA | B2 g gdB |"
+      "abc": "G>AG GED | G2 G A>GA | B2 g gdB | c2 A BGE |"
     },
     {
       "label": "B",
-      "abc": "c2 A BGE | G>AG G2 | d | gfg efg |"
+      "abc": "G>AG G2 d | gfg efg | fdB B3 | gfg efg |"
     },
     {
       "label": "",
-      "abc": "fdB B3 | gfg efg | afd d2 f | gfe agf |"
+      "abc": "afd d2 f | gfe agf | gfe edc | cBA BGE |"
     },
     {
       "label": "",
-      "abc": "gfe edc | cBA BGE | G>AG G2 | d |"
+      "abc": "G>AG G2 d | gfg efg | fdB B3 | gfg efg |"
     },
     {
       "label": "",
-      "abc": "gfg efg | fdB B3 | gfg efg | afd d2 f |"
+      "abc": "afd d2 f | gfe agf | gfe edc | cBA BGE |"
     },
     {
       "label": "",
-      "abc": "gfe agf | gfe edc | cBA BGE | G>AG G2 |"
+      "abc": "G>AG G2 d |"
     }
   ]
 };

@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | (d/c/) | BAG AGE | DGA BAG |"
+      "abc": "AGG G2 (d/c/) | BAG AGE | DGA BAG | BAG dcB |"
     },
     {
       "label": "",
-      "abc": "BAG dcB | BAA AGA | BAG AGE | DGA BAG |"
+      "abc": "BAA AGA | BAG AGE | DGA BAG | Bdg dBG |"
     },
     {
       "label": "",
-      "abc": "Bdg dBG | AGG G2 | B | GBd efg |"
+      "abc": "AGG G2 B | GBd efg | dBG AGE | GBd efg |"
     },
     {
       "label": "",
-      "abc": "dBG AGE | GBd efg | fdd def | gfe dcB |"
-    },
-    {
-      "label": "",
-      "abc": "AGA BGE | DcB AGA | BGG G2 | B |"
+      "abc": "fdd def | gfe dcB | AGA BGE | DcB AGA |"
     },
     {
       "label": "B",
-      "abc": "GBd efg | dBG AGE | GBd efg | fdd def |"
+      "abc": "BGG G2 B | GBd efg | dBG AGE | GBd efg |"
     },
     {
       "label": "",
-      "abc": "gfe dcB | AGA BGE | DcB AGA | BGG G2 |"
+      "abc": "fdd def | gfe dcB | AGA BGE | DcB AGA |"
     },
     {
       "label": "",
-      "abc": "(B/c/ | d2)(e/f/ g)fe | dBG AGE | DEG GAB |"
+      "abc": "BGG G2 (B/c/ | d2)(e/f/ g)fe | dBG AGE | DEG GAB |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | (B/c/ | d2)(e/f/ g)fe | dBG AGE |"
+      "abc": "BGG G2 (B/c/ | d2)(e/f/ g)fe | dBG AGE | DEG GAB |"
     },
     {
       "label": "",
-      "abc": "DEG GAB | BAA A2 (B/c/ | d2)(e/f/ g)fe | dBG AGE |"
+      "abc": "BAA A2 (B/c/ | d2)(e/f/ g)fe | dBG AGE | DcB AGA |"
     },
     {
       "label": "",
-      "abc": "DcB AGA | BGG G2 |"
+      "abc": "BGG G2 (B/c/ |"
     }
   ]
 };

@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAF G2 | B | B>cB e>fe | d>cB A2 A |"
+      "abc": "BAF G2 B | B>cB e>fe | d>cB A2 A | A>Bc c>BA |"
     },
     {
       "label": "B",
-      "abc": "A>Bc c>BA | BGA B2B | B>cB e>fe | dcB A2 A |"
+      "abc": "BGA B2B | B>cB e>fe | dcB A2 A | A>Bc BAB |"
     },
     {
       "label": "",
-      "abc": "A>Bc BAB | GEF E2 | D/D/ | G>AG d>ed |"
+      "abc": "GEF E2 D/D/ | G>AG d>ed | G>AG F>ED | G>FG EFG |"
     },
     {
       "label": "",
-      "abc": "G>AG F>ED | G>FG EFG | ABG F>ED | GBd gde |"
+      "abc": "ABG F>ED | GBd gde | dcB AHe2 | d>ed GAB |"
     },
     {
       "label": "",
-      "abc": "dcB AHe2 | d>ed GAB | cAF G2 |"
+      "abc": "cAF G2 |"
     }
   ]
 };

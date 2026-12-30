@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A4 | (c>d) | e2- e(fed) | c2- c(edB) |"
+      "abc": "A4 (c>d) | e2- e(fed) | c2- c(edB) | A2- A(BAG) |"
     },
     {
       "label": "",
-      "abc": "A2- A(BAG) | E4 ((3EFG) | A2- A(cBA) | G3 A (B/c/d) |"
+      "abc": "E4 ((3EFG) | A2- A(cBA) | G3 A (B/c/d) | e2 fdBG |"
     },
     {
       "label": "",
-      "abc": "e2 fdBG | A4 |"
+      "abc": "A4 (c>d) |"
     }
   ]
 };

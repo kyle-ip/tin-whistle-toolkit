@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "(ED).D D2 | (D/2E/2) | (.F.F)F (.G.G)(A/2G/2) | .F(FD) (ED)(D/2E/2) |"
+      "abc": "(ED).D D2 (D/2E/2) | (.F.F)F (.G.G)(A/2G/2) | .F(FD) (ED)(D/2E/2) | (.F.F).F (GA).G |"
     },
     {
       "label": "B",
-      "abc": "(.F.F).F (GA).G | (ED).D D2 | (A/2B/2) | (=c>dc) (B>^cd) |"
+      "abc": "(ED).D D2 (A/2B/2) | (=c>dc) (B>^cd) | .A(A/2B/2A/2G/2) (FD).D | (=c>dc) (BA).F |"
     },
     {
       "label": "",
-      "abc": ".A(A/2B/2A/2G/2) (FD).D | (=c>dc) (BA).F | A>B^c d2d | (d>ef) (d>ef) |"
+      "abc": "A>B^c d2d | (d>ef) (d>ef) | .A(A/2B/2A/2G/2) (FD)(D/2E/2) | (F/2G/2F/2E/2D/2F/2) (EA).G |"
     },
     {
       "label": "",
-      "abc": ".A(A/2B/2A/2G/2) (FD)(D/2E/2) | (F/2G/2F/2E/2D/2F/2) (EA).G | (ED).D D2 |"
+      "abc": "(ED).D D2 (A/2B/2) |"
     }
   ]
 };

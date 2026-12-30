@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecAA2 | E | ABA ABd | ege dBG |"
+      "abc": "ecAA2 E | ABA ABd | ege dBG | G^FG BAG |"
     },
     {
       "label": "",
-      "abc": "G^FG BAG | dBG BAG | A>BA ABd | e^de gba |"
+      "abc": "dBG BAG | A>BA ABd | e^de gba | edc Bcd |"
     },
     {
       "label": "B",
-      "abc": "edc Bcd | ecAA2 | ^g | {b}a^ga ABA |"
+      "abc": "ecAA2 ^g | {b}a^ga ABA | {b}a^ga A2^f | g2G GAG |"
     },
     {
       "label": "",
-      "abc": "{b}a^ga A2^f | g2G GAG | BAB GAB | cBc d^cd |"
+      "abc": "BAB GAB | cBc d^cd | e^de gba | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "e^de gba | edc Bcd | ecAA2 | ^g |"
+      "abc": "ecAA2 ^g | {b}a^ga ABA | {b}a^ga A2^f | g2G GAG |"
     },
     {
       "label": "",
-      "abc": "{b}a^ga ABA | {b}a^ga A2^f | g2G GAG | BAB GAB |"
+      "abc": "BAB GAB | cBc d^cd | e^de gba | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "cBc d^cd | e^de gba | edc Bcd | ecAA2 |"
+      "abc": "ecAA2 ^g |"
     }
   ]
 };

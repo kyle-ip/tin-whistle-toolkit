@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A4 | AB c4 B2 | A2 G2 AB | c2 Be dc |"
+      "abc": "A4 B2 | AB c4 B2 | A2 G2 AB | c2 Be dc |"
     },
     {
       "label": "",
@@ -64,7 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A4 |"
+      "abc": "A4 B2 |"
     }
   ]
 };

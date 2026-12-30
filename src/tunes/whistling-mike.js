@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2G2G2 | (3(DEF) | GABc dBgf | efge dBGB |"
+      "abc": "A2G2G2 (3(DEF) | GABc dBgf | efge dBGB | cedc BAGB |"
     },
     {
       "label": "",
-      "abc": "cedc BAGB | AGFE D2(3(DEF) | GABc dBgf | efge dBGB |"
+      "abc": "AGFE D2(3(DEF) | GABc dBgf | efge dBGB | cedc B>A (3(GAB) |"
     },
     {
       "label": "B",
-      "abc": "cedc B>A (3(GAB) | A2G2G2 | (3(def) | gdBd edBd |"
+      "abc": "A2G2G2 (3(def) | gdBd edBd | gdBd edBd | gfed cBAG |"
     },
     {
       "label": "",
-      "abc": "gdBd edBd | gfed cBAG | F>A (3(GFE) D2(3(DEF) | GABc dBgf |"
+      "abc": "F>A (3(GFE) D2(3(DEF) | GABc dBgf | efge dBGB | cedc B>A (3(GAB) |"
     },
     {
       "label": "",
-      "abc": "efge dBGB | cedc B>A (3(GAB) | A2G2G2 | (3(def) |"
+      "abc": "A2G2G2 (3(def) | gdBd edBd | gdBd edBd | gfed cBAG |"
     },
     {
       "label": "",
-      "abc": "gdBd edBd | gdBd edBd | gfed cBAG | F>A (3(GFE) D2(3(DEF) |"
+      "abc": "F>A (3(GFE) D2(3(DEF) | GABc dBgf | efge dBGB | cedc B>A (3(GAB) |"
     },
     {
       "label": "",
-      "abc": "GABc dBgf | efge dBGB | cedc B>A (3(GAB) | A2G2G2 |"
+      "abc": "A2G2G2 (3(def) |"
     }
   ]
 };

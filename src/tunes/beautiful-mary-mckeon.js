@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EAA A2 | (c/B/) | Ace edB | AAB cEA |"
+      "abc": "EAA A2 (c/B/) | Ace edB | AAB cEA | .G(G/E/D) C2 D |"
     },
     {
       "label": "",
-      "abc": ".G(G/E/D) C2 D | E=cB A2 (^c/B/) | Ace edB | .A(A/G/A/B/) cEA |"
+      "abc": "E=cB A2 (^c/B/) | Ace edB | .A(A/G/A/B/) cEA | G(G/E/D) C2 (C/D/) |"
     },
     {
       "label": "B",
-      "abc": "G(G/E/D) C2 (C/D/) | EAA A2 | (c/B/) | A>cd eef |"
+      "abc": "EAA A2 (c/B/) | A>cd eef | =gec d2 (e/d/) | ccA dcB |"
     },
     {
       "label": "",
-      "abc": "=gec d2 (e/d/) | ccA dcB | AGE E2 (c/d/) | eec dBG |"
+      "abc": "AGE E2 (c/d/) | eec dBG | AAB cEA | .G(G/E/D) C2 C/D/ |"
     },
     {
       "label": "",
-      "abc": "AAB cEA | .G(G/E/D) C2 C/D/ | EAA A2 | (c/B/) |"
+      "abc": "EAA A2 (c/B/) | A>cd eef | =gec d2 (e/d/) | ccA dcB |"
     },
     {
       "label": "",
-      "abc": "A>cd eef | =gec d2 (e/d/) | ccA dcB | AGE E2 (c/d/) |"
+      "abc": "AGE E2 (c/d/) | eec dBG | AAB cEA | .G(G/E/D) C2 C/D/ |"
     },
     {
       "label": "",
-      "abc": "eec dBG | AAB cEA | .G(G/E/D) C2 C/D/ | EAA A2 |"
+      "abc": "EAA A2 |"
     }
   ]
 };

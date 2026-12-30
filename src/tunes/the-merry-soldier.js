@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2G2G2 | Bc | d^cdB dgfe | dcBc dgfe |"
+      "abc": "D2G2G2 Bc | d^cdB dgfe | dcBc dgfe | dBdB edcB |"
     },
     {
       "label": "",
-      "abc": "dBdB edcB | c2A2 A2 Bc | d^cdB dgfe | dcBc dgfe |"
+      "abc": "c2A2 A2 Bc | d^cdB dgfe | dcBc dgfe | decd BGAF |"
     },
     {
       "label": "B",
-      "abc": "decd BGAF | D2G2G2 | Bc | dcBc d2 ed |"
+      "abc": "D2G2G2 Bc | dcBc d2 ed | cBABc2dc | BGBG cBAG |"
     },
     {
       "label": "",
-      "abc": "cBABc2dc | BGBG cBAG | FGAF D2 Bc | dcBc d2 ed |"
+      "abc": "FGAF D2 Bc | dcBc d2 ed | cBABc2 dc | BgGB AcFA |"
     },
     {
       "label": "",
-      "abc": "cBABc2 dc | BgGB AcFA | D2G2G2 | Bc |"
+      "abc": "D2G2G2 Bc | dcBc d2 ed | cBABc2dc | BGBG cBAG |"
     },
     {
       "label": "",
-      "abc": "dcBc d2 ed | cBABc2dc | BGBG cBAG | FGAF D2 Bc |"
+      "abc": "FGAF D2 Bc | dcBc d2 ed | cBABc2 dc | BgGB AcFA |"
     },
     {
       "label": "",
-      "abc": "dcBc d2 ed | cBABc2 dc | BgGB AcFA | D2G2G2 |"
+      "abc": "D2G2G2 |"
     }
   ]
 };

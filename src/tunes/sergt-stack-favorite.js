@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EAA HA2 | (A/B/) | ~c3 BcB | AGE GAB |"
+      "abc": "EAA HA2 (A/B/) | ~c3 BcB | AGE GAB | ~c3 dcd |"
     },
     {
       "label": "",
-      "abc": "~c3 dcd | (e/f/g).e (a/f/e).d | ~c3 BcB | AGE GAB |"
+      "abc": "(e/f/g).e (a/f/e).d | ~c3 BcB | AGE GAB | {d}cBA GED |"
     },
     {
       "label": "B",
-      "abc": "{d}cBA GED | EAA HA2 | (A/B/) | (c/d/e).f {a}gfg |"
+      "abc": "EAA HA2 (A/B/) | (c/d/e).f {a}gfg | eaf ge(d/B/) | (c/d/e).f {a}gfg |"
     },
     {
       "label": "",
-      "abc": "eaf ge(d/B/) | (c/d/e).f {a}gfg | eag a2(A/B/) | (c/d/e).f {a}gfg |"
+      "abc": "eag a2(A/B/) | (c/d/e).f {a}gfg | eab ag(e/d/) | ~c3 ~d3 |"
     },
     {
       "label": "",
-      "abc": "eab ag(e/d/) | ~c3 ~d3 | .e{f}.ec .d.f(e/f/) | (A/B/) |"
+      "abc": ".e{f}.ec .d.f(e/f/) | (A/B/) | (c/d/e).f {a}gfg | eaf ge(d/B/) |"
     },
     {
       "label": "",
-      "abc": "(c/d/e).f {a}gfg | eaf ge(d/B/) | (c/d/e).f {a}gfg | eag a2(A/B/) |"
+      "abc": "(c/d/e).f {a}gfg | eag a2(A/B/) | (c/d/e).f {a}gfg | eab ag(e/d/) |"
     },
     {
       "label": "",
-      "abc": "(c/d/e).f {a}gfg | eab ag(e/d/) | ~c3 ~d3 | .e{f}.ec .d.f(e/f/) |"
+      "abc": "~c3 ~d3 | .e{f}.ec .d.f(e/f/) |"
     }
   ]
 };

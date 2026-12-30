@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G2 GG G2 | (3def | g2 ga bgdB | c2 A2 A2 fg |"
+      "abc": "G2 GG G2 (3def | g2 ga bgdB | c2 A2 A2 fg | a2 ab agfe |"
     },
     {
       "label": "",
-      "abc": "a2 ab agfe | dgfe dcBA | G2 GG GBdB | c2 A2 A2 c2 |"
+      "abc": "dgfe dcBA | G2 GG GBdB | c2 A2 A2 c2 | (3BdB GB (3AcA FA |"
     },
     {
       "label": "",
-      "abc": "(3BdB GB (3AcA FA | G2 GG G2 |"
+      "abc": "G2 GG G2 (3def |"
     }
   ]
 };

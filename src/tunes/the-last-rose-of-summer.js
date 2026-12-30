@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4 d3/2 B/2 | g3 f e3/2 \"^@b\"d/2 | d2 B2 d3/2 B/2 | g3 f e3/2 ^d/2 | e3/2 f/2 g2 G3/2 \"^@b\"A/2 | B2 g3/2 f/2 e3/2 d/2 | d2 B2 G3/2 \"^@b\"A/2 | B2 d B A3/2 G/2 | \"^@f\"G6 |]"
+      "abc": "G4 d3/2 B/2 | g3 f e3/2 \"^@b\"d/2 | d2 B2 d3/2 B/2 | g3 f e3/2 ^d/2 | e3/2 f/2 g2 G3/2 \"^@b\"A/2 | B2 g3/2 f/2 e3/2 d/2 | d2 B2 G3/2 \"^@b\"A/2 | B2 d B A3/2 G/2 | \"^@f\"G6 |"
     }
   ]
 };

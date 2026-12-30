@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3- G2 | D | (G2A) (GEF) | (G2A) (Bge) |"
+      "abc": "G3- G2 D | (G2A) (GEF) | (G2A) (Bge) | dBG B>AG |"
     },
     {
       "label": "",
-      "abc": "dBG B>AG | E3 ({G}F2D) | .G.A.G .G.E.F | (G2A) (B<g)e |"
+      "abc": "E3 ({G}F2D) | .G.A.G .G.E.F | (G2A) (B<g)e | (dBG) (B>AG) |"
     },
     {
       "label": "B",
-      "abc": "(dBG) (B>AG) | G3- G2 | d | (gfg) (edB) |"
+      "abc": "G3- G2 d | (gfg) (edB) | (gfe) (d<g)e | dBG B>AG |"
     },
     {
       "label": "",
-      "abc": "(gfe) (d<g)e | dBG B>AG | E3 ({G}F2D) | .G.A.G .G.E.F |"
+      "abc": "E3 ({G}F2D) | .G.A.G .G.E.F | G2A (B<g)e | (dBG) (B>AG) |"
     },
     {
       "label": "",
-      "abc": "G2A (B<g)e | (dBG) (B>AG) | G3- G2 | d |"
+      "abc": "G3- G2 d | (gfg) (edB) | (gfe) (d<g)e | dBG B>AG |"
     },
     {
       "label": "",
-      "abc": "(gfg) (edB) | (gfe) (d<g)e | dBG B>AG | E3 ({G}F2D) |"
+      "abc": "E3 ({G}F2D) | .G.A.G .G.E.F | G2A (B<g)e | (dBG) (B>AG) |"
     },
     {
       "label": "",
-      "abc": ".G.A.G .G.E.F | G2A (B<g)e | (dBG) (B>AG) | G3- G2 |"
+      "abc": "G3- G2 d |"
     }
   ]
 };

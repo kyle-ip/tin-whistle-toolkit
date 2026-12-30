@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D6 | de | f3 g fg a2 | FEFG F2 ED |"
+      "abc": "D6 de | f3 g fg a2 | FEFG F2 ED | f3 g f>g a2 |"
     },
     {
       "label": "",
-      "abc": "f3 g f>g a2 | GFGA G2 fg | a4 a2 gf | g4 agfe |"
+      "abc": "GFGA G2 fg | a4 a2 gf | g4 agfe | fgfe defe |"
     },
     {
       "label": "",
-      "abc": "fgfe defe | dA =cA/2G/2 A3 A | d2 dc defe | dedc A2 AB |"
+      "abc": "dA =cA/2G/2 A3 A | d2 dc defe | dedc A2 AB | c2 cA cded |"
     },
     {
       "label": "",
-      "abc": "c2 cA cded | dcAG A2 AG | F2 FG F2 ED | EDEG A3 c |"
+      "abc": "dcAG A2 AG | F2 FG F2 ED | EDEG A3 c | dedc AGA^c |"
     },
     {
       "label": "",
-      "abc": "dedc AGA^c | d6 |"
+      "abc": "d6 |"
     }
   ]
 };

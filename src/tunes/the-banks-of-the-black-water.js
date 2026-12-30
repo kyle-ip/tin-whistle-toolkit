@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 | G/2E/2 | D> (EG/2D/2) | E G A/2-B/2 |"
+      "abc": "G2 G/2E/2 | D> (EG/2D/2) | E G A/2-B/2 | {d}c/2B/2 d/2B/2 A/2G/2 |"
     },
     {
       "label": "B",
-      "abc": "{d}c/2B/2 d/2B/2 A/2G/2 | E2 (d/4e/4f/2) | g G (G/4A/4B/2) | A B d3/4-g/4 |"
+      "abc": "E2 (d/4e/4f/2) | g G (G/4A/4B/2) | A B d3/4-g/4 | (f/2-e/2 d/2-c/2 B/2-c/2) |"
     },
     {
       "label": "",
-      "abc": "(f/2-e/2 d/2-c/2 B/2-c/2) | B A G3/4-A/4 | B d (d/4e/4f/2) | g> b (a/4g/4f/4e/4) |"
+      "abc": "B A G3/4-A/4 | B d (d/4e/4f/2) | g> b (a/4g/4f/4e/4) | d3/4e/4 d/2B/2 A/2G/2 |"
     },
     {
       "label": "",
-      "abc": "d3/4e/4 d/2B/2 A/2G/2 | E2 G/2A/2 | B3/4c/4 .d/2 (D/2E/2F/2) | G3/4A/4 B/2 (d/2g/2e/2) |"
+      "abc": "E2 G/2A/2 | B3/4c/4 .d/2 (D/2E/2F/2) | G3/4A/4 B/2 (d/2g/2e/2) | d3/4e/4 .d/2 (B/2A/2G/2) |"
     },
     {
       "label": "",
-      "abc": "d3/4e/4 .d/2 (B/2A/2G/2) | G2 |"
+      "abc": "G2 G/2E/2 |"
     }
   ]
 };

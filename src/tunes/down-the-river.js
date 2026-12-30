@@ -40,27 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "A)GG G2 | c | dBG GBd | cAF FAc |"
+      "abc": "A)GG G2 c | dBG GBd | cAF FAc | Bcd ea(g |"
     },
     {
       "label": "",
-      "abc": "Bcd ea(g | f)ed (cB)A | dBG GB(d | c)AF (AB)c |"
+      "abc": "f)ed (cB)A | dBG GB(d | c)AF (AB)c | BdB cA(F |"
     },
     {
       "label": "B",
-      "abc": "BdB cA(F | A)GG G2 | B | Ggf gb(a |"
+      "abc": "A)GG G2 B | Ggf gb(a | g)dc (BA)G | Ggf ba(g |"
     },
     {
       "label": "",
-      "abc": "g)dc (BA)G | Ggf ba(g | f)ef g2[Ac | Gg=f df(d |"
+      "abc": "f)ef g2 c | Gg=f df(d | c)AG (FG)A | =fed cA(F |"
     },
     {
       "label": "",
-      "abc": "c)AG (FG)A | =fed cA(F | A)GG G2 | Gg=f df(d |"
+      "abc": "A)GG G2 B | Gg=f df(d | c)AG (FG)A | =fed cA(F |"
     },
     {
       "label": "",
-      "abc": "c)AG (FG)A | =fed cA(F | A)GG G2 |"
+      "abc": "A)GG G2 B |"
     }
   ]
 };

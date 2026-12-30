@@ -19,14 +19,14 @@ export default {
     "credit": "植松伸夫 作曲，染谷和美 作词，王菲 演唱，出自《最终幻想 VIII》（1999）。",
     "keyLabel": "G 大调",
     "level": "进阶",
-    "why": "4/4 的抒情慢歌。改写成 G 大调后音域是 D4–G5，只有 C 还原音要用交叉指法；完整收录主歌、副歌与间奏，间奏按低八度记写并保留了原曲的快速装饰音。",
+    "why": "4/4 的抒情慢歌。改写成 G 大调后音域是 D4–B5，只有 C 还原音要用交叉指法；完整收录主歌、副歌与间奏，间奏按低八度记写并保留了原曲的快速装饰音。",
     "tip": "先慢速把旋律唱顺再吹。C 还原音（简谱 4）用交叉指法：最上面第一孔打开，第二、三孔按住。花括号里的小音符是装饰音：贴着主音快速带过；从下方级进的小音符可以当成滑音来吹。各段结尾的长音 G 带下落。副歌里重复的句子旋律相同，第二遍可以吹得更连贯。音后面的逗号是换气：短收这个音的尾巴再吸气，休止够长的地方不再另标。"
   },
   "en": {
     "credit": "Music by Nobuo Uematsu, lyrics by Kako Someya, performed by Faye Wong, from Final Fantasy VIII (1999). Copyrighted; this is a simplified arrangement for personal study.",
     "keyLabel": "G major",
     "level": "Intermediate",
-    "why": "A slow 4/4 ballad. In G major it spans D4–G5, and only C natural needs a cross-fingering. The full song is included — verses, choruses and the interlude, with the interlude written an octave lower and its fast ornaments kept.",
+    "why": "A slow 4/4 ballad. In G major it spans D4–B5, and only C natural needs a cross-fingering. The full song is included — verses, choruses and the interlude, with the interlude written an octave lower and its fast ornaments kept.",
     "tip": "Sing the line slowly first, then play. For C natural (number 4), open the top hole and keep the next two closed. Small notes in braces are ornaments: flick through them quickly onto the main note; a stepwise grace from below can be played as a slide. The long G at the end of a section takes a fall. The repeated chorus phrases are the same, so let the second pass flow more. A comma after a note is a breath: shorten its tail and breathe. A rest that is already long enough is the breath, so it is not marked again."
   },
   "lines": [

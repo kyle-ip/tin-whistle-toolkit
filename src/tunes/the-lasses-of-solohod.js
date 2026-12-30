@@ -36,23 +36,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFG A2 F G2 | d | c2 A A2 G F2 D | D2 G G2 A B2 d |"
+      "abc": "EFG A2 F G2 d | c2 A A2 G F2 D | D2 G G2 A B2 d | c2 A A2 G F2 D |"
     },
     {
       "label": "",
-      "abc": "c2 A A2 G F2 D | EFG A2 F G2 | c | Bce d2 B c2 A |"
+      "abc": "EFG A2 F G2 c | Bce d2 B c2 A | Bce d2 B c2 d | 1Bce d2 B c2 A |"
     },
     {
       "label": "B",
-      "abc": "Bce d2 B c2 d | 1Bce d2 B c2 A | B2 G G2 A B2 | c |"
+      "abc": "B2 G G2 A B2 c | Bce d2 B c2 A | Bce d2 B c2 d | 1Bce d2 B c2 A |"
     },
     {
       "label": "",
-      "abc": "Bce d2 B c2 A | Bce d2 B c2 d | 1Bce d2 B c2 A | B2 G G2 A B2 |"
+      "abc": "B2 G G2 A B2 c | 2efg d2 B c2 A | B2 G G2 A B2 c | 2efg d2 B c2 A |"
     },
     {
       "label": "",
-      "abc": "2efg d2 B c2 A | B2 G G2 A B2 | 2efg d2 B c2 A | B2 G G2 A B2 |"
+      "abc": "B2 G G2 A B2 c |"
     }
   ]
 };

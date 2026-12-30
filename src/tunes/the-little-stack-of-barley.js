@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2GGG2 | (B>d) | e>fed BedB | AGEG AcBA |"
+      "abc": "G2GGG2 (B>d) | e>fed BedB | AGEG AcBA | GFGA BA (3(Bcd) |"
     },
     {
       "label": "",
-      "abc": "GFGA BA (3(Bcd) | e2A2 A2(B>d) | efgf efdB | AGEG AcBA |"
+      "abc": "e2A2 A2(B>d) | efgf efdB | AGEG AcBA | GFGA BdAB |"
     },
     {
       "label": "B",
-      "abc": "GFGA BdAB | G2GGG2 | GA | Bdef g2(fg) |"
+      "abc": "G2GGG2 GA | Bdef g2(fg) | agfg egd2 | gfed B>A (3(Bcd) |"
     },
     {
       "label": "",
-      "abc": "agfg egd2 | gfed B>A (3(Bcd) | e2AA A2(Bd) | (3(efg) af g2(fe) |"
+      "abc": "e2AA A2(Bd) | (3(efg) af g2(fe) | d>BAG AcBA | G>FGA BdAB |"
     },
     {
       "label": "",
-      "abc": "d>BAG AcBA | G>FGA BdAB | G2GG G2 | GA |"
+      "abc": "G2GG G2 GA | Bdef g2(fg) | agfg egd2 | gfed B>A (3(Bcd) |"
     },
     {
       "label": "",
-      "abc": "Bdef g2(fg) | agfg egd2 | gfed B>A (3(Bcd) | e2AA A2(Bd) |"
+      "abc": "e2AA A2(Bd) | (3(efg) af g2(fe) | d>BAG AcBA | G>FGA BdAB |"
     },
     {
       "label": "",
-      "abc": "(3(efg) af g2(fe) | d>BAG AcBA | G>FGA BdAB | G2GG G2 |"
+      "abc": "G2GG G2 GA |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D>ED D2 | A/2G/2 | F2 A AFA | BGB AFD |"
+      "abc": "D>ED D2 A/2G/2 | F2 A AFA | BGB AFD | F2 A AFd |"
     },
     {
       "label": "",
-      "abc": "F2 A AFd | EFE E2 G | F2 A AFA | BGB AFD |"
+      "abc": "EFE E2 G | F2 A AFA | BGB AFD | FA>F GEC |"
     },
     {
       "label": "B",
-      "abc": "FA>F GEC | D>ED D2 | A | dBd cAc |"
+      "abc": "D>ED D2 A | dBd cAc | BGB AFD | dBd cAc |"
     },
     {
       "label": "",
-      "abc": "BGB AFD | dBd cAc | BGB A2 B/2c/2 | dBd cAc |"
+      "abc": "BGB A2 B/2c/2 | dBd cAc | BGd AFD | FA>F GEC |"
     },
     {
       "label": "",
-      "abc": "BGd AFD | FA>F GEC | D>ED D2 | A |"
+      "abc": "D>ED D2 A | dBd cAc | BGB AFD | dBd cAc |"
     },
     {
       "label": "",
-      "abc": "dBd cAc | BGB AFD | dBd cAc | BGB A2 B/2c/2 |"
+      "abc": "BGB A2 B/2c/2 | dBd cAc | BGd AFD | FA>F GEC |"
     },
     {
       "label": "",
-      "abc": "dBd cAc | BGd AFD | FA>F GEC | D>ED D2 |"
+      "abc": "D>ED D2 A |"
     }
   ]
 };

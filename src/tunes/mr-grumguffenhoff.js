@@ -32,23 +32,27 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "(c/d/) | edc edc g3z2(G/A/) | BAG BAG | (.ce2)z2 (c/d/) |"
+      "abc": "(c/d/) | edc edc | g3z2(G/A/) | BAG BAG |"
     },
     {
       "label": "",
-      "abc": "edc fed | g3 z2 f | efg gfe | (ed3) z g |"
+      "abc": "(.ce2)z2 (c/d/) | edc fed | g3 z2 f | efg gfe |"
+    },
+    {
+      "label": "",
+      "abc": "(ed3) z g | agf ed^c | d3 z2 d | gfe dcB |"
     },
     {
       "label": "B",
-      "abc": "agf ed^c | d3 z2 d | gfe dcB | c3 z2 c/c/ |"
+      "abc": "c3 z2 c/c/ | BAG cde | Hf3 z2 g/g/ | efg gfe |"
     },
     {
       "label": "",
-      "abc": "BAG cde | Hf3 z2 g/g/ | efg gfe | d3 z2 (g/f/) |"
+      "abc": "d3 z2 (g/f/) | .e.c.c c2 (e/d/) | cAA Ha2 f | .e.g.e .f.d.B |"
     },
     {
       "label": "",
-      "abc": ".e.c.c c2 (e/d/) | cAA Ha2 f | .e.g.e .f.d.B | c3 z2 |"
+      "abc": "c3 z2 c/c/ |"
     }
   ]
 };

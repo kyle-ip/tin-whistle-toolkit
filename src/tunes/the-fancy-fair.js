@@ -32,39 +32,67 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "d>c | (3Bcd c>A B>GA>F | G>BA>F G2(3def | g>ba>f g>ed>B |"
+      "abc": "d>cB>A | (3Bcd c>A | B>GA>F | G>BA>F |"
     },
     {
       "label": "",
-      "abc": "c>BA>B c>ed>c | B>dc>A B>GA>F | G2 (f<b) (f<b) a>g | (3fag (3fed (3egf (3edc |"
+      "abc": "G2(3def | g>ba>f | g>ed>B | c>BA>B |"
     },
     {
       "label": "",
-      "abc": "d>fe>^c d2 | d>c | (3Bcd c>A B>GA>F | G>BA>F G2(3def |"
+      "abc": "c>ed>c | B>dc>A | B>GA>F | G2 (f<b) |"
     },
     {
       "label": "",
-      "abc": "g>ba>f g>ed>B | c>BA>B c>ed>c | B>dc>A B>GA>F | G2 (f<b) (f<b) a>g |"
+      "abc": "(f<b) a>g | (3fag (3fed | (3egf (3edc | d>fe>^c d2 |"
+    },
+    {
+      "label": "",
+      "abc": "d>cB>A | (3Bcd c>A | B>GA>F | G>BA>F |"
+    },
+    {
+      "label": "",
+      "abc": "G2(3def | g>ba>f | g>ed>B | c>BA>B |"
+    },
+    {
+      "label": "",
+      "abc": "c>ed>c | B>dc>A | B>GA>F | G2 (f<b) |"
+    },
+    {
+      "label": "",
+      "abc": "(f<b) a>g | (3fag (3fed | (3egf (3edc | d>fe>^c d2 |"
     },
     {
       "label": "B",
-      "abc": "(3fag (3fed (3egf (3edc | d>fe>^c d2 | d>c | (3Bcd g>a b>gd>B |"
+      "abc": "d>cB>A | (3Bcd g>a | b>gd>B | A2(f<a) |"
     },
     {
       "label": "",
-      "abc": "A2(f<a) (f<a) d>c | (3Bcd g>a b>gd>B | G2(e<g) (e<g) (3def | (3gag (3fed (3gag (3fed |"
+      "abc": "(f<a) d>c | (3Bcd g>a | b>gd>B | G2(e<g) |"
     },
     {
       "label": "",
-      "abc": "(3gag (3fed d>cB>A | (3Bcd (3gfe d>cB>A | G>BA>F G2 | d>c |"
+      "abc": "(e<g) (3def | (3gag (3fed | (3gag (3fed | (3gag (3fed |"
     },
     {
       "label": "",
-      "abc": "(3Bcd g>a b>gd>B | A2(f<a) (f<a) d>c | (3Bcd g>a b>gd>B | G2(e<g) (e<g) (3def |"
+      "abc": "d>cB>A | (3Bcd (3gfe | d>cB>A | G>BA>F G2 |"
     },
     {
       "label": "",
-      "abc": "(3gag (3fed (3gag (3fed | (3gag (3fed d>cB>A | (3Bcd (3gfe d>cB>A | G>BA>F G2 |"
+      "abc": "d>cB>A | (3Bcd g>a | b>gd>B | A2(f<a) |"
+    },
+    {
+      "label": "",
+      "abc": "(f<a) d>c | (3Bcd g>a | b>gd>B | G2(e<g) |"
+    },
+    {
+      "label": "",
+      "abc": "(e<g) (3def | (3gag (3fed | (3gag (3fed | (3gag (3fed |"
+    },
+    {
+      "label": "",
+      "abc": "d>cB>A | (3Bcd (3gfe | d>cB>A | G>BA>F G2 |"
     }
   ]
 };

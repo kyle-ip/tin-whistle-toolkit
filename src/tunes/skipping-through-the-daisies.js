@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "e<d z z2 | d | f2d e2c | {e}dcB A2G |"
+      "abc": "e<d z z2 d | f2d e2c | {e}dcB A2G | FAd f2d |"
     },
     {
       "label": "",
-      "abc": "FAd f2d | (e<a)z z2 A | f2d {f}e2c | {e}dcB A2G |"
+      "abc": "(e<a)z z2 A | f2d {f}e2c | {e}dcB A2G | FAd age |"
     },
     {
       "label": "B",
-      "abc": "FAd age | e<d z z2 | d | A2 F A2d |"
+      "abc": "e<d z z2 d | A2 F A2d | (B<G) z z2 e | c2A c2e |"
     },
     {
       "label": "",
-      "abc": "(B<G) z z2 e | c2A c2e | (g<f) z z2 d | A2F Adf |"
+      "abc": "(g<f) z z2 d | A2F Adf | (a<Hg) z z2 g | fed e2a |"
     },
     {
       "label": "",
-      "abc": "(a<Hg) z z2 g | fed e2a | (f<d) z z2 | d |"
+      "abc": "(f<d) z z2 d | A2 F A2d | (B<G) z z2 e | c2A c2e |"
     },
     {
       "label": "",
-      "abc": "A2 F A2d | (B<G) z z2 e | c2A c2e | (g<f) z z2 d |"
+      "abc": "(g<f) z z2 d | A2F Adf | (a<Hg) z z2 g | fed e2a |"
     },
     {
       "label": "",
-      "abc": "A2F Adf | (a<Hg) z z2 g | fed e2a | (f<d) z z2 |"
+      "abc": "(f<d) z z2 |"
     }
   ]
 };

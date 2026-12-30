@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gGG G2 H | e | dGG BGG | dGG G2e |"
+      "abc": "gGG G2 H e | dGG BGG | dGG G2e | dcB BAG |"
     },
     {
       "label": "",
-      "abc": "dcB BAG | FAA ABc | dGG BGG | dGG edc |"
+      "abc": "FAA ABc | dGG BGG | dGG edc | Bcd def |"
     },
     {
       "label": "B",
-      "abc": "Bcd def | gGG G2 H | f | gfe edB |"
+      "abc": "gGG G2 H f | gfe edB | {d}cBA G2F | EFG GAB |"
     },
     {
       "label": "",
-      "abc": "{d}cBA G2F | EFG GAB | Be^d e2(e/f/) | gfe edB |"
+      "abc": "Be^d e2(e/f/) | gfe edB | {d}cBA G2F | EFG GAB |"
     },
     {
       "label": "",
-      "abc": "{d}cBA G2F | EFG GAB | edd d2 | f |"
+      "abc": "edd d2 f | gfe edB | {d}cBA G2F | EFG GAB |"
     },
     {
       "label": "",
-      "abc": "gfe edB | {d}cBA G2F | EFG GAB | Be^d e2(e/f/) |"
+      "abc": "Be^d e2(e/f/) | gfe edB | {d}cBA G2F | EFG GAB |"
     },
     {
       "label": "",
-      "abc": "gfe edB | {d}cBA G2F | EFG GAB | Be^d e2 |"
+      "abc": "Be^d e2(e/f/) |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "AG G | (c/d/) | eg ge | dc Ac |"
+      "abc": "AG G (c/d/) | eg ge | dc Ac | eg ge |"
     },
     {
       "label": "",
-      "abc": "eg ge | dc dc/d/ | eg ge | dc cd/e/ |"
+      "abc": "dc dc/d/ | eg ge | dc cd/e/ | fd ed/c/ |"
     },
     {
       "label": "",
-      "abc": "fd ed/c/ | AG G |"
+      "abc": "AG G (c/d/) |"
     }
   ]
 };

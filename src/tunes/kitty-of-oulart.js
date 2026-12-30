@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | A/G/ | FA(D F)ED | FA(D F)ED |"
+      "abc": "DED D2 A/G/ | FA(D F)ED | FA(D F)ED | GBG FAF |"
     },
     {
       "label": "",
-      "abc": "GBG FAF | EFE EFG | FA(D F)ED | FA(D F)ED |"
+      "abc": "EFE EFG | FA(D F)ED | FA(D F)ED | dcB AFA |"
     },
     {
       "label": "",
-      "abc": "dcB AFA | DED D2 | A | d2e (3f/g/f/ e/f/d |"
+      "abc": "DED D2 A | d2e (3f/g/f/ e/f/d | edB (3B/c/B/AF | ABA ABd |"
     },
     {
       "label": "",
-      "abc": "edB (3B/c/B/AF | ABA ABd | efd edB | d2e (3f/g/f/ e/f/d |"
-    },
-    {
-      "label": "",
-      "abc": "edB (3B/c/B/AF | dcB AFA | DED D2 | A |"
+      "abc": "efd edB | d2e (3f/g/f/ e/f/d | edB (3B/c/B/AF | dcB AFA |"
     },
     {
       "label": "B",
-      "abc": "d2e (3f/g/f/ e/f/d | edB (3B/c/B/AF | ABA ABd | efd edB |"
+      "abc": "DED D2 A | d2e (3f/g/f/ e/f/d | edB (3B/c/B/AF | ABA ABd |"
     },
     {
       "label": "",
-      "abc": "d2e (3f/g/f/ e/f/d | edB (3B/c/B/AF | dcB AFA | DED D2 |"
+      "abc": "efd edB | d2e (3f/g/f/ e/f/d | edB (3B/c/B/AF | dcB AFA |"
     },
     {
       "label": "",
-      "abc": "A | d>cd efg | fed cBA | (B<d)B AFD |"
+      "abc": "DED D2 A | d>cd efg | fed cBA | (B<d)B AFD |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | A | d>cd efg | fed cBA |"
+      "abc": "DED D2 A | d>cd efg | fed cBA | (B<d)B AFD |"
     },
     {
       "label": "",
-      "abc": "(B<d)B AFD | EFE E2A | d>cd efg | fed cBA |"
+      "abc": "EFE E2A | d>cd efg | fed cBA | (B<d)B AFA |"
     },
     {
       "label": "",
-      "abc": "(B<d)B AFA | DED D2 |"
+      "abc": "DED D2 A |"
     }
   ]
 };

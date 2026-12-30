@@ -19,14 +19,14 @@ export default {
     "credit": "O'Neill《The Music of Ireland》（1903）第 295 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
     "keyLabel": "D 大调",
     "level": "进阶",
-    "why": "一首吉格，D 大调，6/8 拍，音域 C4–A5。反复没有用反复记号，每一遍都写在谱上。",
+    "why": "一首吉格，D 大调，6/8 拍，音域 C#4–G5。反复没有用反复记号，每一遍都写在谱上。",
     "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
   },
   "en": {
     "credit": "O'Neill, The Music of Ireland (1903), no. 295. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
     "keyLabel": "D major",
     "level": "Intermediate",
-    "why": "A jig in D major, 6/8, spanning C4–A5. Repeats are written out, so each pass is on the page.",
+    "why": "A jig in D major, 6/8, spanning C#4–G5. Repeats are written out, so each pass is on the page.",
     "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
   },
   "lines": [
@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2D D2 | A | A2d def | dcB A2F |"
+      "abc": "D2D D2 A | A2d def | dcB A2F | A2d def |"
     },
     {
       "label": "",
-      "abc": "A2d def | {a}gfe fdB | A2d def | dcB A2F |"
+      "abc": "{a}gfe fdB | A2d def | dcB A2F | F2D GEC |"
     },
     {
       "label": "B",
-      "abc": "F2D GEC | D2D D2 | D | (DFA) (ABc) |"
+      "abc": "D2D D2 D | (DFA) (ABc) | GFE (E2F) | (DFA) (ABc) |"
     },
     {
       "label": "",
-      "abc": "GFE (E2F) | (DFA) (ABc) | d3 (F2E) | (DFA) (ABc) |"
+      "abc": "d3 (F2E) | (DFA) (ABc) | GFE EFG | dAF GEC |"
     },
     {
       "label": "",
-      "abc": "GFE EFG | dAF GEC | D2D D2 | D |"
+      "abc": "D2D D2 D | (DFA) (ABc) | GFE (E2F) | (DFA) (ABc) |"
     },
     {
       "label": "",
-      "abc": "(DFA) (ABc) | GFE (E2F) | (DFA) (ABc) | d3 (F2E) |"
+      "abc": "d3 (F2E) | (DFA) (ABc) | GFE EFG | dAF GEC |"
     },
     {
       "label": "",
-      "abc": "(DFA) (ABc) | GFE EFG | dAF GEC | D2D D2 |"
+      "abc": "D2D D2 D |"
     }
   ]
 };

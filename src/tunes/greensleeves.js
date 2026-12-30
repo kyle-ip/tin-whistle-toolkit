@@ -60,7 +60,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "c3/2 B/2 A ^G3/2 ^F/2 G | A3 A3 |]"
+      "abc": "c3/2 B/2 A ^G3/2 ^F/2 G | A3 A3 |"
     }
   ]
 };

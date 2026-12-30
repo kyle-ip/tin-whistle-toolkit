@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDF G2 | (A/G/) | F2G ABc | ded cAG |"
+      "abc": "FDF G2 (A/G/) | F2G ABc | ded cAG | FGA cAG |"
     },
     {
       "label": "",
-      "abc": "FGA cAG | FGA A2G | F2G ABc | ded cAG |"
+      "abc": "FGA A2G | F2G ABc | ded cAG | FDF GAG |"
     },
     {
       "label": "B",
-      "abc": "FDF GAG | FDF G2 | g | fed cde |"
+      "abc": "FDF G2 g | fed cde | fed cAG | FGA cAG |"
     },
     {
       "label": "",
-      "abc": "fed cAG | FGA cAG | FGA A2g | fed cde |"
+      "abc": "FGA A2g | fed cde | fed cAG | FDF GAG |"
     },
     {
       "label": "",
-      "abc": "fed cAG | FDF GAG | FDF G2 | g |"
+      "abc": "FDF G2 g | fed cde | fed cAG | FGA cAG |"
     },
     {
       "label": "",
-      "abc": "fed cde | fed cAG | FGA cAG | FGA A2g |"
+      "abc": "FGA A2g | fed cde | fed cAG | FDF GAG |"
     },
     {
       "label": "",
-      "abc": "fed cde | fed cAG | FDF GAG | FDF G2 |"
+      "abc": "FDF G2 g |"
     }
   ]
 };

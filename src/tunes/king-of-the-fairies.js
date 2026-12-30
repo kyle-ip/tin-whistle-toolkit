@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "E4E2 | B,2 | E^DE(F GF)GA | B2B2 G (3A/G/A/ (3G/F/G/A |"
+      "abc": "E4E2 B,2 | E^DE(F GF)GA | B2B2 G (3A/G/A/ (3G/F/G/A | B2E2 E(FGE) |"
     },
     {
       "label": "",
-      "abc": "B2E2 E(FGE) | FGFE (3D/E/D/ C/D/B,2 | E(^DEF) GFGA | B(AGB) d3c |"
+      "abc": "FGFE (3D/E/D/ C/D/B,2 | E(^DEF) GFGA | B(AGB) d3c | B2E2 (GF)E^D |"
     },
     {
       "label": "B",
-      "abc": "B2E2 (GF)E^D | E4E2 | d2 | e2e2 Bde(f |"
+      "abc": "E4E2 d2 | e2e2 Bde(f | ga)gf e2f2 | e2B2 (BAB)c |"
     },
     {
       "label": "",
-      "abc": "ga)gf e2f2 | e2B2 (BAB)c | d(edc) BcdB | e2B2 Bdef |"
+      "abc": "d(edc) BcdB | e2B2 Bdef | g(agf) efed | Bde(g fe)df |"
     },
     {
       "label": "",
-      "abc": "g(agf) efed | Bde(g fe)df | e6(ef) | g3e f2d2 |"
+      "abc": "e6(ef) | g3e f2d2 | e(dBc) d (3e/d/e/ (3d/c/d/e | dBA(F GA)B^c |"
     },
     {
       "label": "",
-      "abc": "e(dBc) d (3e/d/e/ (3d/c/d/e | dBA(F GA)B^c | dBA(F GF)ED | B,2E2 (EFG)A |"
+      "abc": "dBA(F GF)ED | B,2E2 (EFG)A | B2e2 edef | e2B2 BAG(F |"
     },
     {
       "label": "",
-      "abc": "B2e2 edef | e2B2 BAG(F | E4)E2 |"
+      "abc": "E4)E2 |"
     }
   ]
 };

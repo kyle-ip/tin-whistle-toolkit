@@ -40,31 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2 d2 (cA) | {B}A2 G2 GA | {F}G4 | (A/B/4c/4d/4e/4f/4g/4) |"
+      "abc": "d2 d2 (cA) | {B}A2 G2 GA | {F}G4 (A/B/4c/4d/4e/4f/4g/4) | a2 (bg af) |"
     },
     {
       "label": "",
-      "abc": "a2 (bg af) | g2 (a>g fe) | d2 d2 cA | c2 d2 ((6A/B/c/d/e/f/) |"
+      "abc": "g2 (a>g fe) | d2 d2 cA | c2 d2 ((6A/B/c/d/e/f/) | g4 fg |"
     },
     {
       "label": "B",
-      "abc": "g4 fg | a2 (bg af) | g2 (ag fe) | d2 d2 (cA) |"
+      "abc": "a2 (bg af) | g2 (ag fe) | d2 d2 (cA) | {B}A2 G2 GA |"
     },
     {
       "label": "",
-      "abc": "{B}A2 G2 GA | {F}G4 | (dc) | ({c}BABdcA) |"
+      "abc": "{F}G4 (dc) | ({c}BABdcA) | ((3GFGdcA) | G2 (GB) (A/G/F/A/) |"
     },
     {
       "label": "",
-      "abc": "((3GFGdcA) | G2 (GB) (A/G/F/A/) | G2 A2 (Bc) | {c}d4 (A/B/4c/4d/4e/4f/4g/4) |"
+      "abc": "G2 A2 (Bc) | {c}d4 (A/B/4c/4d/4e/4f/4g/4) | a2 (bg af) | g2 ((3agf) ((3gfe) |"
     },
     {
       "label": "",
-      "abc": "a2 (bg af) | g2 ((3agf) ((3gfe) | d2 (de) (cA) | {B}A2 G2 GA |"
-    },
-    {
-      "label": "",
-      "abc": "{F}G4 |"
+      "abc": "d2 (de) (cA) | {B}A2 G2 GA | {F}G4 (dc) |"
     }
   ]
 };

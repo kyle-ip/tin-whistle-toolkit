@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c3 e2 | G | (E>FG) (GA_B) | AGF F2 G |"
+      "abc": "c3 e2 G | (E>FG) (GA_B) | AGF F2 G | (E>FG) (GAB) |"
     },
     {
       "label": "",
-      "abc": "(E>FG) (GAB) | c>de d2 (G/F/) | (E>FG) (GA_B) | AGF f2 (e/f/) |"
+      "abc": "c>de d2 (G/F/) | (E>FG) (GA_B) | AGF f2 (e/f/) | gfe fed |"
     },
     {
       "label": "B",
-      "abc": "gfe fed | c3 e2 | g | e>de c>de |"
+      "abc": "c3 e2 g | e>de c>de | fd_B def | gec cdc |"
     },
     {
       "label": "",
-      "abc": "fd_B def | gec cdc | efg g2 g | gec ege |"
+      "abc": "efg g2 g | gec ege | fd_B def | gfe fed |"
     },
     {
       "label": "",
-      "abc": "fd_B def | gfe fed | c3 c2 | g |"
+      "abc": "c3 c2 g | e>de c>de | fd_B def | gec cdc |"
     },
     {
       "label": "",
-      "abc": "e>de c>de | fd_B def | gec cdc | efg g2 g |"
+      "abc": "efg g2 g | gec ege | fd_B def | gfe fed |"
     },
     {
       "label": "",
-      "abc": "gec ege | fd_B def | gfe fed | c3 c2 |"
+      "abc": "c3 c2 g |"
     }
   ]
 };

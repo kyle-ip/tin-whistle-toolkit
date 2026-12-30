@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G6 | (GA/2B/2) | cded cBAG | GABd efge |"
+      "abc": "G6 (GA/2B/2) | cded cBAG | GABd efge | dBAG EDEG |"
     },
     {
       "label": "B",
-      "abc": "dBAG EDEG | G6 | (de) | =fefg e2 dB |"
+      "abc": "G6 (de) | =fefg e2 dB | d2 eg g2 de | =fefg e2 dB |"
     },
     {
       "label": "",
-      "abc": "d2 eg g2 de | =fefg e2 dB | B2 A(B/2A/2) E2 de | =fefg e2 dB |"
+      "abc": "B2 A(B/2A/2) E2 de | =fefg e2 dB | d2 eg Hg2 (=f/2e/2d/2B/2) | A2 AB EDEG |"
     },
     {
       "label": "",
-      "abc": "d2 eg Hg2 (=f/2e/2d/2B/2) | A2 AB EDEG | HG6 |"
+      "abc": "HG6 |"
     }
   ]
 };

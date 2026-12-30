@@ -40,43 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | A/G/ | FEF DED | A2d cAG |"
+      "abc": "DED D2 A/G/ | FEF DED | A2d cAG | ABA GAG |"
     },
     {
       "label": "",
-      "abc": "ABA GAG | F2A GEC | FEF DED | A2d cAG |"
+      "abc": "F2A GEC | FEF DED | A2d cAG | FEF GEC |"
     },
     {
       "label": "",
-      "abc": "FEF GEC | DED D2 | G | A2d d2e |"
+      "abc": "DED D2 G | A2d d2e | fed cAG | ABA GAG |"
     },
     {
       "label": "",
-      "abc": "fed cAG | ABA GAG | F2A GEC | A2d d2e |"
+      "abc": "F2A GEC | A2d d2e | fed cAG | FEF GEC |"
     },
     {
       "label": "",
-      "abc": "fed cAG | FEF GEC | DED D2G | A2dd2d |"
+      "abc": "DED D2G | A2dd2d | fed cAG | ABA (B<c)d |"
     },
     {
       "label": "",
-      "abc": "fed cAG | ABA (B<c)d | ded cAG | fef efe |"
+      "abc": "ded cAG | fef efe | ded cAG | FEF GEC |"
     },
     {
       "label": "",
-      "abc": "ded cAG | FEF GEC | DED D2 | F |"
-    },
-    {
-      "label": "",
-      "abc": "DED ({d}c)Bc | AdB cAG | ABc d2e | fed cAF |"
-    },
-    {
-      "label": "",
-      "abc": "DED ({d}c)Bc | AdB cAG | FEF GEC | DED D2 |"
-    },
-    {
-      "label": "",
-      "abc": "F | DED ({d}c)Bc | AdB cAG | ABc d2e |"
+      "abc": "DED D2 F | DED ({d}c)Bc | AdB cAG | ABc d2e |"
     },
     {
       "label": "",
@@ -84,35 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | A | d2e f2g | a2f ({a}g)ed |"
+      "abc": "DED D2 F | DED ({d}c)Bc | AdB cAG | ABc d2e |"
     },
     {
       "label": "",
-      "abc": "c2d efg | fdf ecA | d2e f2g | a2f ({a}g)ec |"
+      "abc": "fed cAF | DED ({d}c)Bc | AdB cAG | FEF GEC |"
+    },
+    {
+      "label": "",
+      "abc": "DED D2 A | d2e f2g | a2f ({a}g)ed | c2d efg |"
+    },
+    {
+      "label": "",
+      "abc": "fdf ecA | d2e f2g | a2f ({a}g)ec | faf egc |"
     },
     {
       "label": "B",
-      "abc": "faf egc | ded d2 | A | d2e f2g |"
+      "abc": "ded d2 A | d2e f2g | a2f ({a}g)ed | c2d efg |"
     },
     {
       "label": "",
-      "abc": "a2f ({a}g)ed | c2d efg | fdf ecA | d2e f2g |"
+      "abc": "fdf ecA | d2e f2g | a2f ({a}g)ec | faf egc |"
     },
     {
       "label": "",
-      "abc": "a2f ({a}g)ec | faf egc | ded d2 | d |"
-    },
-    {
-      "label": "",
-      "abc": "fdf ece | ded cAG | ABA A2G | F2A GEC |"
-    },
-    {
-      "label": "",
-      "abc": "fdf ece | ded cAG | FEF GEC | DED D2 |"
-    },
-    {
-      "label": "",
-      "abc": "d | fdf ece | ded cAG | ABA A2G |"
+      "abc": "ded d2 d | fdf ece | ded cAG | ABA A2G |"
     },
     {
       "label": "",
@@ -120,39 +104,47 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | (F/G/) | A2B cBA | c2d cAG |"
+      "abc": "DED D2 d | fdf ece | ded cAG | ABA A2G |"
     },
     {
       "label": "",
-      "abc": "A2d d2e | fed cAG | A2B cBA | dcB cAG |"
+      "abc": "F2A GEC | fdf ece | ded cAG | FEF GEC |"
     },
     {
       "label": "",
-      "abc": "FEF GEC | DED D2G | A2B ({d}c2)B | c2d cAG |"
+      "abc": "DED D2 (F/G/) | A2B cBA | c2d cAG | A2d d2e |"
     },
     {
       "label": "",
-      "abc": "A2d d2e | fed cAG | faf ({a}g)ec | ded ({d}c)AG |"
+      "abc": "fed cAG | A2B cBA | dcB cAG | FEF GEC |"
     },
     {
       "label": "",
-      "abc": "FEF GEC | DED D2 | (F/G/) | A2B cBA |"
+      "abc": "DED D2G | A2B ({d}c2)B | c2d cAG | A2d d2e |"
     },
     {
       "label": "",
-      "abc": "c2d cAG | A2d d2e | fed cAG | A2B cBA |"
+      "abc": "fed cAG | faf ({a}g)ec | ded ({d}c)AG | FEF GEC |"
     },
     {
       "label": "",
-      "abc": "dcB cAG | FEF GEC | DED D2G | A2B ({d}c2)B |"
+      "abc": "DED D2 (F/G/) | A2B cBA | c2d cAG | A2d d2e |"
     },
     {
       "label": "",
-      "abc": "c2d cAG | A2d d2e | fed cAG | faf ({a}g)ec |"
+      "abc": "fed cAG | A2B cBA | dcB cAG | FEF GEC |"
     },
     {
       "label": "",
-      "abc": "ded ({d}c)AG | FEF GEC | DED D2 |"
+      "abc": "DED D2G | A2B ({d}c2)B | c2d cAG | A2d d2e |"
+    },
+    {
+      "label": "",
+      "abc": "fed cAG | faf ({a}g)ec | ded ({d}c)AG | FEF GEC |"
+    },
+    {
+      "label": "",
+      "abc": "DED D2G |"
     }
   ]
 };

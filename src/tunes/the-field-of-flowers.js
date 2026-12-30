@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFF F2 | g | fed cAF | BAA A2g |"
+      "abc": "AFF F2 g | fed cAF | BAA A2g | fed cAF |"
     },
     {
       "label": "",
-      "abc": "fed cAF | AGG G2g | fed cAG | Ade fag |"
+      "abc": "AGG G2g | fed cAG | Ade fag | fed cAG |"
     },
     {
       "label": "B",
-      "abc": "fed cAG | AFF F2 | c | (f/g/a)g fcB |"
+      "abc": "AFF F2 c | (f/g/a)g fcB | Acc c2d | (f/g/a)g fed/c/ |"
     },
     {
       "label": "",
-      "abc": "Acc c2d | (f/g/a)g fed/c/ | dgf g2c | (f/g/a)f gcB |"
+      "abc": "dgf g2c | (f/g/a)f gcB | Ade fag | fed cAG |"
     },
     {
       "label": "",
-      "abc": "Ade fag | fed cAG | AFF F2 | c |"
+      "abc": "AFF F2 c | (f/g/a)g fcB | Acc c2d | (f/g/a)g fed/c/ |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)g fcB | Acc c2d | (f/g/a)g fed/c/ | dgf g2c |"
+      "abc": "dgf g2c | (f/g/a)f gcB | Ade fag | fed cAG |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)f gcB | Ade fag | fed cAG | AFF F2 |"
+      "abc": "AFF F2 c |"
     }
   ]
 };

@@ -40,35 +40,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdec d2 | de | fedB A2 FA | BAGB AFDg |"
+      "abc": "fdec d2 de | fedB A2 FA | BAGB AFDg | fedB A2 GF |"
     },
     {
       "label": "",
-      "abc": "fedB A2 GF | Eeed e2 ag | fedB A2 FA | BAGB A2 FA |"
+      "abc": "Eeed e2 ag | fedB A2 FA | BAGB A2 FA | BcdB cdeg |"
     },
     {
       "label": "",
-      "abc": "BcdB cdeg | fdec d2 | de | fgaf g2 ag |"
+      "abc": "fdec d2 de | fgaf g2 ag | fgaf fd A2 | BABc dedc |"
     },
     {
       "label": "B",
-      "abc": "fgaf fd A2 | BABc dedc | Beed cd e2 | 1fgaf g2 ag |"
+      "abc": "Beed cd e2 | 1fgaf g2 ag | fgag fd A2 | BABc dfag |"
     },
     {
       "label": "",
-      "abc": "fgag fd A2 | BABc dfag | fdec d2 | de |"
+      "abc": "fdec d2 de | fgaf g2 ag | fgaf fd A2 | BABc dedc |"
     },
     {
       "label": "",
-      "abc": "fgaf g2 ag | fgaf fd A2 | BABc dedc | Beed cd e2 |"
+      "abc": "Beed cd e2 | 1fgaf g2 ag | fgag fd A2 | BABc dfag |"
     },
     {
       "label": "",
-      "abc": "1fgaf g2 ag | fgag fd A2 | BABc dfag | fdec d2 |"
+      "abc": "fdec d2 de | 2fgaf bgaf | gefd edBc | BABc dfag |"
     },
     {
       "label": "",
-      "abc": "2fgaf bgaf | gefd edBc | BABc dfag | fded d2 |"
+      "abc": "fded d2 |"
     }
   ]
 };

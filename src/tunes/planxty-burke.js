@@ -36,27 +36,23 @@ export default {
     },
     {
       "label": "",
-      "abc": ".G(G/A/B/c/) dBG | GAG dBG | f2f fga | ~f3 d2 |"
+      "abc": ".G(G/A/B/c/) dBG | GAG dBG | f2f fga | ~f3 d2 (f/g/) |"
     },
     {
       "label": "",
-      "abc": "(f/g/) | agf gf=e | f=ed cde | f=ed gfe |"
+      "abc": "agf gf=e | f=ed cde | f=ed gfe | f=ed cA^F |"
     },
     {
       "label": "B",
-      "abc": "f=ed cA^F | .G(G/A/B/c/) dBG | GAG dBG | f2f fga |"
+      "abc": ".G(G/A/B/c/) dBG | GAG dBG | f2f fga | ~f3 d2 e |"
     },
     {
       "label": "",
-      "abc": "~f3 d2 | e | fg=e fge | f=ed cA^F |"
+      "abc": "fg=e fge | f=ed cA^F | g2g gag | fd=e f2e |"
     },
     {
       "label": "",
-      "abc": "g2g gag | fd=e f2e | (^f/g/a).f gd=e | f=ed cA^F |"
-    },
-    {
-      "label": "",
-      "abc": "g2d (=e/f/g)d | B3 G2 |"
+      "abc": "(^f/g/a).f gd=e | f=ed cA^F | g2d (=e/f/g)d | B3 G2 |"
     }
   ]
 };

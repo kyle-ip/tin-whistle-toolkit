@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAG c2 | (B/c/) | d>BA d>BA | (GFE) (F2 (F/G/)) |"
+      "abc": "BAG c2 (B/c/) | d>BA d>BA | (GFE) (F2 (F/G/)) | A>BA .A.B.c |"
     },
     {
       "label": "",
-      "abc": "A>BA .A.B.c | B>AG c2 (B/c/) | d>BA d>BA | (GFE) (F2 F/G/) |"
+      "abc": "B>AG c2 (B/c/) | d>BA d>BA | (GFE) (F2 F/G/) | A>BA AHdc |"
     },
     {
       "label": "B",
-      "abc": "A>BA AHdc | BAG c2 | (B/A/) | G>AG (EDHC) |"
+      "abc": "BAG c2 (B/A/) | G>AG (EDHC) | F>GA (FEHD) | .E.F.G .A.B.c |"
     },
     {
       "label": "",
-      "abc": "F>GA (FEHD) | .E.F.G .A.B.c | .B.A.G c2 (B/A/) | G>AG EDHC |"
+      "abc": ".B.A.G c2 (B/A/) | G>AG EDHC | F>GA FEHD | .E.F.G .AHdc |"
     },
     {
       "label": "",
-      "abc": "F>GA FEHD | .E.F.G .AHdc | BAG c2 | (B/A/) |"
+      "abc": "BAG c2 (B/A/) | G>AG (EDHC) | F>GA (FEHD) | .E.F.G .A.B.c |"
     },
     {
       "label": "",
-      "abc": "G>AG (EDHC) | F>GA (FEHD) | .E.F.G .A.B.c | .B.A.G c2 (B/A/) |"
+      "abc": ".B.A.G c2 (B/A/) | G>AG EDHC | F>GA FEHD | .E.F.G .AHdc |"
     },
     {
       "label": "",
-      "abc": "G>AG EDHC | F>GA FEHD | .E.F.G .AHdc | BAG c2 |"
+      "abc": "BAG c2 (B/A/) |"
     }
   ]
 };

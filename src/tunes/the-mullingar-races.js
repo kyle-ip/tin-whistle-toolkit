@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FGEF D2 | A,2 | D2(FD) EA,A,E | DEFA Bcde |"
+      "abc": "FGEF D2 A,2 | D2(FD) EA,A,E | DEFA Bcde | (3(fga) ec dcdA |"
     },
     {
       "label": "",
-      "abc": "(3(fga) ec dcdA | (3(Bcd) AF EGFE | DEFD EA,A,E | DEFG Bcde |"
+      "abc": "(3(Bcd) AF EGFE | DEFD EA,A,E | DEFG Bcde | (3(fga) ec dBAG |"
     },
     {
       "label": "B",
-      "abc": "(3(fga) ec dBAG | FGEF D2 | (3(ABc) | d2(fd) adfb |"
+      "abc": "FGEF D2 (3(ABc) | d2(fd) adfb | afdf edBc | d2(fd) adfd |"
     },
     {
       "label": "",
-      "abc": "afdf edBc | d2(fd) adfd | Beed egfe | d2(fd) adfb |"
+      "abc": "Beed egfe | d2(fd) adfb | afdf edBc | dgfe dBAG |"
     },
     {
       "label": "",
-      "abc": "afdf edBc | dgfe dBAG | FGEF D2 | (3(ABc) |"
+      "abc": "FGEF D2 (3(ABc) | d2(fd) adfb | afdf edBc | d2(fd) adfd |"
     },
     {
       "label": "",
-      "abc": "d2(fd) adfb | afdf edBc | d2(fd) adfd | Beed egfe |"
+      "abc": "Beed egfe | d2(fd) adfb | afdf edBc | dgfe dBAG |"
     },
     {
       "label": "",
-      "abc": "d2(fd) adfb | afdf edBc | dgfe dBAG | FGEF D2 |"
+      "abc": "FGEF D2 (3(ABc) |"
     }
   ]
 };

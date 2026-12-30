@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "g)efd e2 | (fe) | d((3B/c/B/B2) dBG(B | d)c(Ac g2)fe |"
+      "abc": "g)efd e2 (fe) | d((3B/c/B/B2) dBG(B | d)c(Ac g2)fe | d(cBc) dBG(f |"
     },
     {
       "label": "",
-      "abc": "d(cBc) dBG(f | g)ef(d eg)fe | d((3B/c/B/B2) dBGB | d(ed)B dfga |"
+      "abc": "g)ef(d eg)fe | d((3B/c/B/B2) dBGB | d(ed)B dfga | b(agb) afd(f |"
     },
     {
       "label": "B",
-      "abc": "b(agb) afd(f | g)efd e2 | (ef) | (g2b)(g fg)af |"
+      "abc": "g)efd e2 (ef) | (g2b)(g fg)af | gef(d e)dBd | (g2b)(g f2)a(f |"
     },
     {
       "label": "",
-      "abc": "gef(d e)dBd | (g2b)(g f2)a(f | (3g)fe fd e3f | gabg fga(f |"
+      "abc": "(3g)fe fd e3f | gabg fga(f | (3g)fe f(d e)dBd | g(3g/a/g/ f/g/ (e f)efg |"
     },
     {
       "label": "",
-      "abc": "(3g)fe f(d e)dBd | g(3g/a/g/ f/g/ (e f)efg | a(fdf)e2 | (ef) |"
+      "abc": "a(fdf)e2 (ef) | (g2b)(g fg)af | gef(d e)dBd | (g2b)(g f2)a(f |"
     },
     {
       "label": "",
-      "abc": "(g2b)(g fg)af | gef(d e)dBd | (g2b)(g f2)a(f | (3g)fe fd e3f |"
+      "abc": "(3g)fe fd e3f | gabg fga(f | (3g)fe f(d e)dBd | g(3g/a/g/ f/g/ (e f)efg |"
     },
     {
       "label": "",
-      "abc": "gabg fga(f | (3g)fe f(d e)dBd | g(3g/a/g/ f/g/ (e f)efg | a(fdf)e2 |"
+      "abc": "a(fdf)e2 (ef) |"
     }
   ]
 };

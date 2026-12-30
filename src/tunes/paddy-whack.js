@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | c | BGB cde | dBG A2G |"
+      "abc": "BGG G2 c | BGB cde | dBG A2G | GBd efg |"
     },
     {
       "label": "",
-      "abc": "GBd efg | fdd d2 e/f/ | gbg gfd | c>de dBG |"
+      "abc": "fdd d2 e/f/ | gbg gfd | c>de dBG | GAB cAd |"
     },
     {
       "label": "B",
-      "abc": "GAB cAd | BGG G2 | B | GBd g>fg |"
+      "abc": "BGG G2 B | GBd g>fg | edc BAG | GBd e>fg |"
     },
     {
       "label": "",
-      "abc": "edc BAG | GBd e>fg | fdd d2 z | {e/f/}GBd g>fg |"
+      "abc": "fdd d2 z | {e/f/}GBd g>fg | edc BAG | GAB cAd |"
     },
     {
       "label": "",
-      "abc": "edc BAG | GAB cAd | BGG G2 | B |"
+      "abc": "BGG G2 B | GBd g>fg | edc BAG | GBd e>fg |"
     },
     {
       "label": "",
-      "abc": "GBd g>fg | edc BAG | GBd e>fg | fdd d2 z |"
+      "abc": "fdd d2 z | gbg afd | c>de dBG | GAB cAd |"
     },
     {
       "label": "",
-      "abc": "gbg afd | c>de dBG | GAB cAd | BGG G2 |"
+      "abc": "BGG G2 B |"
     }
   ]
 };

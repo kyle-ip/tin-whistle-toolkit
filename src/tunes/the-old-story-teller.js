@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2G2G2 | (3DEF | G2GA BcdB | cBcd e2(3def |"
+      "abc": "G2G2G2 (3DEF | G2GA BcdB | cBcd e2(3def | gfge dBGB |"
     },
     {
       "label": "",
-      "abc": "gfge dBGB | cBAG FADF | G2GA BcdB | {d}cBcd edeg |"
+      "abc": "cBAG FADF | G2GA BcdB | {d}cBcd edeg | bgdB {d}cAFD |"
     },
     {
       "label": "B",
-      "abc": "bgdB {d}cAFD | G2G2G2 | (3def | {a}gfga bgdB |"
+      "abc": "G2G2G2 (3def | {a}gfga bgdB | {d}cBcd ecAf | {a}gfga bgdB |"
     },
     {
       "label": "",
-      "abc": "{d}cBcd ecAf | {a}gfga bgdB | cdef g2ga | (3bag fa (3gfe df |"
+      "abc": "cdef g2ga | (3bag fa (3gfe df | (3edc ge dBGB | dgfg ecAF |"
     },
     {
       "label": "",
-      "abc": "(3edc ge dBGB | dgfg ecAF | G2G2G2 | (3def |"
+      "abc": "G2G2G2 (3def | {a}gfga bgdB | {d}cBcd ecAf | {a}gfga bgdB |"
     },
     {
       "label": "",
-      "abc": "{a}gfga bgdB | {d}cBcd ecAf | {a}gfga bgdB | cdef g2ga |"
+      "abc": "cdef g2ga | (3bag fa (3gfe df | (3edc ge dBGB | dgfg ecAF |"
     },
     {
       "label": "",
-      "abc": "(3bag fa (3gfe df | (3edc ge dBGB | dgfg ecAF | G2G2G2 |"
+      "abc": "G2G2G2 (3def |"
     }
   ]
 };

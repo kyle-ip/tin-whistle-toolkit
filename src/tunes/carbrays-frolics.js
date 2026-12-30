@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | d | (3c/d/c/ B/c/A Bcd | AGF ((3E/F/E/ D/E/D) |"
+      "abc": "DED D2 d | (3c/d/c/ B/c/A Bcd | AGF ((3E/F/E/ D/E/D) | EFE ((3E/F/E/ D/E/D) |"
     },
     {
       "label": "",
-      "abc": "EFE ((3E/F/E/ D/E/D) | EFE E2d | (3c/d/c/ B/c/A Bcd | AGF ((3E/F/E/ D/E/D) |"
+      "abc": "EFE E2d | (3c/d/c/ B/c/A Bcd | AGF ((3E/F/E/ D/E/D) | ((3F/G/F/ E/F/D) GEC |"
     },
     {
       "label": "B",
-      "abc": "((3F/G/F/ E/F/D) GEC | DED D2 | (F/G/) | A3 AFD |"
+      "abc": "DED D2 (F/G/) | A3 AFD | FED AFD | EFE ((3E/F/E/ D/E/D) |"
     },
     {
       "label": "",
-      "abc": "FED AFD | EFE ((3E/F/E/ D/E/D) | EFE E2 (F/G/) | A3 AFD |"
+      "abc": "EFE E2 (F/G/) | A3 AFD | FED AFD | ((3F/G/F/ E/F/D) GEC |"
     },
     {
       "label": "",
-      "abc": "FED AFD | ((3F/G/F/ E/F/D) GEC | DED D2 | (F/G/) |"
+      "abc": "DED D2 (F/G/) | A3 AFD | FED AFD | EFE ((3E/F/E/ D/E/D) |"
     },
     {
       "label": "",
-      "abc": "A3 AFD | FED AFD | EFE ((3E/F/E/ D/E/D) | EFE E2 (F/G/) |"
+      "abc": "EFE E2 (F/G/) | A3 AFD | FED AFD | ((3F/G/F/ E/F/D) GEC |"
     },
     {
       "label": "",
-      "abc": "A3 AFD | FED AFD | ((3F/G/F/ E/F/D) GEC | DED D2 |"
+      "abc": "DED D2 (F/G/) |"
     }
   ]
 };

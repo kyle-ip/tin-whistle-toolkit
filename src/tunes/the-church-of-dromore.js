@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(BA).A A2 | D | (EA).A ABc | ((3BAB) (G2A) |"
+      "abc": "(BA).A A2 D | (EA).A ABc | ((3BAB) (G2A) | (Be).e dBA |"
     },
     {
       "label": "",
-      "abc": "(Be).e dBA | ((3BAB) GED | (EA).A ABc | ((3BAB) (G2A) |"
+      "abc": "((3BAB) GED | (EA).A ABc | ((3BAB) (G2A) | (Be).e dBG |"
     },
     {
       "label": "B",
-      "abc": "(Be).e dBG | (BA).A A2 | d | (g^fg) (edB) |"
+      "abc": "(BA).A A2 d | (g^fg) (edB) | (BA).A A2d | ((3g^fg) edc |"
     },
     {
       "label": "",
-      "abc": "(BA).A A2d | ((3g^fg) edc | ((3BAB) GED | (EA).A ABc |"
+      "abc": "((3BAB) GED | (EA).A ABc | ((3BAB) (G2A) | (Be).e dBG |"
     },
     {
       "label": "",
-      "abc": "((3BAB) (G2A) | (Be).e dBG | BAA A2 | d |"
+      "abc": "BAA A2 d | (g^fg) (edB) | (BA).A A2d | ((3g^fg) edc |"
     },
     {
       "label": "",
-      "abc": "(g^fg) (edB) | (BA).A A2d | ((3g^fg) edc | ((3BAB) GED |"
+      "abc": "((3BAB) GED | (EA).A ABc | ((3BAB) (G2A) | (Be).e dBG |"
     },
     {
       "label": "",
-      "abc": "(EA).A ABc | ((3BAB) (G2A) | (Be).e dBG | BAA A2 |"
+      "abc": "BAA A2 d |"
     }
   ]
 };

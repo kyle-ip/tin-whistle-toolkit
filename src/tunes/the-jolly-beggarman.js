@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d2 | f/2g/2 | (a2b) | (g2a) |"
+      "abc": "d2 f/2g/2 | (a2b) | (g2a) | fed |"
     },
     {
       "label": "",
-      "abc": "fed | cde | (a2b) | (g2a) |"
+      "abc": "cde | (a2b) | (g2a) | fed |"
     },
     {
       "label": "",
-      "abc": "fed | efg | (a2b) | (g2a) |"
+      "abc": "efg | (a2b) | (g2a) | fed |"
     },
     {
       "label": "",
-      "abc": "fed | cde | fed | cAc |"
+      "abc": "cde | fed | cAc | d3- |"
     },
     {
       "label": "",
-      "abc": "d3- | d2 |"
+      "abc": "d2 f/2g/2 |"
     }
   ]
 };

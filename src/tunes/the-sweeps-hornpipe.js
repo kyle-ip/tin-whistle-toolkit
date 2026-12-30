@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2f2d2 | a>g | (3faf d>f A>dF>A | D>FA>d f2e>f |"
+      "abc": "d2f2d2 a>g | (3faf d>f A>dF>A | D>FA>d f2e>f | g>be>g d>fA>F |"
     },
     {
       "label": "",
-      "abc": "g>be>g d>fA>F | G>BA>F E2a>g | (3faf d>f A>dF>A | D>FA>d f2e>f |"
+      "abc": "G>BA>F E2a>g | (3faf d>f A>dF>A | D>FA>d f2e>f | g>fe>d c>AB>c |"
     },
     {
       "label": "",
-      "abc": "g>fe>d c>AB>c | d2f2d2 | z2 | G>FG>A B>cd>e |"
+      "abc": "d2f2d2 z2 | G>FG>A B>cd>e | f>gf>e d>cd>B | A2f2 f>ef2 |"
     },
     {
       "label": "",
-      "abc": "f>gf>e d>cd>B | A2f2 f>ef2 | G2e2 e>de2 | G>FG>A B>cd>e |"
-    },
-    {
-      "label": "",
-      "abc": "f>gf>e d>cd>B | A>fe>d c>AB>c | d>fe>c d2 | z2 |"
+      "abc": "G2e2 e>de2 | G>FG>A B>cd>e | f>gf>e d>cd>B | A>fe>d c>AB>c |"
     },
     {
       "label": "B",
-      "abc": "G>FG>A B>cd>e | f>gf>e d>cd>B | A2f2 f>ef2 | G2e2 e>de2 |"
+      "abc": "d>fe>c d2 z2 | G>FG>A B>cd>e | f>gf>e d>cd>B | A2f2 f>ef2 |"
     },
     {
       "label": "",
-      "abc": "G>FG>A B>cd>e | f>gf>e d>cd>B | A>fe>d c>AB>c | d>fe>c d2 |"
+      "abc": "G2e2 e>de2 | G>FG>A B>cd>e | f>gf>e d>cd>B | A>fe>d c>AB>c |"
     },
     {
       "label": "",
-      "abc": "a>g | (3fgf (3efe (3ded (3cdc | (3BcB (3ABA G2b>a | (3gag (3fgf (3efe (3ded |"
+      "abc": "d>fe>c d2 a>g | (3fgf (3efe (3ded (3cdc | (3BcB (3ABA G2b>a | (3gag (3fgf (3efe (3ded |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2f2d2 | a>g | (3fgf (3efe (3ded (3cdc | (3BcB (3ABA G2b>a |"
+      "abc": "d2f2d2 a>g | (3fgf (3efe (3ded (3cdc | (3BcB (3ABA G2b>a | (3gag (3fgf (3efe (3ded |"
     },
     {
       "label": "",
-      "abc": "(3gag (3fgf (3efe (3ded | (3cdc (3BcB A2a>g | (3fgf (3efe (3ded (3cdc | (3BcB (3ABA (3GAG (3FGF |"
+      "abc": "(3cdc (3BcB A2a>g | (3fgf (3efe (3ded (3cdc | (3BcB (3ABA (3GAG (3FGF | E>ge>d c>AB>c |"
     },
     {
       "label": "",
-      "abc": "E>ge>d c>AB>c | d2f2d2 |"
+      "abc": "d2f2d2 |"
     }
   ]
 };

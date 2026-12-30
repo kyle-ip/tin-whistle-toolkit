@@ -61,10 +61,6 @@ export default {
     {
       "label": "",
       "abc": "dFF DEE | DFF DEE | AAA ABc | dAG FED |"
-    },
-    {
-      "label": "",
-      "abc": "generations, and quite good enough for the present when well played.\" |"
     }
   ]
 };

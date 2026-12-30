@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "E)DEF G2 | (ga) | b2bg a2af | (gfg)(e d)BAG |"
+      "abc": "E)DEF G2 (ga) | b2bg a2af | (gfg)(e d)BAG | e(aag) abag |"
     },
     {
       "label": "",
-      "abc": "e(aag) abag | ed (3(efg) a2ga | b(3g/a/g/-g2 afd(f | g)fge dBAG |"
+      "abc": "ed (3(efg) a2ga | b(3g/a/g/-g2 afd(f | g)fge dBAG | e(ggf) gba(g |"
     },
     {
       "label": "B",
-      "abc": "e(ggf) gba(g | e)def g2 | cd | e2ec d2dB |"
+      "abc": "e)def g2 cd | e2ec d2dB | c2cA B2AG | EAA(G AB)AG |"
     },
     {
       "label": "",
-      "abc": "c2cA B2AG | EAA(G AB)AG | E(D (3EFG A2) (cd) | efg(e df)ed |"
+      "abc": "E(D (3EFG A2) (cd) | efg(e df)ed | BdA(c G2)AG | E(GGF) GBA(G |"
     },
     {
       "label": "",
-      "abc": "BdA(c G2)AG | E(GGF) GBA(G | ED)EF G2 | cd |"
+      "abc": "ED)EF G2 cd | e2ec d2dB | c2cA B2AG | EAA(G AB)AG |"
     },
     {
       "label": "",
-      "abc": "e2ec d2dB | c2cA B2AG | EAA(G AB)AG | E(D (3EFG A2) (cd) |"
+      "abc": "E(D (3EFG A2) (cd) | efg(e df)ed | BdA(c G2)AG | E(GGF) GBA(G |"
     },
     {
       "label": "",
-      "abc": "efg(e df)ed | BdA(c G2)AG | E(GGF) GBA(G | ED)EF G2 |"
+      "abc": "ED)EF G2 cd |"
     }
   ]
 };

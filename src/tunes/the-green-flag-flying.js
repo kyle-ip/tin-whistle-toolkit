@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 G2 | (GE) | D2DE G2GB | A2GA BAGE |"
+      "abc": "G4 G2 (GE) | D2DE G2GB | A2GA BAGE | D2c2 BcdB |"
     },
     {
       "label": "",
-      "abc": "D2c2 BcdB | G3A BAGE | D2DE G2GB | A2GA BAGE |"
+      "abc": "G3A BAGE | D2DE G2GB | A2GA BAGE | D2c2 BcdB |"
     },
     {
       "label": "B",
-      "abc": "D2c2 BcdB | G4 G2 | A2 | B2d2 efge |"
+      "abc": "G4 G2 A2 | B2d2 efge | d2B2 A2G2 | B2d2 efge |"
     },
     {
       "label": "",
-      "abc": "d2B2 A2G2 | B2d2 efge | d3B A3A | B2d2 efge |"
+      "abc": "d3B A3A | B2d2 efge | d3B A2GE | DEGA BGAF |"
     },
     {
       "label": "",
-      "abc": "d3B A2GE | DEGA BGAF | G4 G | A2 |"
+      "abc": "G4 G2 A2 | A2 | B2d2 efge | d2B2 A2G2 |"
     },
     {
       "label": "",
-      "abc": "B2d2 efge | d2B2 A2G2 | B2d2 efge | d3B A3A |"
+      "abc": "B2d2 efge | d3B A3A | B2d2 efge | d3B A2GE |"
     },
     {
       "label": "",
-      "abc": "B2d2 efge | d3B A2GE | DEGA BGAF | G4 G |"
+      "abc": "DEGA BGAF | G4 G2 A2 |"
     }
   ]
 };

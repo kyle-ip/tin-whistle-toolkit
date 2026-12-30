@@ -52,11 +52,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "dcB AGF | G3- GAG | e2e efe ecA A2z | faf gbg |"
+      "abc": "dcB AGF | G3- GAG | e2e efe | ecA A2z |"
     },
     {
       "label": "",
-      "abc": "faf geg | fdf ecA | d3 d2z |"
+      "abc": "faf gbg | faf geg | fdf ecA | d3 d2z |"
     }
   ]
 };

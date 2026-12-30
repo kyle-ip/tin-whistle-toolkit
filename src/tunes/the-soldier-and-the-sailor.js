@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A4 | (cd) | e2 e2 c2 | d2 c2 B2 |"
+      "abc": "A4 (cd) | e2 e2 c2 | d2 c2 B2 | A2 A3 c |"
     },
     {
       "label": "",
-      "abc": "A2 A3 c | B4 (cd) | (ec) (dB) (cA) | BG E2 EG |"
+      "abc": "B4 (cd) | (ec) (dB) (cA) | BG E2 EG | A2 c2 B2 |"
     },
     {
       "label": "",
-      "abc": "A2 c2 B2 | A4 |"
+      "abc": "A4 (cd) |"
     }
   ]
 };

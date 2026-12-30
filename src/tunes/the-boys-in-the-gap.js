@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(B<G)G G2 | D | G>AG B>cB | (A<F)F F2 A |"
+      "abc": "(B<G)G G2 D | G>AG B>cB | (A<F)F F2 A | G>AG g>ag |"
     },
     {
       "label": "",
-      "abc": "G>AG g>ag | (f<d)d d2 =e | fgf f_ed | cdB ABc |"
+      "abc": "(f<d)d d2 =e | fgf f_ed | cdB ABc | d>ed d2 c |"
     },
     {
       "label": "B",
-      "abc": "d>ed d2 c | (B<G)G G2 | d | g>ag gab |"
+      "abc": "(B<G)G G2 d | g>ag gab | (a<f)f f2 a | g=e^f gab |"
     },
     {
       "label": "",
-      "abc": "(a<f)f f2 a | g=e^f gab | afd d2 =e | fgf f_ed |"
+      "abc": "afd d2 =e | fgf f_ed | cdB ABc | d>ed d2 c |"
     },
     {
       "label": "",
-      "abc": "cdB ABc | d>ed d2 c | (B<G)G G2 | d |"
+      "abc": "(B<G)G G2 d | g>ag gab | (a<f)f f2 a | g=e^f gab |"
     },
     {
       "label": "",
-      "abc": "g>ag gab | (a<f)f f2 a | g=e^f gab | afd d2 =e |"
+      "abc": "afd d2 =e | fgf f_ed | cdB ABc | d>ed d2 c |"
     },
     {
       "label": "",
-      "abc": "fgf f_ed | cdB ABc | d>ed d2 c | (B<G)G G2 |"
+      "abc": "(B<G)G G2 d |"
     }
   ]
 };

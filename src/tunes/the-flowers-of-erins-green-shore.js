@@ -44,19 +44,19 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4 | (B>c) | d2 d2 d=e | f2 (d2 cB) |"
+      "abc": "G4 (B>c) | d2 d2 d=e | f2 (d2 cB) | (G2 F2) (df) |"
     },
     {
       "label": "",
-      "abc": "(G2 F2) (df) | g2 f2 (dc) | B2 {d}(c>B (3GF=E) | F4 (f>e) |"
+      "abc": "g2 f2 (dc) | B2 {d}(c>B (3GF=E) | F4 (f>e) | d2 B2 {d}(cB) |"
     },
     {
       "label": "",
-      "abc": "d2 B2 {d}(cB) | G2 A>(G (3GFD) | ^F2 G2 (G>A) | B2 c2 (BG) |"
+      "abc": "G2 A>(G (3GFD) | ^F2 G2 (G>A) | B2 c2 (BG) | (A3/2B/4A/4 G2) G2 |"
     },
     {
       "label": "",
-      "abc": "(A3/2B/4A/4 G2) G2 | G4 |"
+      "abc": "G4 (B>c) |"
     }
   ]
 };

@@ -82,7 +82,14 @@ const Whistle = {
 };
 
 const pageKind = document.body.dataset.page === "tune" ? "tune" : "index";
-const homeHref = pageKind === "tune" ? "../index.html#library" : "index.html";
+function publicUrl(path) {
+  return (import.meta.env.BASE_URL || "/") + path;
+}
+function siteRoot() {
+  const base = import.meta.env.BASE_URL || "/";
+  return base.endsWith("/") ? base : base + "/";
+}
+const homeHref = publicUrl("index.html") + (pageKind === "tune" ? "#library" : "");
 // Allowed: staff | jianpu | staff+jianpu | holes. Holes never mixes with the others.
 function normalizeViews(views) {
   if (views.holes && !views.staff && !views.jianpu) {
@@ -228,10 +235,6 @@ async function loadTuneById(id) {
   if (!load) return null;
   const mod = await load();
   return mod.default || null;
-}
-
-function publicUrl(path) {
-  return (import.meta.env.BASE_URL || "/") + path;
 }
 
 function loadAbcjs() {
@@ -502,9 +505,9 @@ function buildShell() {
     '<option value="69"></option>' +
     "</select></label>" +
     '<div class="end-actions">' +
-    (pageKind === "tune"
-      ? '<a class="ghost" id="resources-link" href="../resources.html"></a>'
-      : '<a class="ghost" id="resources-link" href="resources.html" hidden></a>') +
+    '<a class="ghost" id="practice-link" href="' + publicUrl("practice.html") + '"></a>' +
+    '<a class="ghost" id="resources-link" href="' + publicUrl("resources.html") + '"' +
+    (pageKind === "tune" ? "" : " hidden") + "></a>" +
     '<div class="menu-pop align-end">' +
     '<button type="button" id="file-menu" class="ghost" aria-haspopup="true" aria-expanded="false" aria-controls="file-menu-list"></button>' +
     '<div id="file-menu-list" class="menu-list" hidden role="menu">' +
@@ -727,6 +730,8 @@ function paintChrome() {
   $("metro-panel").hidden = !sheetOpen() || !state.metroOpen;
   $("loop").textContent = strings.loop;
   $("file-menu").textContent = strings.moreMenu;
+  if ($("practice-link"))
+    $("practice-link").textContent = strings.heroPractice;
   if ($("resources-link"))
     $("resources-link").textContent = strings.heroResources;
   $("play-options").textContent = strings.playOptions;
@@ -762,6 +767,8 @@ function paintChrome() {
     if (cta) cta.textContent = strings.heroCta;
     const fromAudio = $("hero-transcribe");
     if (fromAudio) fromAudio.textContent = strings.heroTranscribe;
+    const practice = $("hero-practice");
+    if (practice) practice.textContent = strings.heroPractice;
     const resources = $("hero-resources");
     if (resources) resources.textContent = strings.heroResources;
     const note = $("catalog-note");
@@ -1119,7 +1126,7 @@ function makeTuneCard(item) {
   const text = copyOf(item);
   const card = document.createElement("a");
   card.className = "tune-card";
-  card.href = "tunes/" + item.id + ".html";
+  card.href = publicUrl("tunes/" + item.id + ".html");
   card.dataset.tuneId = item.id;
   const kicker = document.createElement("p");
   kicker.className = "card-kicker";
@@ -1543,8 +1550,9 @@ function renderIndex() {
     '<p class="hero-lead" id="hero-lead"></p>' +
     '<div class="hero-actions">' +
     '<button type="button" class="hero-cta" id="hero-cta"></button>' +
+    '<a class="hero-cta" id="hero-practice" href="' + publicUrl("practice.html") + '"></a>' +
     '<button type="button" class="hero-cta" id="hero-transcribe"></button>' +
-    '<a class="hero-cta" id="hero-resources" href="resources.html"></a>' +
+    '<a class="hero-cta" id="hero-resources" href="' + publicUrl("resources.html") + '"></a>' +
     "</div>" +
     "</div>";
 
@@ -4967,7 +4975,18 @@ function showTuneLoading() {
   main.replaceChildren(paper);
 }
 
+function recoverIndexPath() {
+  if (pageKind !== "index") return false;
+  const root = siteRoot();
+  const path = window.location.pathname;
+  if (path === root || path === root + "index.html") return false;
+  if (root !== "/" && path === root.slice(0, -1)) return false;
+  window.location.replace(root + window.location.search + window.location.hash);
+  return true;
+}
+
 export async function boot() {
+  if (recoverIndexPath()) return;
   WhistleI18n.set("en");
   buildShell();
   bind();

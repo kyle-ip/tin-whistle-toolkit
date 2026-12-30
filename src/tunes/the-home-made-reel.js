@@ -40,27 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "Bdde d2 | de | fedB A2 FG | AFBF A2 de |"
-    },
-    {
-      "label": "",
-      "abc": "fedB A2 FA | Beef e2 de | fedB A2 FG | AcBG A2 de |"
+      "abc": "Bdde d2 de | fedB A2 FG | AFBF A2 de | fedB A2 FA |"
     },
     {
       "label": "B",
-      "abc": "fefd BAFA | Bdde d2 | de | fdad fddg |"
+      "abc": "Beef e2 de | fedB A2 FG | AcBG A2 de | fefd BAFA |"
     },
     {
       "label": "",
-      "abc": "fdaf e2 de | 1fdad fddA | Bdde d2 | de |"
+      "abc": "Bdde d2 de | fdad fddg | fdaf e2 de | 1fdad fddA |"
     },
     {
       "label": "",
-      "abc": "fdad fddg | fdaf e2 de | 1fdad fddA | Bdde d2 |"
+      "abc": "Bdde d2 de | fdad fddg | fdaf e2 de | 1fdad fddA |"
     },
     {
       "label": "",
-      "abc": "2faaf gabg | afef d2 |"
+      "abc": "Bdde d2 de | 2faaf gabg | afef d2 |"
     }
   ]
 };

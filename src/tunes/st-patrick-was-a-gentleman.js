@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "cA2 | g | ag ab | ae ef |"
+      "abc": "cA2 g | ag ab | ae ef | gG GB |"
     },
     {
       "label": "B",
-      "abc": "gG GB | dB2 g | ag ab | ae ef |"
+      "abc": "dB2 g | ag ab | ae ef | gG GB |"
     },
     {
       "label": "",
-      "abc": "gG GB | dB2 (He/d/) | cA AB | cd ec |"
+      "abc": "dB2 (He/d/) | cA AB | cd ec | BG GB |"
     },
     {
       "label": "",
-      "abc": "BG GB | dB2 e | cA AB | cd eg |"
+      "abc": "dB2 e | cA AB | cd eg | ae ed |"
     },
     {
       "label": "",
-      "abc": "ae ed | cA2 |"
+      "abc": "cA2 g |"
     }
   ]
 };

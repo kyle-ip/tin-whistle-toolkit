@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EGGA G2 | dc | BGA/4G/F/4G AGED | BGGd Bdgd |"
+      "abc": "EGGA G2 dc | BGA/4G/F/4G AGED | BGGd Bdgd | BG~ G2 AGED |"
     },
     {
       "label": "",
-      "abc": "BG~ G2 AGED | EAAB A2dc | BGA/4G/F/4G AGED | BGGd Bdgd |"
+      "abc": "EAAB A2dc | BGA/4G/F/4G AGED | BGGd Bdgd | B2BG AGED |"
     },
     {
       "label": "B",
-      "abc": "B2BG AGED | EGGA G2 | z2 | dega b2ag |"
+      "abc": "EGGA G2 z2 | dega b2ag | (3(efg) dg egdB | dega b2ag |"
     },
     {
       "label": "",
-      "abc": "(3(efg) dg egdB | dega b2ag | eaab a2ge | dega b2ag |"
+      "abc": "eaab a2ge | dega b2ag | (3(efg) dg egdc | B2BG AGED |"
     },
     {
       "label": "",
-      "abc": "(3(efg) dg egdc | B2BG AGED | EGGA G2 | z2 |"
+      "abc": "EGGA G2 z2 | dega b2ag | (3(efg) dg egdB | dega b2ag |"
     },
     {
       "label": "",
-      "abc": "dega b2ag | (3(efg) dg egdB | dega b2ag | eaab a2ge |"
+      "abc": "eaab a2ge | dega b2ag | (3(efg) dg egdc | B2BG AGED |"
     },
     {
       "label": "",
-      "abc": "dega b2ag | (3(efg) dg egdc | B2BG AGED | EGGA G2 |"
+      "abc": "EGGA G2 z2 |"
     }
   ]
 };

@@ -32,11 +32,11 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "GBdg edcB | g2 ((3bag) aAAB | GBdg edcB | cedc BG G2 Hx |"
+      "abc": "GBdg edcB | g2 ((3bag) aAAB | GBdg edcB | cedc BG G2 |"
     },
     {
       "label": "",
-      "abc": "GBdg edcB | g2 ((3bag) aAAB | GBdg edcB | cedc BG G2 Hx |"
+      "abc": "GBdg edcB | g2 ((3bag) aAAB | GBdg edcB | cedc BG G2 |"
     },
     {
       "label": "B",

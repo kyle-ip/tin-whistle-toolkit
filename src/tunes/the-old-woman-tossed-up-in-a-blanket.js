@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | E | AcB Bce | fec {c}B2 A |"
+      "abc": "cAA A2 E | AcB Bce | fec {c}B2 A | AcB c2 B |"
     },
     {
       "label": "",
-      "abc": "AcB c2 B | cAF ~F2 E | AcB Bce | fec {c}B2 A |"
+      "abc": "cAF ~F2 E | AcB Bce | fec {c}B2 A | AcB c2 B |"
     },
     {
       "label": "B",
-      "abc": "AcB c2 B | cAA A2 | e | {g}fea {g}fea |"
+      "abc": "cAA A2 e | {g}fea {g}fea | {g}fea fec | ecf ecf |"
     },
     {
       "label": "",
-      "abc": "{g}fea fec | ecf ecf | ecA B2 e | (af).f (ge).e |"
+      "abc": "ecA B2 e | (af).f (ge).e | (fe).c B2 A | AcB c2 B |"
     },
     {
       "label": "",
-      "abc": "(fe).c B2 A | AcB c2 B | cAA A2 | e |"
+      "abc": "cAA A2 e | {g}fea {g}fea | {g}fea fec | ecf ecf |"
     },
     {
       "label": "",
-      "abc": "{g}fea {g}fea | {g}fea fec | ecf ecf | ecA B2 e |"
+      "abc": "ecA B2 e | (af).f (ge).e | (fe).c B2 A | AcB c2 B |"
     },
     {
       "label": "",
-      "abc": "(af).f (ge).e | (fe).c B2 A | AcB c2 B | cAA A2 |"
+      "abc": "cAA A2 e |"
     }
   ]
 };

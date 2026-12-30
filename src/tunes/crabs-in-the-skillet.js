@@ -48,39 +48,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAF G2 | d | gag gf=e | fgf f=ed |"
+      "abc": "cAF G2 d | gag gf=e | fgf f=ed | cd=e fed |"
     },
     {
       "label": "",
-      "abc": "cd=e fed | cAF G2d | gag gf=e | fgf f=ed |"
+      "abc": "cAF G2d | gag gf=e | fgf f=ed | cd=e fed |"
     },
     {
       "label": "B",
-      "abc": "cd=e fed | cAF F2 | d | gag gf=e |"
+      "abc": "cAF F2 d | gag gf=e | fgf f=ed | cd=e fed |"
     },
     {
       "label": "",
-      "abc": "fgf f=ed | cd=e fed | cAF G2d | gag gf=e |"
+      "abc": "cAF G2d | gag gf=e | fgf f=ed | cd=e fed |"
     },
     {
       "label": "",
-      "abc": "fgf f=ed | cd=e fed | cAF F=EF | G2 z A2 z |"
+      "abc": "cAF F=EF | G2 z A2 z | B2 z c2 z | ded cBA |"
     },
     {
       "label": "",
-      "abc": "B2 z c2 z | ded cBA | dcB AG^F | G2 z A2 z |"
+      "abc": "dcB AG^F | G2 z A2 z | B2 z d2 z | cAc f=ed |"
     },
     {
       "label": "",
-      "abc": "B2 z d2 z | cAc f=ed | cAF F=EF | G2 z A2 z |"
+      "abc": "cAF F=EF | G2 z A2 z | B2 z c2 z | ded cBA |"
     },
     {
       "label": "",
-      "abc": "B2 z c2 z | ded cBA | dcB AG^F | G2 z A2 z |"
+      "abc": "dcB AG^F | G2 z A2 z | B2 z d2 z | cAc f=ed |"
     },
     {
       "label": "",
-      "abc": "B2 z d2 z | cAc f=ed | cAF G2 |"
+      "abc": "cAF G2d |"
     }
   ]
 };

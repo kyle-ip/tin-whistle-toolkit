@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3- G2 | D | G2G B2c | d2c f2d |"
+      "abc": "G3- G2 D | G2G B2c | d2c f2d | c2A F2A |"
     },
     {
       "label": "B",
-      "abc": "c2A F2A | c3- c2A | G2G B2c | d2g g2g |"
+      "abc": "c3- c2A | G2G B2c | d2g g2g | {=e}f2d B2c |"
     },
     {
       "label": "",
-      "abc": "{=e}f2d B2c | d3- d2c | B2G AG^F | G2=F DEC |"
+      "abc": "d3- d2c | B2G AG^F | G2=F DEC | D=E^F G2G |"
     },
     {
       "label": "",
-      "abc": "D=E^F G2G | G3- G2 |"
+      "abc": "G3- G2 D |"
     }
   ]
 };

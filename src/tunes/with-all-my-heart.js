@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2(B AGF) G3 | (A2G) | F2(D DED) F2D D2G | A2(c BAG) A3 (A2G) |"
+      "abc": "G2(B AGF) G3 (A2G) | F2(D DED) F2D D2G | A2(c BAG) A3 (A2G) | F2(D DED) F2D D2F |"
     },
     {
       "label": "",
-      "abc": "F2(D DED) F2D D2F | G2(B AGF) G3 A2G | F2(D DED) F2D D2G | A2(c BAG) A3 (f2g) |"
+      "abc": "G2(B AGF) G3 A2G | F2(D DED) F2D D2G | A2(c BAG) A3 (f2g) | (agf) (gfe) (fed) (cAF) |"
     },
     {
       "label": "B",
-      "abc": "(agf) (gfe) (fed) (cAF) | G2(B AGF) G3 | (F2G) | A2d d2e f2(d cAG) |"
+      "abc": "G2(B AGF) G3 (F2G) | A2d d2e f2(d cAG) | A2(c BAG) A3 (F2G) | A2d d2e f2(d cAF) |"
     },
     {
       "label": "",
-      "abc": "A2(c BAG) A3 (F2G) | A2d d2e f2(d cAF) | G2(B AGF) G3 (F2G) | A2d d2e f2(d cAG) |"
+      "abc": "G2(B AGF) G3 (F2G) | A2d d2e f2(d cAG) | A2(c BAG) A3 (f2g) | (agf) (gfe) (fed) (cAF) |"
     },
     {
       "label": "",
-      "abc": "A2(c BAG) A3 (f2g) | (agf) (gfe) (fed) (cAF) | G2(B AGF) G3 | (F2G) |"
+      "abc": "G2(B AGF) G3 (F2G) | A2d d2e f2(d cAG) | A2(c BAG) A3 (F2G) | A2d d2e f2(d cAF) |"
     },
     {
       "label": "",
-      "abc": "A2d d2e f2(d cAG) | A2(c BAG) A3 (F2G) | A2d d2e f2(d cAF) | G2(B AGF) G3 (F2G) |"
+      "abc": "G2(B AGF) G3 (F2G) | A2d d2e f2(d cAG) | A2(c BAG) A3 (f2g) | (agf) (gfe) (fed) (cAF) |"
     },
     {
       "label": "",
-      "abc": "A2d d2e f2(d cAG) | A2(c BAG) A3 (f2g) | (agf) (gfe) (fed) (cAF) | G2(B AGF) G3 |"
+      "abc": "G2(B AGF) G3 (F2G) |"
     }
   ]
 };

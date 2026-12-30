@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | d | .d.d.d (edB) | .c.c.c (dcA) |"
+      "abc": "G3 G2 d | .d.d.d (edB) | .c.c.c (dcA) | .B.B.B (BAG) |"
     },
     {
       "label": "B",
-      "abc": ".B.B.B (BAG) | F3 (DEF) | (.G.G.G) (GA>F) | (.G.G.G) (ABc) |"
+      "abc": "F3 (DEF) | (.G.G.G) (GA>F) | (.G.G.G) (ABc) | {e}dcB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "{e}dcB {d}cAF | G3 G2 | B | .d.d.d (d/f/e/d/c/B/) |"
+      "abc": "G3 G2 B | .d.d.d (d/f/e/d/c/B/) | .c.c.c (c/e/d/c/B/A/) | .B.B.B (B/d/c/B/A/G/) |"
     },
     {
       "label": "",
-      "abc": ".c.c.c (c/e/d/c/B/A/) | .B.B.B (B/d/c/B/A/G/) | (FAF) (DEF) | (G/F/E/F/G/A/) (B/A/G/F/G/A/) |"
+      "abc": "(FAF) (DEF) | (G/F/E/F/G/A/) (B/A/G/F/G/A/) | (G/F/E/F/G/A/) B2 d | {e}dcB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "(G/F/E/F/G/A/) B2 d | {e}dcB {d}cAF | G3 G2 |"
+      "abc": "G3 G2 B |"
     }
   ]
 };

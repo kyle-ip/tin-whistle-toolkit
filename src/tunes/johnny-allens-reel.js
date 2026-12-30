@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dcAF G2 | (FG) | A=cBG AGFG | Addc d2(FG) |"
+      "abc": "dcAF G2 (FG) | A=cBG AGFG | Addc d2(FG) | A=cBG AGFD |"
     },
     {
       "label": "",
-      "abc": "A=cBG AGFD | AGGF G2(FG) | A=cBG AGFA | d2(ef) g2(fg) |"
+      "abc": "AGGF G2(FG) | A=cBG AGFA | d2(ef) g2(fg) | (3(agf)ge dfec |"
     },
     {
       "label": "B",
-      "abc": "(3(agf)ge dfec | dcAF G2 | (AB) | =cBAg fde^c |"
+      "abc": "dcAF G2 (AB) | =cBAg fde^c | dcAB =c2(AB) | =cBAg fde^c |"
     },
     {
       "label": "",
-      "abc": "dcAB =c2(AB) | =cBAg fde^c | dcAF G2(AB) | =cBAg fde^c |"
+      "abc": "dcAF G2(AB) | =cBAg fde^c | d2(ef) g2(fg) | (3(agf) ge dfec |"
     },
     {
       "label": "",
-      "abc": "d2(ef) g2(fg) | (3(agf) ge dfec | dcAF G2 | (AB) |"
+      "abc": "dcAF G2 (AB) | =cBAg fde^c | dcAB =c2(AB) | =cBAg fde^c |"
     },
     {
       "label": "",
-      "abc": "=cBAg fde^c | dcAB =c2(AB) | =cBAg fde^c | dcAF G2(AB) |"
+      "abc": "dcAF G2(AB) | =cBAg fde^c | d2(ef) g2(fg) | (3(agf) ge dfec |"
     },
     {
       "label": "",
-      "abc": "=cBAg fde^c | d2(ef) g2(fg) | (3(agf) ge dfec | dcAF G2 |"
+      "abc": "dcAF G2(AB) |"
     }
   ]
 };

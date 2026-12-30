@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "faged2 | ef | gfed cAAB | cAdB cAAf |"
+      "abc": "faged2 ef | gfed cAAB | cAdB cAAf | gfed cdeg |"
     },
     {
       "label": "B",
-      "abc": "gfed cdeg | faged2 | A2 | d2(fd) adfd |"
+      "abc": "faged2 A2 | d2(fd) adfd | d2(fa) gece | d2(fd) adfd |"
     },
     {
       "label": "",
-      "abc": "d2(fa) gece | d2(fd) adfd | fage d2A2 | d2(fd) adfd |"
+      "abc": "fage d2A2 | d2(fd) adfd | d2(fa) gece | f2ff g2gg |"
     },
     {
       "label": "",
-      "abc": "d2(fa) gece | f2ff g2gg | faged2 |"
+      "abc": "faged2 A2 |"
     }
   ]
 };

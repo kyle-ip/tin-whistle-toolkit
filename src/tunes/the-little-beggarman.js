@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c2A2A2 | (AG) | EAAG ABcd | efec d2(cd) |"
+      "abc": "c2A2A2 (AG) | EAAG ABcd | efec d2(cd) | edcB ABcA |"
     },
     {
       "label": "",
-      "abc": "edcB ABcA | BGEF =G2(ED) | EAAG ABcd | efec d2(cd) |"
+      "abc": "BGEF =G2(ED) | EAAG ABcd | efec d2(cd) | eaab aged |"
     },
     {
       "label": "B",
-      "abc": "eaab aged | c2A2A2 | (ef) | =gfga g2(ef) |"
+      "abc": "c2A2A2 (ef) | =gfga g2(ef) | =gfec d2(cd) | edcB ABcA |"
     },
     {
       "label": "",
-      "abc": "=gfec d2(cd) | edcB ABcA | BGEF =G2(ED) | EAAG ABcd |"
+      "abc": "BGEF =G2(ED) | EAAG ABcd | efec d2(cd) | eaab aged |"
     },
     {
       "label": "",
-      "abc": "efec d2(cd) | eaab aged | c2A2A2 | (ef) |"
+      "abc": "c2A2A2 (ef) | =gfga g2(ef) | =gfec d2(cd) | edcB ABcA |"
     },
     {
       "label": "",
-      "abc": "=gfga g2(ef) | =gfec d2(cd) | edcB ABcA | BGEF =G2(ED) |"
+      "abc": "BGEF =G2(ED) | EAAG ABcd | efec d2(cd) | eaab aged |"
     },
     {
       "label": "",
-      "abc": "EAAG ABcd | efec d2(cd) | eaab aged | c2A2A2 |"
+      "abc": "c2A2A2 (ef) |"
     }
   ]
 };

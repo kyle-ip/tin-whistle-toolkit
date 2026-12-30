@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3- G2 | G | d>ed (gab) | {b}agf g2(f/e/) |"
+      "abc": "G3- G2 G | d>ed (gab) | {b}agf g2(f/e/) | dcB GFG |"
     },
     {
       "label": "",
-      "abc": "dcB GFG | BAz z2(B/c/) | d>ed gab | {b}agf g2(f/e/) |"
+      "abc": "BAz z2(B/c/) | d>ed gab | {b}agf g2(f/e/) | dBG FDA |"
     },
     {
       "label": "B",
-      "abc": "dBG FDA | G3- G2 | d | g>ag bag |"
+      "abc": "G3- G2 d | g>ag bag | c'ba b/g/zz | afd g>ag |"
     },
     {
       "label": "",
-      "abc": "c'ba b/g/zz | afd g>ag | {f}ed^c d2d | b>gd (B/G/) z (a/b/) |"
+      "abc": "{f}ed^c d2d | b>gd (B/G/) z (a/b/) | c'ag (f/d/) z (e/f/) | gBd FDA |"
     },
     {
       "label": "",
-      "abc": "c'ag (f/d/) z (e/f/) | gBd FDA | G3- G2 | d |"
+      "abc": "G3- G2 d | g>ag bag | c'ba b/g/zz | afd g>ag |"
     },
     {
       "label": "",
-      "abc": "g>ag bag | c'ba b/g/zz | afd g>ag | {f}ed^c d2d |"
+      "abc": "{f}ed^c d2d | b>gd (B/G/) z (a/b/) | c'ag (f/d/) z (e/f/) | gBd FDA |"
     },
     {
       "label": "",
-      "abc": "b>gd (B/G/) z (a/b/) | c'ag (f/d/) z (e/f/) | gBd FDA | G3- G2 |"
+      "abc": "G3- G2 d |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dgf g2 | (d/c/) | BGA B2g | fdd edc |"
+      "abc": "dgf g2 (d/c/) | BGA B2g | fdd edc | BGA B2g |"
     },
     {
       "label": "",
-      "abc": "BGA B2g | fdB c2(d/c/) | BGA B2g | fdc dga |"
+      "abc": "fdB c2(d/c/) | BGA B2g | fdc dga | bag fdc |"
     },
     {
       "label": "B",
-      "abc": "bag fdc | dgf g2 | (g/a/) | bag a2g |"
+      "abc": "dgf g2 (g/a/) | bag a2g | fdc dga | bag a2g |"
     },
     {
       "label": "",
-      "abc": "fdc dga | bag a2g | fdf g2(g/a/) | bag a2g |"
+      "abc": "fdf g2(g/a/) | bag a2g | fdc dga | bag aeg |"
     },
     {
       "label": "",
-      "abc": "fdc dga | bag aeg | fdf g2 | (g/a/) |"
+      "abc": "fdf g2 (g/a/) | bag a2g | fdc dga | bag a2g |"
     },
     {
       "label": "",
-      "abc": "bag a2g | fdc dga | bag a2g | fdf g2(g/a/) |"
+      "abc": "fdf g2(g/a/) | bag a2g | fdc dga | bag aeg |"
     },
     {
       "label": "",
-      "abc": "bag a2g | fdc dga | bag aeg | fdf g2 |"
+      "abc": "fdf g2(g/a/) |"
     }
   ]
 };

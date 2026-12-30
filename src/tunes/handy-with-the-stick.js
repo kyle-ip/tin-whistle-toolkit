@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Be^d e2 | (G/A/) | Bed cBA | GEG BGE |"
+      "abc": "Be^d e2 (G/A/) | Bed cBA | GEG BGE | DEG GAB |"
     },
     {
       "label": "",
-      "abc": "DEG GAB | edB cBA | Bed cBA | GEG BGE |"
+      "abc": "edB cBA | Bed cBA | GEG BGE | DEG GAB |"
     },
     {
       "label": "B",
-      "abc": "DEG GAB | Be^d e2 | (e/f/) | gdB GBd |"
+      "abc": "Be^d e2 (e/f/) | gdB GBd | gaf gdB | cAA EAA |"
     },
     {
       "label": "",
-      "abc": "gaf gdB | cAA EAA | ced cBA | GBB Acc |"
+      "abc": "ced cBA | GBB Acc | GBA GFE | DEG GAB |"
     },
     {
       "label": "",
-      "abc": "GBA GFE | DEG GAB | Be^d e2 | (e/f/) |"
+      "abc": "Be^d e2 (e/f/) | gdB GBd | gaf gdB | cAA EAA |"
     },
     {
       "label": "",
-      "abc": "gdB GBd | gaf gdB | cAA EAA | ced cBA |"
+      "abc": "ced cBA | GBB Acc | GBA GFE | DEG GAB |"
     },
     {
       "label": "",
-      "abc": "GBB Acc | GBA GFE | DEG GAB | Be^d e2 |"
+      "abc": "Be^d e2 (e/f/) |"
     }
   ]
 };

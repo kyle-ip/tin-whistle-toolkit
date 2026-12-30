@@ -40,35 +40,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | c | BGG DGG | BGG G2 c |"
+      "abc": "FDD D2 c | BGG DGG | BGG G2 c | BGG DGG |"
     },
     {
       "label": "",
-      "abc": "BGG DGG | GBA/2G/2 F2 c | BGG DGG | BGG c2 A |"
+      "abc": "GBA/2G/2 F2 c | BGG DGG | BGG c2 A | B/2c/2dB cAG |"
     },
     {
       "label": "",
-      "abc": "B/2c/2dB cAG | FDD D2 | d | gdc BAG |"
+      "abc": "FDD D2 d | gdc BAG | GBd def | gdc BAG |"
     },
     {
       "label": "B",
-      "abc": "GBd def | gdc BAG | FAA ABd | 1gdc BAG |"
+      "abc": "FAA ABd | 1gdc BAG | GBd c2 A | B/2c/2dB cAG |"
     },
     {
       "label": "",
-      "abc": "GBd c2 A | B/2c/2dB cAG | FDD D2 | d |"
+      "abc": "FDD D2 d | gdc BAG | GBd def | gdc BAG |"
     },
     {
       "label": "",
-      "abc": "gdc BAG | GBd def | gdc BAG | FAA ABd |"
+      "abc": "FAA ABd | 1gdc BAG | GBd c2 A | B/2c/2dB cAG |"
     },
     {
       "label": "",
-      "abc": "1gdc BAG | GBd c2 A | B/2c/2dB cAG | FDD D2 |"
+      "abc": "FDD D2 d | 2gfg/2f/2 gdc | BGB c2 A | B/2c/2dB cAG |"
     },
     {
       "label": "",
-      "abc": "2gfg/2f/2 gdc | BGB c2 A | B/2c/2dB cAG | FDD D2 |"
+      "abc": "FDD D2 d |"
     }
   ]
 };

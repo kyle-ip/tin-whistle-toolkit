@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | G>A | B2 B2 B3/2c/4d/4 | B3 A (3BAG |"
+      "abc": "G4 G>A | B2 B2 B3/2c/4d/4 | B3 A (3BAG | {^d}e2 A2 A3/2B/4c/4 |"
     },
     {
       "label": "",
-      "abc": "{^d}e2 A2 A3/2B/4c/4 | {B}A4 G>A | B2 cB AG | D3 E GA |"
+      "abc": "{B}A4 G>A | B2 cB AG | D3 E GA | B2 AG A>B |"
     },
     {
       "label": "B",
-      "abc": "B2 AG A>B | G4 | G>A | B>c d2 e3/2f/4g/4 |"
+      "abc": "G4 G>A | B>c d2 e3/2f/4g/4 | {e}d3 c B>A | G2 g2 g>a |"
     },
     {
       "label": "",
-      "abc": "{e}d3 c B>A | G2 g2 g>a | g4 G>A | B>c d2 e2 |"
+      "abc": "g4 G>A | B>c d2 e2 | d>e dc BA | G2 B2 d3/2e/4f/4 |"
     },
     {
       "label": "",
-      "abc": "d>e dc BA | G2 B2 d3/2e/4f/4 | g4 d>e | =fe fa gf |"
+      "abc": "g4 d>e | =fe fa gf | e3 d B/4d/4g | ed cB AG |"
     },
     {
       "label": "",
-      "abc": "e3 d B/4d/4g | ed cB AG | A4 G>A | Bc de A>G |"
+      "abc": "A4 G>A | Bc de A>G | D3 e dc | B2 A>G A>B |"
     },
     {
       "label": "",
-      "abc": "D3 e dc | B2 A>G A>B | G4 |"
+      "abc": "G4 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "C3-C2 | c | B>AG GAF | E C3zD |"
+      "abc": "C3-C2 c | B>AG GAF | E C3zD | EFG G=A=B |"
     },
     {
       "label": "",
-      "abc": "EFG G=A=B | c3-c2 c | B>AG GAF | E C3zD |"
+      "abc": "c3-c2 c | B>AG GAF | E C3zD | EFG FED |"
     },
     {
       "label": "B",
-      "abc": "EFG FED | C3-C2 | c/2-d/2 | e>de fdc |"
+      "abc": "C3-C2 c/2-d/2 | e>de fdc | B G3zG | c>de fde |"
     },
     {
       "label": "",
-      "abc": "B G3zG | c>de fde | f3-f2 f | (efg) {g}fed |"
+      "abc": "f3-f2 f | (efg) {g}fed | e c3zc | BAG FG=B |"
     },
     {
       "label": "",
-      "abc": "e c3zc | BAG FG=B | c3-c2 | c/2-d/2 |"
+      "abc": "c3-c2 c/2-d/2 | e>de fdc | B G3zG | c>de fde |"
     },
     {
       "label": "",
-      "abc": "e>de fdc | B G3zG | c>de fde | f3-f2 f |"
+      "abc": "f3-f2 f | (efg) {g}fed | e c3zc | BAG FG=B |"
     },
     {
       "label": "",
-      "abc": "(efg) {g}fed | e c3zc | BAG FG=B | c3-c2 |"
+      "abc": "c3-c2 c/2-d/2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABA A2 | (A/B/) | cBA dB^G | AE^F ^GAB |"
+      "abc": "ABA A2 (A/B/) | cBA dB^G | AE^F ^GAB | cBA dB^G |"
     },
     {
       "label": "",
-      "abc": "cBA dB^G | ABA A2 B | ~cBA dB^G | AE^F ^GAB |"
+      "abc": "ABA A2 B | ~cBA dB^G | AE^F ^GAB | (3c2 e dB^G |"
     },
     {
       "label": "B",
-      "abc": "(3c2 e dB^G | ABA A2 | e | g^fg agf |"
+      "abc": "ABA A2 e | g^fg agf | g2 e edB | a2 e a2 e |"
     },
     {
       "label": "",
-      "abc": "g2 e edB | a2 e a2 e | a2 e edB | g^fg agf |"
+      "abc": "a2 e edB | g^fg agf | g2 e edB | (3c2 e dB^G |"
     },
     {
       "label": "",
-      "abc": "g2 e edB | (3c2 e dB^G | ABA A2 | e |"
+      "abc": "ABA A2 e | g^fg agf | g2 e edB | a2 e a2 e |"
     },
     {
       "label": "",
-      "abc": "g^fg agf | g2 e edB | a2 e a2 e | a2 e edB |"
+      "abc": "a2 e edB | g^fg agf | g2 e edB | (3c2 e dB^G |"
     },
     {
       "label": "",
-      "abc": "g^fg agf | g2 e edB | (3c2 e dB^G | ABA A2 |"
+      "abc": "ABA A2 e |"
     }
   ]
 };

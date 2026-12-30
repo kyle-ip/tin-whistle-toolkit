@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGGFG2 | D2 | GABd cAFB | AGGF GABc |"
+      "abc": "AGGFG2 D2 | GABd cAFB | AGGF GABc | dcAG FGAc |"
     },
     {
       "label": "",
-      "abc": "dcAG FGAc | BGAF GFED | GABd cAFB | AGGF G2g2 |"
+      "abc": "BGAF GFED | GABd cAFB | AGGF G2g2 | fdcA FGAB |"
     },
     {
       "label": "B",
-      "abc": "fdcA FGAB | AGGFG2 | d2 | gage fgfd |"
+      "abc": "AGGFG2 d2 | gage fgfd | cBcA dcdf | gage fgfd |"
     },
     {
       "label": "",
-      "abc": "cBcA dcdf | gage fgfd | cBcA defa | gage fgfd |"
+      "abc": "cBcA defa | gage fgfd | efed cdeg | fdcA FGAB |"
     },
     {
       "label": "",
-      "abc": "efed cdeg | fdcA FGAB | AGGFG2 | d2 |"
+      "abc": "AGGFG2 d2 | gage fgfd | cBcA dcdf | gage fgfd |"
     },
     {
       "label": "",
-      "abc": "gage fgfd | cBcA dcdf | gage fgfd | cBcA defa |"
+      "abc": "cBcA defa | gage fgfd | efed cdeg | fdcA FGAB |"
     },
     {
       "label": "",
-      "abc": "gage fgfd | efed cdeg | fdcA FGAB | AGGFG2 |"
+      "abc": "AGGFG2 d2 |"
     }
   ]
 };

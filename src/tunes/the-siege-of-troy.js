@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>GG G2 | B/2-c/2 | d>dd cA^F | G>GG (G2A/2B/2) |"
+      "abc": "G>GG G2 B/2-c/2 | d>dd cA^F | G>GG (G2A/2B/2) | cAB cAG |"
     },
     {
       "label": "",
-      "abc": "cAB cAG | FDE (D2 B/2c/2) | d=Bc dBc | d=e^f ~(g2 d/2=e/2) |"
+      "abc": "FDE (D2 B/2c/2) | d=Bc dBc | d=e^f ~(g2 d/2=e/2) | fdB {d}cA^F |"
     },
     {
       "label": "B",
-      "abc": "fdB {d}cA^F | G>GG G2 | B/2d/2 | g^fg gag |"
+      "abc": "G>GG G2 B/2d/2 | g^fg gag | {g}f=ef (d2 d/2e/2) | f=ed cdc |"
     },
     {
       "label": "",
-      "abc": "{g}f=ef (d2 d/2e/2) | f=ed cdc | BAG (F2 G/2A/2) | BAB c=Bc |"
+      "abc": "BAG (F2 G/2A/2) | BAB c=Bc | d=e^f ~(g2 d/2e/2) | fdB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "d=e^f ~(g2 d/2e/2) | fdB {d}cAF | G>GG G2 | B/2d/2 |"
+      "abc": "G>GG G2 B/2d/2 | g^fg gag | {g}f=ef (d2 d/2e/2) | f=ed cdc |"
     },
     {
       "label": "",
-      "abc": "g^fg gag | {g}f=ef (d2 d/2e/2) | f=ed cdc | BAG (F2 G/2A/2) |"
+      "abc": "BAG (F2 G/2A/2) | BAB c=Bc | d=e^f ~(g2 d/2e/2) | fdB {d}cAF |"
     },
     {
       "label": "",
-      "abc": "BAB c=Bc | d=e^f ~(g2 d/2e/2) | fdB {d}cAF | G>GG G2 |"
+      "abc": "G>GG G2 B/2d/2 |"
     }
   ]
 };

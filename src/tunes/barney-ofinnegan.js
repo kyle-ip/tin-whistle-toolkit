@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FED- Dz | c | Bdc BAG | D3-D2 c |"
+      "abc": "FED- Dz c | Bdc BAG | D3-D2 c | Bdc BAG |"
     },
     {
       "label": "",
-      "abc": "Bdc BAG | B>cd- dzc | Bdc BAG | c3-c2 c/2c/2 |"
+      "abc": "B>cd- dzc | Bdc BAG | c3-c2 c/2c/2 | c>BA BAG |"
     },
     {
       "label": "B",
-      "abc": "c>BA BAG | FED- Dz | D | G2 G/2G/2 GAG |"
+      "abc": "FED- Dz D | G2 G/2G/2 GAG | F3-F2 D | G2 G/2G/2 GAB |"
     },
     {
       "label": "",
-      "abc": "F3-F2 D | G2 G/2G/2 GAB | c>BA- Azd | G2 G/2G/2 GAG |"
+      "abc": "c>BA- Azd | G2 G/2G/2 GAG | F3-F2 G | A2 A/2A/2 ABG |"
     },
     {
       "label": "",
-      "abc": "F3-F2 G | A2 A/2A/2 ABG | F>ED- Dz | D |"
+      "abc": "F>ED- Dz D | G2 G/2G/2 GAG | F3-F2 D | G2 G/2G/2 GAB |"
     },
     {
       "label": "",
-      "abc": "G2 G/2G/2 GAG | F3-F2 D | G2 G/2G/2 GAB | c>BA- Azd |"
+      "abc": "c>BA- Azd | G2 G/2G/2 GAG | F3-F2 G | A2 A/2A/2 ABG |"
     },
     {
       "label": "",
-      "abc": "G2 G/2G/2 GAG | F3-F2 G | A2 A/2A/2 ABG | F>ED- Dz |"
+      "abc": "F>ED- Dz D |"
     }
   ]
 };

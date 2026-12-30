@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 DD D2 | B2 | AFEF E2 (FD) | EFAB d^cde |"
+      "abc": "D2 DD D2 B2 | AFEF E2 (FD) | EFAB d^cde | fedB AFEF |"
     },
     {
       "label": "",
-      "abc": "fedB AFEF | DFAF D2 (BA) | AFEF E2 (FD) | EFAB d^cde |"
+      "abc": "DFAF D2 (BA) | AFEF E2 (FD) | EFAB d^cde | fedB AFDF |"
     },
     {
       "label": "B",
-      "abc": "fedB AFDF | D2 DD D2 | BF | AFAB defe |"
+      "abc": "D2 DD D2 BF | AFAB defe | dBAB d2 (de) | fedB AFEF |"
     },
     {
       "label": "",
-      "abc": "dBAB d2 (de) | fedB AFEF | DEFG A2 (BF) | AFEF E2 (FD) |"
+      "abc": "DEFG A2 (BF) | AFEF E2 (FD) | EF (3AB^c dcde | fedB AFDF |"
     },
     {
       "label": "",
-      "abc": "EF (3AB^c dcde | fedB AFDF | D2 DD D2 | BF |"
+      "abc": "D2 DD D2 BF | AFAB defe | dBAB d2 (de) | fedB AFEF |"
     },
     {
       "label": "",
-      "abc": "AFAB defe | dBAB d2 (de) | fedB AFEF | DEFG A2 (BF) |"
+      "abc": "DEFG A2 (BF) | AFEF E2 (FD) | EF (3AB^c dcde | fedB AFDF |"
     },
     {
       "label": "",
-      "abc": "AFEF E2 (FD) | EF (3AB^c dcde | fedB AFDF | D2 DD D2 |"
+      "abc": "D2 DD D2 BF |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "eAA A2 | E | ABA ABd | egB A2 c |"
+      "abc": "eAA A2 E | ABA ABd | egB A2 c | BAB GBG |"
     },
     {
       "label": "",
-      "abc": "BAB GBG | BAB GAB | cBc dcd | efe a2 g |"
+      "abc": "BAB GAB | cBc dcd | efe a2 g | edc Bcd |"
     },
     {
       "label": "B",
-      "abc": "edc Bcd | eAA A2 | f/2g/2 | a2 A ABA |"
+      "abc": "eAA A2 f/2g/2 | a2 A ABA | a2 A A2 f | g2 G GAG |"
     },
     {
       "label": "",
-      "abc": "a2 A A2 f | g2 G GAG | BAB G2 B | cBc dcd |"
+      "abc": "BAB G2 B | cBc dcd | ede a2 g | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "ede a2 g | edc Bcd | eAA A2 | f/2g/2 |"
+      "abc": "eAA A2 f/2g/2 | a2 A ABA | a2 A A2 f | g2 G GAG |"
     },
     {
       "label": "",
-      "abc": "a2 A ABA | a2 A A2 f | g2 G GAG | BAB G2 B |"
+      "abc": "BAB G2 B | cBc dcd | ede a2 g | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "cBc dcd | ede a2 g | edc Bcd | eAA A2 |"
+      "abc": "eAA A2 f/2g/2 |"
     }
   ]
 };

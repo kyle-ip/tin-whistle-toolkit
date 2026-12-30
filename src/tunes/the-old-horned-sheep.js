@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2H | (3d/e/f/W | g2G GFG | EGG DGG |"
+      "abc": "BGG G2H (3d/e/f/W | g2G GFG | EGG DGG | g2G GFG |"
     },
     {
       "label": "",
-      "abc": "g2G GFG | EAG FED | g2G GFG | EGG DGG |"
+      "abc": "EAG FED | g2G GFG | EGG DGG | EGG FGA |"
     },
     {
       "label": "B",
-      "abc": "EGG FGA | BGG G2H | z | Bdd dBG |"
+      "abc": "BGG G2H z | Bdd dBG | Bdd d2G | Bdd dBG |"
     },
     {
       "label": "",
-      "abc": "Bdd d2G | Bdd dBG | cAA A2c | Bdd dBG |"
+      "abc": "cAA A2c | Bdd dBG | Bdd def | gfe dcB |"
     },
     {
       "label": "",
-      "abc": "Bdd def | gfe dcB | ABG FEDW | z |"
+      "abc": "ABG FEDW | z | Bdd dBG | Bdd d2G |"
     },
     {
       "label": "",
-      "abc": "Bdd dBG | Bdd d2G | Bdd dBG | cAA A2c |"
+      "abc": "Bdd dBG | cAA A2c | Bdd dBG | Bdd def |"
     },
     {
       "label": "",
-      "abc": "Bdd dBG | Bdd def | gfe dcB | ABG FEDW |"
+      "abc": "gfe dcB | ABG FEDW |"
     }
   ]
 };

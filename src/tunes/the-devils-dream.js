@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "E2 A2 A2 | e2 | eaga eaga | eaga fedc |"
+      "abc": "E2 A2 A2 e2 | eaga eaga | eaga fedc | dfBf dfBf |"
     },
     {
       "label": "",
-      "abc": "dfBf dfBf | dfBf (gfed) | eaga eaga | eaga fedc |"
+      "abc": "dfBf (gfed) | eaga eaga | eaga fedc | dfed cABG |"
     },
     {
       "label": "",
-      "abc": "dfed cABG | E2 A2 A2 | e2 | ceAe ceAe |"
+      "abc": "E2 A2 A2 e2 | ceAe ceAe | ceAe fedc | dfBf dfBf |"
     },
     {
       "label": "",
-      "abc": "ceAe fedc | dfBf dfBf | dfBf afed | ceAe ceAe |"
-    },
-    {
-      "label": "",
-      "abc": "ceAe fedc | dfed cABG | E2 A2 A2 | e2 |"
+      "abc": "dfBf afed | ceAe ceAe | ceAe fedc | dfed cABG |"
     },
     {
       "label": "B",
-      "abc": "ceAe ceAe | ceAe fedc | dfBf dfBf | dfBf afed |"
+      "abc": "E2 A2 A2 e2 | ceAe ceAe | ceAe fedc | dfBf dfBf |"
     },
     {
       "label": "",
-      "abc": "ceAe ceAe | ceAe fedc | dfed cABG | E2 A2 A2 |"
+      "abc": "dfBf afed | ceAe ceAe | ceAe fedc | dfed cABG |"
     },
     {
       "label": "",
-      "abc": "e2 | cAEA cAeA | cAeA fedc | dBGB dBfe |"
+      "abc": "E2 A2 A2 e2 | cAEA cAeA | cAeA fedc | dBGB dBfe |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "E2 A2 A2 | e2 | cAEA cAeA | cAeA fedc |"
+      "abc": "E2 A2 A2 e2 | cAEA cAeA | cAeA fedc | dBGB dBfe |"
     },
     {
       "label": "",
-      "abc": "dBGB dBfe | defg agfe | cAEA cAeA | cAce fedc |"
+      "abc": "defg agfe | cAEA cAeA | cAce fedc | dfed cABG |"
     },
     {
       "label": "",
-      "abc": "dfed cABG | E2 A2 A2 |"
+      "abc": "E2 A2 A2 |"
     }
   ]
 };

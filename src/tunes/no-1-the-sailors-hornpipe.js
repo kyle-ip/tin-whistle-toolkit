@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "f2 d2 d2 | (AG) | FAdc d2 (AG) | FAdc d2 (A^G) |"
+      "abc": "f2 d2 d2 (AG) | FAdc d2 (AG) | FAdc d2 (A^G) | Aced cBA^G |"
     },
     {
       "label": "",
-      "abc": "Aced cBA^G | Aced cBA=G | FAdc d2 (AG) | FAdc d2 A2 |"
+      "abc": "Aced cBA=G | FAdc d2 (AG) | FAdc d2 A2 | BcdB cdec |"
     },
     {
       "label": "B",
-      "abc": "BcdB cdec | f2 d2 d2 | (ef) | gfge c2 (Ac) |"
+      "abc": "f2 d2 d2 (ef) | gfge c2 (Ac) | dcdB A2 (GF) | GABG FGAF |"
     },
     {
       "label": "",
-      "abc": "dcdB A2 (GF) | GABG FGAF | EDEF E2 (ef) | gfge c2 (ec) |"
+      "abc": "EDEF E2 (ef) | gfge c2 (ec) | dcdB A2 (^GA) | BcdB cdec |"
     },
     {
       "label": "",
-      "abc": "dcdB A2 (^GA) | BcdB cdec | f2 d2 d2 | (ef) |"
+      "abc": "f2 d2 d2 (ef) | gfge c2 (Ac) | dcdB A2 (GF) | GABG FGAF |"
     },
     {
       "label": "",
-      "abc": "gfge c2 (Ac) | dcdB A2 (GF) | GABG FGAF | EDEF E2 (ef) |"
+      "abc": "EDEF E2 (ef) | gfge c2 (ec) | dcdB A2 (^GA) | BcdB cdec |"
     },
     {
       "label": "",
-      "abc": "gfge c2 (ec) | dcdB A2 (^GA) | BcdB cdec | f2 d2 d2 |"
+      "abc": "f2 d2 d2 (ef) |"
     }
   ]
 };

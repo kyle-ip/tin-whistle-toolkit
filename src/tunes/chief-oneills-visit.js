@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "defg a2 | ((3EFG) | A3 B Ac ((3efg) | a2 (ag) aece |"
+      "abc": "defg a2 ((3EFG) | A3 B Ac ((3efg) | a2 (ag) aece | fdBA GABc |"
     },
     {
       "label": "",
-      "abc": "fdBA GABc | dBcA GEFG | ABAG Ac ((3efg) | agab aece |"
+      "abc": "dBcA GEFG | ABAG Ac ((3efg) | agab aece | fdBA GABc |"
     },
     {
       "label": "B",
-      "abc": "fdBA GABc | defg a2 | (cd) | eaag fece |"
+      "abc": "defg a2 (cd) | eaag fece | dbbg efge | gbeg begb |"
     },
     {
       "label": "",
-      "abc": "dbbg efge | gbeg begb | agab agfg | agfe fece |"
+      "abc": "agab agfg | agfe fece | fdBf ecAc | B2 (gf) edcB |"
     },
     {
       "label": "",
-      "abc": "fdBf ecAc | B2 (gf) edcB | Aagb a2 | (cd) |"
+      "abc": "Aagb a2 (cd) | eaag fece | dbbg efge | gbeg begb |"
     },
     {
       "label": "",
-      "abc": "eaag fece | dbbg efge | gbeg begb | agab agfg |"
+      "abc": "agab agfg | agfe fece | fdBf ecAc | B2 (gf) edcB |"
     },
     {
       "label": "",
-      "abc": "agfe fece | fdBf ecAc | B2 (gf) edcB | Aagb a2 |"
+      "abc": "Aagb a2 (cd) |"
     }
   ]
 };

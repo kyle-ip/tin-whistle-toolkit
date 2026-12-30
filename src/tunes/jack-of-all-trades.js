@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | E | ABA Ace | a2A A2B |"
+      "abc": "cAA A2 E | ABA Ace | a2A A2B | cde dcB |"
     },
     {
       "label": "",
-      "abc": "cde dcB | ABA GFE | ABA Ace | a2A A2B |"
+      "abc": "ABA GFE | ABA Ace | a2A A2B | cde dcB |"
     },
     {
       "label": "B",
-      "abc": "cde dcB | cAA A2 | E | A3 cBA |"
+      "abc": "cAA A2 E | A3 cBA | cee e2e | a3 f2b |"
     },
     {
       "label": "",
-      "abc": "cee e2e | a3 f2b | gee e2e | fga ecA |"
+      "abc": "gee e2e | fga ecA | gbe' c'ae | fga c2B |"
     },
     {
       "label": "",
-      "abc": "gbe' c'ae | fga c2B | cAA A2 | E |"
+      "abc": "cAA A2 E | A3 cBA | cee e2e | a3 f2b |"
     },
     {
       "label": "",
-      "abc": "A3 cBA | cee e2e | a3 f2b | gee e2e |"
+      "abc": "gee e2e | fga ecA | gbe' c'ae | fga c2B |"
     },
     {
       "label": "",
-      "abc": "fga ecA | gbe' c'ae | fga c2B | cAA A2 |"
+      "abc": "cAA A2 |"
     }
   ]
 };

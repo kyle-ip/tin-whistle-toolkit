@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "e6 Hx | (ef) | (gfg).a (bag).f | e6 (ga) |"
+      "abc": "e6 z2 | (ef) | (gfg).a (bag).f | e6 (ga) |"
     },
     {
       "label": "",

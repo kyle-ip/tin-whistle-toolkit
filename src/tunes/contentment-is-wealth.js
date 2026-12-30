@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/B/) | c>BA (A<a)g | e>^de A2c |"
+      "abc": "cAA A2 (A/B/) | c>BA (A<a)g | e>^de A2c | B>AG Gge |"
     },
     {
       "label": "",
-      "abc": "B>AG Gge | d>(cB/A/) G2 (a/b/) | c'ba gba | edB g2e |"
+      "abc": "d>(cB/A/) G2 (a/b/) | c'ba gba | edB g2e | dBG GAB |"
     },
     {
       "label": "",
-      "abc": "dBG GAB | cAA A2 | (c/d/) | ecA Acd |"
+      "abc": "cAA A2 (c/d/) | ecA Acd | e^de A2 B/c/ | dBG GBc |"
     },
     {
       "label": "",
-      "abc": "e^de A2 B/c/ | dBG GBc | d^cd G2 c/d/ | ecA Acd |"
-    },
-    {
-      "label": "",
-      "abc": "eag e2d | edc Bcd | cAA A2 | (c/d/) |"
+      "abc": "d^cd G2 c/d/ | ecA Acd | eag e2d | edc Bcd |"
     },
     {
       "label": "B",
-      "abc": "ecA Acd | e^de A2 B/c/ | dBG GBc | d^cd G2 c/d/ |"
+      "abc": "cAA A2 (c/d/) | ecA Acd | e^de A2 B/c/ | dBG GBc |"
     },
     {
       "label": "",
-      "abc": "ecA Acd | eag e2d | edc Bcd | cAA A2 |"
+      "abc": "d^cd G2 c/d/ | ecA Acd | eag e2d | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "(e/d/) | cea cea | cAA A2 (d/c/) | Bdg Bdg |"
+      "abc": "cAA A2 (e/d/) | cea cea | cAA A2 (d/c/) | Bdg Bdg |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (e/d/) | cea cea | cAA A2 (d/c/) |"
+      "abc": "cAA A2 (e/d/) | cea cea | cAA A2 (d/c/) | Bdg Bdg |"
     },
     {
       "label": "",
-      "abc": "Bdg Bdg | BGG G2 e/d/ | cBA a^ga | bag a2d |"
+      "abc": "BGG G2 e/d/ | cBA a^ga | bag a2d | edc Bcd |"
     },
     {
       "label": "",
-      "abc": "edc Bcd | cAA A2 |"
+      "abc": "cAA A2 (d/c/) |"
     }
   ]
 };

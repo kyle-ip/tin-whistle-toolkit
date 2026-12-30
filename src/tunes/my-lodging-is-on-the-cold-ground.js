@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3- G2 | (B/>A/) | (G>AG) (GBd) | (ceg) (g2 f/>e/) |"
+      "abc": "G3- G2 (B/>A/) | (G>AG) (GBd) | (ceg) (g2 f/>e/) | (d>cB) {AB}(AG>A) |"
     },
     {
       "label": "",
-      "abc": "(d>cB) {AB}(AG>A) | B3- B2(B/>A/) | (G>AG) (GBd) | (ceg) Hg2 (f/e/) |"
+      "abc": "B3- B2(B/>A/) | (G>AG) (GBd) | (ceg) Hg2 (f/e/) | (dgB) (A{BA}GA) |"
     },
     {
       "label": "B",
-      "abc": "(dgB) (A{BA}GA) | G3- G2 | (d/>c/) | (Bd).g g2 d/d/ |"
+      "abc": "G3- G2 (d/>c/) | (Bd).g g2 d/d/ | (ec).g g2 (f/e/) | (d>cB) {AB}(AG>A) |"
     },
     {
       "label": "",
-      "abc": "(ec).g g2 (f/e/) | (d>cB) {AB}(AG>A) | B3- B2(B/>A/) | (G>AG) (GBd) |"
+      "abc": "B3- B2(B/>A/) | (G>AG) (GBd) | (ceg) Hg2 (f/e/) | (dgB) (A{BA}GA) |"
     },
     {
       "label": "",
-      "abc": "(ceg) Hg2 (f/e/) | (dgB) (A{BA}GA) | G3- G2 | (d/>c/) |"
+      "abc": "G3- G2 (d/>c/) | (Bd).g g2 d/d/ | (ec).g g2 (f/e/) | (d>cB) {AB}(AG>A) |"
     },
     {
       "label": "",
-      "abc": "(Bd).g g2 d/d/ | (ec).g g2 (f/e/) | (d>cB) {AB}(AG>A) | B3- B2(B/>A/) |"
+      "abc": "B3- B2(B/>A/) | (G>AG) (GBd) | (ceg) Hg2 (f/e/) | (dgB) (A{BA}GA) |"
     },
     {
       "label": "",
-      "abc": "(G>AG) (GBd) | (ceg) Hg2 (f/e/) | (dgB) (A{BA}GA) | G3- G2 |"
+      "abc": "G3- G2 (d/>c/) |"
     }
   ]
 };

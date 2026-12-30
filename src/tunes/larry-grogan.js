@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GAG G2 | (d/c/) | BGB BGB | AFA ABc |"
+      "abc": "GAG G2 (d/c/) | BGB BGB | AFA ABc | ded cAF |"
     },
     {
       "label": "",
-      "abc": "ded cAF | GBd g2(d/c/) | BGB BGB | AFA Bcd |"
+      "abc": "GBd g2(d/c/) | BGB BGB | AFA Bcd | (d/e/f)d cAF |"
     },
     {
       "label": "B",
-      "abc": "(d/e/f)d cAF | GAG G2 | (d/e/) | =f3 edc |"
+      "abc": "GAG G2 (d/e/) | =f3 edc | Bcd dBG | =f3 e^fg |"
     },
     {
       "label": "",
-      "abc": "Bcd dBG | =f3 e^fg | A>BA A2 (d/e/) | =f3 edc |"
+      "abc": "A>BA A2 (d/e/) | =f3 edc | Bcd dBG | (B/c/d)B cAF |"
     },
     {
       "label": "",
-      "abc": "Bcd dBG | (B/c/d)B cAF | GAG G2 | (d/e/) |"
+      "abc": "GAG G2 (d/e/) | =f3 edc | Bcd dBG | =f3 e^fg |"
     },
     {
       "label": "",
-      "abc": "=f3 edc | Bcd dBG | =f3 e^fg | A>BA A2 (d/e/) |"
+      "abc": "A>BA A2 (d/e/) | =f3 edc | Bcd dBG | (B/c/d)B cAF |"
     },
     {
       "label": "",
-      "abc": "=f3 edc | Bcd dBG | (B/c/d)B cAF | GAG G2 |"
+      "abc": "GAG G2 (d/e/) |"
     }
   ]
 };

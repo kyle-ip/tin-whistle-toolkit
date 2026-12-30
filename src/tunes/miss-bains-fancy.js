@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "BEED E2-E | B | E/2E/2E EF GABd | D/2D/2D AD FDAF |"
+      "abc": "BEED E2-E B | E/2E/2E EF GABd | D/2D/2D AD FDAF | E/2E/2E EF GABG |"
     },
     {
       "label": "B",
-      "abc": "E/2E/2E EF GABG | BEED E2-E | e/2f/2 | gef^d e2 Be |"
+      "abc": "BEED E2-E e/2f/2 | gef^d e2 Be | dBAd FDAF | efed B^def |"
     },
     {
       "label": "",
-      "abc": "dBAd FDAF | efed B^def | geB^d eBef | gefd e2 Be |"
+      "abc": "geB^d eBef | gefd e2 Be | fcdA FDAf | gdeB dGAB |"
     },
     {
       "label": "",
-      "abc": "fcdA FDAf | gdeB dGAB | GEE^D E2-E |"
+      "abc": "GEE^D E2-E |"
     }
   ]
 };

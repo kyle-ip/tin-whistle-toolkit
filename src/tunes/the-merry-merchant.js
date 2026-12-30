@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "GFGA (3B2 | (Bd) | cAAF GFGA | FDDG (3B2 (Bd) |"
+      "abc": "GFGA (3B2 (AG) | (Bd) | cAAF GFGA | FDDG (3B2 (Bd) |"
     },
     {
       "label": "",
@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAAF GFGA | FDED D2 |"
+      "abc": "cAAF GFGA | FDED D2 (Bd) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | (A/G/) | FED dfe | dAF GFE |"
+      "abc": "DED D2 (A/G/) | FED dfe | dAF GFE | GBG edB |"
     },
     {
       "label": "",
-      "abc": "GBG edB | ABA GFE | FAD GBE | Ace dAG |"
+      "abc": "ABA GFE | FAD GBE | Ace dAG | FDG EAE |"
     },
     {
       "label": "B",
-      "abc": "FDG EAE | DED D2 | (3A/B/c/ | d2d def |"
+      "abc": "DED D2 (3A/B/c/ | d2d def | ABA Fdc | Bcd efg |"
     },
     {
       "label": "",
-      "abc": "ABA Fdc | Bcd efg | d2f ecA | FED def |"
+      "abc": "d2f ecA | FED def | efg ecA | FDG ECE |"
     },
     {
       "label": "",
-      "abc": "efg ecA | FDG ECE | DED D2 | (3A/B/c/ |"
+      "abc": "DED D2 (3A/B/c/ | d2d def | ABA Fdc | Bcd efg |"
     },
     {
       "label": "",
-      "abc": "d2d def | ABA Fdc | Bcd efg | d2f ecA |"
+      "abc": "d2f ecA | FED def | efg ecA | FDG ECE |"
     },
     {
       "label": "",
-      "abc": "FED def | efg ecA | FDG ECE | DED D2 |"
+      "abc": "DED D2 (3A/B/c/ |"
     }
   ]
 };

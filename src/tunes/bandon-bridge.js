@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "(A4 A2) | (e^f) | (g3a) (gedB) | c3d (e2AB) |"
+      "abc": "(A4 A2) (e^f) | (g3a) (gedB) | c3d (e2AB) | (c3d) cAGE |"
     },
     {
       "label": "",
-      "abc": "(c3d) cAGE | (G4 G2) (EG) | A2d2 cAGE | c3e d2(cd) |"
+      "abc": "(G4 G2) (EG) | A2d2 cAGE | c3e d2(cd) | (e3c) (dcA^G) |"
     },
     {
       "label": "",
-      "abc": "(e3c) (dcA^G) | (A4 A2) |"
+      "abc": "(A4 A2) (e^f) |"
     }
   ]
 };

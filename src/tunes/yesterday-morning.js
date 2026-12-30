@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGF G2 | (G/F/) | DGG GAG | FDF ABc |"
+      "abc": "AGF G2 (G/F/) | DGG GAG | FDF ABc | BdB cAc |"
     },
     {
       "label": "",
-      "abc": "BdB cAc | BGA FGE | DGG GAG | FDF ABc |"
+      "abc": "BGA FGE | DGG GAG | FDF ABc | BdB ({d}c2)B |"
     },
     {
       "label": "B",
-      "abc": "BdB ({d}c2)B | AGF G2 | c | Bdd ded |"
+      "abc": "AGF G2 c | Bdd ded | efg d2c | BGB cAc |"
     },
     {
       "label": "",
-      "abc": "efg d2c | BGB cAc | BGA FGE | DGG GAG |"
+      "abc": "BGA FGE | DGG GAG | FDF ABc | BdB ({d}c2)B |"
     },
     {
       "label": "",
-      "abc": "FDF ABc | BdB ({d}c2)B | AGF G2 | c |"
+      "abc": "AGF G2 c | Bdd ded | efg d2c | BGB cAc |"
     },
     {
       "label": "",
-      "abc": "Bdd ded | efg d2c | BGB cAc | BGA FGE |"
+      "abc": "BGA FGE | DGG GAG | FDF ABc | BdB ({d}c2)B |"
     },
     {
       "label": "",
-      "abc": "DGG GAG | FDF ABc | BdB ({d}c2)B | AGF G2 |"
+      "abc": "AGF G2 c |"
     }
   ]
 };

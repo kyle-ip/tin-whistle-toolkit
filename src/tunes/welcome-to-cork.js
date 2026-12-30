@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | B/c/ | dBG dBG | efg dBG |"
+      "abc": "AGG G2 B/c/ | dBG dBG | efg dBG | cec BdB |"
     },
     {
       "label": "",
-      "abc": "cec BdB | cAG FED | dBG ecA | gag fed |"
+      "abc": "cAG FED | dBG ecA | gag fed | fed cAF |"
     },
     {
       "label": "B",
-      "abc": "fed cAF | AGG G2 | G | Ggf gag |"
+      "abc": "AGG G2 G | Ggf gag | =fde f3 | =Ffe fgf |"
     },
     {
       "label": "",
-      "abc": "=fde f3 | =Ffe fgf | edc dcA | G{a}gf gag |"
+      "abc": "edc dcA | G{a}gf gag | =fde f3 | cde =fcA |"
     },
     {
       "label": "",
-      "abc": "=fde f3 | cde =fcA | AGG G2 | G |"
+      "abc": "AGG G2 G | Ggf gag | =fde f3 | =Ffe fgf |"
     },
     {
       "label": "",
-      "abc": "Ggf gag | =fde f3 | =Ffe fgf | edc dcA |"
+      "abc": "edc dcA | G{a}gf gag | =fde f3 | cde =fcA |"
     },
     {
       "label": "",
-      "abc": "G{a}gf gag | =fde f3 | cde =fcA | AGG G2 |"
+      "abc": "AGG G2 G |"
     }
   ]
 };

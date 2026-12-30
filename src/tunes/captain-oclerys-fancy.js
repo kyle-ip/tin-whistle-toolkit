@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "eBgf e2 | E2 | A>Bc>d e>ca>f | (3efd (3cdB A2 ((3BA) |"
+      "abc": "eBgf e2 E2 | A>Bc>d e>ca>f | (3efd (3cdB A2 ((3BA) | G>AB>c d>cf>e |"
     },
     {
       "label": "",
-      "abc": "G>AB>c d>cf>e | dcBA GBEG | A>Bc>d e>ca>f | (3efd (3cdB Aceg |"
+      "abc": "dcBA GBEG | A>Bc>d e>ca>f | (3efd (3cdB Aceg | agfe gfe^d |"
     },
     {
       "label": "B",
-      "abc": "agfe gfe^d | eBgf e2 | (f>g) | a>ga>f e>ca>f |"
+      "abc": "eBgf e2 (f>g) | a>ga>f e>ca>f | (3efd (3cdB A2 ((3BA) | G>AB>c d>cf>e |"
     },
     {
       "label": "",
-      "abc": "(3efd (3cdB A2 ((3BA) | G>AB>c d>cf>e | dcBA GBEg | a>ga>f e>ca>f |"
+      "abc": "dcBA GBEg | a>ga>f e>ca>f | (3efd (3cdB Aceg | agfe gfe^d |"
     },
     {
       "label": "",
-      "abc": "(3efd (3cdB Aceg | agfe gfe^d | eBgf e2 | (f>g) |"
+      "abc": "eBgf e2 (f>g) | a>ga>f e>ca>f | (3efd (3cdB A2 ((3BA) | G>AB>c d>cf>e |"
     },
     {
       "label": "",
-      "abc": "a>ga>f e>ca>f | (3efd (3cdB A2 ((3BA) | G>AB>c d>cf>e | dcBA GBEg |"
+      "abc": "dcBA GBEg | a>ga>f e>ca>f | (3efd (3cdB Aceg | agfe gfe^d |"
     },
     {
       "label": "",
-      "abc": "a>ga>f e>ca>f | (3efd (3cdB Aceg | agfe gfe^d | eBgf e2 |"
+      "abc": "eBgf e2 (f>g) |"
     }
   ]
 };

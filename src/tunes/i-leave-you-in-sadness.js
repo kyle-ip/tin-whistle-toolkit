@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(DEF) G2 | (d/>c/) | B>AG ABd | e>fg (d<B)G |"
+      "abc": "(DEF) G2 (d/>c/) | B>AG ABd | e>fg (d<B)G | (g>fe) (dBG) |"
     },
     {
       "label": "",
-      "abc": "(g>fe) (dBG) | (EcB) (A2 d/>c/) | B>AG ABd | e>fg (dB>)G |"
+      "abc": "(EcB) (A2 d/>c/) | B>AG ABd | e>fg (dB>)G | g>fe (d<g)B |"
     },
     {
       "label": "B",
-      "abc": "g>fe (d<g)B | (DEF) G2 | d | d>Bd e>fg |"
+      "abc": "(DEF) G2 d | d>Bd e>fg | age (f<d)d | (gfe) (dfa) |"
     },
     {
       "label": "",
-      "abc": "age (f<d)d | (gfe) (dfa) | (gfe) d2 d | .g(b/a/g/f/) .e(a/g/f/e/) |"
+      "abc": "(gfe) d2 d | .g(b/a/g/f/) .e(a/g/f/e/) | dBd Hg2 (g/f/) | e>fg (d<B)G |"
     },
     {
       "label": "",
-      "abc": "dBd Hg2 (g/f/) | e>fg (d<B)G | (DEF) G2 | d |"
+      "abc": "(DEF) G2 d | d>Bd e>fg | age (f<d)d | (gfe) (dfa) |"
     },
     {
       "label": "",
-      "abc": "d>Bd e>fg | age (f<d)d | (gfe) (dfa) | (gfe) d2 d |"
+      "abc": "(gfe) d2 d | .g(b/a/g/f/) .e(a/g/f/e/) | dBd Hg2 (g/f/) | e>fg (d<B)G |"
     },
     {
       "label": "",
-      "abc": ".g(b/a/g/f/) .e(a/g/f/e/) | dBd Hg2 (g/f/) | e>fg (d<B)G | (DEF) G2 |"
+      "abc": "(DEF) G2 d |"
     }
   ]
 };

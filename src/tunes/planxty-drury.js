@@ -44,31 +44,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFA AFA | Bcd ecA | afa gec | d3 d2 |"
-    },
-    {
-      "label": "",
-      "abc": "A | A>BA GAG | FGF E2E | E2E E2G |"
+      "abc": "AFA AFA | Bcd ecA | afa gec | d3 d2 A |"
     },
     {
       "label": "B",
-      "abc": "FDG (F/G/A).F | D3 d3 | efe ecA | A2A def |"
+      "abc": "A>BA GAG | FGF E2E | E2E E2G | FDG (F/G/A).F |"
     },
     {
       "label": "",
-      "abc": "{a}g2f edc | d2d ded | BAG Bcd | c2d egf |"
+      "abc": "D3 d3 | efe ecA | A2A def | {a}g2f edc |"
     },
     {
       "label": "",
-      "abc": "efd cBA | d2F G2B | A2G FGA | BAe d2c |"
+      "abc": "d2d ded | BAG Bcd | c2d egf | efd cBA |"
     },
     {
       "label": "",
-      "abc": "d2d d2z | d2F G2B | A2G FGA | BAe d2c |"
+      "abc": "d2F G2B | A2G FGA | BAe d2c | d2d d2z |"
     },
     {
       "label": "",
-      "abc": "d2d d2z |"
+      "abc": "d2F G2B | A2G FGA | BAe d2c | d2d d2z |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | A/2G/2 | FDD FDD | G>AG GFG |"
+      "abc": "G3 G2 A/2G/2 | FDD FDD | G>AG GFG | A>BA AGF |"
     },
     {
       "label": "",
-      "abc": "A>BA AGF | G>AG GFG | A2 B AGF | cAc def |"
+      "abc": "G>AG GFG | A2 B AGF | cAc def | cAA AGF |"
     },
     {
       "label": "B",
-      "abc": "cAA AGF | G3 G2 | g | fdd gee |"
+      "abc": "G3 G2 g | fdd gee | fdd cAA | fdd gee |"
     },
     {
       "label": "",
-      "abc": "fdd cAA | fdd gee | fdd d2 g | fdd aa/2b/2a/2g/2 |"
+      "abc": "fdd d2 g | fdd aa/2b/2a/2g/2 | fdd def | cAA AGF |"
     },
     {
       "label": "",
-      "abc": "fdd def | cAA AGF | G3 G2 | g |"
+      "abc": "G3 G2 g | fdd gee | fdd cAA | fdd gee |"
     },
     {
       "label": "",
-      "abc": "fdd gee | fdd cAA | fdd gee | fdd d2 g |"
+      "abc": "fdd d2 g | fdd aa/2b/2a/2g/2 | fdd def | cAA AGF |"
     },
     {
       "label": "",
-      "abc": "fdd aa/2b/2a/2g/2 | fdd def | cAA AGF | G3 G2 |"
+      "abc": "G3 G2 g |"
     }
   ]
 };

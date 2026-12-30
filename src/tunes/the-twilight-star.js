@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2G2G2 | D2 | GBAF GDB,D | GBec d2ef |"
+      "abc": "G2G2G2 D2 | GBAF GDB,D | GBec d2ef | gfed cBAG |"
     },
     {
       "label": "",
-      "abc": "gfed cBAG | FGAB ADEF | GBAF GDB,D | GBec d2ef |"
+      "abc": "FGAB ADEF | GBAF GDB,D | GBec d2ef | gfgd ecAF |"
     },
     {
       "label": "B",
-      "abc": "gfgd ecAF | G2G2G2 | Bc | d2dB g2gd |"
+      "abc": "G2G2G2 Bc | d2dB g2gd | e2ec a2ag | f2fe dcBA |"
     },
     {
       "label": "",
-      "abc": "e2ec a2ag | f2fe dcBA | Bed^c d2B=c | d2dB g2gB |"
+      "abc": "Bed^c d2B=c | d2dB g2gB | e2ec a2ag | fgfe dcBA |"
     },
     {
       "label": "",
-      "abc": "e2ec a2ag | fgfe dcBA | G2G2G2 | Bc |"
+      "abc": "G2G2G2 Bc | d2dB g2gd | e2ec a2ag | f2fe dcBA |"
     },
     {
       "label": "",
-      "abc": "d2dB g2gd | e2ec a2ag | f2fe dcBA | Bed^c d2B=c |"
+      "abc": "Bed^c d2B=c | d2dB g2gB | e2ec a2ag | fgfe dcBA |"
     },
     {
       "label": "",
-      "abc": "d2dB g2gB | e2ec a2ag | fgfe dcBA | G2G2G2 |"
+      "abc": "G2G2G2 Bc |"
     }
   ]
 };

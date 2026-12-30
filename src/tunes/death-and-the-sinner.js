@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | (AG) | F2 G2 (AB) | c4 (~fe) |"
+      "abc": "G4 (AG) | F2 G2 (AB) | c4 (~fe) | def(dcA) |"
     },
     {
       "label": "",
-      "abc": "def(dcA) | G2 (AGFD) | B4 (AG) | A2 (dcA^F) |"
+      "abc": "G2 (AGFD) | B4 (AG) | A2 (dcA^F) | G4 A2 |"
     },
     {
       "label": "B",
-      "abc": "G4 A2 | G4 | (AB) | c2 d2 (eg) |"
+      "abc": "G4 (AB) | c2 d2 (eg) | f2 (.d2 .d2) | g4 f2 |"
     },
     {
       "label": "",
-      "abc": "f2 (.d2 .d2) | g4 f2 | g2 (agfd) | f2 g2 af |"
+      "abc": "g2 (agfd) | f2 g2 af | g4 (fe) | def(dcA) |"
     },
     {
       "label": "",
-      "abc": "g4 (fe) | def(dcA) | G2 (AGFD) | f2 g2 af |"
+      "abc": "G2 (AGFD) | f2 g2 af | g4 (fe) | (def)(dcA) |"
     },
     {
       "label": "",
-      "abc": "g4 (fe) | (def)(dcA) | G2 (AGFD) | B4 (AG) |"
+      "abc": "G2 (AGFD) | B4 (AG) | A2 (dcA^F) | G4 A2 |"
     },
     {
       "label": "",
-      "abc": "A2 (dcA^F) | G4 A2 | G4 |"
+      "abc": "G4 A2 |"
     }
   ]
 };

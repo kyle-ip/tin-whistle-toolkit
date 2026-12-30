@@ -56,35 +56,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | F | G2G dBG | GA (B/c/) dBG |"
+      "abc": "GEE E2 F | G2G dBG | GA (B/c/) dBG | A2A ecA |"
     },
     {
       "label": "",
-      "abc": "A2A ecA | A(Bc/d/) ecA | GAG dBG | egf ({a}g)fg |"
+      "abc": "A(Bc/d/) ecA | GAG dBG | egf ({a}g)fg | edB (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "edB (3B/c/B/AF | GEE E2 | d | efe edB |"
+      "abc": "GEE E2 d | efe edB | def g2e | fdd add |"
     },
     {
       "label": "",
-      "abc": "def g2e | fdd add | fag fed | gfg fef |"
+      "abc": "fag fed | gfg fef | def ({a}g)fg | edB (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "def ({a}g)fg | edB (3B/c/B/AF | GEE E2 | d |"
+      "abc": "GEE E2 d | efe edB | def g2e | fdd add |"
     },
     {
       "label": "",
-      "abc": "efe edB | def g2e | fdd add | fag fed |"
-    },
-    {
-      "label": "",
-      "abc": "gfg fef | def ({a}g)fg | edB (3B/c/B/AF | GEE E2 |"
+      "abc": "fag fed | gfg fef | def ({a}g)fg | edB (3B/c/B/AF |"
     },
     {
       "label": "B",
-      "abc": "c | BGG AFF | GEE E2c | BGG dAG |"
+      "abc": "GEE E2 c | BGG AFF | GEE E2c | BGG dAG |"
     },
     {
       "label": "",
@@ -92,35 +88,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | c | BGG AFF | GEE E2c |"
+      "abc": "GEE E2 c | BGG AFF | GEE E2c | BGG dAG |"
     },
     {
       "label": "",
-      "abc": "BGG dAG | FDD D2c | BGG AGF | GEE ({a}g)fg |"
+      "abc": "FDD D2c | BGG AGF | GEE ({a}g)fg | edB (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "edB (3B/c/B/AF | GEE E2 | f | gbg faf |"
+      "abc": "GEE E2 f | gbg faf | gee e2f | gbg fag |"
     },
     {
       "label": "",
-      "abc": "gee e2f | gbg fag | fdd def | gbg faf |"
+      "abc": "fdd def | gbg faf | egf ({a}g)fg | edB (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "egf ({a}g)fg | edB (3B/c/B/AF | GEE E2 | f |"
+      "abc": "GEE E2 f | gbg faf | gee e2f | gbg fag |"
     },
     {
       "label": "",
-      "abc": "gbg faf | gee e2f | gbg fag | fdd def |"
+      "abc": "fdd def | gbg faf | egf ({a}g)fg | edB (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "gbg faf | egf ({a}g)fg | edB (3B/c/B/AF | GEE E2 |"
-    },
-    {
-      "label": "",
-      "abc": "f | gdc BcA | GEE E2f | gdB dAG |"
+      "abc": "GEE E2 f | gdc BcA | GEE E2f | gdB dAG |"
     },
     {
       "label": "",
@@ -128,15 +120,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "EGG G2 | f | gdc BcA | GEE E2f |"
+      "abc": "EGG G2 f | gdc BcA | GEE E2f | gdB dAG |"
     },
     {
       "label": "",
-      "abc": "gdB dAG | FDD DEF | G3 ({B}A)GA | Bcb ({a}g)fg |"
+      "abc": "FDD DEF | G3 ({B}A)GA | Bcb ({a}g)fg | edB (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "edB (3B/c/B/AF | EGG G2 |"
+      "abc": "EGG G2 f |"
     }
   ]
 };

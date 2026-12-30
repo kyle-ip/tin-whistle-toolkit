@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A>FD D2 | d | EDE AFA | dcB AFD |"
+      "abc": "A>FD D2 d | EDE AFA | dcB AFD | B>EE EFA |"
     },
     {
       "label": "",
-      "abc": "B>EE EFA | B>EE E2F | DED FDF | ABc dAF |"
+      "abc": "B>EE E2F | DED FDF | ABc dAF | A>DD DED |"
     },
     {
       "label": "B",
-      "abc": "A>DD DED | A>FD D2 | A | def edB |"
+      "abc": "A>FD D2 A | def edB | AFA d2c | Bee g/f/ed |"
     },
     {
       "label": "",
-      "abc": "AFA d2c | Bee g/f/ed | Bee e2A | def edB |"
+      "abc": "Bee e2A | def edB | dAG FGE | DFA deg |"
     },
     {
       "label": "",
-      "abc": "dAG FGE | DFA deg | f>dd d2 | A |"
+      "abc": "f>dd d2 A | def edB | AFA d2c | Bee g/f/ed |"
     },
     {
       "label": "",
-      "abc": "def edB | AFA d2c | Bee g/f/ed | Bee e2A |"
+      "abc": "Bee e2A | def edB | dAG FGE | DFA deg |"
     },
     {
       "label": "",
-      "abc": "def edB | dAG FGE | DFA deg | f>dd d2 |"
+      "abc": "f>dd d2 A |"
     }
   ]
 };

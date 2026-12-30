@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGE E2 | D | (DE)G A2A | (BAG) (GAB) |"
+      "abc": "AGE E2 D | (DE)G A2A | (BAG) (GAB) | (c>d)c B2 A |"
     },
     {
       "label": "",
-      "abc": "(c>d)c B2 A | AGE E2 G | (DEG) A2 A | (BAG) (GAB) |"
+      "abc": "AGE E2 G | (DEG) A2 A | (BAG) (GAB) | c>de B2 A |"
     },
     {
       "label": "B",
-      "abc": "c>de B2 A | AGE E2 | (c/d/) | (e>f)e d2c |"
+      "abc": "AGE E2 (c/d/) | (e>f)e d2c | (BGE) (GAB) | (Be).e d2 c |"
     },
     {
       "label": "",
-      "abc": "(BGE) (GAB) | (Be).e d2 c | (BGB) c2 d | e>fe {e}d2c |"
+      "abc": "(BGB) c2 d | e>fe {e}d2c | ({c}BGE) (GAB) | c>dc B2 A |"
     },
     {
       "label": "",
-      "abc": "({c}BGE) (GAB) | c>dc B2 A | AGE E2 | (c/d/) |"
+      "abc": "AGE E2 (c/d/) | (e>f)e d2c | (BGE) (GAB) | (Be).e d2 c |"
     },
     {
       "label": "",
-      "abc": "(e>f)e d2c | (BGE) (GAB) | (Be).e d2 c | (BGB) c2 d |"
+      "abc": "(BGB) c2 d | e>fe {e}d2c | ({c}BGE) (GAB) | c>dc B2 A |"
     },
     {
       "label": "",
-      "abc": "e>fe {e}d2c | ({c}BGE) (GAB) | c>dc B2 A | AGE E2 |"
+      "abc": "AGE E2 (c/d/) |"
     }
   ]
 };

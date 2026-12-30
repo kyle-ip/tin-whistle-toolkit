@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2B,2 B,2 | (3bag) | f2d>B B2F>B | G2E2 E2F>E |"
+      "abc": "B2B,2 B,2 (3bag) | f2d>B B2F>B | G2E2 E2F>E | D>FE>G F>Be>d |"
     },
     {
       "label": "",
-      "abc": "D>FE>G F>Be>d | c>BA>G F>ba>g | f>bd>f B>dF>B | G2E2 E2F>E |"
+      "abc": "c>BA>G F>ba>g | f>bd>f B>dF>B | G2E2 E2F>E | D>FE>G F>BA>c |"
     },
     {
       "label": "",
-      "abc": "D>FE>G F>BA>c | B2B,2 B,2 | (D>E) | F>GF>E D>EF>E |"
+      "abc": "B2B,2 B,2 (D>E) | F>GF>E D>EF>E | G>FE>D E>DE>F | G>_AG>F E>Gc>B |"
     },
     {
       "label": "",
-      "abc": "G>FE>D E>DE>F | G>_AG>F E>Gc>B | A2F2 F2D>E | F>GF>E D>FE>D |"
-    },
-    {
-      "label": "",
-      "abc": "E2g2 g2f>e | d>fB>d c>eA>c | B2B,2 B,2 | (D>E) |"
+      "abc": "A2F2 F2D>E | F>GF>E D>FE>D | E2g2 g2f>e | d>fB>d c>eA>c |"
     },
     {
       "label": "B",
-      "abc": "F>GF>E D>EF>E | G>FE>D E>DE>F | G>_AG>F E>Gc>B | A2F2 F2D>E |"
+      "abc": "B2B,2 B,2 (D>E) | F>GF>E D>EF>E | G>FE>D E>DE>F | G>_AG>F E>Gc>B |"
     },
     {
       "label": "",
-      "abc": "F>GF>E D>FE>D | E2g2 g2f>e | d>fB>d c>eA>c | B2B,2 B,2 |"
+      "abc": "A2F2 F2D>E | F>GF>E D>FE>D | E2g2 g2f>e | d>fB>d c>eA>c |"
     },
     {
       "label": "",
-      "abc": "(D>C) | B,2D>B, F>B,D>B, | A,>B,C>D E>DE>F | D>FE>G F>BA>c |"
+      "abc": "B2B,2 B,2 (D>C) | B,2D>B, F>B,D>B, | A,>B,C>D E>DE>F | D>FE>G F>BA>c |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "B,2D2 B,2 | (D>C) | B,2D>B, F>B,D>B, | A,>B,C>D E>DE>F |"
+      "abc": "B,2D2 B,2 (D>C) | B,2D>B, F>B,D>B, | A,>B,C>D E>DE>F | D>FE>G F>BA>c |"
     },
     {
       "label": "",
-      "abc": "D>FE>G F>BA>c | e>cA>F E>DE>C | B,2D>B, F>B,D>B, | A,>B,C>D E>DE>C |"
+      "abc": "e>cA>F E>DE>C | B,2D>B, F>B,D>B, | A,>B,C>D E>DE>C | D>BA>G F>ED>C |"
     },
     {
       "label": "",
-      "abc": "D>BA>G F>ED>C | B,2D2 B,2 |"
+      "abc": "B,2D2 B,2 (D>C) |"
     }
   ]
 };

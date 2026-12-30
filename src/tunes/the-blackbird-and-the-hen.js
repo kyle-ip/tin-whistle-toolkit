@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "baa a2 | (e/d/) | .c(cd) .B(Bc) | .A(AB/c/) {c}.d2 B |"
+      "abc": "baa a2 (e/d/) | .c(cd) .B(Bc) | .A(AB/c/) {c}.d2 B | (fd).B (c/d/e).c |"
     },
     {
       "label": "",
-      "abc": "(fd).B (c/d/e).c | {c}BAA A2 (e/d/) | ccd BBc | AA(B/c/) {c}d2 b |"
+      "abc": "{c}BAA A2 (e/d/) | ccd BBc | AA(B/c/) {c}d2 b | fdB (c/d/e)b |"
     },
     {
       "label": "B",
-      "abc": "fdB (c/d/e)b | baa a2 | (d/c/) | (de).f (=ge)(d/c/) |"
+      "abc": "baa a2 (d/c/) | (de).f (=ge)(d/c/) | def/^g/ a2 a | ({a}=ge).e ({e}dB).A |"
     },
     {
       "label": "",
-      "abc": "def/^g/ a2 a | ({a}=ge).e ({e}dB).A | Bee e2 (e/d/) | .c(c/e/d/c/) .B(B/d/c/B/) |"
+      "abc": "Bee e2 (e/d/) | .c(c/e/d/c/) .B(B/d/c/B/) | .A(A/B/c/A/) d2 B | .f(e/d/c/B/) (c/d/)(e/c/)(d/B/) |"
     },
     {
       "label": "",
-      "abc": ".A(A/B/c/A/) d2 B | .f(e/d/c/B/) (c/d/)(e/c/)(d/B/) | BAA A2 | (d/c/) |"
+      "abc": "BAA A2 (d/c/) | (de).f (=ge)(d/c/) | def/^g/ a2 a | ({a}=ge).e ({e}dB).A |"
     },
     {
       "label": "",
-      "abc": "(de).f (=ge)(d/c/) | def/^g/ a2 a | ({a}=ge).e ({e}dB).A | Bee e2 (e/d/) |"
+      "abc": "Bee e2 (e/d/) | .c(c/e/d/c/) .B(B/d/c/B/) | .A(A/B/c/A/) d2 B | .f(e/d/c/B/) (c/d/)(e/c/)(d/B/) |"
     },
     {
       "label": "",
-      "abc": ".c(c/e/d/c/) .B(B/d/c/B/) | .A(A/B/c/A/) d2 B | .f(e/d/c/B/) (c/d/)(e/c/)(d/B/) | BAA A2 |"
+      "abc": "BAA A2 (d/c/) |"
     }
   ]
 };

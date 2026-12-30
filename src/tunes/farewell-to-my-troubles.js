@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | A | dec dcA | GFG AFD |"
+      "abc": "FDD D2 A | dec dcA | GFG AFD | FEF GFD |"
     },
     {
       "label": "",
-      "abc": "FEF GFD | FGA c2A | dec dcA | GFG AFD |"
+      "abc": "FGA c2A | dec dcA | GFG AFD | F3 G2 (A/G/) |"
     },
     {
       "label": "B",
-      "abc": "F3 G2 (A/G/) | FDD D2 | G | FED FGA |"
+      "abc": "FDD D2 G | FED FGA | =cdB cAG | Afe dec |"
     },
     {
       "label": "",
-      "abc": "=cdB cAG | Afe dec | ABc d2c | BGB d=cA |"
+      "abc": "ABc d2c | BGB d=cA | GFG AFD | F3 G2 (A/G/) |"
     },
     {
       "label": "",
-      "abc": "GFG AFD | F3 G2 (A/G/) | FDD D2 | G |"
+      "abc": "FDD D2 G | FED FGA | =cdB cAG | Afe dec |"
     },
     {
       "label": "",
-      "abc": "FED FGA | =cdB cAG | Afe dec | ABc d2c |"
+      "abc": "ABc d2c | BGB d=cA | GFG AFD | F3 G2 (A/G/) |"
     },
     {
       "label": "",
-      "abc": "BGB d=cA | GFG AFD | F3 G2 (A/G/) | FDD D2 |"
+      "abc": "FDD D2 G |"
     }
   ]
 };

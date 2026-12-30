@@ -44,19 +44,19 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D3 D2 | (D//E//F//G//) | AGF (((3G/F/E/)DC) | cCC Cde |"
+      "abc": "D3 D2 (D//E//F//G//) | AGF (((3G/F/E/)DC) | cCC Cde | fed ed^c |"
     },
     {
       "label": "",
-      "abc": "fed ed^c | dDD ((9D//E//F//G//A//B//^c//d//e//) | fed ed^c | AGF GFE |"
+      "abc": "dDD ((9D//E//F//G//A//B//^c//d//e//) | fed ed^c | AGF GFE | gfe fed |"
     },
     {
       "label": "",
-      "abc": "gfe fed | FED EDC | ff/f/f gg/g/g | aa/a/a bag |"
+      "abc": "FED EDC | ff/f/f gg/g/g | aa/a/a bag | fed ed^c |"
     },
     {
       "label": "",
-      "abc": "fed ed^c | d3 d2 |"
+      "abc": "d3 d2 |"
     }
   ]
 };

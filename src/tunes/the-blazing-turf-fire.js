@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GED D2 | A | ded d(f/e/d) | cAA {d}cBc |"
+      "abc": "GED D2 A | ded d(f/e/d) | cAA {d}cBc | ded afd |"
     },
     {
       "label": "",
-      "abc": "ded afd | ecA ABc | ded d(f/e/d) | cAB cde |"
+      "abc": "ecA ABc | ded d(f/e/d) | cAB cde | {g}fde dcA |"
     },
     {
       "label": "B",
-      "abc": "{g}fde dcA | GED D2 | G | E(DE/F/) GAG |"
+      "abc": "GED D2 G | E(DE/F/) GAG | EDE G2A | E(DE/F/) GAc |"
     },
     {
       "label": "",
-      "abc": "EDE G2A | E(DE/F/) GAc | BAG A2G | E(DE/F/) GAG |"
+      "abc": "BAG A2G | E(DE/F/) GAG | E2E Geg | {g}fde dcA |"
     },
     {
       "label": "",
-      "abc": "E2E Geg | {g}fde dcA | GED D2 | G |"
+      "abc": "GED D2 G | E(DE/F/) GAG | EDE G2A | E(DE/F/) GAc |"
     },
     {
       "label": "",
-      "abc": "E(DE/F/) GAG | EDE G2A | E(DE/F/) GAc | BAG A2G |"
+      "abc": "BAG A2G | E(DE/F/) GAG | E2E Geg | {g}fde dcA |"
     },
     {
       "label": "",
-      "abc": "E(DE/F/) GAG | E2E Geg | {g}fde dcA | GED D2 |"
+      "abc": "GED D2 G |"
     }
   ]
 };

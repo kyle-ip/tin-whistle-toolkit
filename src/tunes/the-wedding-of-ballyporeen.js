@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dec B2 | (B/A/) | G>AG g>fg | agf g2(g/a/) |"
+      "abc": "dec B2 (B/A/) | G>AG g>fg | agf g2(g/a/) | b>ag efg |"
     },
     {
       "label": "",
-      "abc": "b>ag efg | dec B2(B/A/) | G>AG g>fg | agf g2(g/a/) |"
+      "abc": "dec B2(B/A/) | G>AG g>fg | agf g2(g/a/) | b>ag e>fg |"
     },
     {
       "label": "B",
-      "abc": "b>ag e>fg | dec B2 | (c/d/) | ecA A>BA |"
+      "abc": "dec B2 (c/d/) | ecA A>BA | (e3 c2)c | dBG G>AG |"
     },
     {
       "label": "",
-      "abc": "(e3 c2)c | dBG G>AG | (d3 B2)(c/d/) | ecA A>BA |"
+      "abc": "(d3 B2)(c/d/) | ecA A>BA | a3 Hf2 f/f/ | gdB cAF |"
     },
     {
       "label": "",
-      "abc": "a3 Hf2 f/f/ | gdB cAF | G3 G2 | (c/d/) |"
+      "abc": "G3 G2 (c/d/) | ecA A>BA | (e3 c2)c | dBG G>AG |"
     },
     {
       "label": "",
-      "abc": "ecA A>BA | (e3 c2)c | dBG G>AG | (d3 B2)(c/d/) |"
+      "abc": "(d3 B2)(c/d/) | ecA A>BA | a3 Hf2 f/f/ | gdB cAF |"
     },
     {
       "label": "",
-      "abc": "ecA A>BA | a3 Hf2 f/f/ | gdB cAF | G3 G2 |"
+      "abc": "G3 G2 (c/d/) |"
     }
   ]
 };

@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "GFEF G2 | (AF) | DFAc BGAF | DFAB A2(AF) |"
+      "abc": "GFEF G2 (AF) | DFAc BGAF | DFAB A2(AF) | DFAc BGAF |"
     },
     {
       "label": "B",
-      "abc": "DFAc BGAF | GFEF G2(FE) | DFAc BGAF | DFAB A2 (3(ABc) |"
+      "abc": "GFEF G2(FE) | DFAc BGAF | DFAB A2 (3(ABc) | dBcA BGAF |"
     },
     {
       "label": "",
-      "abc": "dBcA BGAF | GFEF G2 | (AG) | (3(FED) (AD) BDAD |"
+      "abc": "GFEF G2 (AG) | (3(FED) (AD) BDAD | (3(FED) (AB) A2(AG) | (3(FED) (AD) BDAD |"
     },
     {
       "label": "",
-      "abc": "(3(FED) (AB) A2(AG) | (3(FED) (AD) BDAD | GFEF G2(AG) | (3(FED) (AD) BDAD |"
+      "abc": "GFEF G2(AG) | (3(FED) (AD) BDAD | (3(FED) (AB) A2 (3(ABc) | dBcA BGAF |"
     },
     {
       "label": "",
-      "abc": "(3(FED) (AB) A2 (3(ABc) | dBcA BGAF | GFEF G2 |"
+      "abc": "GFEF G2(AG) |"
     }
   ]
 };

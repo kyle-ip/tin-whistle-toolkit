@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3c edz | D | F2F F2F | EFE E2F |"
+      "abc": "G3c edz | [M:6/8] D | F2F F2F | EFE E2F |"
     },
     {
       "label": "B",

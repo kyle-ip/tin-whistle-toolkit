@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 A A2 | B | AGE G2E | G2E G2B |"
+      "abc": "B2 A A2 B | AGE G2E | G2E G2B | A2B c2d |"
     },
     {
       "label": "",
-      "abc": "A2B c2d | e2d e^fg | e3 dBA | BAG Bcd |"
+      "abc": "e2d e^fg | e3 dBA | BAG Bcd | edc BAG |"
     },
     {
       "label": "B",
-      "abc": "edc BAG | B2 A A2 | e | (3a/b/a/^ga e^fg |"
+      "abc": "B2 A A2 e | (3a/b/a/^ga e^fg | (3a/b/a/^ga b=ge | (3g/a/g/^fg g=fe |"
     },
     {
       "label": "",
-      "abc": "(3a/b/a/^ga b=ge | (3g/a/g/^fg g=fe | dBG GBd | e^fg ded |"
+      "abc": "dBG GBd | e^fg ded | BAG Bcd | edc BAG |"
     },
     {
       "label": "",
-      "abc": "BAG Bcd | edc BAG | B2A A2 | e |"
+      "abc": "B2A A2 e | (3a/b/a/^ga e^fg | (3a/b/a/^ga b=ge | (3g/a/g/^fg g=fe |"
     },
     {
       "label": "",
-      "abc": "(3a/b/a/^ga e^fg | (3a/b/a/^ga b=ge | (3g/a/g/^fg g=fe | dBG GBd |"
+      "abc": "dBG GBd | e^fg ded | BAG Bcd | edc BAG |"
     },
     {
       "label": "",
-      "abc": "e^fg ded | BAG Bcd | edc BAG | B2A A2 |"
+      "abc": "B2A A2 e |"
     }
   ]
 };

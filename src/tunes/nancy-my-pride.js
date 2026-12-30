@@ -44,19 +44,19 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G3 z | (Bc) | d2 (cB) (AG) | e2 ef ge |"
+      "abc": "G3 z (Bc) | d2 (cB) (AG) | e2 ef ge | d3 zgf |"
     },
     {
       "label": "",
-      "abc": "d3 zgf | e2 (dB) (AB) | G2 G2 (cB) | A3 z(DE) |"
+      "abc": "e2 (dB) (AB) | G2 G2 (cB) | A3 z(DE) | G2 (AG) (ED) |"
     },
     {
       "label": "",
-      "abc": "G2 (AG) (ED) | c2 (cd) e2 | d3 z(BA) | G2 A2 (GE) |"
+      "abc": "c2 (cd) e2 | d3 z(BA) | G2 A2 (GE) | (D>E) (.G2 .G2) |"
     },
     {
       "label": "",
-      "abc": "(D>E) (.G2 .G2) | G3 z |"
+      "abc": "G3 z (Bc) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GFD D2 | (A/G/) | FDD (3c/d/c/Ac | ded cAG |"
+      "abc": "GFD D2 (A/G/) | FDD (3c/d/c/Ac | ded cAG | FDD ({d}c)AF |"
     },
     {
       "label": "",
-      "abc": "FDD ({d}c)AF | GFG BAG | FDD (3c/d/c/Ac | ded cde |"
+      "abc": "GFG BAG | FDD (3c/d/c/Ac | ded cde | ({g}f)ed cAF |"
     },
     {
       "label": "B",
-      "abc": "({g}f)ed cAF | GFD D2 | e | fgf efe |"
+      "abc": "GFD D2 e | fgf efe | ded cde | fgf efd |"
     },
     {
       "label": "",
-      "abc": "ded cde | fgf efd | cAA A2e | fgf efe |"
+      "abc": "cAA A2e | fgf efe | ded cde | ({g}f)ed cAF |"
     },
     {
       "label": "",
-      "abc": "ded cde | ({g}f)ed cAF | GFD D2 | e |"
+      "abc": "GFD D2 e | fgf efe | ded cde | fgf efd |"
     },
     {
       "label": "",
-      "abc": "fgf efe | ded cde | fgf efd | cAA A2e |"
+      "abc": "cAA A2e | fgf efe | ded cde | ({g}f)ed cAF |"
     },
     {
       "label": "",
-      "abc": "fgf efe | ded cde | ({g}f)ed cAF | GFD D2 |"
+      "abc": "GFD D2 e |"
     }
   ]
 };

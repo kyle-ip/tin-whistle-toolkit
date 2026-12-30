@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "edc d2 | A | d2 d ceA | dff f2 g |"
+      "abc": "edc d2 A | d2 d ceA | dff f2 g | afd dcd |"
     },
     {
       "label": "",
-      "abc": "afd dcd | e>(de/f/) gfe | d2 d ceA | dff f2 g |"
+      "abc": "e>(de/f/) gfe | d2 d ceA | dff f2 g | afd Bgf |"
     },
     {
       "label": "B",
-      "abc": "afd Bgf | edc d2 | g | fdf fga |"
+      "abc": "edc d2 g | fdf fga | fdd dcd | eAA fAA |"
     },
     {
       "label": "",
-      "abc": "fdd dcd | eAA fAA | g>(fg/a/) gfe | d2 d ceA |"
+      "abc": "g>(fg/a/) gfe | d2 d ceA | dff f2 g | afd Bgf |"
     },
     {
       "label": "",
-      "abc": "dff f2 g | afd Bgf | edc d2 | g |"
+      "abc": "edc d2 g | fdf fga | fdd dcd | eAA fAA |"
     },
     {
       "label": "",
-      "abc": "fdf fga | fdd dcd | eAA fAA | g>(fg/a/) gfe |"
+      "abc": "g>(fg/a/) gfe | d2 d ceA | dff f2 g | afd Bgf |"
     },
     {
       "label": "",
-      "abc": "d2 d ceA | dff f2 g | afd Bgf | edc d2 |"
+      "abc": "edc d2 g |"
     }
   ]
 };

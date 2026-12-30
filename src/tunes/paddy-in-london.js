@@ -40,39 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | (G | F)DF ABc | ded def |"
+      "abc": "FDD D2 (G | F)DF ABc | ded def | AGF G2A |"
     },
     {
       "label": "",
-      "abc": "AGF G2A | BGE E2G | FDF ABc | ded def |"
+      "abc": "BGE E2G | FDF ABc | ded def | AGF BAG |"
     },
     {
       "label": "",
-      "abc": "AGF BAG | FDD D2 | (g | f)df agf |"
+      "abc": "FDD D2 (g | f)df agf | gfe dBG | AGF G2A |"
     },
     {
       "label": "",
-      "abc": "gfe dBG | AGF G2A | BGE E2[Gg | fdf agf |"
+      "abc": "BGE E2 g | fdf agf | gfe dBG | AGA BAG |"
     },
     {
       "label": "B",
-      "abc": "gfe dBG | AGA BAG | FDD D2 | FDF ABc |"
+      "abc": "FDD D2 (g | FDF ABc | ded def | AGF BAG |"
     },
     {
       "label": "",
-      "abc": "ded def | AGF BAG | FDD D2 | (g/f/) |"
-    },
-    {
-      "label": "",
-      "abc": "eAA Agf | edc d2B | AGF G2A | BGE E2(f/g/) |"
-    },
-    {
-      "label": "",
-      "abc": "agf gfe | ded def | AGF BAG | FDD D2 |"
-    },
-    {
-      "label": "",
-      "abc": "(g/f/) | eAA Agf | edc d2B | AGF G2A |"
+      "abc": "FDD D2 (g/f/) | eAA Agf | edc d2B | AGF G2A |"
     },
     {
       "label": "",
@@ -80,7 +68,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 |"
+      "abc": "FDD D2 (g/f/) | eAA Agf | edc d2B | AGF G2A |"
+    },
+    {
+      "label": "",
+      "abc": "BGE E2(f/g/) | agf gfe | ded def | AGF BAG |"
+    },
+    {
+      "label": "",
+      "abc": "FDD D2 (g/f/) |"
     }
   ]
 };

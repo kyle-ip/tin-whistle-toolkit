@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2d cAF G2 | D | G2c BGB c2A | B2d cAG F2D |"
+      "abc": "B2d cAF G2 D | G2c BGB c2A | B2d cAG F2D | G2c BGB c2A |"
     },
     {
       "label": "B",
-      "abc": "G2c BGB c2A | B2d cAF G2 | B | ABA AFD FED |"
+      "abc": "B2d cAF G2 B | ABA AFD FED | ABA AFD G2B | ABA AFD FED |"
     },
     {
       "label": "",
-      "abc": "ABA AFD G2B | ABA AFD FED | B2d cAF G2 | B |"
+      "abc": "B2d cAF G2 B | ABA AFD FED | ABA AFD G2B | ABA AFD FED |"
     },
     {
       "label": "",
-      "abc": "ABA AFD FED | ABA AFD G2B | ABA AFD FED | B2d cAF G2 |"
+      "abc": "B2d cAF G2 B |"
     }
   ]
 };

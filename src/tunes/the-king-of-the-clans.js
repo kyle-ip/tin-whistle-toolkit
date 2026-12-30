@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBA)c BGG | B | d2(GA) Bdg(e | de)d(B AG)EG |"
+      "abc": "dBA)c BGG B | d2(GA) Bdg(e | de)d(B AG)EG | D(GBG) dGBG |"
     },
     {
       "label": "",
-      "abc": "D(GBG) dGBG | ceg(e dc)Bc | d(GBd) g(dBd) | gdb(g- ag)ef |"
+      "abc": "ceg(e dc)Bc | d(GBd) g(dBd) | gdb(g- ag)ef | ga (3(gfe) dBg(e |"
     },
     {
       "label": "B",
-      "abc": "ga (3(gfe) dBg(e | dBA)c BGG | f | (g2b)g (3(efg) d(f |"
+      "abc": "dBA)c BGG f | (g2b)g (3(efg) d(f | gd)B(G AG)EG | D(GBG) dGBG |"
     },
     {
       "label": "",
-      "abc": "gd)B(G AG)EG | D(GBG) dGBG | ceg(e dc)Bd | g2(bg) edg(e |"
+      "abc": "ceg(e dc)Bd | g2(bg) edg(e | dB)GB (AG)EG | D(GBd) ged(e |"
     },
     {
       "label": "",
-      "abc": "dB)GB (AG)EG | D(GBd) ged(e | d)BAc BGG | f |"
+      "abc": "d)BAc BGG f | (g2b)g (3(efg) d(f | gd)B(G AG)EG | D(GBG) dGBG |"
     },
     {
       "label": "",
-      "abc": "(g2b)g (3(efg) d(f | gd)B(G AG)EG | D(GBG) dGBG | ceg(e dc)Bd |"
+      "abc": "ceg(e dc)Bd | g2(bg) edg(e | dB)GB (AG)EG | D(GBd) ged(e |"
     },
     {
       "label": "",
-      "abc": "g2(bg) edg(e | dB)GB (AG)EG | D(GBd) ged(e | d)BAc BGG |"
+      "abc": "d)BAc BGG f |"
     }
   ]
 };

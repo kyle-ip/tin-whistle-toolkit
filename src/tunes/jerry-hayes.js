@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdec d2 | A2 | d2(fd) ceAc | dAfd egce |"
+      "abc": "fdec d2 A2 | d2(fd) ceAc | dAfd egce | d2(fd) ceAg |"
     },
     {
       "label": "B",
-      "abc": "d2(fd) ceAg | fdec d2 | (AG) | FDAF dABG |"
+      "abc": "fdec d2 (AG) | FDAF dABG | FDAF EcAG | FDAF dABG |"
     },
     {
       "label": "",
-      "abc": "FDAF EcAG | FDAF dABG | FDEC A2(AG) | FDAD dABG |"
+      "abc": "FDEC A2(AG) | FDAD dABG | FDAD EcAG | FDAF dAAg |"
     },
     {
       "label": "",
-      "abc": "FDAD EcAG | FDAF dAAg | fdec d2 |"
+      "abc": "fdec d2 (AG) |"
     }
   ]
 };

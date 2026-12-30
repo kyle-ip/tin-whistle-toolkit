@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d4 | ((3def) | g2 g2 (a/g/f/e/) | f2 f2 (g/f/e/>d/) |"
+      "abc": "d4 ((3def) | g2 g2 (a/g/f/e/) | f2 f2 (g/f/e/>d/) | (e>d) ef de |"
     },
     {
       "label": "",
-      "abc": "(e>d) ef de | B3 (cdB) | (BAGFEF) | (D2 F2) .A2 |"
+      "abc": "B3 (cdB) | (BAGFEF) | (D2 F2) .A2 | (B2 d2) .d2 |"
     },
     {
       "label": "",
-      "abc": "(B2 d2) .d2 | d4 (ef) | (3g>f gb ag | (3f>e fa gf |"
+      "abc": "d4 (ef) | (3g>f gb ag | (3f>e fa gf | (e>d) ef (g/e/f/d/) |"
     },
     {
       "label": "",
-      "abc": "(e>d) ef (g/e/f/d/) | B3 (cdB) | (BAGFEF) | (D2 F2 A2) |"
+      "abc": "B3 (cdB) | (BAGFEF) | (D2 F2 A2) | (B3 d) d2 |"
     },
     {
       "label": "",
-      "abc": "(B3 d) d2 | d4 |"
+      "abc": "d4 (ef) |"
     }
   ]
 };

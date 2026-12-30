@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "fde cAG | EAA A2 | ^f | ga/4g/f/4g ged |"
+      "abc": "fde cAG | EAA A2 ^f | ga/4g/f/4g ged | cAA Bcd |"
     },
     {
       "label": "",
-      "abc": "cAA Bcd | eaa age | edd d2^f | gaf ged |"
+      "abc": "eaa age | edd d2^f | gaf ged | cAA Bcd |"
     },
     {
       "label": "",
-      "abc": "cAA Bcd | (e=f/e/d) cAG | EAA A2 | ^f |"
+      "abc": "(e=f/e/d) cAG | EAA A2 ^f | ga/4g/f/4g ged | cAA Bcd |"
     },
     {
       "label": "",
-      "abc": "ga/4g/f/4g ged | cAA Bcd | eaa age | edd d2^f |"
+      "abc": "eaa age | edd d2^f | gaf ged | cAA Bcd |"
     },
     {
       "label": "",
-      "abc": "gaf ged | cAA Bcd | (e=f/e/d) cAG | EAA A2 |"
+      "abc": "(e=f/e/d) cAG | EAA A2 ^f |"
     }
   ]
 };

@@ -32,15 +32,15 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "|: f d \"^@s\"{c}d e d {/e}d | f e f d B A | B e {/f}e \"^@s\"{d}e2 d | B e {/f}e \"^@s\"{d}e f \"^@b\"g | f d \"^@s\"{c}d e d {/e}d | f e f d B A | B d {/e}d \"^@s\"{c}d2 A | B d {/e}d \"^@b\"~d3 :|"
+      "abc": ": f d \"^@s\"{c}d e d {/e}d | f e f d B A | B e {/f}e \"^@s\"{d}e2 d | B e {/f}e \"^@s\"{d}e f \"^@b\"g | f d \"^@s\"{c}d e d {/e}d | f e f d B A | B d {/e}d \"^@s\"{c}d2 A | B d {/e}d \"^@b\"~d3 : |"
     },
     {
       "label": "B",
-      "abc": "|: f g a e f g | f e f d B A | B e {/f}e \"^@s\"{d}e2 d | B e {/f}e \"^@s\"{d}e f \"^@b\"g | f g a e f g | f e f d B A | B d {/e}d \"^@s\"{c}d2 A | B d {/e}d \"^@b\"~d3 :|"
+      "abc": ": f g a e f g | f e f d B A | B e {/f}e \"^@s\"{d}e2 d | B e {/f}e \"^@s\"{d}e f \"^@b\"g | f g a e f g | f e f d B A | B d {/e}d \"^@s\"{c}d2 A | B d {/e}d \"^@b\"~d3 : |"
     },
     {
       "label": "End",
-      "abc": "B d c ~d3 |]"
+      "abc": "B d c ~d3 |"
     }
   ]
 };

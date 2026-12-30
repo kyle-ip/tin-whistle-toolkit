@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | D | GDD EDD | GAB c2 d |"
+      "abc": "AGG G2 D | GDD EDD | GAB c2 d | edc BcA |"
     },
     {
       "label": "",
-      "abc": "edc BcA | AGE E2 D | GDD EDD | GAB c2 d |"
+      "abc": "AGE E2 D | GDD EDD | GAB c2 d | edc BcA |"
     },
     {
       "label": "B",
-      "abc": "edc BcA | AGG G2 | d | edd gdd |"
+      "abc": "AGG G2 d | edd gdd | edB c2 d | edc BcA |"
     },
     {
       "label": "",
-      "abc": "edB c2 d | edc BcA | AGE E2 d | edd gdd |"
+      "abc": "AGE E2 d | edd gdd | edB c2 d | edc BcA |"
     },
     {
       "label": "",
-      "abc": "edB c2 d | edc BcA | AGG G2 | d |"
+      "abc": "AGG G2 d | edd gdd | edB c2 d | edc BcA |"
     },
     {
       "label": "",
-      "abc": "edd gdd | edB c2 d | edc BcA | AGE E2 d |"
+      "abc": "AGE E2 d | edd gdd | edB c2 d | edc BcA |"
     },
     {
       "label": "",
-      "abc": "edd gdd | edB c2 d | edc BcA | AGG G2 |"
+      "abc": "AGG G2 d |"
     }
   ]
 };

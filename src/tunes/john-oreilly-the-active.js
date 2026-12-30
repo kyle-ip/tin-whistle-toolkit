@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>AG G2 | D | DGG (GF>)G | cAG F2(G/A/) |"
+      "abc": "G>AG G2 D | DGG (GF>)G | cAG F2(G/A/) | (B<d)B (c<A)B |"
     },
     {
       "label": "",
-      "abc": "(B<d)B (c<A)B | G>AG GDD | DGG GFG | c>AG F2GA |"
+      "abc": "G>AG GDD | DGG GFG | c>AG F2GA | (c<A)d (c<A)d |"
     },
     {
       "label": "B",
-      "abc": "(c<A)d (c<A)d | G>AG G2 | G | G=ff f2f |"
+      "abc": "G>AG G2 G | G=ff f2f | =fdd cAA | Ggg g^fg |"
     },
     {
       "label": "",
-      "abc": "=fdd cAA | Ggg g^fg | a=fd d2(c/B/) | cde =fef |"
+      "abc": "a=fd d2(c/B/) | cde =fef | ecB A2(B/c/) | dcd (d/e/=f)(e/d/) |"
     },
     {
       "label": "",
-      "abc": "ecB A2(B/c/) | dcd (d/e/=f)(e/d/) | cAG G2 | G |"
+      "abc": "cAG G2 G | G=ff f2f | =fdd cAA | Ggg g^fg |"
     },
     {
       "label": "",
-      "abc": "G=ff f2f | =fdd cAA | Ggg g^fg | a=fd d2(c/B/) |"
+      "abc": "a=fd d2(c/B/) | cde =fef | ecB A2(B/c/) | dcd (d/e/=f)(e/d/) |"
     },
     {
       "label": "",
-      "abc": "cde =fef | ecB A2(B/c/) | dcd (d/e/=f)(e/d/) | cAG G2 |"
+      "abc": "cAG G2 G |"
     }
   ]
 };

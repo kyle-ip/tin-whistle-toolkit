@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "AcBA BG G | B | dgbg agbg | dgbg ageg |"
+      "abc": "AcBA BG G B | dgbg agbg | dgbg ageg | dgbg agbg |"
     },
     {
       "label": "",
-      "abc": "dgbg agbg | dedc BGGE | DGBG AGEG | DGBG AGEG |"
+      "abc": "dedc BGGE | DGBG AGEG | DGBG AGEG | BAGF GFED |"
     },
     {
       "label": "",
-      "abc": "BAGF GFED | EFGA BG G |"
+      "abc": "EFGA BG G |"
     }
   ]
 };

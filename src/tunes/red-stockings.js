@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAF G2 | D | G(~BA) G2 B | def gdB |"
+      "abc": "cAF G2 D | G(~BA) G2 B | def gdB | G(~BA) G2 B |"
     },
     {
       "label": "",
-      "abc": "G(~BA) G2 B | AFD AFD | G(~BA) G2 B | def gdB |"
+      "abc": "AFD AFD | G(~BA) G2 B | def gdB | ecA dBG |"
     },
     {
       "label": "B",
-      "abc": "ecA dBG | cAF G2 | A | (B/c/de) dcB |"
+      "abc": "cAF G2 A | (B/c/de) dcB | def gdB | ded dBG |"
     },
     {
       "label": "",
-      "abc": "def gdB | ded dBG | ABG AFD | ded dcB |"
+      "abc": "ABG AFD | ded dcB | def gdB | ecA dBG |"
     },
     {
       "label": "",
-      "abc": "def gdB | ecA dBG | cAF G2 | A |"
+      "abc": "cAF G2 A | (B/c/de) dcB | def gdB | ded dBG |"
     },
     {
       "label": "",
-      "abc": "(B/c/de) dcB | def gdB | ded dBG | ABG AFD |"
+      "abc": "ABG AFD | ded dcB | def gdB | ecA dBG |"
     },
     {
       "label": "",
-      "abc": "ded dcB | def gdB | ecA dBG | cAF G2 |"
+      "abc": "cAF G2 A |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "GBAF GF(3B/c/B/A | Bee^d e2 | (ef) | gfef gebe |"
+      "abc": "GBAF GF(3B/c/B/A | Bee^d e2 (ef) | gfef gebe | gebe afdf |"
     },
     {
       "label": "",
-      "abc": "gebe afdf | gfef gebe | afde feef | (ef) |"
+      "abc": "gfef gebe | afde feef | (ef) | gfef gebe |"
     },
     {
       "label": "",
-      "abc": "gfef gebe | gebe afdf | gebe g2fg | afdf e2 |"
+      "abc": "gebe afdf | gebe g2fg | afdf e2 |"
     }
   ]
 };

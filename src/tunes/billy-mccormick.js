@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAG A2 | E | ABA AB(d | e)dB (gf)e |"
+      "abc": "BAG A2 E | ABA AB(d | e)dB (gf)e | GAG BAG |"
     },
     {
       "label": "",
-      "abc": "GAG BAG | dBG AGE | ABA AB(d | e)d(B d)ef |"
+      "abc": "dBG AGE | ABA AB(d | e)d(B d)ef | (gf)(e f)dB- |"
     },
     {
       "label": "B",
-      "abc": "(gf)(e f)dB- | BAG A2 | e | aga ag(e |"
+      "abc": "BAG A2 e | aga ag(e | a)ba (ag)e | gfg gd(B |"
     },
     {
       "label": "",
-      "abc": "a)ba (ag)e | gfg gd(B | G)Bc d(eg) | aba ga(g |"
+      "abc": "G)Bc d(eg) | aba ga(g | e)d(B c)de | (gf)(e f)dB- |"
     },
     {
       "label": "",
-      "abc": "e)d(B c)de | (gf)(e f)dB- | BAG A2 | e |"
+      "abc": "BAG A2 e | aga ag(e | a)ba (ag)e | gfg gd(B |"
     },
     {
       "label": "",
-      "abc": "aga ag(e | a)ba (ag)e | gfg gd(B | G)Bc d(eg) |"
+      "abc": "G)Bc d(eg) | aba ga(g | e)d(B c)de | (gf)(e f)dB- |"
     },
     {
       "label": "",
-      "abc": "aba ga(g | e)d(B c)de | (gf)(e f)dB- | BAG A2 |"
+      "abc": "BAG A2 e |"
     }
   ]
 };

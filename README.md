@@ -8,6 +8,7 @@ Browser toolkit for learning and practicing the tin whistle: staff / numbered no
 
 - Multi-view sheets: staff (abcjs), jianpu (numbered), and hole fingering
 - Built-in tune library with beginner-friendly settings
+- Daily fundamentals practice and specialty drills for whistle and wooden flute
 - Melody playback with count-in and loop selection
 - Audio transcription (upload, mic, or tab loopback) with optional LLM revision
 - Chinese / English UI

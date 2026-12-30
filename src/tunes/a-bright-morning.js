@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 | (3d/e/f/ | ge fd | e>d BA |"
+      "abc": "G3 (3d/e/f/ | ge fd | e>d BA | B/A/B/d/ e/g/f/d/ |"
     },
     {
       "label": "B",
-      "abc": "B/A/B/d/ e/g/f/d/ | e3 (3d/e/f/ | ge fd | e>d BA |"
+      "abc": "e3 (3d/e/f/ | ge fd | e>d BA | B/A/B/d/ f/a/g/f/ |"
     },
     {
       "label": "",
-      "abc": "B/A/B/d/ f/a/g/f/ | e3 B/A/ | G>A BA/B/ | d/e/f/d/ ed/B/ |"
+      "abc": "e3 B/A/ | G>A BA/B/ | d/e/f/d/ ed/B/ | {d}c/B/A/B/ GG |"
     },
     {
       "label": "",
-      "abc": "{d}c/B/A/B/ GG | G3 |"
+      "abc": "G3 (3d/e/f/ |"
     }
   ]
 };

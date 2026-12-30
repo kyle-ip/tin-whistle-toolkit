@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2A2A2 | (cB) | AGAB AEFG | Ac (3(efg) a2(3(efg) |"
+      "abc": "A2A2A2 (cB) | AGAB AEFG | Ac (3(efg) a2(3(efg) | aecA dfgf |"
     },
     {
       "label": "",
-      "abc": "aecA dfgf | (3(efe) (3(dcB) eaec | AGAB AEFG | Ac (3(efg) a2(3(efg) |"
+      "abc": "(3(efe) (3(dcB) eaec | AGAB AEFG | Ac (3(efg) a2(3(efg) | aecA dBGB |"
     },
     {
       "label": "",
-      "abc": "aecA dBGB | A2A2A2 | (3(efg) | aece fdBG |"
+      "abc": "A2A2A2 (3(efg) | aece fdBG | AcEc AcEc | BdEd BdEd |"
     },
     {
       "label": "",
-      "abc": "AcEc AcEc | BdEd BdEd | ceAe ceAe | aece fdBG |"
+      "abc": "ceAe ceAe | aece fdBG | AcEc BABc | dfed cBAG |"
     },
     {
       "label": "",
-      "abc": "AcEc BABc | dfed cBAG | A2A2A2 | (3(efg) |"
+      "abc": "A2A2A2 (3(efg) | aece fdBG | AcEc AcEc | BdEd BdEd |"
     },
     {
       "label": "",
-      "abc": "aece fdBG | AcEc AcEc | BdEd BdEd | ceAe ceAe |"
-    },
-    {
-      "label": "",
-      "abc": "aece fdBG | AcEc BABc | dfed cBAG | A2A2A2 |"
+      "abc": "ceAe ceAe | aece fdBG | AcEc BABc | dfed cBAG |"
     },
     {
       "label": "B",
-      "abc": "(cB) | AGAB cEGB | cABc eAce | fdge afdf |"
+      "abc": "A2A2A2 (cB) | AGAB cEGB | cABc eAce | fdge afdf |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2A2A2 | (cB) | AGAB cEGB | cABc eAce |"
+      "abc": "A2A2A2 (cB) | AGAB cEGB | cABc eAce | fdge afdf |"
     },
     {
       "label": "",
-      "abc": "fdge afdf | (3(efe) (3(dcB) AGFG | AGAB cEAc | BABc defg |"
+      "abc": "(3(efe) (3(dcB) AGFG | AGAB cEAc | BABc defg | agaf edcB |"
     },
     {
       "label": "",
-      "abc": "agaf edcB | A2A2A2 | (cd) | efec ABcA |"
+      "abc": "A2A2A2 (cd) | efec ABcA | BEGB AGAB | cAce dcBA |"
     },
     {
       "label": "",
-      "abc": "BEGB AGAB | cAce dcBA | GABG Edcd | efec ABcA |"
+      "abc": "GABG Edcd | efec ABcA | BABc defg | agaf edcB |"
     },
     {
       "label": "",
-      "abc": "BABc defg | agaf edcB | A2A2A2 | (cd) |"
+      "abc": "A2A2A2 (cd) | efec ABcA | BEGB AGAB | cAce dcBA |"
     },
     {
       "label": "",
-      "abc": "efec ABcA | BEGB AGAB | cAce dcBA | GABG Edcd |"
+      "abc": "GABG Edcd | efec ABcA | BABc defg | agaf edcB |"
     },
     {
       "label": "",
-      "abc": "efec ABcA | BABc defg | agaf edcB | A2A2A2 |"
+      "abc": "A2A2A2 (cd) |"
     }
   ]
 };

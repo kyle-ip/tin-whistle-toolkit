@@ -40,15 +40,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "E2(c B)cA G2 | d | gdB gd(B- A)FD | (gf)(e d)ef g2d |"
+      "abc": "E2(c B)cA G2 d | gdB gd(B- A)FD | (gf)(e d)ef g2d | ege dc(B A)FD |"
     },
     {
       "label": "",
-      "abc": "ege dc(B A)FD | E2(c B)cA G2d | gdB gd(B A)FD | (gf)(e d)ef g2d |"
-    },
-    {
-      "label": "",
-      "abc": "ege dc(B A)FD E2(c B)cA G2 |"
+      "abc": "E2(c B)cA G2d | gdB gd(B A)FD | (gf)(e d)ef g2d | ege dc(B A)FD E2(c B)cA G2 |"
     }
   ]
 };

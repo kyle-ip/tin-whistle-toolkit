@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GED DEG A2 | B | c2A c2A- AGE | c2A ABd (e2d) |"
+      "abc": "GED DEG A2 B | c2A c2A- AGE | c2A ABd (e2d) | c2A c2A- AGE |"
     },
     {
       "label": "",
-      "abc": "c2A c2A- AGE | GED DEG A2B | c2A c2A- AGE | c2A ABd (e2d) |"
+      "abc": "GED DEG A2B | c2A c2A- AGE | c2A ABd (e2d) | c2A efd cBA |"
     },
     {
       "label": "B",
-      "abc": "c2A efd cBA | GED DEG A2 | B | c2d ecA AGE |"
+      "abc": "GED DEG A2 B | c2d ecA AGE | c2e (e/f/e)d e2d | c2d ecA AGE |"
     },
     {
       "label": "",
-      "abc": "c2e (e/f/e)d e2d | c2d ecA AGE | GED DEG A2B | c2d ecA AGE |"
+      "abc": "GED DEG A2B | c2d ecA AGE | c2d (e/f/e)d e2d | cde ge(d e)cA |"
     },
     {
       "label": "",
-      "abc": "c2d (e/f/e)d e2d | cde ge(d e)cA | GED DEG A2 | B |"
+      "abc": "GED DEG A2 B | c2d ecA AGE | c2e (e/f/e)d e2d | c2d ecA AGE |"
     },
     {
       "label": "",
-      "abc": "c2d ecA AGE | c2e (e/f/e)d e2d | c2d ecA AGE | GED DEG A2B |"
+      "abc": "GED DEG A2B | c2d ecA AGE | c2d (e/f/e)d e2d | cde ge(d e)cA |"
     },
     {
       "label": "",
-      "abc": "c2d ecA AGE | c2d (e/f/e)d e2d | cde ge(d e)cA | GED DEG A2 |"
+      "abc": "GED DEG A2 |"
     }
   ]
 };

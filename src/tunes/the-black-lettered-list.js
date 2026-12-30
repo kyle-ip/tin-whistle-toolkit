@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GDB G2 | D/D/ | GDB B>AG | ADc c>BA |"
+      "abc": "GDB G2 D/D/ | GDB B>AG | ADc c>BA | d>BG G>AB |"
     },
     {
       "label": "",
-      "abc": "d>BG G>AB | (A>GF/E/) D2D/D/ | GDB B>AG | (A<D)c c>BA |"
+      "abc": "(A>GF/E/) D2D/D/ | GDB B>AG | (A<D)c c>BA | dBG DEF |"
     },
     {
       "label": "B",
-      "abc": "dBG DEF | GDB G2 | B | BFd d>cB |"
+      "abc": "GDB G2 B | BFd d>cB | ABc cBA | G>AB BAG |"
     },
     {
       "label": "",
-      "abc": "ABc cBA | G>AB BAG | (A>GF/E/) D2D | GDB BAG |"
+      "abc": "(A>GF/E/) D2D | GDB BAG | c>de e>dc | B>dG GAF |"
     },
     {
       "label": "",
-      "abc": "c>de e>dc | B>dG GAF | GDB G2 | B |"
+      "abc": "GDB G2 B | BFd d>cB | ABc cBA | G>AB BAG |"
     },
     {
       "label": "",
-      "abc": "BFd d>cB | ABc cBA | G>AB BAG | (A>GF/E/) D2D |"
+      "abc": "(A>GF/E/) D2D | GDB BAG | c>de e>dc | B>dG GAF |"
     },
     {
       "label": "",
-      "abc": "GDB BAG | c>de e>dc | B>dG GAF | GDB G2 |"
+      "abc": "GDB G2 B |"
     }
   ]
 };

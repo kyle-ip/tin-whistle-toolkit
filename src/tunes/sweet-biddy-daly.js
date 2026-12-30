@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "({d}c)AA A2 | a | ecA (3B/c/B/AF | AFE EFA |"
+      "abc": "({d}c)AA A2 a | ecA (3B/c/B/AF | AFE EFA | Bdc BAB |"
     },
     {
       "label": "",
-      "abc": "Bdc BAB | ({d}c)BB B2a | ecA (3B/c/B/AF | AFE EFA |"
+      "abc": "({d}c)BB B2a | ecA (3B/c/B/AF | AFE EFA | Bdc BAB |"
     },
     {
       "label": "B",
-      "abc": "Bdc BAB | ({d}c)AA A2 | A | cee dff |"
+      "abc": "({d}c)AA A2 A | cee dff | cee ecA | cde eaf |"
     },
     {
       "label": "",
-      "abc": "cee ecA | cde eaf | ecA (3B/c/B/ A/B/A | cee dff |"
+      "abc": "ecA (3B/c/B/ A/B/A | cee dff | cee ecA | Bdc BAB |"
     },
     {
       "label": "",
-      "abc": "cee ecA | Bdc BAB | ({d}c)AA A2 | A |"
+      "abc": "({d}c)AA A2 A | cee dff | cee ecA | cde eaf |"
     },
     {
       "label": "",
-      "abc": "cee dff | cee ecA | cde eaf | ecA (3B/c/B/ A/B/A |"
+      "abc": "ecA (3B/c/B/ A/B/A | cee dff | cee ecA | Bdc BAB |"
     },
     {
       "label": "",
-      "abc": "cee dff | cee ecA | Bdc BAB | ({d}c)AA A2 |"
+      "abc": "({d}c)AA A2 A |"
     }
   ]
 };

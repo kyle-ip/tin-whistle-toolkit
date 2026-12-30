@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG A2 | (A/B/) | ~c3 c2 B | cec dBA |"
+      "abc": "dBG A2 (A/B/) | ~c3 c2 B | cec dBA | GAB BcB |"
     },
     {
       "label": "",
-      "abc": "GAB BcB | Bec dBA | cdc c2 B | cec dBA |"
+      "abc": "Bec dBA | cdc c2 B | cec dBA | GAB Bec |"
     },
     {
       "label": "B",
-      "abc": "GAB Bec | dBG A2 | z | a3 gfe |"
+      "abc": "dBG A2 z | a3 gfe | dBA GAB | {d}cBc dcd |"
     },
     {
       "label": "",
-      "abc": "dBA GAB | {d}cBc dcd | efg a2 z | a2 a gfe |"
+      "abc": "efg a2 z | a2 a gfe | dBA GAB | {d}cBc cde |"
     },
     {
       "label": "",
-      "abc": "dBA GAB | {d}cBc cde | dBG A2 | z |"
+      "abc": "dBG A2 z | a3 gfe | dBA GAB | {d}cBc dcd |"
     },
     {
       "label": "",
-      "abc": "a3 gfe | dBA GAB | {d}cBc dcd | efg a2 z |"
+      "abc": "efg a2 z | a2 a gfe | dBA GAB | {d}cBc cde |"
     },
     {
       "label": "",
-      "abc": "a2 a gfe | dBA GAB | {d}cBc cde | dBG A2 |"
+      "abc": "dBG A2 z |"
     }
   ]
 };

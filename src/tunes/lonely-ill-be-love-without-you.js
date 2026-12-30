@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3- G2 | D | (GAB) (ABd) | e3 d2B |"
+      "abc": "G3- G2 D | (GAB) (ABd) | e3 d2B | (GAB) (~AGF) |"
     },
     {
       "label": "",
-      "abc": "(GAB) (~AGF) | E3- E2D | GAB ABd | e3 d2G |"
+      "abc": "E3- E2D | GAB ABd | e3 d2G | Bcd cAF |"
     },
     {
       "label": "B",
-      "abc": "Bcd cAF | G3- G2 | (B/c/) | (dBd) (gfg) |"
+      "abc": "G3- G2 (B/c/) | (dBd) (gfg) | e3 A2B | (cde) (dBd) |"
     },
     {
       "label": "",
-      "abc": "e3 A2B | (cde) (dBd) | G3 F2(F/E/) | DGB ABd |"
+      "abc": "G3 F2(F/E/) | DGB ABd | e3 d2G | Bcd cAF |"
     },
     {
       "label": "",
-      "abc": "e3 d2G | Bcd cAF | G3- G2 | (B/c/) |"
+      "abc": "G3- G2 (B/c/) | (dBd) (gfg) | e3 A2B | (cde) (dBd) |"
     },
     {
       "label": "",
-      "abc": "(dBd) (gfg) | e3 A2B | (cde) (dBd) | G3 F2(F/E/) |"
+      "abc": "G3 F2(F/E/) | DGB ABd | e3 d2G | Bcd cAF |"
     },
     {
       "label": "",
-      "abc": "DGB ABd | e3 d2G | Bcd cAF | G3- G2 |"
+      "abc": "G3- G2 (B/c/) |"
     }
   ]
 };

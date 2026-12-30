@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F>DD D2 | g | f>ed cAA | f>ed cBA |"
+      "abc": "F>DD D2 g | f>ed cAA | f>ed cBA | FGA ABG |"
     },
     {
       "label": "",
-      "abc": "FGA ABG | FGA A2g | f>ed cAA | f>ed cAG |"
+      "abc": "FGA A2g | f>ed cAA | f>ed cAG | FDF G2A/G/ |"
     },
     {
       "label": "B",
-      "abc": "FDF G2A/G/ | F>DD D2 | (A/G/) | F>GA ABc |"
+      "abc": "F>DD D2 (A/G/) | F>GA ABc | (d/e/f)d cAG | cAA A2G |"
     },
     {
       "label": "",
-      "abc": "(d/e/f)d cAG | cAA A2G | cAA A2g | f>ed cAA |"
+      "abc": "cAA A2g | f>ed cAA | f>ed cAG | FDF G2A/G/ |"
     },
     {
       "label": "",
-      "abc": "f>ed cAG | FDF G2A/G/ | F>DD D2 | (A/G/) |"
+      "abc": "F>DD D2 (A/G/) | F>GA ABc | (d/e/f)d cAG | cAA A2G |"
     },
     {
       "label": "",
-      "abc": "F>GA ABc | (d/e/f)d cAG | cAA A2G | cAA A2g |"
+      "abc": "cAA A2g | f>ed cAA | f>ed cAG | FDF G2A/G/ |"
     },
     {
       "label": "",
-      "abc": "f>ed cAA | f>ed cAG | FDF G2A/G/ | F>DD D2 |"
+      "abc": "F>DD D2 (A/G/) |"
     }
   ]
 };

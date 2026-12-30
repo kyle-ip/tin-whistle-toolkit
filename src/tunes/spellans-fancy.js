@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d'be>b a2 | e>d | c>ae>c (3AcA Eg | a>ec>a e>cA>e |"
+      "abc": "d'be>b a2 e>d | c>ae>c (3AcA Eg | a>ec>a e>cA>e | f>dB>G e>cA>E |"
     },
     {
       "label": "",
-      "abc": "f>dB>G e>cA>E | (3CEA (3ceg (3agf (3fed | c>ae>c (3dfd B>d | c>aA>a e>cA>c' |"
+      "abc": "(3CEA (3ceg (3agf (3fed | c>ae>c (3dfd B>d | c>aA>a e>cA>c' | d'>be>e' c'>ae>c' |"
     },
     {
       "label": "B",
-      "abc": "d'>be>e' c'>ae>c' | d'be>b a2 | B>A | G>BE>B A>cE>d |"
+      "abc": "d'be>b a2 B>A | G>BE>B A>cE>d | c>eA>g a>ec>a | f>dB>g a>ec>a |"
     },
     {
       "label": "",
-      "abc": "c>eA>g a>ec>a | f>dB>g a>ec>a | g f e (3efg | (3aed (3cBA G>BE>d |"
+      "abc": "g2 f2 e2 (3efg | (3aed (3cBA G>BE>d | c>ea>g b>ge>d | c>ea>c' d'>bg>e |"
     },
     {
       "label": "",
-      "abc": "c>ea>g b>ge>d | c>ea>c' d'>bg>e | d>BG>E A2 | B>A |"
+      "abc": "d>BG>E A2 B>A | G>BE>B A>cE>d | c>eA>g a>ec>a | f>dB>g a>ec>a |"
     },
     {
       "label": "",
-      "abc": "G>BE>B A>cE>d | c>eA>g a>ec>a | f>dB>g a>ec>a | g f e (3efg |"
+      "abc": "g2 f2 e2 (3efg | (3aed (3cBA G>BE>d | c>ea>g b>ge>d | c>ea>c' d'>bg>e |"
     },
     {
       "label": "",
-      "abc": "(3aed (3cBA G>BE>d | c>ea>g b>ge>d | c>ea>c' d'>bg>e | d>BG>E A2 |"
+      "abc": "d>BG>E A2 B>A |"
     }
   ]
 };

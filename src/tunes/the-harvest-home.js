@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2 d2 d2 | A F | D A F A D A F A | d e f e d c B A |"
-    },
-    {
-      "label": "",
-      "abc": "e A f A g A f A | e d c B A G F E | D A F A D A F A | d e f e d c B A |"
+      "abc": "d2 d2 d2 A F | D A F A D A F A | d e f e d c B A | e A f A g A f A |"
     },
     {
       "label": "B",
-      "abc": "d A F A f g e c | d2 d2 d2 | c d | e3/2 A/ (3AAA f3/2 A/ (3AAA |"
+      "abc": "e d c B A G F E | D A F A D A F A | d e f e d c B A | d A F A f g e c |"
     },
     {
       "label": "",
-      "abc": "e3/2 A/ (3AAA f3/2 A/ (3AAA | e A f A g A f A | (3efe (3dcB (3ABA (3GFE | D A F A D A F A |"
-    },
-    {
-      "label": "",
-      "abc": "d e f e d c B A | d A F A f g e c | d2 d2 d2 | c d |"
-    },
-    {
-      "label": "",
-      "abc": "e3/2 A/ (3AAA f3/2 A/ (3AAA | e3/2 A/ (3AAA f3/2 A/ (3AAA | e A f A g A f A | (3efe (3dcB (3ABA (3GFE |"
+      "abc": "d2 d2 d2 c d | e3/2 A/ (3AAA f3/2 A/ (3AAA | e3/2 A/ (3AAA f3/2 A/ (3AAA | e A f A g A f A |"
     },
     {
       "label": "C",
-      "abc": "D A F A D A F A | d e f e d c B A | d A F A f g e c | d2 d2 d2 |"
+      "abc": "(3efe (3dcB (3ABA (3GFE | D A F A D A F A | d e f e d c B A | d A F A f g e c |"
+    },
+    {
+      "label": "",
+      "abc": "d2 d2 d2 c d | e3/2 A/ (3AAA f3/2 A/ (3AAA | e3/2 A/ (3AAA f3/2 A/ (3AAA | e A f A g A f A |"
+    },
+    {
+      "label": "",
+      "abc": "(3efe (3dcB (3ABA (3GFE | D A F A D A F A | d e f e d c B A | d A F A f g e c |"
+    },
+    {
+      "label": "",
+      "abc": "d2 d2 d2 c d |"
     }
   ]
 };

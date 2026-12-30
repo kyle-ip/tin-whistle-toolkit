@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3-A2 | (e/2>d/2) | BAA ABG | Ad2 e/2^f/2g2 |"
+      "abc": "A3-A2 (e/2>d/2) | BAA ABG | Ad2 e/2^f/2g2 | a>ge/2d/2 B2A |"
     },
     {
       "label": "",
-      "abc": "a>ge/2d/2 B2A | G3-G2e/2>d/2 | BAA ABG | Ad2 e/2^f/2g2 |"
+      "abc": "G3-G2e/2>d/2 | BAA ABG | Ad2 e/2^f/2g2 | a/2g/2ed B2A |"
     },
     {
       "label": "B",
-      "abc": "a/2g/2ed B2A | A3-A2 | e/2f/2 | ged eaa |"
+      "abc": "A3-A2 e/2f/2 | ged eaa | g2b a/2g/2e2 | (~a/2g/2e)d B2A |"
     },
     {
       "label": "",
-      "abc": "g2b a/2g/2e2 | (~a/2g/2e)d B2A | G3-G2(e/2>d/2) | BAA ABG |"
+      "abc": "G3-G2(e/2>d/2) | BAA ABG | Ad2 e/2^f/2g2 | a/2g/2ed B2A |"
     },
     {
       "label": "",
-      "abc": "Ad2 e/2^f/2g2 | a/2g/2ed B2A | A3-A2 | e/2f/2 |"
+      "abc": "A3-A2 e/2f/2 | ged eaa | g2b a/2g/2e2 | (~a/2g/2e)d B2A |"
     },
     {
       "label": "",
-      "abc": "ged eaa | g2b a/2g/2e2 | (~a/2g/2e)d B2A | G3-G2(e/2>d/2) |"
+      "abc": "G3-G2(e/2>d/2) | BAA ABG | Ad2 e/2^f/2g2 | a/2g/2ed B2A |"
     },
     {
       "label": "",
-      "abc": "BAA ABG | Ad2 e/2^f/2g2 | a/2g/2ed B2A | A3-A2 |"
+      "abc": "A3-A2 e/2f/2 |"
     }
   ]
 };

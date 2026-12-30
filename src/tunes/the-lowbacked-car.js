@@ -56,7 +56,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "F3 z2 |"
+      "abc": "F3 z2A |"
     }
   ]
 };

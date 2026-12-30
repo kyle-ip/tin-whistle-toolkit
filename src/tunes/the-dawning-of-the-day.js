@@ -32,23 +32,19 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "d2 d>e f>gef | d>fed {d}c2 z d | A>BG>A F>GEF | Ddec d2 z |"
+      "abc": "d2 d>e f>gef | d>fed {d}c2 z d | A>BG>A F>GEF | Ddec d2 z (f/g/) |"
     },
     {
       "label": "",
-      "abc": "d2 d>e f>gef | d>fed {d}c2 z d | A>BG>A F>GEF | Ddec d2 z |"
+      "abc": "d2 d>e f>gef | d>fed {d}c2 z d | A>BG>A F>GEF | Ddec d2 z (f/g/) |"
     },
     {
       "label": "B",
-      "abc": "(f/g/) | affa ag z g | affa g3 f | egec egec |"
+      "abc": "affa ag z g | affa g3 f | egec egec | z ffe f3g |"
     },
     {
       "label": "",
-      "abc": "z ffe f3g | afga bagf | efed {d}c2 z d | A>BG>A F>GEF |"
-    },
-    {
-      "label": "",
-      "abc": "Ddec d2 z2 |"
+      "abc": "afga bagf | efed {d}c2 z d | A>BG>A F>GEF | Ddec d2 z2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | B | EFE G2 E | B2 E G2 E |"
+      "abc": "GEE E2 B | EFE G2 E | B2 E G2 E | F2 D AFD |"
     },
     {
       "label": "",
-      "abc": "F2 D AFD | dFD AFD | EFE G2 E | B2 E G2 E |"
+      "abc": "dFD AFD | EFE G2 E | B2 E G2 E | B/2c/2dB F/2G/2AF |"
     },
     {
       "label": "B",
-      "abc": "B/2c/2dB F/2G/2AF | GEE E2 | f | gfg e/2f/2ge |"
+      "abc": "GEE E2 f | gfg e/2f/2ge | gfg e2 g | f/2g/2af dfd |"
     },
     {
       "label": "",
-      "abc": "gfg e2 g | f/2g/2af dfd | f/2g/2af def | gfg e/2f/2ge |"
+      "abc": "f/2g/2af def | gfg e/2f/2ge | gfg e2 f | g/2a/2bg f/2g/2af |"
     },
     {
       "label": "",
-      "abc": "gfg e2 f | g/2a/2bg f/2g/2af | gee e2 f | g/2a/2bg e/2f/2ge |"
+      "abc": "gee e2 f | g/2a/2bg e/2f/2ge | g/2a/2bg e/2f/2ge | f/2g/2af dfd |"
     },
     {
       "label": "",
-      "abc": "g/2a/2bg e/2f/2ge | f/2g/2af dfd | f/2g/2af def | g/2a/2bg f/2g/2af |"
+      "abc": "f/2g/2af def | g/2a/2bg f/2g/2af | e/2f/2ge d/2e/2fd | B/2c/2dB F/2G/2AF |"
     },
     {
       "label": "",
-      "abc": "e/2f/2ge d/2e/2fd | B/2c/2dB F/2G/2AF | GEE E2 |"
+      "abc": "GEE E2 f |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFD D2 | A | FAA AFA | AFA d2B |"
+      "abc": "AFD D2 A | FAA AFA | AFA d2B | GBB FAA |"
     },
     {
       "label": "",
-      "abc": "GBB FAA | EFE E2A | FAA AFA | AFA d2B |"
+      "abc": "EFE E2A | FAA AFA | AFA d2B | ABc dcB |"
     },
     {
       "label": "B",
-      "abc": "ABc dcB | AFD D2 | d | ecA ABA |"
+      "abc": "AFD D2 d | ecA ABA | ecA d2A | GBB FAA |"
     },
     {
       "label": "",
-      "abc": "ecA d2A | GBB FAA | EFE E2d | ecA ABA |"
+      "abc": "EFE E2d | ecA ABA | edc d2B | ABc ecB |"
     },
     {
       "label": "",
-      "abc": "edc d2B | ABc ecB | AFD D2 | d |"
+      "abc": "AFD D2 d | ecA ABA | ecA d2A | GBB FAA |"
     },
     {
       "label": "",
-      "abc": "ecA ABA | ecA d2A | GBB FAA | EFE E2d |"
+      "abc": "EFE E2d | ecA ABA | edc d2B | ABc ecB |"
     },
     {
       "label": "",
-      "abc": "ecA ABA | edc d2B | ABc ecB | AFD D2 |"
+      "abc": "AFD D2 d |"
     }
   ]
 };

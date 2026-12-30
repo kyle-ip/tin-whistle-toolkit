@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A2 | e | ece | gec |"
+      "abc": "A2 e | ece | gec | BG2- |"
     },
     {
       "label": "",
-      "abc": "BG2- | Gde | fed | cde |"
+      "abc": "Gde | fed | cde | G3- |"
     },
     {
       "label": "",
-      "abc": "G3- | GcB | A>BA | AGE |"
+      "abc": "GcB | A>BA | AGE | c3 |"
     },
     {
       "label": "",
-      "abc": "c3 | dcd | efe | dcB |"
+      "abc": "dcd | efe | dcB | A3- |"
     },
     {
       "label": "",
-      "abc": "A3- | A2 |"
+      "abc": "A2 e |"
     }
   ]
 };

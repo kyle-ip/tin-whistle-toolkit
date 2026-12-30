@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | (A/G/) | (EA).A T(AG).A | (cde) f2 a |"
+      "abc": "A3 A2 (A/G/) | (EA).A T(AG).A | (cde) f2 a | {a}g>ec ded |"
     },
     {
       "label": "B",
-      "abc": "{a}g>ec ded | {d}cAF (G2 {AG}E/D/) | EAA T(AGA) | (cde) f2 a |"
+      "abc": "{d}cAF (G2 {AG}E/D/) | EAA T(AGA) | (cde) f2 a | g>ec (d<c)A |"
     },
     {
       "label": "",
-      "abc": "g>ec (d<c)A | A3 A2 | d | efg aba |"
+      "abc": "A3 A2 d | efg aba | T(gfg) (efg) | aba gec |"
     },
     {
       "label": "",
-      "abc": "T(gfg) (efg) | aba gec | dcA G2 ({AG}E/D/) | EAA (3AGA |"
+      "abc": "dcA G2 ({AG}E/D/) | EAA (3AGA | (cde) f2 a | g>ec (d<c)A |"
     },
     {
       "label": "",
-      "abc": "(cde) f2 a | g>ec (d<c)A | A3 A2 |"
+      "abc": "A3 A2 d |"
     }
   ]
 };

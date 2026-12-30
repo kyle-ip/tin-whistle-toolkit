@@ -39,20 +39,16 @@ export default {
       "abc": "((3gab) ag f2 (fg) | e | f>c ((3ccc) a2 (gf) | ((3gab) (ag) fdde |"
     },
     {
-      "label": "",
-      "abc": "1 f>c ((3ccc) a2gf | ((3gab) ag f2 (fg) | 2 fgag fdcA | BGcA F2 F |"
-    },
-    {
       "label": "B",
-      "abc": "c | AFcF AFcF | BGdG BGdG | AFcF AFcF |"
+      "abc": "1 f>c ((3ccc) a2gf | ((3gab) ag f2 (fg) | 2 fgag fdcA | BGcA F2 F c |"
     },
     {
       "label": "",
-      "abc": "BGcA F2 Fc | AFcF AFcF | BGdG BGdG | FA ((3cde) fdcA |"
+      "abc": "AFcF AFcF | BGdG BGdG | AFcF AFcF | BGcA F2 Fc |"
     },
     {
       "label": "",
-      "abc": "BGcA F2 F |"
+      "abc": "AFcF AFcF | BGdG BGdG | FA ((3cde) fdcA | BGcA F2 Fc |"
     }
   ]
 };

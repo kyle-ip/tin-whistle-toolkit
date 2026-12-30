@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c2A2 A3 | G | E2A2 ABcd | e2A2 B2AG |"
+      "abc": "c2A2 A3 G | E2A2 ABcd | e2A2 B2AG | E2G2 GABc |"
     },
     {
       "label": "",
-      "abc": "E2G2 GABc | d2G2 B2AG | E2A2 AGAB | cBcd e2dc |"
+      "abc": "d2G2 B2AG | E2A2 AGAB | cBcd e2dc | B2=g2 edcB |"
     },
     {
       "label": "B",
-      "abc": "B2=g2 edcB | c2A2 A3 | d | e2a2 e2a2 |"
+      "abc": "c2A2 A3 d | e2a2 e2a2 | e2a2 gfed | B2=g2 B2g2 |"
     },
     {
       "label": "",
-      "abc": "e2a2 gfed | B2=g2 B2g2 | B2g2 gfed | e2a2 a2f2 |"
+      "abc": "B2g2 gfed | e2a2 a2f2 | =g2f2 e2dc | B2=g2 edcB |"
     },
     {
       "label": "",
-      "abc": "=g2f2 e2dc | B2=g2 edcB | c2A2 A3 | d |"
+      "abc": "c2A2 A3 d | e2a2 e2a2 | e2a2 gfed | B2=g2 B2g2 |"
     },
     {
       "label": "",
-      "abc": "e2a2 e2a2 | e2a2 gfed | B2=g2 B2g2 | B2g2 gfed |"
+      "abc": "B2g2 gfed | e2a2 a2f2 | =g2f2 e2dc | B2=g2 edcB |"
     },
     {
       "label": "",
-      "abc": "e2a2 a2f2 | =g2f2 e2dc | B2=g2 edcB | c2A2 A3 |"
+      "abc": "c2A2 A3 d |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "=cA^F G2 | (A/G/) | FDD FDC | DGG G2A |"
+      "abc": "=cA^F G2 (A/G/) | FDD FDC | DGG G2A | ~B3 GBd |"
     },
     {
       "label": "",
-      "abc": "~B3 GBd | {d}cAG F2((3c/d/=e/) | fFF AFF | cAG (F>GA/c/) |"
+      "abc": "{d}cAG F2((3c/d/=e/) | fFF AFF | cAG (F>GA/c/) | d2{ed}^c (d>cA/d/) |"
     },
     {
       "label": "B",
-      "abc": "d2{ed}^c (d>cA/d/) | =cA^F G2 | ((3d/=e/^f/) | g^fg G2(B/d/) |"
+      "abc": "=cA^F G2 ((3d/=e/^f/) | g^fg G2(B/d/) | g^fg (G>cd/=e/) | f=ef F2(A/c/) |"
     },
     {
       "label": "",
-      "abc": "g^fg (G>cd/=e/) | f=ef F2(A/c/) | fcA F2 (G/A/) | {c}BAB B,2=B |"
+      "abc": "fcA F2 (G/A/) | {c}BAB B,2=B | {d}c=Bc A2 (B/c/) | d2{ed}^c (d>cA/d/) |"
     },
     {
       "label": "",
-      "abc": "{d}c=Bc A2 (B/c/) | d2{ed}^c (d>cA/d/) | =cA^F G2 | ((3d/=e/^f/) |"
+      "abc": "=cA^F G2 ((3d/=e/^f/) | g^fg G2(B/d/) | g^fg (G>cd/=e/) | f=ef F2(A/c/) |"
     },
     {
       "label": "",
-      "abc": "g^fg G2(B/d/) | g^fg (G>cd/=e/) | f=ef F2(A/c/) | fcA F2 (G/A/) |"
+      "abc": "fcA F2 (G/A/) | {c}BAB B,2=B | {d}c=Bc A2 (B/c/) | d2{ed}^c (d>cA/d/) |"
     },
     {
       "label": "",
-      "abc": "{c}BAB B,2=B | {d}c=Bc A2 (B/c/) | d2{ed}^c (d>cA/d/) | =cA^F G2 |"
+      "abc": "=cA^F G2 ((3d/=e/^f/) |"
     }
   ]
 };

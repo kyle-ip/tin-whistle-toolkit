@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAA A2 | A/G/ | EAA ABc | BAA A2 (B/c/) |"
+      "abc": "BAA A2 A/G/ | EAA ABc | BAA A2 (B/c/) | d2e dBg |"
     },
     {
       "label": "",
-      "abc": "d2e dBg | BGG G2 (A/G/) | EAA A2A | BAA A2 (B/c/) |"
+      "abc": "BGG G2 (A/G/) | EAA A2A | BAA A2 (B/c/) | d2e dBg |"
     },
     {
       "label": "B",
-      "abc": "d2e dBg | BAA A2 | e | a^ga a2e |"
+      "abc": "BAA A2 e | a^ga a2e | a^ga a2e | =g>ag e>ge |"
     },
     {
       "label": "",
-      "abc": "a^ga a2e | =g>ag e>ge | dBG G2 e | a^ga a2e |"
+      "abc": "dBG G2 e | a^ga a2e | de^f g2g | ege dBg |"
     },
     {
       "label": "",
-      "abc": "de^f g2g | ege dBg | BAA A2 | e |"
+      "abc": "BAA A2 e | a^ga a2e | a^ga a2e | =g>ag e>ge |"
     },
     {
       "label": "",
-      "abc": "a^ga a2e | a^ga a2e | =g>ag e>ge | dBG G2 e |"
+      "abc": "dBG G2 e | a^ga a2e | de^f g2g | ege dBg |"
     },
     {
       "label": "",
-      "abc": "a^ga a2e | de^f g2g | ege dBg | BAA A2 |"
+      "abc": "BAA A2 e |"
     }
   ]
 };

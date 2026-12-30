@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAF E2 | EF | GEBE GABG | FDAD FGAF |"
+      "abc": "dBAF E2 EF | GEBE GABG | FDAD FGAF | GEBE GABc |"
     },
     {
       "label": "",
-      "abc": "GEBE GABc | dBAF E2 EF | GEBE GABG | FDAD FGAF |"
+      "abc": "dBAF E2 EF | GEBE GABG | FDAD FGAF | GEBE GABc |"
     },
     {
       "label": "B",
-      "abc": "GEBE GABc | dBAF E2 | ef | gefd edBc |"
+      "abc": "dBAF E2 ef | gefd edBc | dBAG FD D2 | gfed edBA |"
     },
     {
       "label": "",
-      "abc": "dBAG FD D2 | gfed edBA | Beed e2 ef | gefd edBc |"
+      "abc": "Beed e2 ef | gefd edBc | dBAG FD D2 | EFGA B2 Bc |"
     },
     {
       "label": "",
-      "abc": "dBAG FD D2 | EFGA B2 Bc | dBAF E2 | ef |"
+      "abc": "dBAF E2 ef | gefd edBc | dBAG FD D2 | gfed edBA |"
     },
     {
       "label": "",
-      "abc": "gefd edBc | dBAG FD D2 | gfed edBA | Beed e2 ef |"
+      "abc": "Beed e2 ef | gefd edBc | dBAG FD D2 | EFGA B2 Bc |"
     },
     {
       "label": "",
-      "abc": "gefd edBc | dBAG FD D2 | EFGA B2 Bc | dBAF E2 |"
+      "abc": "dBAF E2 ef |"
     }
   ]
 };

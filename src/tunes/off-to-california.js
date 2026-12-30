@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3/4 B// A3/4 F// G | (3D/E/F/ | G3/4 F// G3/4 B// A3/4 G// E3/4 D// | G3/4 B// d3/4 g// e (3d/e/f/ |"
-    },
-    {
-      "label": "",
-      "abc": "g3/4 f// g3/4 d// e3/4 d// B3/4 G// | A3/4 B// A3/4 G// E (3D/E/F/ | G3/4 F// G3/4 B// A3/4 G// E3/4 D// | G3/4 B// d3/4 g// e (3d/e/f/ |"
+      "abc": "A3/4 B// A3/4 F// G (3D/E/F/ | G3/4 F// G3/4 B// A3/4 G// E3/4 D// | G3/4 B// d3/4 g// e (3d/e/f/ | g3/4 f// g3/4 d// e3/4 d// B3/4 G// |"
     },
     {
       "label": "B",
-      "abc": "g3/4 f// g3/4 d// e3/4 d// B3/4 G// | A3/4 B// A3/4 F// G | (3d/e/f/ | g3/4 f// e3/4 g// f3/4 e// d3/4 f// |"
+      "abc": "A3/4 B// A3/4 G// E (3D/E/F/ | G3/4 F// G3/4 B// A3/4 G// E3/4 D// | G3/4 B// d3/4 g// e (3d/e/f/ | g3/4 f// g3/4 d// e3/4 d// B3/4 G// |"
     },
     {
       "label": "",
-      "abc": "e3/4 d// e3/4 f// e3/4 d// B3/4 d// | g3/4 f// g3/4 d// e3/4 d// B3/4 G// | A3/4 B// A3/4 G// E D | (3G/A/G/ B3/4 G// A3/4 G// E3/4 D// |"
-    },
-    {
-      "label": "",
-      "abc": "G3/4 B// d3/4 g// e (3d/e/f/ | g3/4 f// g3/4 d// e3/4 d// B3/4 G// | A3/4 B// A3/4 F// G | (3d/e/f/ |"
-    },
-    {
-      "label": "",
-      "abc": "g3/4 f// e3/4 g// f3/4 e// d3/4 f// | e3/4 d// e3/4 f// e3/4 d// B3/4 d// | g3/4 f// g3/4 d// e3/4 d// B3/4 G// | A3/4 B// A3/4 G// E D |"
+      "abc": "A3/4 B// A3/4 F// G (3d/e/f/ | g3/4 f// e3/4 g// f3/4 e// d3/4 f// | e3/4 d// e3/4 f// e3/4 d// B3/4 d// | g3/4 f// g3/4 d// e3/4 d// B3/4 G// |"
     },
     {
       "label": "C",
-      "abc": "(3G/A/G/ B3/4 G// A3/4 G// E3/4 D// | G3/4 B// d3/4 g// e (3d/e/f/ | g3/4 f// g3/4 d// e3/4 d// B3/4 G// | A3/4 B// A3/4 F// G |"
+      "abc": "A3/4 B// A3/4 G// E D | (3G/A/G/ B3/4 G// A3/4 G// E3/4 D// | G3/4 B// d3/4 g// e (3d/e/f/ | g3/4 f// g3/4 d// e3/4 d// B3/4 G// |"
+    },
+    {
+      "label": "",
+      "abc": "A3/4 B// A3/4 F// G (3d/e/f/ | g3/4 f// e3/4 g// f3/4 e// d3/4 f// | e3/4 d// e3/4 f// e3/4 d// B3/4 d// | g3/4 f// g3/4 d// e3/4 d// B3/4 G// |"
+    },
+    {
+      "label": "",
+      "abc": "A3/4 B// A3/4 G// E D | (3G/A/G/ B3/4 G// A3/4 G// E3/4 D// | G3/4 B// d3/4 g// e (3d/e/f/ | g3/4 f// g3/4 d// e3/4 d// B3/4 G// |"
+    },
+    {
+      "label": "",
+      "abc": "A3/4 B// A3/4 F// G (3d/e/f/ |"
     }
   ]
 };

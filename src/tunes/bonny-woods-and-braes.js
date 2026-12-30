@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "(3efg fa g2 | d2 | gaba gfed | efge dcBA |"
+      "abc": "(3efg fa g2 d2 | gaba gfed | efge dcBA | gaba gfed |"
     },
     {
       "label": "",
-      "abc": "gaba gfed | (3efg fa g3 d | gaba gfed | efge dcBA |"
+      "abc": "(3efg fa g3 d | gaba gfed | efge dcBA | (3GGG GA Bd d2 |"
     },
     {
       "label": "",
-      "abc": "(3GGG GA Bd d2 | (3efg fa g2 |"
+      "abc": "(3efg fa g2 |"
     }
   ]
 };

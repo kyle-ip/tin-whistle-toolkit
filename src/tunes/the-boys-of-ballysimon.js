@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 DE D2 | (dc) | BAGB ABcA | dcAF G2 (FG) |"
+      "abc": "D2 DE D2 (dc) | BAGB ABcA | dcAF G2 (FG) | AFDE FAGF |"
     },
     {
       "label": "",
-      "abc": "AFDE FAGF | D2 (DE) D2 (dc) | Bc (3(BAG) ABcA | dcAF G2 (FG) |"
+      "abc": "D2 (DE) D2 (dc) | Bc (3(BAG) ABcA | dcAF G2 (FG) | AFDE FAGE |"
     },
     {
       "label": "",
-      "abc": "AFDE FAGE | D2 DE D2 | (FG) | Addg fgfd |"
+      "abc": "D2 DE D2 (FG) | Addg fgfd | efed ^cBcA | Addg fgfd |"
     },
     {
       "label": "",
-      "abc": "efed ^cBcA | Addg fgfd | efe^c d2 (dc) | BAGB ABcA |"
+      "abc": "efe^c d2 (dc) | BAGB ABcA | dcAF G2 (FG) | AFDE FAGE |"
     },
     {
       "label": "",
-      "abc": "dcAF G2 (FG) | AFDE FAGE | D2 DE D2 | (FG) |"
+      "abc": "D2 DE D2 (FG) | Addg fgfd | efed ^cBcA | Addg fgfd |"
     },
     {
       "label": "",
-      "abc": "Addg fgfd | efed ^cBcA | Addg fgfd | efe^c d2 (dc) |"
-    },
-    {
-      "label": "",
-      "abc": "BAGB ABcA | dcAF G2 (FG) | AFDE FAGE | D2 DE D2 |"
+      "abc": "efe^c d2 (dc) | BAGB ABcA | dcAF G2 (FG) | AFDE FAGE |"
     },
     {
       "label": "B",
-      "abc": "(dc) | Bc (3BAG AGFG | ABcA f2 (ed) | ecAF GBAF |"
+      "abc": "D2 DE D2 (dc) | Bc (3BAG AGFG | ABcA f2 (ed) | ecAF GBAF |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 DE D2 | (dc) | Bc (3BAG AGFG | ABcA f2 (ed) |"
+      "abc": "D2 DE D2 (dc) | Bc (3BAG AGFG | ABcA f2 (ed) | ecAF GBAF |"
     },
     {
       "label": "",
-      "abc": "ecAF GBAF | D2 (DE) D2 (dc) | BGGB cBAG | AGFG g2 (fg) |"
+      "abc": "D2 (DE) D2 (dc) | BGGB cBAG | AGFG g2 (fg) | ecAF GBAF |"
     },
     {
       "label": "",
-      "abc": "ecAF GBAF | D2 DE D2 | (FG) | Adeg fgfd |"
+      "abc": "D2 DE D2 (FG) | Adeg fgfd | efed ^ cAGF | Adde fgfd |"
     },
     {
       "label": "",
-      "abc": "efed ^ cAGF | Adde fgfd | efe^c defg | agfa gfef |"
+      "abc": "efe^c defg | agfa gfef | defd cBAG | AFDE FAGE |"
     },
     {
       "label": "",
-      "abc": "defd cBAG | AFDE FAGE | D2 DE D2 | (FG) |"
+      "abc": "D2 DE D2 (FG) | Adeg fgfd | efed ^ cAGF | Adde fgfd |"
     },
     {
       "label": "",
-      "abc": "Adeg fgfd | efed ^ cAGF | Adde fgfd | efe^c defg |"
+      "abc": "efe^c defg | agfa gfef | defd cBAG | AFDE FAGE |"
     },
     {
       "label": "",
-      "abc": "agfa gfef | defd cBAG | AFDE FAGE | D2 DE D2 |"
+      "abc": "D2 DE D2 (FG) |"
     }
   ]
 };

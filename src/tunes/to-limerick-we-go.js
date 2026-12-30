@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "cBA BGE E2 | G/2A/2 | BdB AGA BGG | BdB AGB A2G/2A/2 |"
+      "abc": "cBA BGE E2 G/2A/2 | BdB AGA BGG | BdB AGB A2G/2A/2 | BdB AGA BGG |"
     },
     {
       "label": "B",
-      "abc": "BdB AGA BGG | cBA BGE E2 | D | DEG A2A A2B |"
+      "abc": "cBA BGE E2 D | DEG A2A A2B | GED G2G G2E | DEG A2A A2B |"
     },
     {
       "label": "",
-      "abc": "GED G2G G2E | DEG A2A A2B | B2A AGE E2 | D |"
+      "abc": "B2A AGE E2 D | DEG A2A A2B | GED G2G G2E | DEG A2A A2B |"
     },
     {
       "label": "",
-      "abc": "DEG A2A A2B | GED G2G G2E | DEG A2A A2B | B2A AGE E2 |"
+      "abc": "B2A AGE E2 D |"
     }
   ]
 };

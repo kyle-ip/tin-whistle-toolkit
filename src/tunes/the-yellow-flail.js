@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3G2 | d/c/ | BAG GFG | D2E ({G}F)EF |"
+      "abc": "G3G2 d/c/ | BAG GFG | D2E ({G}F)EF | GAG GAB |"
     },
     {
       "label": "",
-      "abc": "GAG GAB | {d}cAG FGA | BcB {c}BAG | ABA ABc |"
+      "abc": "{d}cAG FGA | BcB {c}BAG | ABA ABc | dcA {B}AGF |"
     },
     {
       "label": "",
-      "abc": "dcA {B}AGF | G3G2 | D | (GFG) BAG |"
+      "abc": "G3G2 D | (GFG) BAG | GFG AFD | (GFG) BGB |"
     },
     {
       "label": "",
-      "abc": "GFG AFD | (GFG) BGB | ({d}c2) A F2 A | (GFG)BAG |"
-    },
-    {
-      "label": "",
-      "abc": "FGA ABc | dcA {B}AGF | G3 G2 | D |"
+      "abc": "({d}c2) A F2 A | (GFG)BAG | FGA ABc | dcA {B}AGF |"
     },
     {
       "label": "B",
-      "abc": "(GFG) BAG | GFG AFD | (GFG) BGB | ({d}c2) A F2 A |"
+      "abc": "G3 G2 D | (GFG) BAG | GFG AFD | (GFG) BGB |"
     },
     {
       "label": "",
-      "abc": "(GFG)BAG | FGA ABc | dcA {B}AGF | G3 G2 |"
+      "abc": "({d}c2) A F2 A | (GFG)BAG | FGA ABc | dcA {B}AGF |"
     },
     {
       "label": "",
-      "abc": "D | G2AB2c | ded d2c | ({c}B)AG FGA |"
+      "abc": "G3 G2 D | G2AB2c | ded d2c | ({c}B)AG FGA |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | G2AB2c | ded d2c |"
+      "abc": "G3 G2 D | G2AB2c | ded d2c | ({c}B)AG FGA |"
     },
     {
       "label": "",
-      "abc": "({c}B)AG FGA | cAG F2A | BcB ({c}B)AG | ABA ABc |"
+      "abc": "cAG F2A | BcB ({c}B)AG | ABA ABc | dcA ({B}A)GF |"
     },
     {
       "label": "",
-      "abc": "dcA ({B}A)GF | G3 G2 |"
+      "abc": "G3 G2 D |"
     }
   ]
 };

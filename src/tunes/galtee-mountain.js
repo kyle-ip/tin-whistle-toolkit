@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2E2E2 | (GA) | BGB(d ed)ef | gba(f ge)dB |"
+      "abc": "G2E2E2 (GA) | BGB(d ed)ef | gba(f ge)dB | cBA(B cd)ef |"
     },
     {
       "label": "B",
-      "abc": "cBA(B cd)ef | (3(gfe) (af) g2(Bd) | g(dBd) ecAG | (3(FED) (FA) BGBd |"
+      "abc": "(3(gfe) (af) g2(Bd) | g(dBd) ecAG | (3(FED) (FA) BGBd | e(dBc) (3(dcB) (AF) |"
     },
     {
       "label": "",
-      "abc": "e(dBc) (3(dcB) (AF) | G2E2E2 | (GA) | BGB(d ed)ef |"
+      "abc": "G2E2E2 (GA) | BGB(d ed)ef | gba(f ge)dB | cBA(B cd)ef |"
     },
     {
       "label": "",
-      "abc": "gba(f ge)dB | cBA(B cd)ef | (3(gfe) (af) g2(Bd) | g(dBd) ecAG |"
+      "abc": "(3(gfe) (af) g2(Bd) | g(dBd) ecAG | (3(FED) (FA) BGBd | e(dBc) (3(dcB) (AF) |"
     },
     {
       "label": "",
-      "abc": "(3(FED) (FA) BGBd | e(dBc) (3(dcB) (AF) | G2E2E2 |"
+      "abc": "G2E2E2 (GA) |"
     }
   ]
 };

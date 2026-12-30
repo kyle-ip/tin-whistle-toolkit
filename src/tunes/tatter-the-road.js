@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFD D2 | d | cAG F2D | G2G G3 |"
+      "abc": "AFD D2 d | cAG F2D | G2G G3 | ABA A2G |"
     },
     {
       "label": "",
-      "abc": "ABA A2G | F2G A2d | cAG (3FED | G2G G3 |"
+      "abc": "F2G A2d | cAG (3FED | G2G G3 | ABA B2G |"
     },
     {
       "label": "B",
-      "abc": "ABA B2G | AFD D2 | (d/e/) | f2d d2e |"
+      "abc": "AFD D2 (d/e/) | f2d d2e | f2d cBA | B2G ABc |"
     },
     {
       "label": "",
-      "abc": "f2d cBA | B2G ABc | B2G AFD | f2d efg |"
+      "abc": "B2G AFD | f2d efg | f2d cBA | B2G cAF |"
     },
     {
       "label": "",
-      "abc": "f2d cBA | B2G cAF | G3G2 | (d/e/) |"
+      "abc": "G3G2 (d/e/) | f2d d2e | f2d cBA | B2G ABc |"
     },
     {
       "label": "",
-      "abc": "f2d d2e | f2d cBA | B2G ABc | B2G AFD |"
+      "abc": "B2G AFD | f2d efg | f2d cBA | B2G cAF |"
     },
     {
       "label": "",
-      "abc": "f2d efg | f2d cBA | B2G cAF | G3G2 |"
+      "abc": "G3G2 (d/e/) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | D | GAG BAG | dBG BAG |"
+      "abc": "GEE E2 D | GAG BAG | dBG BAG | ABA ABd |"
     },
     {
       "label": "",
-      "abc": "ABA ABd | ecA A2D | GAG BAG | dBG BAG |"
+      "abc": "ecA A2D | GAG BAG | dBG BAG | ABc BAB |"
     },
     {
       "label": "B",
-      "abc": "ABc BAB | GEE E2 | d | efg fed |"
+      "abc": "GEE E2 d | efg fed | efg dBG | ABA ABd |"
     },
     {
       "label": "",
-      "abc": "efg dBG | ABA ABd | ecA A2d | efg fed |"
+      "abc": "ecA A2d | efg fed | efg dBG | ABc BAB |"
     },
     {
       "label": "",
-      "abc": "efg dBG | ABc BAB | GEE E2 | d |"
+      "abc": "GEE E2 d | efg fed | efg dBG | ABA ABd |"
     },
     {
       "label": "",
-      "abc": "efg fed | efg dBG | ABA ABd | ecA A2d |"
+      "abc": "ecA A2d | bag agf | gfe dBG | ABc BAB |"
     },
     {
       "label": "",
-      "abc": "bag agf | gfe dBG | ABc BAB | GEE E2 |"
+      "abc": "GEE E2 d |"
     }
   ]
 };

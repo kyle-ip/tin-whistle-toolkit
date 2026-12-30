@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "ece Hg2 f | e>cc c2d | e>cc c2 |"
+      "abc": "ece Hg2 f | e>cc c2d | e>cc c2d |"
     }
   ]
 };

@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "Ad^c d2 H | cAF (3G/A/G/ A/4G/4-G/G | ABc AdB | cAF GFG |"
+      "abc": "Ad^c d2 H g | cAF (3G/A/G/ A/4G/4-G/G | ABc AdB | cAF GFG |"
     },
     {
       "label": "B",
@@ -48,15 +48,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "Ad^c d2 H | g | fed efg | ecc gcc |"
+      "abc": "Ad^c d2 H g | fed efg | ecc gcc | fed efg |"
     },
     {
       "label": "",
-      "abc": "fed efg | age d2 (d/e/) | fed efg | ecc gcc |"
+      "abc": "age d2 (d/e/) | fed efg | ecc gcc | faf (e/f/g)e |"
     },
     {
       "label": "",
-      "abc": "faf (e/f/g)e | d2e fedW |"
+      "abc": "d2e fedW |"
     }
   ]
 };

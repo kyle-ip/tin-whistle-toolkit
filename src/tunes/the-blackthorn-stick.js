@@ -52,7 +52,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "BA(G B)dd | (ed)(c B)AG | E2G D2(D | E)GG G2 |"
+      "abc": "BA(G B)dd | (ed)(c B)AG | E2G D2(D | E)GG G2D |"
     },
     {
       "label": "",
@@ -60,7 +60,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "BA(G B)dd | (ed)(c B)AG | E2G D2(D | E)GG G2 |"
+      "abc": "BA(G B)dd | (ed)(c B)AG | E2G D2(D | E)GG G2D |"
     }
   ]
 };

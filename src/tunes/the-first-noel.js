@@ -52,7 +52,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2 c2 B2 | A2 B2 c2 | d2 A2 G2 | \"^@f\"F6 |]"
+      "abc": "d2 c2 B2 | A2 B2 c2 | d2 A2 G2 | \"^@f\"F6 |"
     }
   ]
 };

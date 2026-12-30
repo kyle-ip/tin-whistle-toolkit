@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | E | DGG (3A/B/A/ G/A/G | FDD FEF |"
+      "abc": "AGG G2 E | DGG (3A/B/A/ G/A/G | FDD FEF | DGG A2G |"
     },
     {
       "label": "",
-      "abc": "DGG A2G | Add cAF | DGG (3A/B/A/ G/A/G | FDD FGA |"
+      "abc": "Add cAF | DGG (3A/B/A/ G/A/G | FDD FGA | BdB cAF |"
     },
     {
       "label": "B",
-      "abc": "BdB cAF | AGG G2 | c | B2B cAA |"
+      "abc": "AGG G2 c | B2B cAA | BAG FGA | BdB cAc |"
     },
     {
       "label": "",
-      "abc": "BAG FGA | BdB cAc | BGB c2A | B2B cAA |"
+      "abc": "BGB c2A | B2B cAA | BAG FGA | BdB cAF |"
     },
     {
       "label": "",
-      "abc": "BAG FGA | BdB cAF | AGG G2 | c |"
+      "abc": "AGG G2 c | B2B cAA | BAG FGA | BdB cAc |"
     },
     {
       "label": "",
-      "abc": "B2B cAA | BAG FGA | BdB cAc | BGB c2A |"
+      "abc": "BGB c2A | GBd gfe | dec Bcd | ecA FGA |"
     },
     {
       "label": "",
-      "abc": "GBd gfe | dec Bcd | ecA FGA | BGG G2 |"
+      "abc": "BGG G2 |"
     }
   ]
 };

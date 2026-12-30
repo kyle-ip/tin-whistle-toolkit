@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecBc A2 | (AF) | E2EF A2AB | cBAB ceeg |"
+      "abc": "ecBc A2 (AF) | E2EF A2AB | cBAB ceeg | fefg agaf |"
     },
     {
       "label": "",
-      "abc": "fefg agaf | ecBc AFFA | E2EF A2AB | cBAB ceeg |"
+      "abc": "ecBc AFFA | E2EF A2AB | cBAB ceeg | fefg agaf |"
     },
     {
       "label": "",
-      "abc": "fefg agaf | ecBc A2 | c2 | A2Ac eccf |"
+      "abc": "ecBc A2 c2 | A2Ac eccf | ecac eccd | B2Bd fefg |"
     },
     {
       "label": "",
-      "abc": "ecac eccd | B2Bd fefg | agaf edcB | A2Ac eccf |"
-    },
-    {
-      "label": "",
-      "abc": "ecac ecce | fefg agaf | ecBc A2 | c2 |"
+      "abc": "agaf edcB | A2Ac eccf | ecac ecce | fefg agaf |"
     },
     {
       "label": "B",
-      "abc": "A2Ac eccf | ecac eccd | B2Bd fefg | agaf edcB |"
+      "abc": "ecBc A2 c2 | A2Ac eccf | ecac eccd | B2Bd fefg |"
     },
     {
       "label": "",
-      "abc": "A2Ac eccf | ecac ecce | fefg agaf | ecBc A2 |"
+      "abc": "agaf edcB | A2Ac eccf | ecac ecce | fefg agaf |"
     },
     {
       "label": "",
-      "abc": "e2 | a2ga faea | faea fccB | E2EF AGAB |"
+      "abc": "ecBc A2 e2 | a2ga faea | faea fccB | E2EF AGAB |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecBc A2 | e2 | a2ga faea | faea fccB |"
+      "abc": "ecBc A2 e2 | a2ga faea | faea fccB | E2EF AGAB |"
     },
     {
       "label": "",
-      "abc": "E2EF AGAB | cBAc BFFe | a2ga faea | faea fcce |"
+      "abc": "cBAc BFFe | a2ga faea | faea fcce | fefg agaf |"
     },
     {
       "label": "",
-      "abc": "fefg agaf | ecBc A2 |"
+      "abc": "ecBc A2 e2 |"
     }
   ]
 };

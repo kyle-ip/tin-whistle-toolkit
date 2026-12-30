@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "({G}F)EE E2 | B | Bee B^cd | ABG FED |"
+      "abc": "({G}F)EE E2 B | Bee B^cd | ABG FED | ((3G/A/G/FG) (.A2.A) |"
     },
     {
       "label": "",
-      "abc": "((3G/A/G/FG) (.A2.A) | ((3B/c/B/ A/B/A) B^cd | Bee B^cd | ABG FED |"
+      "abc": "((3B/c/B/ A/B/A) B^cd | Bee B^cd | ABG FED | DFA dAF |"
     },
     {
       "label": "B",
-      "abc": "DFA dAF | ({G}F)EE E2 | B | BEF G2A |"
+      "abc": "({G}F)EE E2 B | BEF G2A | BAG FED | BEF G2A |"
     },
     {
       "label": "",
-      "abc": "BAG FED | BEF G2A | ((3B/c/B/ A/B/A) Bee | BEF G2A |"
+      "abc": "((3B/c/B/ A/B/A) Bee | BEF G2A | BAG FED | DFA dAF |"
     },
     {
       "label": "",
-      "abc": "BAG FED | DFA dAF | ({G}F)EE E2 | B |"
+      "abc": "({G}F)EE E2 B | BEF G2A | BAG FED | BEF G2A |"
     },
     {
       "label": "",
-      "abc": "BEF G2A | BAG FED | BEF G2A | ((3B/c/B/ A/B/A) Bee |"
+      "abc": "((3B/c/B/ A/B/A) Bee | BEF G2A | BAG FED | DFA dAF |"
     },
     {
       "label": "",
-      "abc": "BEF G2A | BAG FED | DFA dAF | ({G}F)EE E2 |"
+      "abc": "({G}F)EE E2 |"
     }
   ]
 };

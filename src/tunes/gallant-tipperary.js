@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2A A2 | (3(A/B/d/) | ded FGA | B2A A2(B/c/) |"
+      "abc": "B2A A2 (3(A/B/d/) | ded FGA | B2A A2(B/c/) | d2d ede |"
     },
     {
       "label": "",
-      "abc": "d2d ede | f2d d2(e/f/) | gag fed | efd cBA |"
+      "abc": "f2d d2(e/f/) | gag fed | efd cBA | BAG FGA |"
     },
     {
       "label": "",
-      "abc": "BAG FGA | B2A A2 | (f/g/) | aba def |"
+      "abc": "B2A A2 (f/g/) | aba def | gab efg | aba fed |"
     },
     {
       "label": "",
-      "abc": "gab efg | aba fed | e2A A2(f/g/) | aba fgf |"
+      "abc": "e2A A2(f/g/) | aba fgf | efe d2A | BAG FGA |"
     },
     {
       "label": "",
-      "abc": "efe d2A | BAG FGA | B2A A2 | (f/g/) |"
+      "abc": "B2A A2 (f/g/) | aba def | gab efg | aba fed |"
     },
     {
       "label": "",
-      "abc": "aba def | gab efg | aba fed | e2A A2(f/g/) |"
-    },
-    {
-      "label": "",
-      "abc": "aba fgf | efe d2A | BAG FGA | B2A A2 |"
+      "abc": "e2A A2(f/g/) | aba fgf | efe d2A | BAG FGA |"
     },
     {
       "label": "B",
-      "abc": "A | dAF dAF | B2A ABc | dAF dAF |"
+      "abc": "B2A A2 A | dAF dAF | B2A ABc | dAF dAF |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2A A2 | A | dAF dAF | B2A ABc |"
+      "abc": "B2A A2 A | dAF dAF | B2A ABc | dAF dAF |"
     },
     {
       "label": "",
-      "abc": "dAF dAF | G2E E2(3(A/B/d/) | dAF BAF | Adf a2g |"
+      "abc": "G2E E2(3(A/B/d/) | dAF BAF | Adf a2g | fed FGA |"
     },
     {
       "label": "",
-      "abc": "fed FGA | B2A A2 | (f/g/) | afd cBA |"
+      "abc": "B2A A2 (f/g/) | afd cBA | BGG G2g | bge efd |"
     },
     {
       "label": "",
-      "abc": "BGG G2g | bge efd | cAA A2(f/g/) | afd gfe |"
+      "abc": "cAA A2(f/g/) | afd gfe | afd cBA | BAG FGA |"
     },
     {
       "label": "",
-      "abc": "afd cBA | BAG FGA | B2A A2 | (f/g/) |"
+      "abc": "B2A A2 (f/g/) | afd cBA | BGG G2g | bge efd |"
     },
     {
       "label": "",
-      "abc": "afd cBA | BGG G2g | bge efd | cAA A2(f/g/) |"
+      "abc": "cAA A2(f/g/) | afd gfe | afd cBA | BAG FGA |"
     },
     {
       "label": "",
-      "abc": "afd gfe | afd cBA | BAG FGA | B2A A2 |"
+      "abc": "B2A A2 (f/g/) |"
     }
   ]
 };

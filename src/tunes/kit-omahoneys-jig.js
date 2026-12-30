@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGG G2 | (d/c/) | BcB ABA | GAG FGA |"
+      "abc": "DGG G2 (d/c/) | BcB ABA | GAG FGA | BAB cAF |"
     },
     {
       "label": "",
-      "abc": "BAB cAF | DGG Gdc | BAG AGF | DGE FGA |"
+      "abc": "DGG Gdc | BAG AGF | DGE FGA | fed cAF |"
     },
     {
       "label": "",
-      "abc": "fed cAF | DGG G2 | A | GBd deg |"
+      "abc": "DGG G2 A | GBd deg | fed cAF | GBd def |"
     },
     {
       "label": "",
-      "abc": "fed cAF | GBd def | gfg def | gfe fed |"
+      "abc": "gfg def | gfe fed | edB cde | fed cAF |"
     },
     {
       "label": "",
-      "abc": "edB cde | fed cAF | DGG G2 | A |"
+      "abc": "DGG G2 A | GBd deg | fed cAF | GBd def |"
     },
     {
       "label": "",
-      "abc": "GBd deg | fed cAF | GBd def | gfg def |"
-    },
-    {
-      "label": "",
-      "abc": "gfe fed | edB cde | fed cAF | DGG G2 |"
+      "abc": "gfg def | gfe fed | edB cde | fed cAF |"
     },
     {
       "label": "B",
-      "abc": "D | GBd cAc | BGG GBd | gdB cAE |"
+      "abc": "DGG G2 D | GBd cAc | BGG GBd | gdB cAE |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGG G2 | D | GBd cAc | BGG GBd |"
+      "abc": "DGG G2 D | GBd cAc | BGG GBd | gdB cAE |"
     },
     {
       "label": "",
-      "abc": "gdB cAE | FGA cAF | GBd cAc | BGG gfg |"
+      "abc": "FGA cAF | GBd cAc | BGG gfg | fed cAF |"
     },
     {
       "label": "",
-      "abc": "fed cAF | DGG G2 | d | gfg dBG |"
+      "abc": "DGG G2 d | gfg dBG | fed cAF | GBd deg |"
     },
     {
       "label": "",
-      "abc": "fed cAF | GBd deg | fef def | gfg afd |"
+      "abc": "fef def | gfg afd | bag afd | fed cAF |"
     },
     {
       "label": "",
-      "abc": "bag afd | fed cAF | DGG G2 | d |"
+      "abc": "DGG G2 d | gfg dBG | fed cAF | GBd deg |"
     },
     {
       "label": "",
-      "abc": "gfg dBG | fed cAF | GBd deg | fef def |"
+      "abc": "fef def | gfg afd | bag afd | fed cAF |"
     },
     {
       "label": "",
-      "abc": "gfg afd | bag afd | fed cAF | DGG G2 |"
+      "abc": "DGG G2 d |"
     }
   ]
 };

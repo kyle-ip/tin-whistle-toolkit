@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAF G2 | (ge) | dGBG FGAc | BGBd (3g/a/g/ f/g/fe |"
+      "abc": "BGAF G2 (ge) | dGBG FGAc | BGBd (3g/a/g/ f/g/fe | dGBG FGAc |"
     },
     {
       "label": "B",
-      "abc": "dGBG FGAc | BGAF G2 | z2 | d>((g {a}(3g)fg a>)((g {a}(3g)fg |"
+      "abc": "BGAF G2 z2 | d>((g {a}(3g)fg a>)((g {a}(3g)fg | d>)((g {a}(3g)fg) a2a2 | d>((g {a}(3g)fg) agfd |"
     },
     {
       "label": "",
-      "abc": "d>)((g {a}(3g)fg) a2a2 | d>((g {a}(3g)fg) agfd | (3efg fa g2g2 | d>((g {a}(3g)fg a>)((g {a}(3g)fg |"
+      "abc": "(3efg fa g2g2 | d>((g {a}(3g)fg a>)((g {a}(3g)fg | d>)((g {a}(3g)fg) a2ga | bgaf gfed |"
     },
     {
       "label": "",
-      "abc": "d>)((g {a}(3g)fg) a2ga | bgaf gfed | (3efg fa g2 |"
+      "abc": "(3efg fa g2g2 |"
     }
   ]
 };

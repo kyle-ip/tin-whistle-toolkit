@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3- G2 | (B/c/) | d>ed (dBG) | gba (.g2 .d) |"
+      "abc": "G3- G2 (B/c/) | d>ed (dBG) | gba (.g2 .d) | (e>fg) (dBG) |"
     },
     {
       "label": "",
-      "abc": "(e>fg) (dBG) | A3- A2 (B/c/) | d>ed (dBG) | (gba) (g2 (g/e/)) |"
+      "abc": "A3- A2 (B/c/) | d>ed (dBG) | (gba) (g2 (g/e/)) | .d.B.G .F.G.A |"
     },
     {
       "label": "B",
-      "abc": ".d.B.G .F.G.A | G3- G2 | B | (Beg) {a}(gfe) |"
+      "abc": "G3- G2 B | (Beg) {a}(gfe) | (f^cd) (.B2 .B) | (bc'b) (af{a}g) |"
     },
     {
       "label": "",
-      "abc": "(f^cd) (.B2 .B) | (bc'b) (af{a}g) | e3- e2 (g/a/) | .b.a.b .a.e.f |"
+      "abc": "e3- e2 (g/a/) | .b.a.b .a.e.f | (gba) (g2 g/e/) | .d.B.G .F.G.A |"
     },
     {
       "label": "",
-      "abc": "(gba) (g2 g/e/) | .d.B.G .F.G.A | G3- G2 | B |"
+      "abc": "G3- G2 B | (Beg) {a}(gfe) | (f^cd) (.B2 .B) | (bc'b) (af{a}g) |"
     },
     {
       "label": "",
-      "abc": "(Beg) {a}(gfe) | (f^cd) (.B2 .B) | (bc'b) (af{a}g) | e3- e2 (g/a/) |"
+      "abc": "e3- e2 (g/a/) | .b.a.b .a.e.f | (gba) (g2 g/e/) | .d.B.G .F.G.A |"
     },
     {
       "label": "",
-      "abc": ".b.a.b .a.e.f | (gba) (g2 g/e/) | .d.B.G .F.G.A | G3- G2 |"
+      "abc": "G3- G2 B |"
     }
   ]
 };

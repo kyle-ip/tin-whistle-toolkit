@@ -36,15 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 | (d/e/) | ~f>=g d{a}(g/^f/) | gG (~B>c) |"
+      "abc": "G3 (d/e/) | ~f>=g d{a}(g/^f/) | gG (~B>c) | {Bc}d(c/B/) .G(B/A/) |"
     },
     {
       "label": "B",
-      "abc": "{Bc}d(c/B/) .G(B/A/) | G3 | d | (g>a) {ga}.b(a/g/) |"
+      "abc": "G3 d | (g>a) {ga}.b(a/g/) | af d>d | (~g>a) {ga}bg/f/ |"
     },
     {
       "label": "",
-      "abc": "af d>d | (~g>a) {ga}bg/f/ | b3 |"
+      "abc": "b3 |"
     }
   ]
 };

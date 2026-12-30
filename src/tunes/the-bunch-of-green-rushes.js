@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdec Add | dW | cAFA (3GFE (FG) | cAGB Adde |"
+      "abc": "fdec Add dW | cAFA (3GFE (FG) | cAGB Adde | cAGA FEFG |"
     },
     {
       "label": "",
-      "abc": "cAGA FEFG | fdec Adde | cAFA (3GFE (FG) | cAGB Adde |"
+      "abc": "fdec Adde | cAFA (3GFE (FG) | cAGB Adde | cAGA FEFG |"
     },
     {
       "label": "B",
-      "abc": "cAGA FEFG | fdec Add | d | defg abaf |"
+      "abc": "fdec Add d | defg abaf | gece gage | defg abag |"
     },
     {
       "label": "",
-      "abc": "gece gage | defg abag | gece ede/4d/c/4d | defg bged |"
+      "abc": "gece ede/4d/c/4d | defg bged | ^cdef g2fg | afge fdec |"
     },
     {
       "label": "",
-      "abc": "^cdef g2fg | afge fdec | dcAG AddeW | d |"
+      "abc": "dcAG AddeW | d | defg abaf | gece gage |"
     },
     {
       "label": "",
-      "abc": "defg abaf | gece gage | defg abag | gece ede/4d/c/4d |"
+      "abc": "defg abag | gece ede/4d/c/4d | defg bged | ^cdef g2fg |"
     },
     {
       "label": "",
-      "abc": "defg bged | ^cdef g2fg | afge fdec | dcAG AddeW |"
+      "abc": "afge fdec | dcAG AddeW |"
     }
   ]
 };

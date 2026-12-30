@@ -35,16 +35,12 @@ export default {
       "abc": "(9A,//B,//C//D//E//F//G//A//B//) | (c2d) (B2G) | (A>GE) (D2(B/A/)) | (G>FE) (DB,).D |"
     },
     {
-      "label": "",
-      "abc": "E3 E2 | (E/F/) | (G2F) (GAB) | (d2e) (B2A) |"
-    },
-    {
       "label": "B",
-      "abc": "(G2E) (GAB) (e>fe/d/ d2)((9(9A,//B,//C//D//E//F//G//A//B//) | (c2d) (B2G) | (A>GE) (D2(B/A/)) | (G>FE) (DB,).D |"
+      "abc": "E3 E2 (E/F/) | (G2F) (GAB) | (d2e) (B2A) | (G2E) (GAB) (e>fe/d/ d2)((9(9A,//B,//C//D//E//F//G//A//B//) |"
     },
     {
       "label": "",
-      "abc": "E3 E2 |"
+      "abc": "(c2d) (B2G) | (A>GE) (D2(B/A/)) | (G>FE) (DB,).D | E3 E2 (E/F/) |"
     }
   ]
 };

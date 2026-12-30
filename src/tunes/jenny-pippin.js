@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "1dBAfe2d | B | BADA dADA | BADA defd |"
+      "abc": "1dBAfe2d B | BADA dADA | BADA defd | BADA dADc |"
     },
     {
       "label": "B",
-      "abc": "BADA dADc | 1dBAfe2d | 2dbafe2d | d |"
+      "abc": "1dBAfe2d B | 2dbafe2d d | dfaf bgaf | dfaf (3gag fe |"
     },
     {
       "label": "",
-      "abc": "dfaf bgaf | dfaf (3gag fe | dfaf bgaf | dBAfe2dd |"
+      "abc": "dfaf bgaf | dBAfe2dd | dfaf bgaf | bgafg2fg |"
     },
     {
       "label": "",
-      "abc": "dfaf bgaf | bgafg2fg | agfe dBAB | dbafe2d |"
+      "abc": "agfe dBAB | dbafe2d |"
     }
   ]
 };

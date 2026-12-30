@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fge d2 | e | dBA ABA | dBA ABA |"
+      "abc": "fge d2 e | dBA ABA | dBA ABA | d2e ({g}f2)d |"
     },
     {
       "label": "",
-      "abc": "d2e ({g}f2)d | e2d B2e | dBA ABA | dBA ABA |"
+      "abc": "e2d B2e | dBA ABA | dBA ABA | d2 f ({g}a2)g |"
     },
     {
       "label": "B",
-      "abc": "d2 f ({g}a2)g | fge d2 | e | fgf ({g}f)ed |"
+      "abc": "fge d2 e | fgf ({g}f)ed | e2 d ({a}g2)e | fgf ({g}f)ed |"
     },
     {
       "label": "",
-      "abc": "e2 d ({a}g2)e | fgf ({g}f)ed | ecA A2e | fgf fed |"
+      "abc": "ecA A2e | fgf fed | e2f g2g | agf ({a}g)ec |"
     },
     {
       "label": "",
-      "abc": "e2f g2g | agf ({a}g)ec | d3 d2 | e |"
+      "abc": "d3 d2 e | fgf ({g}f)ed | e2 d ({a}g2)e | fgf ({g}f)ed |"
     },
     {
       "label": "",
-      "abc": "fgf ({g}f)ed | e2 d ({a}g2)e | fgf ({g}f)ed | ecA A2e |"
+      "abc": "ecA A2e | fgf fed | e2f g2g | agf ({a}g)ec |"
     },
     {
       "label": "",
-      "abc": "fgf fed | e2f g2g | agf ({a}g)ec | d3 d2 |"
+      "abc": "d3 d2 |"
     }
   ]
 };

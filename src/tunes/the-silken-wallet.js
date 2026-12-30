@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | c | BGE EFE | AFD DED |"
+      "abc": "G3 G2 c | BGE EFE | AFD DED | BGE GAB |"
     },
     {
       "label": "",
-      "abc": "BGE GAB | c3 B2A | BGE EFE | AFD DED |"
+      "abc": "c3 B2A | BGE EFE | AFD DED | E2c BcA |"
     },
     {
       "label": "B",
-      "abc": "E2c BcA | G3 G2 | D | G>AG (G<B)d |"
+      "abc": "G3 G2 D | G>AG (G<B)d | (e<g)e dBG | G>AG GBd |"
     },
     {
       "label": "",
-      "abc": "(e<g)e dBG | G>AG GBd | e2f ga/4g/f/4g | G>AG GBd |"
+      "abc": "e2f ga/4g/f/4g | G>AG GBd | ege dBG | AGE EDE |"
     },
     {
       "label": "",
-      "abc": "ege dBG | AGE EDE | c2B A2 | D |"
+      "abc": "c2B A2 D | G>AG (G<B)d | (e<g)e dBG | G>AG GBd |"
     },
     {
       "label": "",
-      "abc": "G>AG (G<B)d | (e<g)e dBG | G>AG GBd | e2f ga/4g/f/4g |"
+      "abc": "e2f ga/4g/f/4g | agf gfe | fed edB | cBA BAG |"
     },
     {
       "label": "",
-      "abc": "agf gfe | fed edB | cBA BAG | E2F G2 |"
+      "abc": "E2F G2 |"
     }
   ]
 };

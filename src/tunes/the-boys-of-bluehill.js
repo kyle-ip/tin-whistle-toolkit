@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d d/ d/ d | F/ G/ | B/ A/ F/ A/ D F/ A/ | B/ A/ B/ d/ e d/ e/ |"
-    },
-    {
-      "label": "",
-      "abc": "f/ a/ a/ f/ e/ g/ f/ e/ | d/ f/ e/ d/ B d/ B/ | B/ A/ F/ A/ D F/ A/ | B/ A/ B/ d/ e d/ e/ |"
+      "abc": "d d/ d/ d F/ G/ | B/ A/ F/ A/ D F/ A/ | B/ A/ B/ d/ e d/ e/ | f/ a/ a/ f/ e/ g/ f/ e/ |"
     },
     {
       "label": "B",
-      "abc": "f/ a/ a/ f/ e/ g/ f/ e/ | d d/ d/ d | f/ g/ | a/ f/ d/ f/ a g/ f/ |"
+      "abc": "d/ f/ e/ d/ B d/ B/ | B/ A/ F/ A/ D F/ A/ | B/ A/ B/ d/ e d/ e/ | f/ a/ a/ f/ e/ g/ f/ e/ |"
     },
     {
       "label": "",
-      "abc": "g/ f/ g/ a/ b a/ g/ | f/ a/ a/ f/ e/ g/ f/ e/ | d/ f/ e/ d/ B d/ B/ | B/ A/ F/ A/ D F/ A/ |"
-    },
-    {
-      "label": "",
-      "abc": "B/ A/ B/ d/ e d/ e/ | f/ a/ a/ f/ e/ g/ f/ e/ | d d/ d/ d | f/ g/ |"
-    },
-    {
-      "label": "",
-      "abc": "a/ f/ d/ f/ a g/ f/ | g/ f/ g/ a/ b a/ g/ | f/ a/ a/ f/ e/ g/ f/ e/ | d/ f/ e/ d/ B d/ B/ |"
+      "abc": "d d/ d/ d f/ g/ | a/ f/ d/ f/ a g/ f/ | g/ f/ g/ a/ b a/ g/ | f/ a/ a/ f/ e/ g/ f/ e/ |"
     },
     {
       "label": "C",
-      "abc": "B/ A/ F/ A/ D F/ A/ | B/ A/ B/ d/ e d/ e/ | f/ a/ a/ f/ e/ g/ f/ e/ | d d/ d/ d |"
+      "abc": "d/ f/ e/ d/ B d/ B/ | B/ A/ F/ A/ D F/ A/ | B/ A/ B/ d/ e d/ e/ | f/ a/ a/ f/ e/ g/ f/ e/ |"
+    },
+    {
+      "label": "",
+      "abc": "d d/ d/ d f/ g/ | a/ f/ d/ f/ a g/ f/ | g/ f/ g/ a/ b a/ g/ | f/ a/ a/ f/ e/ g/ f/ e/ |"
+    },
+    {
+      "label": "",
+      "abc": "d/ f/ e/ d/ B d/ B/ | B/ A/ F/ A/ D F/ A/ | B/ A/ B/ d/ e d/ e/ | f/ a/ a/ f/ e/ g/ f/ e/ |"
+    },
+    {
+      "label": "",
+      "abc": "d d/ d/ d f/ g/ |"
     }
   ]
 };

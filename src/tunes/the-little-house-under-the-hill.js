@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEF G2 | B | AGF AGF | AGF A2B |"
+      "abc": "GEF G2 B | AGF AGF | AGF A2B | AGF AGF |"
     },
     {
       "label": "",
-      "abc": "AGF AGF | GEF G2B | AGF AGF | AGF ABc |"
+      "abc": "GEF G2B | AGF AGF | AGF ABc | dcB AGF |"
     },
     {
       "label": "",
-      "abc": "dcB AGF | GEF G2 | d | AFF DFF |"
+      "abc": "GEF G2 d | AFF DFF | AFF A2B | AFF DFF |"
     },
     {
       "label": "",
-      "abc": "AFF A2B | AFF DFF | GEF G2B | AFF DFF |"
-    },
-    {
-      "label": "",
-      "abc": "AFG ABc | d (B/c/d) AGF | GEF G2 | d |"
+      "abc": "GEF G2B | AFF DFF | AFG ABc | d (B/c/d) AGF |"
     },
     {
       "label": "B",
-      "abc": "AFF DFF | AFF A2B | AFF DFF | GEF G2B |"
+      "abc": "GEF G2 d | AFF DFF | AFF A2B | AFF DFF |"
     },
     {
       "label": "",
-      "abc": "AFF DFF | AFG ABc | d (B/c/d) AGF | GEF G2 |"
+      "abc": "GEF G2B | AFF DFF | AFG ABc | d (B/c/d) AGF |"
     },
     {
       "label": "",
-      "abc": "A | dFF AFF | dFF A2c | dFF AFF |"
+      "abc": "GEF G2 A | dFF AFF | dFF A2c | dFF AFF |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEF G2 | A | dFF AFF | dFF A2c |"
+      "abc": "GEF G2 A | dFF AFF | dFF A2c | dFF AFF |"
     },
     {
       "label": "",
-      "abc": "dFF AFF | GEF G2A | dFF AFF | dFF ABc |"
+      "abc": "GEF G2A | dFF AFF | dFF ABc | d(B/c/d/B/) AGF |"
     },
     {
       "label": "",
-      "abc": "d(B/c/d/B/) AGF | GEF G2 |"
+      "abc": "GEF G2A |"
     }
   ]
 };

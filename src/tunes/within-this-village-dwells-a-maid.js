@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d4 | B>c | d2 d2 (d>f) | g2 (dg/a/) bg |"
+      "abc": "d4 B>c | d2 d2 (d>f) | g2 (dg/a/) bg | d2 B>c d>c |"
     },
     {
       "label": "",
-      "abc": "d2 B>c d>c | B2 G2 B>c | {^c}d2 b2 a2 | g>a b2 d2 |"
+      "abc": "B2 G2 B>c | {^c}d2 b2 a2 | g>a b2 d2 | (Bd) (cB) (A>B) |"
     },
     {
       "label": "",
-      "abc": "(Bd) (cB) (A>B) | G4 |"
+      "abc": "G4 |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "Addc d2 | (de) | f2fd e2ec | dfed cAAg |"
+      "abc": "Addc d2 (de) | f2fd e2ec | dfed cAAg | (3f/g/f/ e/f/fd e2({f}e)d |"
     },
     {
       "label": "",
-      "abc": "(3f/g/f/ e/f/fd e2({f}e)d | eaag edd z | fgaf efge | dfed ((3c/d/c/A)(AG) |"
+      "abc": "eaag edd z | fgaf efge | dfed ((3c/d/c/A)(AG) | (Ad)({e}d)c (de)fg |"
     },
     {
       "label": "",
-      "abc": "(Ad)({e}d)c (de)fg | (af)ge (df)edW |"
+      "abc": "(af)ge (df)edW |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3AAA cB A2 | (ed) | c>A (3AAA ABAF | EFAc dcBA |"
+      "abc": "(3AAA cB A2 (ed) | c>A (3AAA ABAF | EFAc dcBA | d>B (3BBB BcBA |"
     },
     {
       "label": "",
-      "abc": "d>B (3BBB BcBA | Bcde fefg | a>A (3AAA ABAF | EFAc dcBA |"
+      "abc": "Bcde fefg | a>A (3AAA ABAF | EFAc dcBA | Bcde fefa |"
     },
     {
       "label": "B",
-      "abc": "Bcde fefa | (3AAA cB A2 | e2 | cAeA fAeA |"
+      "abc": "(3AAA cB A2 e2 | cAeA fAeA | cAeA fedc | dBfB bBfB |"
     },
     {
       "label": "",
-      "abc": "cAeA fedc | dBfB bBfB | defg afed | (3cBA eA fAeA |"
+      "abc": "defg afed | (3cBA eA fAeA | EFAc dcBA | Bcde fefa |"
     },
     {
       "label": "",
-      "abc": "EFAc dcBA | Bcde fefa | (3AAA cB A2 | e2 |"
+      "abc": "(3AAA cB A2 e2 | cAeA fAeA | cAeA fedc | dBfB bBfB |"
     },
     {
       "label": "",
-      "abc": "cAeA fAeA | cAeA fedc | dBfB bBfB | defg afed |"
+      "abc": "defg afed | (3cBA eA fAeA | EFAc dcBA | Bcde fefa |"
     },
     {
       "label": "",
-      "abc": "(3cBA eA fAeA | EFAc dcBA | Bcde fefa | (3AAA cB A2 |"
+      "abc": "(3AAA cB A2 e2 |"
     }
   ]
 };

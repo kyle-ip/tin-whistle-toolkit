@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2G2G2 | (3(DEF) | G(FGA) B(DEF) | GBA(G FG)Ac |"
+      "abc": "A2G2G2 (3(DEF) | G(FGA) B(DEF) | GBA(G FG)Ac | dgf(e dc)Bc |"
     },
     {
       "label": "",
-      "abc": "dgf(e dc)Bc | (3(dcd) (ed) cAFA | G(FGA) GB (3(dcB) | (cBA)(G FG)Ac |"
+      "abc": "(3(dcd) (ed) cAFA | G(FGA) GB (3(dcB) | (cBA)(G FG)Ac | d(gfe d)cEF |"
     },
     {
       "label": "B",
-      "abc": "d(gfe d)cEF | A2G2G2 | (Bc) | dcB(c ed)BG |"
+      "abc": "A2G2G2 (Bc) | dcB(c ed)BG | (3(ABA) (EF) A(GFE) | DddB cAEF |"
     },
     {
       "label": "",
-      "abc": "(3(ABA) (EF) A(GFE) | DddB cAEF | GB (3(AGF) (GD)B,D | G(DEF) GBdB |"
+      "abc": "GB (3(AGF) (GD)B,D | G(DEF) GBdB | cBA(G FG)Ac | d(gfe) dcEF |"
     },
     {
       "label": "",
-      "abc": "cBA(G FG)Ac | d(gfe) dcEF | A2G2G2 | (Bc) |"
+      "abc": "A2G2G2 (Bc) | dcB(c ed)BG | (3(ABA) (EF) A(GFE) | DddB cAEF |"
     },
     {
       "label": "",
-      "abc": "dcB(c ed)BG | (3(ABA) (EF) A(GFE) | DddB cAEF | GB (3(AGF) (GD)B,D |"
+      "abc": "GB (3(AGF) (GD)B,D | G(DEF) GBdB | cBA(G FG)Ac | d(gfe) dcEF |"
     },
     {
       "label": "",
-      "abc": "G(DEF) GBdB | cBA(G FG)Ac | d(gfe) dcEF | A2G2G2 |"
+      "abc": "A2G2G2 (Bc) |"
     }
   ]
 };

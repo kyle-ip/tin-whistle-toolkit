@@ -40,11 +40,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G6 | de | =f>d (3cBA B>c (3def | g3 d =f2 gf |"
+      "abc": "G6 de | =f>d (3cBA B>c (3def | g3 d =f2 gf | e2 d>c B2 G2 |"
     },
     {
       "label": "",
-      "abc": "e2 d>c B2 G2 F6 (3DEF | G2 (BG) G2 (FG) | Bcde =f2 gf | e2 d>c B2 G2 |"
+      "abc": "F6 (3DEF | G2 (BG) G2 (FG) | Bcde =f2 gf | e2 d>c B2 G2 |"
     },
     {
       "label": "",

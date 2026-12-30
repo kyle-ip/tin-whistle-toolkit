@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3) d2 | B | AFD DFD | AFA dcB |"
+      "abc": "d3) d2 B | AFD DFD | AFA dcB | AFD DF(D |"
     },
     {
       "label": "",
-      "abc": "AFD DF(D | E)FG (Bc)d | AFD DFD | AFA (d2A) |"
+      "abc": "E)FG (Bc)d | AFD DFD | AFA (d2A) | (B/c/d)(B c)e(d |"
     },
     {
       "label": "B",
-      "abc": "(B/c/d)(B c)e(d | d3) d2 | g | afd dc(d |"
+      "abc": "d3) d2 g | afd dc(d | B)cd (AF)D | afd dc(d |"
     },
     {
       "label": "",
-      "abc": "B)cd (AF)D | afd dc(d | B)cd e2f | afd dcd |"
+      "abc": "B)cd e2f | afd dcd | (Be)(d c)BA | Bgf ec(A |"
     },
     {
       "label": "",
-      "abc": "(Be)(d c)BA | Bgf ec(A | d3) d2 | g |"
+      "abc": "d3) d2 g | afd dc(d | B)cd (AF)D | afd dc(d |"
     },
     {
       "label": "",
-      "abc": "afd dc(d | B)cd (AF)D | afd dc(d | B)cd e2f |"
+      "abc": "B)cd e2f | afd dcd | (Be)(d c)BA | Bgf ec(A |"
     },
     {
       "label": "",
-      "abc": "afd dcd | (Be)(d c)BA | Bgf ec(A | d3) d2 |"
+      "abc": "d3) d2 g |"
     }
   ]
 };

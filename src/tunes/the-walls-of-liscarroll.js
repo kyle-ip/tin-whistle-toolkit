@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D>ED D2 | A | d>cA A>GE | G>EE D2E |"
+      "abc": "D>ED D2 A | d>cA A>GE | G>EE D2E | G>EE c>EE |"
     },
     {
       "label": "",
-      "abc": "G>EE c>EE | GAB =c2e | d>cA A>GE | G>EE D2E |"
+      "abc": "GAB =c2e | d>cA A>GE | G>EE D2E | G>EE =c>EE |"
     },
     {
       "label": "B",
-      "abc": "G>EE =c>EE | D>ED D2 | A | d>cd ecA |"
+      "abc": "D>ED D2 A | d>cd ecA | d>cd ecA | =c>dc cBA |"
     },
     {
       "label": "",
-      "abc": "d>cd ecA | =c>dc cBA | G>AB =cGE | A>de fed |"
+      "abc": "G>AB =cGE | A>de fed | {f}e>dc dcA | G>EE =c>EE |"
     },
     {
       "label": "",
-      "abc": "{f}e>dc dcA | G>EE =c>EE | D>ED D2 | A |"
+      "abc": "D>ED D2 A | d>cd ecA | d>cd ecA | =c>dc cBA |"
     },
     {
       "label": "",
-      "abc": "d>cd ecA | d>cd ecA | =c>dc cBA | G>AB =cGE |"
+      "abc": "G>AB =cGE | A>de fed | {f}e>dc dcA | G>EE =c>EE |"
     },
     {
       "label": "",
-      "abc": "A>de fed | {f}e>dc dcA | G>EE =c>EE | D>ED D2 |"
+      "abc": "D>ED D2 |"
     }
   ]
 };

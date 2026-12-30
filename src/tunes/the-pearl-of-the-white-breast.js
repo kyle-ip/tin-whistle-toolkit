@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "F6 Hx | (cd/2e/2) | f>e (dc) f3 d | (cA)(GF) G2 (AB) |"
+      "abc": "F6 z2 | (cd/2e/2) | f>e (dc) f3 d | (cA)(GF) G2 (AB) |"
     },
     {
       "label": "B",
-      "abc": "c2 (AF) (BA) G>F | F6 Hx | (cB) | Acdf e3 c |"
+      "abc": "c2 (AF) (BA) G>F | F6 z2 | (cB) | Acdf e3 c |"
     },
     {
       "label": "",

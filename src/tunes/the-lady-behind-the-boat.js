@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "(3(cBA) Bc d2 | (3(ABc) | d2dc dfed | c2cB cedc |"
+      "abc": "(3(cBA) Bc d2 (3(ABc) | d2dc dfed | c2cB cedc | d2dc dfed |"
     },
     {
       "label": "",
-      "abc": "d2dc dfed | ecAc ((3B/c/B/A)(Bc) | dfaf gfed | Beef ecAc |"
+      "abc": "ecAc ((3B/c/B/A)(Bc) | dfaf gfed | Beef ecAc | defd cdec |"
     },
     {
       "label": "",
-      "abc": "defd cdec | BABc dfec |"
+      "abc": "BABc dfec |"
     }
   ]
 };

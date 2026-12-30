@@ -32,31 +32,31 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "(A/B/) | (c>de) (cA).f | d2 (c/A/) G2 F | F3- F z |"
+      "abc": "(A/B/) | (c>de) (cA).f | d2 (c/A/) G2 F | F3- F z c |"
     },
     {
       "label": "",
-      "abc": "c | f>ef def | gec d2 c | (A/B/) |"
+      "abc": "f>ef def | gec d2 c | (A/B/) | (c>de) (cA).f |"
     },
     {
       "label": "",
-      "abc": "(c>de) (cA).f | d2 (c/A/) G2 F | F3- F z | c |"
+      "abc": "d2 (c/A/) G2 F | F3- F z c | f>ef def | gec d2 c |"
     },
     {
       "label": "B",
-      "abc": "f>ef def | gec d2 c | c3- c z (3c/d/e/ | f>ef def |"
+      "abc": "c3- c z (3c/d/e/ | f>ef def | gec d2 e | f3- f2 (A/B/) |"
     },
     {
       "label": "",
-      "abc": "gec d2 e | f3- f2 (A/B/) | (c>de) (cA).f | d2 (c/A/) G2 F |"
+      "abc": "(c>de) (cA).f | d2 (c/A/) G2 F | F3 z2 | c3- c z (3c/d/e/ |"
     },
     {
       "label": "",
-      "abc": "F3 z2 | c3- c z (3c/d/e/ | f>ef def | gec d2 e |"
+      "abc": "f>ef def | gec d2 e | f3- f2 (A/B/) | (c>de) (cA).f |"
     },
     {
       "label": "",
-      "abc": "f3- f2 (A/B/) | (c>de) (cA).f | d2 (c/A/) G2 F | F3 z2 |"
+      "abc": "d2 (c/A/) G2 F | F3 z2 |"
     }
   ]
 };

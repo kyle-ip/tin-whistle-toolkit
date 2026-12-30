@@ -93,7 +93,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "D E F G A B c d | d8 |]"
+      "abc": "D E F G A B c d | d8 |"
     }
   ]
 };

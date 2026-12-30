@@ -40,27 +40,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | (G3/4A/4) | B3 ((3B/c/B/AG) | Add daA |"
+      "abc": "AGG G2 (G3/4A/4) | B3 ((3B/c/B/AG) | Add daA | B3 ((3B/c/B/AG) |"
     },
     {
       "label": "",
-      "abc": "B3 ((3B/c/B/AG) | FAA AFD | B3 ((3B/c/B/AG) | Add dcA |"
-    },
-    {
-      "label": "",
-      "abc": "DGG cAF | AGG G2 | D | DGG FDD |"
+      "abc": "FAA AFD | B3 ((3B/c/B/AG) | Add dcA | DGG cAF |"
     },
     {
       "label": "B",
-      "abc": "DGG FDD | DGG AGF | cAG AFD | cAG AFD |"
-    },
-    {
-      "label": "",
-      "abc": "DGG FDD | DGG FDD | DGG cAF | AGG G2 |"
-    },
-    {
-      "label": "",
-      "abc": "D | DGG FDD | DGG FDD | DGG AGF |"
+      "abc": "AGG G2 D | DGG FDD | DGG FDD | DGG AGF |"
     },
     {
       "label": "",
@@ -68,7 +56,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGG cAF | AGG G2 |"
+      "abc": "DGG cAF | AGG G2 D | DGG FDD | DGG FDD |"
+    },
+    {
+      "label": "",
+      "abc": "DGG AGF | cAG AFD | cAG AFD | DGG FDD |"
+    },
+    {
+      "label": "",
+      "abc": "DGG FDD | DGG cAF | AGG G2 D |"
     }
   ]
 };

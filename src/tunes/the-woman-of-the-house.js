@@ -52,7 +52,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "gaba gfed | efge dBAB | G2(BG) A2(GA)BcAc BGG2 |"
+      "abc": "gaba gfed | efge dBAB | G2(BG) A2(GA) | BcAc BGG2 |"
     }
   ]
 };

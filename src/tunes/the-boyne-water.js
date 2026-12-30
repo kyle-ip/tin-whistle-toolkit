@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A4 A2 | ^cd | e2a2 a2b2 | a^ge^c d2cd |"
+      "abc": "A4 A2 ^cd | e2a2 a2b2 | a^ge^c d2cd | e2a2 ^gabg |"
     },
     {
       "label": "",
-      "abc": "e2a2 ^gabg | a3^g e2f2 | =gfga g2fe | dcBA G2AB |"
+      "abc": "a3^g e2f2 | =gfga g2fe | dcBA G2AB | c2BA edcB |"
     },
     {
       "label": "",
-      "abc": "c2BA edcB | A4 A2 |"
+      "abc": "A4 A2 ^cd |"
     }
   ]
 };

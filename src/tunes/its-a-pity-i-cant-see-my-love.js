@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 B (3A2 G G2 | G/A/ | B2 B {B}(AGA) E2 F | G2 G (GB).d e2 e |"
+      "abc": "D2 B (3A2 G G2 G | G/A/ | B2 B {B}(AGA) E2 F | G2 G (GB).d e2 e |"
     },
     {
       "label": "B",
-      "abc": "d2 B ABG E2 G | D2 B (3A2 G G2 | (E/F/) | G2 G GBd e2 f |"
+      "abc": "d2 B ABG E2 G | D2 B (3A2 G G2 G | (E/F/) | G2 G GBd e2 f |"
     },
     {
       "label": "",

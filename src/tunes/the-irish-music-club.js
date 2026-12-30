@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdec d2 | (dB) | AFDE FEFG | A^GAB cBcA |"
+      "abc": "fdec d2 (dB) | AFDE FEFG | A^GAB cBcA | defd cAGF |"
     },
     {
       "label": "",
-      "abc": "defd cAGF | DG{A}GF GABG | AFDE FEFG | A^GAB cBcA |"
+      "abc": "DG{A}GF GABG | AFDE FEFG | A^GAB cBcA | defg abag |"
     },
     {
       "label": "B",
-      "abc": "defg abag | fdec d2 | A2 | defg abaf |"
+      "abc": "fdec d2 A2 | defg abaf | defg abaf | dg2f gagf |"
     },
     {
       "label": "",
-      "abc": "defg abaf | dg2f gagf | dggf g2 fg | agfe defd |"
+      "abc": "dggf g2 fg | agfe defd | cAGF GABc | defd cAGF |"
     },
     {
       "label": "",
-      "abc": "cAGF GABc | defd cAGF | Addc d2 | A2 |"
+      "abc": "Addc d2 A2 | defg abaf | defg abaf | dg2f gagf |"
     },
     {
       "label": "",
-      "abc": "defg abaf | defg abaf | dg2f gagf | dggf g2 fg |"
+      "abc": "dggf g2 fg | agfe defd | cAGF GABc | defd cAGF |"
     },
     {
       "label": "",
-      "abc": "agfe defd | cAGF GABc | defd cAGF | Addc d2 |"
+      "abc": "Addc d2 A2 |"
     }
   ]
 };

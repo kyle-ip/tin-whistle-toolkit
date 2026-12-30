@@ -40,47 +40,47 @@ export default {
     },
     {
       "label": "",
-      "abc": "e3e2 | d | (e/f/g)(e d)B(A | G)EF G2A |"
+      "abc": "e3e2 d | (e/f/g)(e d)B(A | G)EF G2A | BAB def |"
     },
     {
       "label": "",
-      "abc": "BAB def | (g2b) agf | (e/f/g)(e d)B(A | G)EF G2(A |"
+      "abc": "(g2b) agf | (e/f/g)(e d)B(A | G)EF G2(A | B)AB dcd |"
     },
     {
       "label": "",
-      "abc": "B)AB dcd | e3e2 | f | (g2e) (a2f) |"
+      "abc": "e3e2 f | (g2e) (a2f) | g2B (Bc)d | g2(e a)gf |"
     },
     {
       "label": "",
-      "abc": "g2B (Bc)d | g2(e a)gf | g(3g/a/g/ f/g/ (B2d) | (g2e) (a2f) |"
+      "abc": "g(3g/a/g/ f/g/ (B2d) | (g2e) (a2f) | g2(e f)ed | (BA)(B d)ef |"
     },
     {
       "label": "B",
-      "abc": "g2(e f)ed | (BA)(B d)ef | g2(b a)gf | (e/f/g)(e d)B(A |"
+      "abc": "g2(b a)gf | (e/f/g)(e d)B(A | G)EF G2A | (BA)(B d)ef |"
     },
     {
       "label": "",
-      "abc": "G)EF G2A | (BA)(B d)ef | g2(b a)gf | (e/f/g)(e d)BA |"
+      "abc": "g2(b a)gf | (e/f/g)(e d)BA | GEF G2A | (BA)(B d)c(d |"
     },
     {
       "label": "",
-      "abc": "GEF G2A | (BA)(B d)c(d | e3)e2 | f |"
+      "abc": "e3)e2 f | (g2e) (a2f) | g2B (Bc)d | g2(e a)gf |"
     },
     {
       "label": "",
-      "abc": "(g2e) (a2f) | g2B (Bc)d | g2(e a)gf | g(3g/a/g/ f/g/ (B2d) |"
+      "abc": "g(3g/a/g/ f/g/ (B2d) | (g2e) (a2f) | g2(e f)ed | (BA)(B d)ef |"
     },
     {
       "label": "",
-      "abc": "(g2e) (a2f) | g2(e f)ed | (BA)(B d)ef | g2(b a)gf |"
+      "abc": "g2(b a)gf | (e/f/g)(e d)B(A | G)EF G2A | (BA)(B d)ef |"
     },
     {
       "label": "",
-      "abc": "(e/f/g)(e d)B(A | G)EF G2A | (BA)(B d)ef | g2(b a)gf |"
+      "abc": "g2(b a)gf | (e/f/g)(e d)BA | GEF G2A | (BA)(B d)c(d |"
     },
     {
       "label": "",
-      "abc": "(e/f/g)(e d)BA | GEF G2A | (BA)(B d)c(d | e3)e2 |"
+      "abc": "e3)e2 f |"
     }
   ]
 };

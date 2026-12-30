@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "E2G>A G | (Bc) | d>Bd>e d<BAG | E>FG>A G2(Bc) |"
+      "abc": "E2G>A G2g>f | (Bc) | d>Bd>e d<BAG | E>FG>A G2(Bc) |"
     },
     {
       "label": "B",

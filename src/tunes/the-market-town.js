@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | E | E>FE ECE | E>FA A2f |"
+      "abc": "cAA A2 E | E>FE ECE | E>FA A2f | e>dc Bcd |"
     },
     {
       "label": "",
-      "abc": "e>dc Bcd | c>BA FGA | E>FE ECE | E>FG A2f |"
+      "abc": "c>BA FGA | E>FE ECE | E>FG A2f | edc BAB |"
     },
     {
       "label": "B",
-      "abc": "edc BAB | cAA A2 | (c/d/) | e>fe ece |"
+      "abc": "cAA A2 (c/d/) | e>fe ece | f2g a2f | e>dc Bcd |"
     },
     {
       "label": "",
-      "abc": "f2g a2f | e>dc Bcd | c>BA F2F | e>fe ece |"
+      "abc": "c>BA F2F | e>fe ece | f2g a2f | edc BAB |"
     },
     {
       "label": "",
-      "abc": "f2g a2f | edc BAB | cAA A2 | (c/d/) |"
+      "abc": "cAA A2 (c/d/) | e>fe ece | f2g a2f | e>dc Bcd |"
     },
     {
       "label": "",
-      "abc": "e>fe ece | f2g a2f | e>dc Bcd | c>BA F2F |"
+      "abc": "c>BA F2F | Ace def | cde fga | edc BAB |"
     },
     {
       "label": "",
-      "abc": "Ace def | cde fga | edc BAB | cAA A2 |"
+      "abc": "cAA A2 (c/d/) |"
     }
   ]
 };

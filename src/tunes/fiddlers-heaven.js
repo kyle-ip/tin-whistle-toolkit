@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EAA A2 | B/c/ | dAF FEF | ded dfe |"
+      "abc": "EAA A2 B/c/ | dAF FEF | ded dfe | dAF FEF |"
     },
     {
       "label": "",
-      "abc": "dAF FEF | AFE EFA | dAF FEF | ded def |"
+      "abc": "AFE EFA | dAF FEF | ded def | ecA BAF |"
     },
     {
       "label": "B",
-      "abc": "ecA BAF | EAA A2 | c/d/ | ecA AcA |"
+      "abc": "EAA A2 c/d/ | ecA AcA | ecA A2c/d/ | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "ecA A2c/d/ | ecA BAF | AFE E2c/d/ | ecA AcA |"
+      "abc": "AFE E2c/d/ | ecA AcA | ecA d2B | cAF EFA |"
     },
     {
       "label": "",
-      "abc": "ecA d2B | cAF EFA | BAA A2 | c/d/ |"
+      "abc": "BAA A2 c/d/ | ecA AcA | ecA A2c/d/ | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "ecA AcA | ecA A2c/d/ | ecA BAF | AFE E2c/d/ |"
+      "abc": "AFE E2c/d/ | ecA AcA | ecA d2B | cAF EFA |"
     },
     {
       "label": "",
-      "abc": "ecA AcA | ecA d2B | cAF EFA | BAA A2 |"
+      "abc": "BAA A2 c/d/ |"
     }
   ]
 };

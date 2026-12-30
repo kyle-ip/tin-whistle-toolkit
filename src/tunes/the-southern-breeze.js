@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 A A2 | d | cBA (cec) | B2 B B2 d |"
+      "abc": "A2 A A2 d | cBA (cec) | B2 B B2 d | cBA (FEF) |"
     },
     {
       "label": "",
-      "abc": "cBA (FEF) | A2 A A2 d | cBA (cec) | BEF GAB |"
+      "abc": "A2 A A2 d | cBA (cec) | BEF GAB | cBA (FEF) |"
     },
     {
       "label": "B",
-      "abc": "cBA (FEF) | A2 A A2 | e | a2 a (agf) |"
+      "abc": "A2 A A2 e | a2 a (agf) | e2 e e2 d | cBA (cec) |"
     },
     {
       "label": "",
-      "abc": "e2 e e2 d | cBA (cec) | B2 B B2 e | a2 a agf |"
+      "abc": "B2 B B2 e | a2 a agf | (ecf) (e2 .d) | cBA d2 B |"
     },
     {
       "label": "",
-      "abc": "(ecf) (e2 .d) | cBA d2 B | A2 A A2 | e |"
+      "abc": "A2 A A2 e | a2 a (agf) | e2 e e2 d | cBA (cec) |"
     },
     {
       "label": "",
-      "abc": "a2 a (agf) | e2 e e2 d | cBA (cec) | B2 B B2 e |"
+      "abc": "B2 B B2 e | a2 a agf | (ecf) (e2 .d) | cBA d2 B |"
     },
     {
       "label": "",
-      "abc": "a2 a agf | (ecf) (e2 .d) | cBA d2 B | A2 A A2 |"
+      "abc": "A2 A A2 e |"
     }
   ]
 };

@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | (d>e) | g3 (aba) | {a}g2 d2 (d>e) |"
+      "abc": "G4 (d>e) | g3 (aba) | {a}g2 d2 (d>e) | gd cB AG |"
     },
     {
       "label": "B",
-      "abc": "gd cB AG | {G}A4 (B>d) | g2 g>a ba | g2 d2 B>c |"
+      "abc": "{G}A4 (B>d) | g2 g>a ba | g2 d2 B>c | dg b2 {b}a>g |"
     },
     {
       "label": "",
-      "abc": "dg b2 {b}a>g | g4 f>g | gd cB AG | G2 D2 G>A |"
+      "abc": "g4 f>g | gd cB AG | G2 D2 G>A | B2 B2 {B}(A>G) |"
     },
     {
       "label": "",
-      "abc": "B2 B2 {B}(A>G) | G4 |"
+      "abc": "G4 (d>e) |"
     }
   ]
 };

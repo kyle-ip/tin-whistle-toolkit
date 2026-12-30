@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | D | G3 BGB | def gfe |"
+      "abc": "BGG G2 D | G3 BGB | def gfe | dBG GFG |"
     },
     {
       "label": "",
-      "abc": "dBG GFG | AFD DFA | G3 BGB | def gfe |"
+      "abc": "AFD DFA | G3 BGB | def gfe | dBG FGA |"
     },
     {
       "label": "B",
-      "abc": "dBG FGA | BGG G2 | A | Bee edB |"
+      "abc": "BGG G2 A | Bee edB | def g2 a | bag agf |"
     },
     {
       "label": "",
-      "abc": "def g2 a | bag agf | gfg edB | Bee edB |"
+      "abc": "gfg edB | Bee edB | def g2 a | bag agf |"
     },
     {
       "label": "",
-      "abc": "def g2 a | bag agf | gfg e3 | Bee edB |"
+      "abc": "gfg e3 | Bee edB | def g2 a | bag agf |"
     },
     {
       "label": "",
-      "abc": "def g2 a | bag agf | gfg edB | G3 BGB |"
+      "abc": "gfg edB | G3 BGB | def gfe | dBGF GA |"
     },
     {
       "label": "",
-      "abc": "def gfe | dBGF GA | BGG G2 |"
+      "abc": "BGG G2 A |"
     }
   ]
 };

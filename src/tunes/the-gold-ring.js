@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAG G2 | d | cAG GFG | cAG G2d |"
+      "abc": "cAG G2 d | cAG GFG | cAG G2d | cAG GFG |"
     },
     {
       "label": "",
-      "abc": "cAG GFG | cAGF2 d | cAG GFG | cAG (3A/B/A/ B/A/ G |"
+      "abc": "cAGF2 d | cAG GFG | cAG (3A/B/A/ B/A/ G | FGA ((3f/g/f/ed) |"
     },
     {
       "label": "",
-      "abc": "FGA ((3f/g/f/ed) | cAG G2 | d | cAd cAd |"
+      "abc": "cAG G2 d | cAd cAd | cAG G2d | cAd cAd |"
     },
     {
       "label": "",
-      "abc": "cAG G2d | cAd cAd | cAG F2d | cAd cAd |"
+      "abc": "cAG F2d | cAd cAd | cAG (3A/B/A/ B/A/G | FGA ((3f/g/f/ed) |"
     },
     {
       "label": "",
-      "abc": "cAG (3A/B/A/ B/A/G | FGA ((3f/g/f/ed) | cAGG2 | d |"
+      "abc": "cAGG2 d | cAd cAd | cAG G2d | cAd cAd |"
     },
     {
       "label": "",
-      "abc": "cAd cAd | cAG G2d | cAd cAd | cAG F2d |"
+      "abc": "cAG F2d | cAd cAd | cAG (3A/B/A/ B/A/G | FGA ((3f/g/f/ed) |"
     },
     {
       "label": "",
-      "abc": "cAd cAd | cAG (3A/B/A/ B/A/G | FGA ((3f/g/f/ed) | cAGG2 |"
-    },
-    {
-      "label": "",
-      "abc": "(3d/e/f/ | gag gdc | BGGG2 d/e/ | =fgf fc_B |"
+      "abc": "cAGG2 (3d/e/f/ | gag gdc | BGGG2 d/e/ | =fgf fc_B |"
     },
     {
       "label": "",
@@ -76,35 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAG G2 | (3d/e/f/ | gag gdc | BGGG2 d/e/ |"
+      "abc": "cAG G2 (3d/e/f/ | gag gdc | BGGG2 d/e/ | =fgf fc_B |"
     },
     {
       "label": "",
-      "abc": "=fgf fc_B | A=FF F2d | gag gdc | BGG G2d |"
+      "abc": "A=FF F2d | gag gdc | BGG G2d | =fgf fed |"
     },
     {
       "label": "",
-      "abc": "=fgf fed | cAG G2 | (3d/e/f/ | gdd fdd |"
+      "abc": "cAG G2 (3d/e/f/ | gdd fdd | gdd fdd | gdd fdd |"
     },
     {
       "label": "",
-      "abc": "gdd fdd | gdd fdd | cAG G2 (3d/e/f/ | gdd fdd |"
-    },
-    {
-      "label": "",
-      "abc": "gdd fdd | (f/g/a)g f2d | cAG G2 | (3d/e/f/ |"
+      "abc": "cAG G2 (3d/e/f/ | gdd fdd | gdd fdd | (f/g/a)g f2d |"
     },
     {
       "label": "B",
-      "abc": "gdd fdd | gdd fdd | gdd fdd | cAG G2 (3d/e/f/ |"
+      "abc": "cAG G2 (3d/e/f/ | gdd fdd | gdd fdd | gdd fdd |"
     },
     {
       "label": "",
-      "abc": "gdd fdd | gdd fdd | (f/g/a)g f2d | cAG G2 |"
+      "abc": "cAG G2 (3d/e/f/ | gdd fdd | gdd fdd | (f/g/a)g f2d |"
     },
     {
       "label": "",
-      "abc": "D | Gdd Gdd | cAG G2A | (3B/c/B/ c/B/G (3A/B/A/ B/A/G |"
+      "abc": "cAG G2 D | Gdd Gdd | cAG G2A | (3B/c/B/ c/B/G (3A/B/A/ B/A/G |"
     },
     {
       "label": "",
@@ -112,35 +104,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAG G2 | D | Gdd Gdd | cAG G2A |"
+      "abc": "cAG G2 D | Gdd Gdd | cAG G2A | (3B/c/B/ c/B/G (3A/B/A/ B/A/G |"
     },
     {
       "label": "",
-      "abc": "(3B/c/B/ c/B/G (3A/B/A/ B/A/G | cAG F2A | (3B/c/B/ c/B/G (3A/B/A/ B/A/G | (3B/c/B/ c/B/G (3A/B/A/ B/A/G |"
+      "abc": "cAG F2A | (3B/c/B/ c/B/G (3A/B/A/ B/A/G | (3B/c/B/ c/B/G (3A/B/A/ B/A/G | FGA ((3f/g/f/ed) |"
     },
     {
       "label": "",
-      "abc": "FGA ((3f/g/f/ed) | cAG G2 | (G/A/) | BGB AFA |"
+      "abc": "cAG G2 (G/A/) | BGB AFA | DED FED | Add fed |"
     },
     {
       "label": "",
-      "abc": "DED FED | Add fed | cAG FGA | BGB AFA |"
+      "abc": "cAG FGA | BGB AFA | DED FED | Add fed |"
     },
     {
       "label": "",
-      "abc": "DED FED | Add fed | cAGG2 | (G/A/) |"
+      "abc": "cAGG2 (G/A/) | BGB AFA | DED FED | Add fed |"
     },
     {
       "label": "",
-      "abc": "BGB AFA | DED FED | Add fed | cAG FGA |"
+      "abc": "cAG FGA | BGB AFA | DED FED | Add fed |"
     },
     {
       "label": "",
-      "abc": "BGB AFA | DED FED | Add fed | cAGG2 |"
-    },
-    {
-      "label": "",
-      "abc": "(G/A/) | BAB DED | AFA DED | Add fed |"
+      "abc": "cAGG2 (G/A/) | BAB DED | AFA DED | Add fed |"
     },
     {
       "label": "",
@@ -148,15 +136,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAGG2 | (G/A/) | BAB DED | AFA DED |"
+      "abc": "cAGG2 (G/A/) | BAB DED | AFA DED | Add fed |"
     },
     {
       "label": "",
-      "abc": "Add fed | cAG FGA | BAB DED | AFA DED |"
+      "abc": "cAG FGA | BAB DED | AFA DED | Add fed |"
     },
     {
       "label": "",
-      "abc": "Add fed | cAGG2 |"
+      "abc": "cAGG2 (G/A/) |"
     }
   ]
 };

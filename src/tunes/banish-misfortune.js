@@ -32,7 +32,7 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "A/ G/ | F2 D D E D | D E F G F G | A3 c A G |"
+      "abc": "A/ G/ A B c A G | F2 D D E D | D E F G F G | A3 c A G |"
     },
     {
       "label": "",
@@ -40,47 +40,43 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3 d2 | A/ G/ | F2 D D E D | D E F G F G |"
-    },
-    {
-      "label": "",
-      "abc": "A3 c A G | A B c d/ c/ A G | F2 D D E D | D E F G F G |"
+      "abc": "d3 d2 A/ G/ | F2 D D E D | D E F G F G | A3 c A G |"
     },
     {
       "label": "B",
-      "abc": "A d A c d e | d3 d2 | d/ e/ | f d d d c d |"
+      "abc": "A B c d/ c/ A G | F2 D D E D | D E F G F G | A d A c d e |"
     },
     {
       "label": "",
-      "abc": "d f a a g f | e2 c/ c/ c B c | e/ d/ e f g f e | d f a a g f |"
+      "abc": "d3 d2 d/ e/ | f d d d c d | d f a a g f | e2 c/ c/ c B c |"
     },
     {
       "label": "",
-      "abc": "g/ f/ e d c d e | d3 d2 | f2 d/ d/ d c d | d/ e/ |"
+      "abc": "e/ d/ e f g f e | d f a a g f | g/ f/ e d c d e | d3 d2 d/ e/ |"
     },
     {
       "label": "",
-      "abc": "f d d d c d | d f a a g f | e2 c/ c/ c B c | e/ d/ e f g f e |"
+      "abc": "f2 d/ d/ d c d | d/ e/ | f d d d c d | d f a a g f |"
     },
     {
       "label": "C",
-      "abc": "d f a a g f | g/ f/ e d c d e | d3 d2 | f g a g a b |"
+      "abc": "e2 c/ c/ c B c | e/ d/ e f g f e | d f a a g f | g/ f/ e d c d e |"
     },
     {
       "label": "",
-      "abc": "a f d e c A | f e d c d e | d3 d2 | d/ e/ |"
+      "abc": "d3 d2 d/ e/ | f g a g a b | a f d e c A | f e d c d e |"
     },
     {
       "label": "",
-      "abc": "f/ e/ d f e/ d/ c e | d/ c/ A B c A G | F2 D D E D | D E F G F G |"
-    },
-    {
-      "label": "",
-      "abc": "A/ G/ A B c A G | A d B c d e | f e d c d e | d3 d2 |"
+      "abc": "d3 d2 d/ e/ | f/ e/ d f e/ d/ c e | d/ c/ A B c A G | F2 D D E D |"
     },
     {
       "label": "D",
-      "abc": "a f d e c A | f e d c d e | d3 d2 | d/ e/ |"
+      "abc": "D E F G F G | A/ G/ A B c A G | A d B c d e | f e d c d e |"
+    },
+    {
+      "label": "",
+      "abc": "d3 d2 d/ e/ | a f d e c A | f e d c d e | d3 d2 d/ e/ |"
     },
     {
       "label": "",
@@ -88,7 +84,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A/ G/ A B c A G | A d B c d e | f e d c d e | d3 d2 |"
+      "abc": "A/ G/ A B c A G | A d B c d e | f e d c d e | d3 d2 d/ e/ |"
     }
   ]
 };

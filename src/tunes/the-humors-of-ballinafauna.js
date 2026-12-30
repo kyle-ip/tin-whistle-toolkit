@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | G | E2A A2B | c2A BGE |"
+      "abc": "A3 A2 G | E2A A2B | c2A BGE | GAG EDE |"
     },
     {
       "label": "",
-      "abc": "GAG EDE | GAG GED | E^FG A2B | c2A Bcd |"
+      "abc": "GAG GED | E^FG A2B | c2A Bcd | ege dBG |"
     },
     {
       "label": "B",
-      "abc": "ege dBG | A3 A2 | g | a2e a2e |"
+      "abc": "A3 A2 g | a2e a2e | abc' bab | =g2e g2e |"
     },
     {
       "label": "",
-      "abc": "abc' bab | =g2e g2e | edc BAG | a2e a2e |"
+      "abc": "edc BAG | a2e a2e | abc' bab | gfe dBG |"
     },
     {
       "label": "",
-      "abc": "abc' bab | gfe dBG | A3 A2 | g |"
+      "abc": "A3 A2 g | a2e a2e | abc' bab | =g2e g2e |"
     },
     {
       "label": "",
-      "abc": "a2e a2e | abc' bab | =g2e g2e | edc BAG |"
+      "abc": "edc BAG | a2e a2e | abc' bab | gfe dBG |"
     },
     {
       "label": "",
-      "abc": "a2e a2e | abc' bab | gfe dBG | A3 A2 |"
+      "abc": "A3 A2 g |"
     }
   ]
 };

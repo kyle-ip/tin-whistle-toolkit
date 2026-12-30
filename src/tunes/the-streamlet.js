@@ -36,15 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "d4 z2 | ef | (gf)(e>d) (dc)(BA) | d2 f>g Ha2 F>G |"
+      "abc": "d4 z2 ef | (gf)(e>d) (dc)(BA) | d2 f>g Ha2 F>G | (Ad)Be (ge)dc |"
     },
     {
       "label": "B",
-      "abc": "(Ad)Be (ge)dc | d4 z2 | ef | (gf)(e>d) (dc)(BA) |"
+      "abc": "d4 z2 ef | (gf)(e>d) (dc)(BA) | d2 f>g Ha2 F>G | (Ad)Be (ge)dc |"
     },
     {
       "label": "",
-      "abc": "d2 f>g Ha2 F>G | (Ad)Be (ge)dc | d4 z2 |"
+      "abc": "d4 z2 ef |"
     }
   ]
 };

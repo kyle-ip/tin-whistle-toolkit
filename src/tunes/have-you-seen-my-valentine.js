@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "g4 ag | f4 b2 | e>d B2 ^de | {g}f2 He2 |"
+      "abc": "g4 ag | f4 b2 | e>d B2 ^de | {g}f2 He2 (fe) |"
     },
     {
       "label": "B",
-      "abc": "(fe) | d2 B2 ^c2 | d4 gf | e2 (dcBA) |"
+      "abc": "d2 B2 ^c2 | d4 gf | e2 (dcBA) | (B2 G2) (E>F) |"
     },
     {
       "label": "",
-      "abc": "(B2 G2) (E>F) | G2 G2 (BG) | F2 F2 (AF) | E2 E2 (^DE) |"
-    },
-    {
-      "label": "",
-      "abc": "{G}F2 HE2 |"
+      "abc": "G2 G2 (BG) | F2 F2 (AF) | E2 E2 (^DE) | {G}F2 HE2 |"
     }
   ]
 };

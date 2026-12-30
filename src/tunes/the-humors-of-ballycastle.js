@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABA A2 | E | {B}AGA cBA | faf ecA |"
+      "abc": "ABA A2 E | {B}AGA cBA | faf ecA | {B}AGA cBc |"
     },
     {
       "label": "",
-      "abc": "{B}AGA cBc | FGA BGE | {B}AGA cBA | faf ecA |"
+      "abc": "FGA BGE | {B}AGA cBA | faf ecA | BdB cec |"
     },
     {
       "label": "B",
-      "abc": "BdB cec | ABA A2 | g | agf efg |"
+      "abc": "ABA A2 g | agf efg | aba gfe | (c/e/) z f (f2e) |"
     },
     {
       "label": "",
-      "abc": "aba gfe | (c/e/) z f (f2e) | (c/e/) z f (f2g) | agf edc |"
+      "abc": "(c/e/) z f (f2g) | agf edc | faf ecA | BdB cec |"
     },
     {
       "label": "",
-      "abc": "faf ecA | BdB cec | ABA A2 | g |"
+      "abc": "ABA A2 g | agf efg | aba gfe | (c/e/) z f (f2e) |"
     },
     {
       "label": "",
-      "abc": "agf efg | aba gfe | (c/e/) z f (f2e) | (c/e/) z f (f2g) |"
+      "abc": "(c/e/) z f (f2g) | agf edc | faf ecA | BdB cec |"
     },
     {
       "label": "",
-      "abc": "agf edc | faf ecA | BdB cec | ABA A2 |"
+      "abc": "ABA A2 g |"
     }
   ]
 };

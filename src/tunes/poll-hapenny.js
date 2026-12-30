@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2AAA2 | de | f2fd e2ed | cdef g3b |"
+      "abc": "A2AAA2 de | f2fd e2ed | cdef g3b | aged cAdc |"
     },
     {
       "label": "B",
-      "abc": "aged cAdc | A2AA A2(3(def) | gfga gfef | gfga g2ed |"
+      "abc": "A2AA A2(3(def) | gfga gfef | gfga g2ed | eaab aged |"
     },
     {
       "label": "",
-      "abc": "eaab aged | eaab a2ag | f2fd e2ed | cdef g3b |"
+      "abc": "eaab a2ag | f2fd e2ed | cdef g3b | aged cAdc |"
     },
     {
       "label": "",
-      "abc": "aged cAdc | A2AAA2 |"
+      "abc": "A2AAA2 de |"
     }
   ]
 };

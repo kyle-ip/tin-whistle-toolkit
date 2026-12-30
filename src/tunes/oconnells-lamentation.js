@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | e/2-^f/2 | (g^f/2a/2f/2) (g>bag) | (f/2e/2d/2e/2f/2d/2) e2 A |"
+      "abc": "G3 G2 e/2-^f/2 | (g^f/2a/2f/2) (g>bag) | (f/2e/2d/2e/2f/2d/2) e2 A | (c/2B/2c/2d/2e/2^f/2) g>(ec/2A/2) |"
     },
     {
       "label": "B",
-      "abc": "(c/2B/2c/2d/2e/2^f/2) g>(ec/2A/2) | GEc/2-A/2 GEG | .A(A/2B/2c/2A/2) .B(B/2c/2d/2B/2) | .c(c/2d/2e/2^f/2) gea |"
+      "abc": "GEc/2-A/2 GEG | .A(A/2B/2c/2A/2) .B(B/2c/2d/2B/2) | .c(c/2d/2e/2^f/2) gea | gec dcA |"
     },
     {
       "label": "",
-      "abc": "gec dcA | A3 A2 | A/2-B/2 | cE^F G2 A/2-B/2 |"
+      "abc": "A3 A2 A/2-B/2 | cE^F G2 A/2-B/2 | (c/2A/2c/2d/2e/2^f/2) gea | (g/2f/2e/2g/2f/2e/2) (d/2f/2e/2d/2c/2B/2) |"
     },
     {
       "label": "",
-      "abc": "(c/2A/2c/2d/2e/2^f/2) gea | (g/2f/2e/2g/2f/2e/2) (d/2f/2e/2d/2c/2B/2) | cE^F G2 A/2-B/2 | cD^F G2 A/2-B/2 |"
+      "abc": "cE^F G2 A/2-B/2 | cD^F G2 A/2-B/2 | (c/2B/2c/2d/2e/2^f/2) gea | gec dcA |"
     },
     {
       "label": "",
-      "abc": "(c/2B/2c/2d/2e/2^f/2) gea | gec dcA | A3 A2 |"
+      "abc": "A3 A2 A/2-B/2 |"
     }
   ]
 };

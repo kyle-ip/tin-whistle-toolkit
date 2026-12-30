@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "EGG>A G2 | (~BA) | G>A Bc d2de | d>B AG g2ef |"
+      "abc": "EGG>A G2 (~BA) | G>A Bc d2de | d>B AG g2ef | gf e/2f/2g/2a/2 gfed |"
     },
     {
       "label": "",
-      "abc": "gf e/2f/2g/2a/2 gfed | Bdef g2((3def) | gfed B2((3gfe) | dBAG A2Bd |"
+      "abc": "Bdef g2((3def) | gfed B2((3gfe) | dBAG A2Bd | (ef/2g/2) dB ({d}c)BAG |"
     },
     {
       "label": "",
-      "abc": "(ef/2g/2) dB ({d}c)BAG | EGG>A G2 |"
+      "abc": "EGG>A G2 (~BA) |"
     }
   ]
 };

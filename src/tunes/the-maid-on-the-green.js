@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | d | gfg e2d | Bee dBA |"
+      "abc": "BGG G2 d | gfg e2d | Bee dBA | BGG dGG |"
     },
     {
       "label": "",
-      "abc": "BGG dGG | BAA ABd | gfg (3e/f/e/ f/e/d | Bee dBA |"
+      "abc": "BAA ABd | gfg (3e/f/e/ f/e/d | Bee dBA | BGG dBA |"
     },
     {
       "label": "B",
-      "abc": "BGG dBA | BGG G2 | d | gfg afd |"
+      "abc": "BGG G2 d | gfg afd | gfg a2f | ({a}g)fg eag |"
     },
     {
       "label": "",
-      "abc": "gfg a2f | ({a}g)fg eag | fdd d2g | bgb afa |"
+      "abc": "fdd d2g | bgb afa | gfg (3e/f/e/ f/e/d | Bee dBA |"
     },
     {
       "label": "",
-      "abc": "gfg (3e/f/e/ f/e/d | Bee dBA | BGG G2 | d |"
+      "abc": "BGG G2 d | gfg afd | gfg a2f | ({a}g)fg eag |"
     },
     {
       "label": "",
-      "abc": "gfg afd | gfg a2f | ({a}g)fg eag | fdd d2g |"
+      "abc": "fdd d2g | bgb afa | gfg (3e/f/e/ f/e/d | Bee dBA |"
     },
     {
       "label": "",
-      "abc": "bgb afa | gfg (3e/f/e/ f/e/d | Bee dBA | BGG G2 |"
+      "abc": "BGG G2 |"
     }
   ]
 };

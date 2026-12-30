@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 | d/2-c/2 | B>B (A{BA}G) | A-<d c>A |"
+      "abc": "G3 d/2-c/2 | B>B (A{BA}G) | A-<d c>A | G>G A-<B |"
     },
     {
       "label": "",
-      "abc": "G>G A-<B | c>-A (F3/2G/4A/4) | (.B>.B) (A{BA}G) | A-<d (3(cAG) |"
+      "abc": "c>-A (F3/2G/4A/4) | (.B>.B) (A{BA}G) | A-<d (3(cAG) | (.A>.A) (.G>.G) |"
     },
     {
       "label": "B",
-      "abc": "(.A>.A) (.G>.G) | G3 | D | G>-A B-<c |"
+      "abc": "G3 D | G>-A B-<c | d>-=e f-<d | g>-f e-<c |"
     },
     {
       "label": "",
-      "abc": "d>-=e f-<d | g>-f e-<c | d>-B G>>D | G>-A B-<c |"
+      "abc": "d>-B G>>D | G>-A B-<c | d>-=e f-<d | g>-f e-<c |"
     },
     {
       "label": "",
-      "abc": "d>-=e f-<d | g>-f e-<c | d2 (3(d=e^f) | g.-f =e-<g |"
+      "abc": "d2 (3(d=e^f) | g.-f =e-<g | f>-e d-<c | B>-G A>-B |"
     },
     {
       "label": "",
-      "abc": "f>-e d-<c | B>-G A>-B | c>-A (F3/2G/4A/4) | (.B>.B) (A{BA}G) |"
+      "abc": "c>-A (F3/2G/4A/4) | (.B>.B) (A{BA}G) | A-<d (3(cAG) | (.A>.A) (.G>.G) |"
     },
     {
       "label": "",
-      "abc": "A-<d (3(cAG) | (.A>.A) (.G>.G) | G3 |"
+      "abc": "G3 D |"
     }
   ]
 };

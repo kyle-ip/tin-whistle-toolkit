@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | G | EAA A^GA | {d}cBA c2d |"
+      "abc": "cAA A2 G | EAA A^GA | {d}cBA c2d | efe e^fg |"
     },
     {
       "label": "",
-      "abc": "efe e^fg | dBG G^FG | EAA A^GA | {d}cBA c2e |"
+      "abc": "dBG G^FG | EAA A^GA | {d}cBA c2e | efe dcB |"
     },
     {
       "label": "B",
-      "abc": "efe dcB | cAA A2 | (3e/^f/g/ | aee aee |"
+      "abc": "cAA A2 (3e/^f/g/ | aee aee | aed {d}cBA | BAB gfe |"
     },
     {
       "label": "",
-      "abc": "aed {d}cBA | BAB gfe | dBG G^FG | eaa a^ga |"
+      "abc": "dBG G^FG | eaa a^ga | egg g^fg | efe dcB |"
     },
     {
       "label": "",
-      "abc": "egg g^fg | efe dcB | cAA A2 | (3e/^f/g/ |"
+      "abc": "cAA A2 (3e/^f/g/ | aee aee | aed {d}cBA | BAB gfe |"
     },
     {
       "label": "",
-      "abc": "aee aee | aed {d}cBA | BAB gfe | dBG G^FG |"
+      "abc": "dBG G^FG | eaa a^ga | egg g^fg | efe dcB |"
     },
     {
       "label": "",
-      "abc": "eaa a^ga | egg g^fg | efe dcB | cAA A2 |"
+      "abc": "cAA A2 (3e/^f/g/ |"
     }
   ]
 };

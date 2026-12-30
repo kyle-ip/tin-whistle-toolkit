@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "({c}B2)A A2 | A | AGE G2A | G2E E2D |"
+      "abc": "({c}B2)A A2 A | AGE G2A | G2E E2D | EAA c2d |"
     },
     {
       "label": "",
-      "abc": "EAA c2d | e2d de^f | g3 g^fe | dcB c2d |"
+      "abc": "e2d de^f | g3 g^fe | dcB c2d | edc BAG |"
     },
     {
       "label": "B",
-      "abc": "edc BAG | ({c}B2)A A2 | z | a2a- a^ga |"
+      "abc": "({c}B2)A A2 z | a2a- a^ga | a2e e2^f | g2a g2e |"
     },
     {
       "label": "",
-      "abc": "a2e e2^f | g2a g2e | dBG GBd | g2g e2e |"
+      "abc": "dBG GBd | g2g e2e | dcB c2d | edc BAG |"
     },
     {
       "label": "",
-      "abc": "dcB c2d | edc BAG | ({c}B2)A A2 | z |"
+      "abc": "({c}B2)A A2 z | a2a- a^ga | a2e e2^f | g2a g2e |"
     },
     {
       "label": "",
-      "abc": "a2a- a^ga | a2e e2^f | g2a g2e | dBG GBd |"
+      "abc": "dBG GBd | g2g e2e | dcB c2d | edc BAG |"
     },
     {
       "label": "",
-      "abc": "g2g e2e | dcB c2d | edc BAG | ({c}B2)A A2 |"
+      "abc": "({c}B2)A A2 z |"
     }
   ]
 };

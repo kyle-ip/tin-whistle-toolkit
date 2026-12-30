@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAF G2 | (dc) | BG({A}G)B AFDE | FEFG Adgd |"
+      "abc": "BGAF G2 (dc) | BG({A}G)B AFDE | FEFG Adgd | BG({A}G)B AGFA |"
     },
     {
       "label": "",
-      "abc": "BG({A}G)B AGFA | (3(Bcd) cA G2dc | BG({A}G)B AFDE | FEFG (3(ABc) de |"
+      "abc": "(3(Bcd) cA G2dc | BG({A}G)B AFDE | FEFG (3(ABc) de | g/4f/e/4ffd ecAc |"
     },
     {
       "label": "B",
-      "abc": "g/4f/e/4ffd ecAc | BGAF G2 | (Bc) | dgga bgaf |"
+      "abc": "BGAF G2 (Bc) | dgga bgaf | dcde fdcA | dgga bgag |"
     },
     {
       "label": "",
-      "abc": "dcde fdcA | dgga bgag | fdcA G2(Bc) | dgga bgaf |"
+      "abc": "fdcA G2(Bc) | dgga bgaf | dcde fefg | abag fgag |"
     },
     {
       "label": "",
-      "abc": "dcde fefg | abag fgag | fdcA G2 | (Bc) |"
+      "abc": "fdcA G2 (Bc) | dgga bgaf | dcde fdcA | dgga bgag |"
     },
     {
       "label": "",
-      "abc": "dgga bgaf | dcde fdcA | dgga bgag | fdcA G2(Bc) |"
+      "abc": "fdcA G2(Bc) | dgga bgaf | dcde fefg | abag fgag |"
     },
     {
       "label": "",
-      "abc": "dgga bgaf | dcde fefg | abag fgag | fdcA G2 |"
+      "abc": "fdcA G2(Bc) |"
     }
   ]
 };

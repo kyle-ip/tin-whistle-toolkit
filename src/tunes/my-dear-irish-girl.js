@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "AGEE E3 | D | GAG GAG | BAG Bcd |"
+      "abc": "AGEE E3 | [M:6/8] D | GAG GAG | BAG Bcd |"
     },
     {
       "label": "",
-      "abc": "GAG GFG | FAG FED | GAG G2 G | BAG Bcd |"
+      "abc": "FAG FED | GAG G2 G | BAG Bcd | efg edB |"
     },
     {
       "label": "",
-      "abc": "efg edB | AGF G2 |"
+      "abc": "AGF G2 |"
     }
   ]
 };

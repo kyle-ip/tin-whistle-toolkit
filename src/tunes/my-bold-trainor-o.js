@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "D3 Hx | DEF | (G2 A) (~c2 B) | (A F2) (~E2 D) |"
+      "abc": "D3 z3 | DEF | (G2 A) (~c2 B) | (A F2) (~E2 D) |"
     },
     {
       "label": "",
@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "E3 D2 D | D3 Hx | FGA | B2 B (~c2 B) |"
+      "abc": "E3 D2 D | D3 z3 | FGA | B2 B (~c2 B) |"
     },
     {
       "label": "",
@@ -56,15 +56,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "(A F2) (D2 E) | D3 D2 E | D3 | FGA |"
+      "abc": "(A F2) (D2 E) | D3 D2 E | D3 FGA | B2 B (~c2 B) |"
     },
     {
       "label": "",
-      "abc": "B2 B (~c2 B) | (B A2) A2 F | ABc d2 e | d3- d2 A |"
+      "abc": "(B A2) A2 F | ABc d2 e | d3- d2 A | (B2 A) (~d2 B) |"
     },
     {
       "label": "",
-      "abc": "(B2 A) (~d2 B) | (A F2) (D2 E) | D3 D2 E | D3 |"
+      "abc": "(A F2) (D2 E) | D3 D2 E | D3 D2 E |"
     }
   ]
 };

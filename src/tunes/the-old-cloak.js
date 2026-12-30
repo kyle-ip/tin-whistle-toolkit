@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(^F>A) G2 z | A | (.B>.c) (.B3 .d) | (c>B) (.A2 z.A) |"
+      "abc": "(^F>A) G2 z A | (.B>.c) (.B3 .d) | (c>B) (.A2 z.A) | (G>A) (.G2 z.A) |"
     },
     {
       "label": "",
-      "abc": "(G>A) (.G2 z.A) | (^F=E) (.D2 z.A) | (B>c) (.B3 .d) | (c>B) ({B}A2 z{d}c) |"
+      "abc": "(^F=E) (.D2 z.A) | (B>c) (.B3 .d) | (c>B) ({B}A2 z{d}c) | (B>A) (.G3 .G) |"
     },
     {
       "label": "B",
-      "abc": "(B>A) (.G3 .G) | (^F>A) G2 z | A | (B>=F) (.F2 z.E) |"
+      "abc": "(^F>A) G2 z A | (B>=F) (.F2 z.E) | (D>F) (.F2 z.F) | (D>G) (.G3 .A) |"
     },
     {
       "label": "",
-      "abc": "(D>F) (.F2 z.F) | (D>G) (.G3 .A) | (B>c) ({c}.d2 z.c) | (.B>.B) (.B3 .B) |"
+      "abc": "(B>c) ({c}.d2 z.c) | (.B>.B) (.B3 .B) | cd {g}f2 zd | d^f g2 dc |"
     },
     {
       "label": "",
-      "abc": "cd {g}f2 zd | d^f g2 dc | (BA) G2 z | A |"
+      "abc": "(BA) G2 z A | (B>=F) (.F2 z.E) | (D>F) (.F2 z.F) | (D>G) (.G3 .A) |"
     },
     {
       "label": "",
-      "abc": "(B>=F) (.F2 z.E) | (D>F) (.F2 z.F) | (D>G) (.G3 .A) | (B>c) ({c}.d2 z.c) |"
+      "abc": "(B>c) ({c}.d2 z.c) | (.B>.B) (.B3 .B) | cd {g}f2 zd | d^f g2 dc |"
     },
     {
       "label": "",
-      "abc": "(.B>.B) (.B3 .B) | cd {g}f2 zd | d^f g2 dc | (BA) G2 z |"
+      "abc": "(BA) G2 z |"
     }
   ]
 };

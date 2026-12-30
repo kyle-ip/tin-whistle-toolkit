@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 | (d/c/) | B2B BAB | GBd gdB |"
+      "abc": "fdd d2 (d/c/) | B2B BAB | GBd gdB | A2A AGA |"
     },
     {
       "label": "",
-      "abc": "A2A AGA | Bee dBA | B2B BAB | GBd gfg |"
+      "abc": "Bee dBA | B2B BAB | GBd gfg | efg (f<a)g |"
     },
     {
       "label": "B",
-      "abc": "efg (f<a)g | fdd d2 | (e/f/) | gag fgf |"
+      "abc": "fdd d2 (e/f/) | gag fgf | ede fdB | ABA AGA |"
     },
     {
       "label": "",
-      "abc": "ede fdB | ABA AGA | Bee dBA | gag fgf |"
+      "abc": "Bee dBA | gag fgf | ede fdB | def (e<a)g |"
     },
     {
       "label": "",
-      "abc": "ede fdB | def (e<a)g | fdd d2 | (e/f/) |"
+      "abc": "fdd d2 (e/f/) | gag fgf | ede fdB | ABA AGA |"
     },
     {
       "label": "",
-      "abc": "gag fgf | ede fdB | ABA AGA | Bee dBA |"
+      "abc": "Bee dBA | gag fgf | ede fdB | def (e<a)g |"
     },
     {
       "label": "",
-      "abc": "gag fgf | ede fdB | def (e<a)g | fdd d2 |"
+      "abc": "fdd d2 (e/f/) |"
     }
   ]
 };

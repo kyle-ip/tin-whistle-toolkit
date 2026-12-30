@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | E | (A<c)A BAF | d3 d2 z |"
+      "abc": "A3 A2 E | (A<c)A BAF | d3 d2 z | (A/B/c).A BAF |"
     },
     {
       "label": "",
-      "abc": "(A/B/c).A BAF | B3 B2 z | (A<c)A BAF | ded dfa |"
+      "abc": "B3 B2 z | (A<c)A BAF | ded dfa | ecA (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "ecA (3B/c/B/AF | A3 A2 | (c/d/) | ecA ecA |"
+      "abc": "A3 A2 (c/d/) | ecA ecA | d3 dfa | ecA ecA |"
     },
     {
       "label": "",
-      "abc": "d3 dfa | ecA ecA | B3 B2 z | AcA BAF |"
+      "abc": "B3 B2 z | AcA BAF | DFA dfa | ecA (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "DFA dfa | ecA (3B/c/B/AF | A3 A2 | (c/d/) |"
+      "abc": "A3 A2 (c/d/) | ecA ecA | d3 dfa | ecA ecA |"
     },
     {
       "label": "",
-      "abc": "ecA ecA | d3 dfa | ecA ecA | B3 B2 z |"
-    },
-    {
-      "label": "",
-      "abc": "AcA BAF | DFA dfa | ecA (3B/c/B/AF | A3 A2 |"
+      "abc": "B3 B2 z | AcA BAF | DFA dfa | ecA (3B/c/B/AF |"
     },
     {
       "label": "B",
-      "abc": "d | cAA BFF | AEE fda | ecA BAF |"
+      "abc": "A3 A2 d | cAA BFF | AEE fda | ecA BAF |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | d | cAA BFF | AEE fda |"
+      "abc": "A3 A2 d | cAA BFF | AEE fda | ecA BAF |"
     },
     {
       "label": "",
-      "abc": "ecA BAF | B2 z B2d | .c(A/B/c/A/) .B(G/A/B/G/) | .A(E/F/G/E/) dfa |"
+      "abc": "B2 z B2d | .c(A/B/c/A/) .B(G/A/B/G/) | .A(E/F/G/E/) dfa | ecA <BAF |"
     },
     {
       "label": "",
-      "abc": "ecA <BAF | A3 A2 | e | aga (f/e/d/c/B/A/) |"
+      "abc": "A3 A2 e | aga (f/e/d/c/B/A/) | ddd d2f | aga (f/e/d/c/B/A/) |"
     },
     {
       "label": "",
-      "abc": "ddd d2f | aga (f/e/d/c/B/A/) | BBB B2 (f/g/) | aga (f/e/d/c/B/A/) |"
+      "abc": "BBB B2 (f/g/) | aga (f/e/d/c/B/A/) | DFA dfa | ecA (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "DFA dfa | ecA (3B/c/B/AF | A3 A2 | e |"
+      "abc": "A3 A2 e | aga (f/e/d/c/B/A/) | ddd d2f | aga (f/e/d/c/B/A/) |"
     },
     {
       "label": "",
-      "abc": "aga (f/e/d/c/B/A/) | ddd d2f | aga (f/e/d/c/B/A/) | BBB B2 (f/g/) |"
+      "abc": "BBB B2 (f/g/) | aga (f/e/d/c/B/A/) | DFA dfa | ecA (3B/c/B/AF |"
     },
     {
       "label": "",
-      "abc": "aga (f/e/d/c/B/A/) | DFA dfa | ecA (3B/c/B/AF | A3 A2 |"
+      "abc": "A3 A2 e |"
     }
   ]
 };

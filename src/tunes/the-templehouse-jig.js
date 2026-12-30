@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE G2 A | B2 F G2 A | BcB AGF | BGE E2 |"
+      "abc": "EFE G2 A | B2 F G2 A | BcB AGF | BGE E2 f |"
     },
     {
       "label": "",
@@ -44,31 +44,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE G2 A | B2 F G2 A | BcB AGF | BGE E2 |"
-    },
-    {
-      "label": "",
-      "abc": "f | (g2 f) (e2 f) | (g2 f) (e2 g) | faf d2 f |"
+      "abc": "EFE G2 A | B2 F G2 A | BcB AGF | BGE E2 f |"
     },
     {
       "label": "B",
-      "abc": "faf d2 f | 1 g2 f e2 f | g2 f e2 d | BcB AGF |"
+      "abc": "(g2 f) (e2 f) | (g2 f) (e2 g) | faf d2 f | faf d2 f |"
     },
     {
       "label": "",
-      "abc": "BGE E2 | f | (g2 f) (e2 f) | (g2 f) (e2 g) |"
+      "abc": "1 g2 f e2 f | g2 f e2 d | BcB AGF | BGE E2 f |"
     },
     {
       "label": "",
-      "abc": "faf d2 f | faf d2 f | 1 g2 f e2 f | g2 f e2 d |"
+      "abc": "(g2 f) (e2 f) | (g2 f) (e2 g) | faf d2 f | faf d2 f |"
     },
     {
       "label": "",
-      "abc": "BcB AGF | BGE E2 | 2 b2 g a2 f | g2 e f2 d |"
+      "abc": "1 g2 f e2 f | g2 f e2 d | BcB AGF | BGE E2 f |"
     },
     {
       "label": "",
-      "abc": "BcB AGF | BGE E2 |"
+      "abc": "2 b2 g a2 f | g2 e f2 d | BcB AGF | BGE E2 f |"
     }
   ]
 };

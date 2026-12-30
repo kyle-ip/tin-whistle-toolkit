@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "{B}AGG G2 | D | G>DG GAG | FDE F2A |"
+      "abc": "{B}AGG G2 D | G>DG GAG | FDE F2A | G>DG GFG |"
     },
     {
       "label": "",
-      "abc": "G>DG GFG | Add cAG | G>DG GAG | FDE F2d |"
+      "abc": "Add cAG | G>DG GAG | FDE F2d | cAG FGA |"
     },
     {
       "label": "",
-      "abc": "cAG FGA | {B}AGG G2 | A | B>cB BAG |"
+      "abc": "{B}AGG G2 A | B>cB BAG | ABA AGF | GAG GFG |"
     },
     {
       "label": "",
-      "abc": "ABA AGF | GAG GFG | Add cAG | B>cB BAG |"
-    },
-    {
-      "label": "",
-      "abc": "ABA A2d | cAG FGA | {B}AGG G2 | A |"
+      "abc": "Add cAG | B>cB BAG | ABA A2d | cAG FGA |"
     },
     {
       "label": "B",
-      "abc": "B>cB BAG | ABA AGF | GAG GFG | Add cAG |"
+      "abc": "{B}AGG G2 A | B>cB BAG | ABA AGF | GAG GFG |"
     },
     {
       "label": "",
-      "abc": "B>cB BAG | ABA A2d | cAG FGA | {B}AGG G2 |"
+      "abc": "Add cAG | B>cB BAG | ABA A2d | cAG FGA |"
     },
     {
       "label": "",
-      "abc": "B | d2e f2g | (3a/b/a/ g/a/g f2d | cAG FGA |"
+      "abc": "{B}AGG G2 B | d2e f2g | (3a/b/a/ g/a/g f2d | cAG FGA |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "{B}AGG G2 | B | d2e f2g | (3a/b/a/ g/a/g f2d |"
+      "abc": "{B}AGG G2 B | d2e f2g | (3a/b/a/ g/a/g f2d | cAG FGA |"
     },
     {
       "label": "",
-      "abc": "cAG FGA | Add cAG | d2e f2g | (3a/b/a/ g/a/g f2d |"
+      "abc": "Add cAG | d2e f2g | (3a/b/a/ g/a/g f2d | cAG FGA |"
     },
     {
       "label": "",
-      "abc": "cAG FGA | {B}AGG G2 |"
+      "abc": "{B}AGG G2 B |"
     }
   ]
 };

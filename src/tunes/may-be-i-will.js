@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B)GG G2 | c | BcA GB(G | E)DE G2A |"
+      "abc": "B)GG G2 c | BcA GB(G | E)DE G2A | BAG GB(d |"
     },
     {
       "label": "",
-      "abc": "BAG GB(d | e)cA (Ad)c | BcA GE(G | D)EF (GB)c |"
+      "abc": "e)cA (Ad)c | BcA GE(G | D)EF (GB)c | dge dB(A |"
     },
     {
       "label": "B",
-      "abc": "dge dB(A | B)GG G2 | D | GBc dB(A |"
+      "abc": "B)GG G2 D | GBc dB(A | B)dd d(ef) | gfe dB(G |"
     },
     {
       "label": "",
-      "abc": "B)dd d(ef) | gfe dB(G | A)GA (BG)E | GAG g2g |"
+      "abc": "A)GA (BG)E | GAG g2g | fed (gf)e | dBG cB(A |"
     },
     {
       "label": "",
-      "abc": "fed (gf)e | dBG cB(A | B)GG G2 | D |"
+      "abc": "B)GG G2 D | GBc dB(A | B)dd d(ef) | gfe dB(G |"
     },
     {
       "label": "",
-      "abc": "GBc dB(A | B)dd d(ef) | gfe dB(G | A)GA (BG)E |"
+      "abc": "A)GA (BG)E | GAG g2g | fed (gf)e | dBG cB(A |"
     },
     {
       "label": "",
-      "abc": "GAG g2g | fed (gf)e | dBG cB(A | B)GG G2 |"
+      "abc": "B)GG G2 D |"
     }
   ]
 };

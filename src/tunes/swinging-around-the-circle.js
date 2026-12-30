@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2(DE) D2 | (FG) | ABAG F(DFA) | BAB(c dc)dB |"
+      "abc": "D2(DE) D2 (FG) | ABAG F(DFA) | BAB(c dc)dB | AFdB A(FDF) |"
     },
     {
       "label": "",
-      "abc": "AFdB A(FDF) | E(DEF) E2(FG) | ABAG F(DFA) | BAB(c dc)dB |"
+      "abc": "E(DEF) E2(FG) | ABAG F(DFA) | BAB(c dc)dB | A(dcB) AGFE |"
     },
     {
       "label": "B",
-      "abc": "A(dcB) AGFE | D2(DE) D2 | (FG) | Ad (3(dcd) Ad (3(dcd) |"
+      "abc": "D2(DE) D2 (FG) | Ad (3(dcd) Ad (3(dcd) | Adf(d ed)cd | ef(gf ed)c(f |"
     },
     {
       "label": "",
-      "abc": "Adf(d ed)cd | ef(gf ed)c(f | ed)c(B AGF)G | Ad (3(dcd) Ad (3(dcd) |"
+      "abc": "ed)c(B AGF)G | Ad (3(dcd) Ad (3(dcd) | Adf(d ed)cd | ef(gf e)dc(e |"
     },
     {
       "label": "",
-      "abc": "Adf(d ed)cd | ef(gf e)dc(e | d2)dcd2 | (FG) |"
+      "abc": "d2)dcd2 (FG) | Ad (3(dcd) Ad (3(dcd) | Adf(d ed)cd | ef(gf ed)c(f |"
     },
     {
       "label": "",
-      "abc": "Ad (3(dcd) Ad (3(dcd) | Adf(d ed)cd | ef(gf ed)c(f | ed)c(B AGF)G |"
+      "abc": "ed)c(B AGF)G | Ad (3(dcd) Ad (3(dcd) | Adf(d ed)cd | ef(gf e)dc(e |"
     },
     {
       "label": "",
-      "abc": "Ad (3(dcd) Ad (3(dcd) | Adf(d ed)cd | ef(gf e)dc(e | d2)dcd2 |"
+      "abc": "d2)dcd2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | (a/f/) | ecA A2c | BGE E2 (a/f/) |"
+      "abc": "A3 A2 (a/f/) | ecA A2c | BGE E2 (a/f/) | ecA Ace |"
     },
     {
       "label": "",
-      "abc": "ecA Ace | fba g2 (a/f/) | ecA ABc | BGE E2E |"
+      "abc": "fba g2 (a/f/) | ecA ABc | BGE E2E | FGA BGE |"
     },
     {
       "label": "B",
-      "abc": "FGA BGE | A3 A2 | e | cAc ece |"
+      "abc": "A3 A2 e | cAc ece | fdf e2 (a/f/) | ecA ABc |"
     },
     {
       "label": "",
-      "abc": "fdf e2 (a/f/) | ecA ABc | BGE E2 (e/d/) | cAc ece |"
+      "abc": "BGE E2 (e/d/) | cAc ece | fdf e2 (a/f/) | ecA EFG |"
     },
     {
       "label": "",
-      "abc": "fdf e2 (a/f/) | ecA EFG | A3 A2 | e |"
+      "abc": "A3 A2 e | cAc ece | fdf e2 (a/f/) | ecA ABc |"
     },
     {
       "label": "",
-      "abc": "cAc ece | fdf e2 (a/f/) | ecA ABc | BGE E2 (e/d/) |"
+      "abc": "BGE E2 (e/d/) | cAc ece | fdf e2 (a/f/) | ecA EFG |"
     },
     {
       "label": "",
-      "abc": "cAc ece | fdf e2 (a/f/) | ecA EFG | A3 A2 |"
+      "abc": "A3 A2 e |"
     }
   ]
 };

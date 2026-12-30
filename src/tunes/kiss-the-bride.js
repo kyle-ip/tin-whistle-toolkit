@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "ecAG FGAc | BGAF G2 | d2 | g2fg a2ga |"
+      "abc": "ecAG FGAc | BGAF G2 d2 | g2fg a2ga | bagf g2(dg) |"
     },
     {
       "label": "",
-      "abc": "bagf g2(dg) | ecAG FGAc | BGAF GFED | g2fg a2ga |"
+      "abc": "ecAG FGAc | BGAF GFED | g2fg a2ga | bagf g2(dg) |"
     },
     {
       "label": "",
-      "abc": "bagf g2(dg) | ecAG FGAc | BGAF G2 |"
+      "abc": "ecAG FGAc | BGAF G2 d2 |"
     }
   ]
 };

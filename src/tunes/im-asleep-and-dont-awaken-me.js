@@ -64,7 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "D (c>>A) (G>>F) | T(G4 F2) | F4 | (F/4G/4A3/2) |"
+      "abc": "d2 (c>>A) (G>>F) | T(G4 F2) | F4 | (F/4G/4A3/2) |"
     },
     {
       "label": "B",
@@ -84,7 +84,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "F4 | (C>D) | C C z | B, B, z |"
+      "abc": "F4 | (C>D) | C4 C z | D4 D z |"
     },
     {
       "label": "",
@@ -92,7 +92,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "AG (F/4G/4A3/) (A/4G/4F3/2) | D4 cd | c [e2c2 | B (c<<A) |"
+      "abc": "AG (F/4G/4A3/) (A/4G/4F3/2) | D4 cd | c4 c2 | B4 (c<<A) |"
     },
     {
       "label": "",

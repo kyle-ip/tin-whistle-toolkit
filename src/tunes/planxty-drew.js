@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cA^F G2 | (G/A/) | BAG Bcd | (cd)B (AG)F |"
+      "abc": "cA^F G2 (G/A/) | BAG Bcd | (cd)B (AG)F | GDG G2A |"
     },
     {
       "label": "",
-      "abc": "GDG G2A | BGG G2(G/A/) | BAG Bcd | (cd)B (AG)F |"
+      "abc": "BGG G2(G/A/) | BAG Bcd | (cd)B (AG)F | (Gg)g (a/g/f).d |"
     },
     {
       "label": "B",
-      "abc": "(Gg)g (a/g/f).d | cA^F G2 | (B/A/) | GDG Bcd |"
+      "abc": "cA^F G2 (B/A/) | GDG Bcd | Ggg gaf | gfd (c/B/A).G |"
     },
     {
       "label": "",
-      "abc": "Ggg gaf | gfd (c/B/A).G | Fff f2(f/g/) | .a(f/g/a/f/) .g(=e/f/g/e/) |"
+      "abc": "Fff f2(f/g/) | .a(f/g/a/f/) .g(=e/f/g/e/) | .f(d/=e/f/d/) .c(A/=B/c/A/) | Ggg (a/g/f).d |"
     },
     {
       "label": "",
-      "abc": ".f(d/=e/f/d/) .c(A/=B/c/A/) | Ggg (a/g/f).d | cA^F G2 | (B/A/) |"
+      "abc": "cA^F G2 (B/A/) | GDG Bcd | Ggg gaf | gfd (c/B/A).G |"
     },
     {
       "label": "",
-      "abc": "GDG Bcd | Ggg gaf | gfd (c/B/A).G | Fff f2(f/g/) |"
+      "abc": "Fff f2(f/g/) | .a(f/g/a/f/) .g(=e/f/g/e/) | .f(d/=e/f/d/) .c(A/=B/c/A/) | Ggg (a/g/f).d |"
     },
     {
       "label": "",
-      "abc": ".a(f/g/a/f/) .g(=e/f/g/e/) | .f(d/=e/f/d/) .c(A/=B/c/A/) | Ggg (a/g/f).d | cA^F G2 |"
+      "abc": "cA^F G2 (B/A/) |"
     }
   ]
 };

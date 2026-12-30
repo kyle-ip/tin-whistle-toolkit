@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 D2 D2 | (de) | fef(g af)ge | fde(ddc)AG |"
+      "abc": "F2 D2 D2 (de) | fef(g af)ge | fde(ddc)AG | (FE)(FD) FGA(B |"
     },
     {
       "label": "",
-      "abc": "(FE)(FD) FGA(B | c)AdcA2 (de) | fef(g af)ge | fdc(d dc)AG |"
+      "abc": "c)AdcA2 (de) | fef(g af)ge | fdc(d dc)AG | (FE)(FD) GBAG |"
     },
     {
       "label": "B",
-      "abc": "(FE)(FD) GBAG | F2 D2 D2 | (DE) | (FEF)(D FG)AB |"
+      "abc": "F2 D2 D2 (DE) | (FEF)(D FG)AB | cAd(B cA)GB | Add(e fd)ed |"
     },
     {
       "label": "",
-      "abc": "cAd(B cA)GB | Add(e fd)ed | c(Adc) A2(de) | fef(g af)ge |"
+      "abc": "c(Adc) A2(de) | fef(g af)ge | fde(d dc)AG | (FE)(FD) GBAG |"
     },
     {
       "label": "",
-      "abc": "fde(d dc)AG | (FE)(FD) GBAG | F2 D2 D2 | (DE) |"
+      "abc": "F2 D2 D2 (DE) | (FEF)(D FG)AB | cAd(B cA)GB | Add(e fd)ed |"
     },
     {
       "label": "",
-      "abc": "(FEF)(D FG)AB | cAd(B cA)GB | Add(e fd)ed | c(Adc) A2(de) |"
+      "abc": "c(Adc) A2(de) | fef(g af)ge | fde(d dc)AG | (FE)(FD) GBAG |"
     },
     {
       "label": "",
-      "abc": "fef(g af)ge | fde(d dc)AG | (FE)(FD) GBAG | F2 D2 D2 |"
+      "abc": "F2 D2 D2 (DE) |"
     }
   ]
 };

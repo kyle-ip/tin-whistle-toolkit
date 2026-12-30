@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B G F E2 | B | E2 c B G E | D2 d A F D |"
-    },
-    {
-      "label": "",
-      "abc": "E2 c B A F | G F E e2 e/ f/ | g f e d c B | A/ B/ A G F E D |"
+      "abc": "B G F E2 B | E2 c B G E | D2 d A F D | E2 c B A F |"
     },
     {
       "label": "B",
-      "abc": "E F G A B c | B G F E2 | B | e B e g/ b3/2 f |"
+      "abc": "G F E e2 e/ f/ | g f e d c B | A/ B/ A G F E D | E F G A B c |"
     },
     {
       "label": "",
-      "abc": "d A d f/ a3/2 f | e B e g/ b3/2 e | f/ a3/2 f g/ b3/2 e | f/ a3/2 f g f e |"
-    },
-    {
-      "label": "",
-      "abc": "d c d A F D | E F G A B c | B G F E2 | B |"
-    },
-    {
-      "label": "",
-      "abc": "e B e g/ b3/2 f | d A d f/ a3/2 f | e B e g/ b3/2 e | f/ a3/2 f g/ b3/2 e |"
+      "abc": "B G F E2 B | e B e g/ b3/2 f | d A d f/ a3/2 f | e B e g/ b3/2 e |"
     },
     {
       "label": "C",
-      "abc": "f/ a3/2 f g f e | d c d A F D | E F G A B c | B G F E2 |"
+      "abc": "f/ a3/2 f g/ b3/2 e | f/ a3/2 f g f e | d c d A F D | E F G A B c |"
+    },
+    {
+      "label": "",
+      "abc": "B G F E2 B | e B e g/ b3/2 f | d A d f/ a3/2 f | e B e g/ b3/2 e |"
+    },
+    {
+      "label": "",
+      "abc": "f/ a3/2 f g/ b3/2 e | f/ a3/2 f g f e | d c d A F D | E F G A B c |"
+    },
+    {
+      "label": "",
+      "abc": "B G F E2 |"
     }
   ]
 };

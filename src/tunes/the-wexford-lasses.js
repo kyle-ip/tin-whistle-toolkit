@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAG FDD | (3(ABc) | (3d/e/d/cdA (3(Bcd) AF | DFAg fdec |"
+      "abc": "dBAG FDD g | (3(ABc) | (3d/e/d/cdA (3(Bcd) AF | DFAg fdec |"
     },
     {
       "label": "",
@@ -48,7 +48,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "defd cdec | dBAG FDD | g | fdde fgaf |"
+      "abc": "defd cdec | dBAG FDD g | fdde fgaf | gfga bgeg |"
+    },
+    {
+      "label": "",
+      "abc": "fdde fgaf | gbag fddg | fdde fgaf | gfga bgeg |"
+    },
+    {
+      "label": "",
+      "abc": "fgaf (3(gag) bg | faeg fdec | g | fdde fgaf |"
     },
     {
       "label": "",
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "gfga bgeg | fgaf (3(gag) bg | faeg fdec | g |"
-    },
-    {
-      "label": "",
-      "abc": "fdde fgaf | gfga bgeg | fdde fgaf | gbag fddg |"
-    },
-    {
-      "label": "",
-      "abc": "fdde fgaf | gfga bgeg | fgaf (3(gag) bg | faeg fdec |"
+      "abc": "gfga bgeg | fgaf (3(gag) bg | faeg fdec |"
     }
   ]
 };

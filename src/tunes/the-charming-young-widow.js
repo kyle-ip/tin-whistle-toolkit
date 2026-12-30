@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "{a}gec d2 | A | Add dcd | efg afd |"
+      "abc": "{a}gec d2 A | Add dcd | efg afd | Add dcd |"
     },
     {
       "label": "",
-      "abc": "Add dcd | edc d2c | Add dcd | efg aga |"
+      "abc": "edc d2c | Add dcd | efg aga | bab afd |"
     },
     {
       "label": "B",
-      "abc": "bab afd | {a}gec d2 | A | dfa afd |"
+      "abc": "{a}gec d2 A | dfa afd | Bgd gec | dcd Bgd |"
     },
     {
       "label": "",
-      "abc": "Bgd gec | dcd Bgd | edc d2A | dfa afd |"
+      "abc": "edc d2A | dfa afd | Bgd gec | dBF DFA |"
     },
     {
       "label": "",
-      "abc": "Bgd gec | dBF DFA | Bec d2 | A |"
+      "abc": "Bec d2 A | dfa afd | Bgd gec | dcd Bgd |"
     },
     {
       "label": "",
-      "abc": "dfa afd | Bgd gec | dcd Bgd | edc d2A |"
+      "abc": "edc d2A | dfa afd | Bgd gec | dBF DFA |"
     },
     {
       "label": "",
-      "abc": "dfa afd | Bgd gec | dBF DFA | Bec d2 |"
+      "abc": "Bec d2 |"
     }
   ]
 };

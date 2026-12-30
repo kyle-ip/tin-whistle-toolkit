@@ -40,19 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAA A2 | c | e2c A2c | d3 d2c |"
+      "abc": "BAA A2 c | e2c A2c | d3 d2c | (d2e) f2e |"
     },
     {
       "label": "B",
-      "abc": "(d2e) f2e | edc B2c | f2e edc | B3 c2B |"
+      "abc": "edc B2c | f2e edc | B3 c2B | BAF F2E |"
     },
     {
       "label": "",
-      "abc": "BAF F2E | EFA HB2e | c2A (F>EF) | E3 (EFA) |"
+      "abc": "EFA HB2e | c2A (F>EF) | E3 (EFA) | B2d c2B |"
     },
     {
       "label": "",
-      "abc": "B2d c2B | BAA A2 |"
+      "abc": "BAA A2 c |"
     }
   ]
 };

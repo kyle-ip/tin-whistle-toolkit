@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "{FA}G3 G2 | G | B>cd cBG | G3 G2G |"
+      "abc": "{FA}G3 G2 G | B>cd cBG | G3 G2G | Bcd gfd |"
     },
     {
       "label": "",
-      "abc": "Bcd gfd | c3 cdf | gag fed | edc dBG |"
+      "abc": "c3 cdf | gag fed | edc dBG | Bcd cBG |"
     },
     {
       "label": "B",
-      "abc": "Bcd cBG | {FA}G3 G2 | B | FED FED |"
+      "abc": "{FA}G3 G2 B | FED FED | B3 B2G | FED FED |"
     },
     {
       "label": "",
-      "abc": "B3 B2G | FED FED | c3 cdf | gag fed |"
+      "abc": "c3 cdf | gag fed | e{fe}dc dBG | Bcd cBG |"
     },
     {
       "label": "",
-      "abc": "e{fe}dc dBG | Bcd cBG | {FGA}G3 G2 | B |"
+      "abc": "{FGA}G3 G2 B | FED FED | B3 B2G | FED FED |"
     },
     {
       "label": "",
-      "abc": "FED FED | B3 B2G | FED FED | c3 cdf |"
+      "abc": "c3 cdf | gag fed | e{fe}dc dBG | Bcd cBG |"
     },
     {
       "label": "",
-      "abc": "gag fed | e{fe}dc dBG | Bcd cBG | {FGA}G3 G2 |"
+      "abc": "{FGA}G3 G2 B |"
     }
   ]
 };

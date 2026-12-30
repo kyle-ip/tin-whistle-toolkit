@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d2AG FDD | AGAB c2(AB) | cBAG (FD)D2 | Addc d2(Ac) |"
+      "abc": "d2AG FDD2 | AGAB c2(AB) | cBAG (FD)D2 | Addc d2(Ac) |"
     },
     {
       "label": "",

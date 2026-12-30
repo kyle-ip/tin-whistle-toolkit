@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAF E2 | dc | BE ({F}(3(E)DE) (BA)FA | BFAF DEFA |"
+      "abc": "dBAF E2 dc | BE ({F}(3(E)DE) (BA)FA | BFAF DEFA | BE ({F}(3(E)DE) (BA)FA |"
     },
     {
       "label": "",
-      "abc": "BE ({F}(3(E)DE) (BA)FA | d^cdf e2(dc) | BE ({F}(3(E)DE) (BA)FA | BFAF DEFA |"
+      "abc": "d^cdf e2(dc) | BE ({F}(3(E)DE) (BA)FA | BFAF DEFA | d^cde fdec |"
     },
     {
       "label": "B",
-      "abc": "d^cde fdec | dBAF E2 | (FE) | D2(3(AB^c) dcdA |"
+      "abc": "dBAF E2 (FE) | D2(3(AB^c) dcdA | (3(B^cd) (AF) BFAF | D2(3(AB^c) dcde |"
     },
     {
       "label": "",
-      "abc": "(3(B^cd) (AF) BFAF | D2(3(AB^c) dcde | fdcA BFAF | D2(3(AB^c) dcdf |"
+      "abc": "fdcA BFAF | D2(3(AB^c) dcdf | edef g2(fg) | afge fde^c |"
     },
     {
       "label": "",
-      "abc": "edef g2(fg) | afge fde^c | dBAF E2 | (FE) |"
+      "abc": "dBAF E2 (FE) | D2(3(AB^c) dcdA | (3(B^cd) (AF) BFAF | D2(3(AB^c) dcde |"
     },
     {
       "label": "",
-      "abc": "D2(3(AB^c) dcdA | (3(B^cd) (AF) BFAF | D2(3(AB^c) dcde | fdcA BFAF |"
+      "abc": "fdcA BFAF | D2(3(AB^c) dcdf | edef g2(fg) | afge fde^c |"
     },
     {
       "label": "",
-      "abc": "D2(3(AB^c) dcdf | edef g2(fg) | afge fde^c | dBAF E2 |"
+      "abc": "dBAF E2 (FE) |"
     }
   ]
 };

@@ -40,35 +40,35 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 B2 G2 | g>a | b>gd>B G>Bd>g | f>ec>A E2 e2 |"
+      "abc": "G2 B2 G2 g>a | b>gd>B G>Bd>g | f>ec>A E2 e2 | d>cA>FD>cB>A |"
     },
     {
       "label": "",
-      "abc": "d>cA>FD>cB>A | G>AB>c d2 g>a | b>gd>B G>Bd>g | f>ec>A E2 e2 |"
+      "abc": "G>AB>c d2 g>a | b>gd>B G>Bd>g | f>ec>A E2 e2 | d>cA>FD>cB>A |"
     },
     {
       "label": "",
-      "abc": "d>cA>FD>cB>A | G2 B2 G2 | K:D a2 | g>ec>A ^G>AB>c |"
+      "abc": "G2 B2 G2 g>a | K:D a2 | g>ec>A ^G>AB>c | d>ef>^g a2 b2 |"
     },
     {
       "label": "B",
+      "abc": "a>ge>c A>gf>e | f>dA>F D2a2 | g>ec>A ^G>AB>c | d>ef>^g a2 b2 |"
+    },
+    {
+      "label": "",
+      "abc": "a>ge>c A>gf>e | 1 d2 f2 d2 | K:D a2 | g>ec>A ^G>AB>c |"
+    },
+    {
+      "label": "",
       "abc": "d>ef>^g a2 b2 | a>ge>c A>gf>e | f>dA>F D2a2 | g>ec>A ^G>AB>c |"
     },
     {
       "label": "",
-      "abc": "d>ef>^g a2 b2 | a>ge>c A>gf>e | 1 d2 f2 d2 | K:D a2 |"
+      "abc": "d>ef>^g a2 b2 | a>ge>c A>gf>e | 1 d2 f2 d2 | 2 d2 c2 =c2 |"
     },
     {
       "label": "",
-      "abc": "g>ec>A ^G>AB>c | d>ef>^g a2 b2 | a>ge>c A>gf>e | f>dA>F D2a2 |"
-    },
-    {
-      "label": "",
-      "abc": "g>ec>A ^G>AB>c | d>ef>^g a2 b2 | a>ge>c A>gf>e | 1 d2 f2 d2 |"
-    },
-    {
-      "label": "",
-      "abc": "2 d2 c2 =c2 | 2 d2 c2 =c2 |"
+      "abc": "2 d2 c2 =c2 |"
     }
   ]
 };

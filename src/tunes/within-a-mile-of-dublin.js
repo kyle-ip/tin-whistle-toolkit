@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AdcA G2 | (dB) | ADDE FEFG | A>D (3DDD cABG |"
+      "abc": "AdcA G2 (dB) | ADDE FEFG | A>D (3DDD cABG | ADDE FEFG |"
     },
     {
       "label": "",
-      "abc": "ADDE FEFG | AdcA GcBc | ADDE FEFG | A>D (3DDD cABG |"
+      "abc": "AdcA GcBc | ADDE FEFG | A>D (3DDD cABG | ADDE FEFG |"
     },
     {
       "label": "B",
-      "abc": "ADDE FEFG | AdcA G2 | (FG) | Addc AGFG |"
+      "abc": "AdcA G2 (FG) | Addc AGFG | Adde fdec | Addc AGFG |"
     },
     {
       "label": "",
-      "abc": "Adde fdec | Addc AGFG | ABcA G2FG | Addc AGFG |"
+      "abc": "ABcA G2FG | Addc AGFG | Adde f2(3(efg) | afge fdec |"
     },
     {
       "label": "",
-      "abc": "Adde f2(3(efg) | afge fdec | dcAF G2 | (FG) |"
+      "abc": "dcAF G2 (FG) | Addc AGFG | Adde fdec | Addc AGFG |"
     },
     {
       "label": "",
-      "abc": "Addc AGFG | Adde fdec | Addc AGFG | ABcA G2FG |"
+      "abc": "ABcA G2FG | Addc AGFG | Adde f2(3(efg) | afge fdec |"
     },
     {
       "label": "",
-      "abc": "Addc AGFG | Adde f2(3(efg) | afge fdec | dcAF G2 |"
+      "abc": "dcAF G2 (FG) |"
     }
   ]
 };

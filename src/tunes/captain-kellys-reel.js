@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBABG2 | D | GBAF G2(ge) | dBAc BE-~E2 |"
+      "abc": "dBABG2 d2 | D | GBAF G2(ge) | dBAc BE-~E2 |"
     },
     {
       "label": "",
@@ -48,7 +48,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G2 (Bd) ({a}g)fge | dBABG2 | d2 | g2 (bg) agbg |"
+      "abc": "G2 (Bd) ({a}g)fge | dBABG2 d2 | g2 (bg) agbg | egdg egdf |"
+    },
+    {
+      "label": "",
+      "abc": "g2 (bg) agbg | dgfa g2d2 | g2 (bg) agbg | egdf egdf |"
+    },
+    {
+      "label": "",
+      "abc": "gafg efdf | (3efg (fa) gedB | d2 | g2 (bg) agbg |"
     },
     {
       "label": "",
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "egdf egdf | gafg efdf | (3efg (fa) gedB | d2 |"
-    },
-    {
-      "label": "",
-      "abc": "g2 (bg) agbg | egdg egdf | g2 (bg) agbg | dgfa g2d2 |"
-    },
-    {
-      "label": "",
-      "abc": "g2 (bg) agbg | egdf egdf | gafg efdf | (3efg (fa) gedB |"
+      "abc": "egdf egdf | gafg efdf | (3efg (fa) gedB |"
     }
   ]
 };

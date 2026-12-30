@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A4 e2 | (A>B) | cde^f g3a | (ge)(d>e) g2(d>c) |"
+      "abc": "A4 e2 (A>B) | cde^f g3a | (ge)(d>e) g2(d>c) | B2(g>e) (dB)(A>B) |"
     },
     {
       "label": "",
-      "abc": "B2(g>e) (dB)(A>B) | G3A B2AG | c2B>A A3E | ABcd (c/d/e) dc |"
+      "abc": "G3A B2AG | c2B>A A3E | ABcd (c/d/e) dc | (d>e^ga) (=ge)(d>B) |"
     },
     {
       "label": "",
-      "abc": "(d>e^ga) (=ge)(d>B) | A4 e2 |"
+      "abc": "A4 e2 (A>B) |"
     }
   ]
 };

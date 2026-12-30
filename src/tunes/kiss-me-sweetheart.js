@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG G2 | c | B2G GBG | A2B c2e |"
+      "abc": "dBG G2 c | B2G GBG | A2B c2e | B2G GBG |"
     },
     {
       "label": "",
-      "abc": "B2G GBG | ecA ecA | B2G GBG | A2B c2e |"
+      "abc": "ecA ecA | B2G GBG | A2B c2e | dBd gfe |"
     },
     {
       "label": "B",
-      "abc": "dBd gfe | dBG G2 | c | B2c d2g |"
+      "abc": "dBG G2 c | B2c d2g | ece d2g | BGB dBG |"
     },
     {
       "label": "",
-      "abc": "ece d2g | BGB dBG | ecA ecA | B2c d2g |"
+      "abc": "ecA ecA | B2c d2g | ece d2c | Bcd gfe |"
     },
     {
       "label": "",
-      "abc": "ece d2c | Bcd gfe | dBG G2 | c |"
+      "abc": "dBG G2 c | B2c d2g | ece d2g | BGB dBG |"
     },
     {
       "label": "",
-      "abc": "B2c d2g | ece d2g | BGB dBG | ecA ecA |"
+      "abc": "ecA ecA | B2c d2g | ece d2c | Bcd gfe |"
     },
     {
       "label": "",
-      "abc": "B2c d2g | ece d2c | Bcd gfe | dBG G2 |"
+      "abc": "dBG G2 |"
     }
   ]
 };

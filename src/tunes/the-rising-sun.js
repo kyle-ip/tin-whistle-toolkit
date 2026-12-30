@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3EFG) FED2 | (Ac) | d(efg) afe(d | (3cBA) eA fAec |"
+      "abc": "(3EFG) FED2 (Ac) | d(efg) afe(d | (3cBA) eA fAec | d(efg) afe(d |"
     },
     {
       "label": "B",
-      "abc": "d(efg) afe(d | (3cBA) Bc d2(3(ABc) | d(efg) afe(d | (3cBA) eA fAec |"
+      "abc": "(3cBA) Bc d2(3(ABc) | d(efg) afe(d | (3cBA) eA fAec | dfff dggg |"
     },
     {
       "label": "",
-      "abc": "dfff dggg | f(gfe) d2 | (3(efg) | (afb)(f af)df |"
+      "abc": "f(gfe) d2 (3(efg) | (afb)(f af)df | gfed cd (3(efg) | (afb)(f af)df |"
     },
     {
       "label": "",
-      "abc": "gfed cd (3(efg) | (afb)(f af)df | ab(ag fd) (3(efg) | (af)b(g a)fdf |"
+      "abc": "ab(ag fd) (3(efg) | (af)b(g a)fdf | gfe(d fd)Bc | d2FG A2d(e |"
     },
     {
       "label": "",
-      "abc": "gfe(d fd)Bc | d2FG A2d(e | fa)ef d2 |"
+      "abc": "fa)ef d2 |"
     }
   ]
 };

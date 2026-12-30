@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B-<GG G2 | D | D-<G.G (GFG) | D-<B.B (cBc) |"
+      "abc": "B-<GG G2 D | D-<G.G (GFG) | D-<B.B (cBc) | (d<ed) (cBA) |"
     },
     {
       "label": "",
-      "abc": "(d<ed) (cBA) | (BGE) (=F2 {GF}D) | D-GG (GFG) | D-B.B (cBc) |"
+      "abc": "(BGE) (=F2 {GF}D) | D-GG (GFG) | D-B.B (cBc) | (d>ed) (cBA) |"
     },
     {
       "label": "B",
-      "abc": "(d>ed) (cBA) | B-<GG G2 | (d/2e/4f/4) | gdB gGg |"
+      "abc": "B-<GG G2 (d/2e/4f/4) | gdB gGg | gdc BAG | F-<=ff f>ef |"
     },
     {
       "label": "",
-      "abc": "gdc BAG | F-<=ff f>ef | A=FA c_BA | G-<gg g>=fe |"
+      "abc": "A=FA c_BA | G-<gg g>=fe | d-cd/2-e/2 =fdc | (B/2c/2d)B {cd}cAF |"
     },
     {
       "label": "",
-      "abc": "d-cd/2-e/2 =fdc | (B/2c/2d)B {cd}cAF | A-<GG G2 | (d/2e/4f/4) |"
+      "abc": "A-<GG G2 (d/2e/4f/4) | gdB gGg | gdc BAG | F-<=ff f>ef |"
     },
     {
       "label": "",
-      "abc": "gdB gGg | gdc BAG | F-<=ff f>ef | A=FA c_BA |"
+      "abc": "A=FA c_BA | G-<gg g>=fe | d-cd/2-e/2 =fdc | (B/2c/2d)B {cd}cAF |"
     },
     {
       "label": "",
-      "abc": "G-<gg g>=fe | d-cd/2-e/2 =fdc | (B/2c/2d)B {cd}cAF | A-<GG G2 |"
+      "abc": "A-<GG G2 (d/2e/4f/4) |"
     }
   ]
 };

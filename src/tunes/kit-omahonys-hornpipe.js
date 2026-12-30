@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 G2 G2 | (GA) | B2 (BG) A2 (AG) | FGAB cAGF |"
+      "abc": "D2 G2 G2 (GA) | B2 (BG) A2 (AG) | FGAB cAGF | BGBd cAGF |"
     },
     {
       "label": "",
-      "abc": "BGBd cAGF | D2 G2 G2 (GA) | B2 (BG) A2 (AG) | FGAB cAFD |"
+      "abc": "D2 G2 G2 (GA) | B2 (BG) A2 (AG) | FGAB cAFD | fefd cAGF |"
     },
     {
       "label": "B",
-      "abc": "fefd cAGF | D2 G2 G2 | D2 | GABc d2 g2 |"
+      "abc": "D2 G2 G2 D2 | GABc d2 g2 | defd cAGF | GABc d2 (ef) |"
     },
     {
       "label": "",
-      "abc": "defd cAGF | GABc d2 (ef) | gage d2 (ef) | gage fgfd |"
+      "abc": "gage d2 (ef) | gage fgfd | efed cdeg | ({g}f)efd cAGF |"
     },
     {
       "label": "",
-      "abc": "efed cdeg | ({g}f)efd cAGF | D2 G2 G2 | D2 |"
+      "abc": "D2 G2 G2 D2 | GABc d2 g2 | defd cAGF | GABc d2 (ef) |"
     },
     {
       "label": "",
-      "abc": "GABc d2 g2 | defd cAGF | GABc d2 (ef) | gage d2 (ef) |"
+      "abc": "gage d2 (ef) | gage fgfd | efed cdeg | ({g}f)efd cAGF |"
     },
     {
       "label": "",
-      "abc": "gage fgfd | efed cdeg | ({g}f)efd cAGF | D2 G2 G2 |"
+      "abc": "D2 G2 G2 D2 |"
     }
   ]
 };

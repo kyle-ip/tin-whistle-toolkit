@@ -36,15 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2(BG) DGBG | FGAB c2(Bc)dggf d2(eg) | (f<d)cA (B<G)G z | gagf d2(ef) |"
+      "abc": "G2(BG) DGBG | FGAB c2(Bc) | dggf d2(eg) | (f<d)cA (B<G)G z |"
     },
     {
       "label": "B",
-      "abc": "gfga bgaf | gagf d2(eg) | (f<d)cA BGG z | gagf d2(ef) |"
+      "abc": "gagf d2(ef) | gfga bgaf | gagf d2(eg) | (f<d)cA BGG z |"
     },
     {
       "label": "",
-      "abc": "gfga bgaf | gbag fdeg | (f<d)cA (B<G)AF |"
+      "abc": "gagf d2(ef) | gfga bgaf | gbag fdeg | (f<d)cA (B<G)AF |"
     }
   ]
 };

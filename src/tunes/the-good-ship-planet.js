@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "{AB}AGG G2 | (E/F/) | GAF GEE/F/ | GAB d>Bd |"
+      "abc": "{AB}AGG G2 (E/F/) | GAF GEE/F/ | GAB d>Bd | efe dBA |"
     },
     {
       "label": "",
-      "abc": "efe dBA | (G>FG/A/) B2 (E/F/) | GAF GEE/>F/ | G>AB dB>d |"
+      "abc": "(G>FG/A/) B2 (E/F/) | GAF GEE/>F/ | G>AB dB>d | e>fe dBG |"
     },
     {
       "label": "B",
-      "abc": "e>fe dBG | {AB}AGG G2 | (G/A/) | B>cB gag |"
+      "abc": "{AB}AGG G2 (G/A/) | B>cB gag | fed e(dB/A/) | .B>(AG/A/) (GF)(E/F/) |"
     },
     {
       "label": "",
-      "abc": "fed e(dB/A/) | .B>(AG/A/) (GF)(E/F/) | E>(FG/A/) B2 (E/F/) | GAF GE(E/>F/) |"
+      "abc": "E>(FG/A/) B2 (E/F/) | GAF GE(E/>F/) | G>AB dB>d | e>fe dBG |"
     },
     {
       "label": "",
-      "abc": "G>AB dB>d | e>fe dBG | (3AGG G2 | (G/A/) |"
+      "abc": "(3AGG G2 | (G/A/) | B>cB gag | fed e(dB/A/) |"
     },
     {
       "label": "",
-      "abc": "B>cB gag | fed e(dB/A/) | .B>(AG/A/) (GF)(E/F/) | E>(FG/A/) B2 (E/F/) |"
+      "abc": ".B>(AG/A/) (GF)(E/F/) | E>(FG/A/) B2 (E/F/) | GAF GE(E/>F/) | G>AB dB>d |"
     },
     {
       "label": "",
-      "abc": "GAF GE(E/>F/) | G>AB dB>d | e>fe dBG | (3AGG G2 |"
+      "abc": "e>fe dBG | (3AGG G2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Bdd d2 | A/G/ | FGA Bcd | cBA d2e |"
+      "abc": "Bdd d2 A/G/ | FGA Bcd | cBA d2e | fdB AGF |"
     },
     {
       "label": "",
-      "abc": "fdB AGF | GFG EAG | FGA Bcd | cBA d2e |"
+      "abc": "GFG EAG | FGA Bcd | cBA d2e | fdB AFA |"
     },
     {
       "label": "B",
-      "abc": "fdB AFA | Bdd d2 | f/g/ | aAA ABA |"
+      "abc": "Bdd d2 f/g/ | aAA ABA | agf ecA | dDD DED |"
     },
     {
       "label": "",
-      "abc": "agf ecA | dDD DED | AGF E2A/G/ | FGA Bcd |"
+      "abc": "AGF E2A/G/ | FGA Bcd | cBA g2g | fdB AFA |"
     },
     {
       "label": "",
-      "abc": "cBA g2g | fdB AFA | Bdd d2 | f/g/ |"
+      "abc": "Bdd d2 f/g/ | aAA ABA | agf ecA | dDD DED |"
     },
     {
       "label": "",
-      "abc": "aAA ABA | agf ecA | dDD DED | AGF E2A/G/ |"
+      "abc": "AGF E2A/G/ | FGA Bcd | cBA g2g | fdB AFA |"
     },
     {
       "label": "",
-      "abc": "FGA Bcd | cBA g2g | fdB AFA | Bdd d2 |"
+      "abc": "Bdd d2 f/g/ |"
     }
   ]
 };

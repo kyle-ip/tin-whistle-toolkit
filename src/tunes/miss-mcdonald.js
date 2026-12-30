@@ -64,7 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEDE G2 |"
+      "abc": "GEDE G2 a/4g/f/4g |"
     }
   ]
 };

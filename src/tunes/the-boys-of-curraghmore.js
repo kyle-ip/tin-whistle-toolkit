@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 D2 D2 | F>E | D2 D>F A2 FA | d>efe dBAD |"
+      "abc": "D2 D2 D2 F>E | D2 D>F A2 FA | d>efe dBAD | G>ABG F2 D>E |"
     },
     {
       "label": "",
-      "abc": "G>ABG F2 D>E | F2 E2 E2 F>E | D2 D>F A2 DF/2A/2 | d>efe dBAD |"
+      "abc": "F2 E2 E2 F>E | D2 D>F A2 DF/2A/2 | d>efe dBAD | G>ABG F2 DE |"
     },
     {
       "label": "B",
-      "abc": "G>ABG F2 DE | D2 D2 D2 | c>d | e2 e>c A2 DF/2A/2 |"
+      "abc": "D2 D2 D2 c>d | e2 e>c A2 DF/2A/2 | d2 d>c defd | d2 d>B AFDE |"
     },
     {
       "label": "",
-      "abc": "d2 d>c defd | d2 d>B AFDE | F2 E2 E2 F>E | ADDF A2 DF/2A/2 |"
+      "abc": "F2 E2 E2 F>E | ADDF A2 DF/2A/2 | d>efe dBAD | G>ABG F2 DE |"
     },
     {
       "label": "",
-      "abc": "d>efe dBAD | G>ABG F2 DE | D2 D2 D2 | c>d |"
+      "abc": "D2 D2 D2 c>d | e2 e>c A2 DF/2A/2 | d2 d>c defd | d2 d>B AFDE |"
     },
     {
       "label": "",
-      "abc": "e2 e>c A2 DF/2A/2 | d2 d>c defd | d2 d>B AFDE | F2 E2 E2 F>E |"
+      "abc": "F2 E2 E2 F>E | ADDF A2 DF/2A/2 | d>efe dBAD | G>ABG F2 DE |"
     },
     {
       "label": "",
-      "abc": "ADDF A2 DF/2A/2 | d>efe dBAD | G>ABG F2 DE | D2 D2 D2 |"
+      "abc": "D2 D2 D2 c>d |"
     }
   ]
 };

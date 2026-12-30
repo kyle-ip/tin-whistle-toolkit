@@ -44,23 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 DE | F B2 A | G2-G | G |"
+      "abc": "F2 DE | F B2 A | G2-G G | A2 AB |"
     },
     {
       "label": "B",
-      "abc": "A2 AB | c3 c | BGGA | B2 BB |"
+      "abc": "c3 c | BGGA | B2 BB | ^c2 AB |"
     },
     {
       "label": "",
-      "abc": "^c2 AB | ^c f2 e | d3 d/2d/2 | ed ^cd |"
+      "abc": "^c f2 e | d3 d/2d/2 | ed ^cd | G2 EG |"
     },
     {
       "label": "",
-      "abc": "G2 EG | B2 cd | E2 AG | F2 DE |"
+      "abc": "B2 cd | E2 AG | F2 DE | F B2 A |"
     },
     {
       "label": "",
-      "abc": "F B2 A | G2-G |"
+      "abc": "G2-G G |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 | a | ged cAG | FDE F2G |"
+      "abc": "fdd d2 a | ged cAG | FDE F2G | F>ED d>ef |"
     },
     {
       "label": "",
-      "abc": "F>ED d>ef | ({a}g)>fg eag | fed cAG | cAG FDE |"
+      "abc": "({a}g)>fg eag | fed cAG | cAG FDE | DFA eag |"
     },
     {
       "label": "B",
-      "abc": "DFA eag | fdd d2 | (f/g/) | a3 dfa |"
+      "abc": "fdd d2 (f/g/) | a3 dfa | agb afd | g>gg gef |"
     },
     {
       "label": "",
-      "abc": "agb afd | g>gg gef | ged c>AG | F>ED dcd |"
+      "abc": "ged c>AG | F>ED dcd | edc d2e | fed cAG |"
     },
     {
       "label": "",
-      "abc": "edc d2e | fed cAG | Adc d2 | (f/g/) |"
+      "abc": "Adc d2 (f/g/) | a3 dfa | agb afd | g>gg gef |"
     },
     {
       "label": "",
-      "abc": "a3 dfa | agb afd | g>gg gef | ged c>AG |"
+      "abc": "ged c>AG | F>ED dcd | edc d2e | fed cAG |"
     },
     {
       "label": "",
-      "abc": "F>ED dcd | edc d2e | fed cAG | Adc d2 |"
+      "abc": "Adc d2 (f/g/) |"
     }
   ]
 };

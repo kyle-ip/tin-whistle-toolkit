@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ecc c2 | (c/d/) | e>dc cAG | GEG GEG |"
+      "abc": "ecc c2 (c/d/) | e>dc cAG | GEG GEG | e>dc (c<g)e |"
     },
     {
       "label": "",
-      "abc": "e>dc (c<g)e | edd d2 (c/d/) | e>dc cAG | GEG GEG |"
+      "abc": "edd d2 (c/d/) | e>dc cAG | GEG GEG | cge d>cd |"
     },
     {
       "label": "B",
-      "abc": "cge d>cd | ecc c2 | (G/F/) | EGc cec |"
+      "abc": "ecc c2 (G/F/) | EGc cec | GBd dfd | ceg g>fe |"
     },
     {
       "label": "",
-      "abc": "GBd dfd | ceg g>fe | e>dd d2 (e/f/) | g>ec cec |"
+      "abc": "e>dd d2 (e/f/) | g>ec cec | dBG G2 F | EGc d>cd |"
     },
     {
       "label": "",
-      "abc": "dBG G2 F | EGc d>cd | ecc c2 | (G/F/) |"
+      "abc": "ecc c2 (G/F/) | EGc cec | GBd dfd | ceg g>fe |"
     },
     {
       "label": "",
-      "abc": "EGc cec | GBd dfd | ceg g>fe | e>dd d2 (e/f/) |"
+      "abc": "e>dd d2 (e/f/) | g>ec cec | dBG G2 F | EGc d>cd |"
     },
     {
       "label": "",
-      "abc": "g>ec cec | dBG G2 F | EGc d>cd | ecc c2 |"
+      "abc": "ecc c2 (G/F/) |"
     }
   ]
 };

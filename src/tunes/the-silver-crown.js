@@ -40,15 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | (G/A/) | B2A (GBd) | g2e d2(B/d/) |"
+      "abc": "G3 G2 (G/A/) | B2A (GBd) | g2e d2(B/d/) | g2e (dBG) |"
     },
     {
       "label": "",
-      "abc": "g2e (dBG) | A2E F2(G/A/) | B2A (GBd) | g2e d2e |"
+      "abc": "A2E F2(G/A/) | B2A (GBd) | g2e d2e | dBG A2d |"
     },
     {
       "label": "B",
-      "abc": "dBG A2d | G3 G2 | ((3d/e/f) | g2f (efg) |"
+      "abc": "G3 G2 (G/A/) | ((3d/e/f) | g2f (efg) | (a>gf/e/) d2d |"
+    },
+    {
+      "label": "",
+      "abc": "e(dc/B/) c(de/f/) | g2a Hb2a | g(fe/d/) (c/d/e).f | egB A2D |"
+    },
+    {
+      "label": "",
+      "abc": "G2A BcA | G3 G2 (G/A/) | ((3d/e/f) | g2f (efg) |"
     },
     {
       "label": "",
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "egB A2D | G2A BcA | G3 G2 | ((3d/e/f) |"
-    },
-    {
-      "label": "",
-      "abc": "g2f (efg) | (a>gf/e/) d2d | e(dc/B/) c(de/f/) | g2a Hb2a |"
-    },
-    {
-      "label": "",
-      "abc": "g(fe/d/) (c/d/e).f | egB A2D | G2A BcA | G3 G2 |"
+      "abc": "egB A2D | G2A BcA | G3 G2 |"
     }
   ]
 };

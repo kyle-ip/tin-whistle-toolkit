@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2AA A2 | (AG) | EAAB cBcA | dcde f2(ef) |"
+      "abc": "A2AA A2 (AG) | EAAB cBcA | dcde f2(ef) | gedc dfed |"
     },
     {
       "label": "",
-      "abc": "gedc dfed | cAGF G2G2 | EAAB cBcA | dcde f2(ef) |"
+      "abc": "cAGF G2G2 | EAAB cBcA | dcde f2(ef) | gedc dfec |"
     },
     {
       "label": "B",
-      "abc": "gedc dfec | A2AA A2 | (fg) | a2af g2ge |"
+      "abc": "A2AA A2 (fg) | a2af g2ge | fgfd e2(ed) | cdef gfed |"
     },
     {
       "label": "",
-      "abc": "fgfd e2(ed) | cdef gfed | cAGF G2G2 | EAAB cBcA |"
+      "abc": "cAGF G2G2 | EAAB cBcA | dcde f2(ef) | gedc dfeA |"
     },
     {
       "label": "",
-      "abc": "dcde f2(ef) | gedc dfeA | A2AA A2 | (fg) |"
+      "abc": "A2AA A2 (fg) | a2af g2ge | fgfd e2(ed) | cdef gfed |"
     },
     {
       "label": "",
-      "abc": "a2af g2ge | fgfd e2(ed) | cdef gfed | cAGF G2G2 |"
+      "abc": "cAGF G2G2 | EAAB cBcA | dcde f2(ef) | gedc dfeA |"
     },
     {
       "label": "",
-      "abc": "EAAB cBcA | dcde f2(ef) | gedc dfeA | A2AA A2 |"
+      "abc": "A2AA A2 (fg) |"
     }
   ]
 };

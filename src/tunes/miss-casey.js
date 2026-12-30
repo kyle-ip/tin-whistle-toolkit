@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | A/G/ | EAA AGE | cBc dcd |"
+      "abc": "cAA A2 A/G/ | EAA AGE | cBc dcd | e=ge ded |"
     },
     {
       "label": "",
-      "abc": "e=ge ded | cAA GED | EAA AGE | c3 dcd |"
+      "abc": "cAA GED | EAA AGE | c3 dcd | e=ge ded |"
     },
     {
       "label": "B",
-      "abc": "e=ge ded | cAA A2 | z | eaa age |"
+      "abc": "cAA A2 z | eaa age | dcd gab | age ded |"
     },
     {
       "label": "",
-      "abc": "dcd gab | age ded | cAA GED | eaa age |"
+      "abc": "cAA GED | eaa age | dcd gab | agf ded |"
     },
     {
       "label": "",
-      "abc": "dcd gab | agf ded | cAA A2 | z |"
+      "abc": "cAA A2 z | eaa age | dcd gab | age ded |"
     },
     {
       "label": "",
-      "abc": "eaa age | dcd gab | age ded | cAA GED |"
+      "abc": "cAA GED | EAA AGE | c3 dcd | e=ge ded |"
     },
     {
       "label": "",
-      "abc": "EAA AGE | c3 dcd | e=ge ded | cAA A2 |"
+      "abc": "cAA A2 z |"
     }
   ]
 };

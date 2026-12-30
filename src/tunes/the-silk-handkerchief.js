@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cdef g2 | d2 | gabg efge | dBge dBGB |"
+      "abc": "cdef g2 d2 | gabg efge | dBge dBGB | (3AAA A-B AGAB |"
     },
     {
       "label": "",
-      "abc": "(3AAA A-B AGAB | cBABcdef | gabg efge | dBgedBGB |"
+      "abc": "cBABcdef | gabg efge | dBgedBGB | (3AAA A-B AGAB |"
     },
     {
       "label": "B",
-      "abc": "(3AAA A-B AGAB | cdef g2 | d2 | dggf g2g-f |"
+      "abc": "cdef g2 d2 | dggf g2g-f | gaba gfed | eaab a2a-g |"
     },
     {
       "label": "",
-      "abc": "gaba gfed | eaab a2a-g | agba gfed | dggf g2 g-f |"
+      "abc": "agba gfed | dggf g2 g-f | edBg eBGB | (3AAA A-B AGAB |"
     },
     {
       "label": "",
-      "abc": "edBg eBGB | (3AAA A-B AGAB | cdef g2 | d2 |"
+      "abc": "cdef g2 d2 | dggf g2g-f | gaba gfed | eaab a2a-g |"
     },
     {
       "label": "",
-      "abc": "dggf g2g-f | gaba gfed | eaab a2a-g | agba gfed |"
+      "abc": "agba gfed | dggf g2 g-f | edBg eBGB | (3AAA A-B AGAB |"
     },
     {
       "label": "",
-      "abc": "dggf g2 g-f | edBg eBGB | (3AAA A-B AGAB | cdef g2 |"
+      "abc": "cdef g2 |"
     }
   ]
 };

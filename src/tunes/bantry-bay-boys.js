@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG A2 | c/2d/2 | ecA AcA | ecA A2 f |"
+      "abc": "dBG A2 c/2d/2 | ecA AcA | ecA A2 f | dBG GBG |"
     },
     {
       "label": "",
-      "abc": "dBG GBG | dBG Bcd | ecA AcA | ecA c2 d |"
+      "abc": "dBG Bcd | ecA AcA | ecA c2 d | e2 a g2 e |"
     },
     {
       "label": "B",
-      "abc": "e2 a g2 e | dBG A2 | B | c>dc cBA |"
+      "abc": "dBG A2 B | c>dc cBA | GEG GAB | c>dc cBA |"
     },
     {
       "label": "",
-      "abc": "GEG GAB | c>dc cBA | e3 B2 B | c>dc cBA |"
+      "abc": "e3 B2 B | c>dc cBA | GEG GAB | e2 a g2 e |"
     },
     {
       "label": "",
-      "abc": "GEG GAB | e2 a g2 e | dBG A2 | B |"
+      "abc": "dBG A2 B | c>dc cBA | GEG GAB | c>dc cBA |"
     },
     {
       "label": "",
-      "abc": "c>dc cBA | GEG GAB | c>dc cBA | e3 B2 B |"
+      "abc": "e3 B2 B | c>dc cBA | GEG GAB | e2 a g2 e |"
     },
     {
       "label": "",
-      "abc": "c>dc cBA | GEG GAB | e2 a g2 e | dBG A2 |"
+      "abc": "dBG A2 B |"
     }
   ]
 };

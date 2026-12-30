@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G2- G | (B/c/) | dd/e/ =f(e/f/) | (d/c/d/e/) =f(e/f/) |"
+      "abc": "G2- G (B/c/) | dd/e/ =f(e/f/) | (d/c/d/e/) =f(e/f/) | gd .d(c/A/) |"
     },
     {
       "label": "",
-      "abc": "gd .d(c/A/) | .=f(e/f/) .d(c/A/) | GG .d(c/A/) | GG =f(e/f/) |"
+      "abc": ".=f(e/f/) .d(c/A/) | GG .d(c/A/) | GG =f(e/f/) | gd d(c/A/) |"
     },
     {
       "label": "",
-      "abc": "gd d(c/A/) | G2- G |"
+      "abc": "G2- G (B/c/) |"
     }
   ]
 };

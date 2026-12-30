@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "D3 Hx | (A/G/) FE | D2 (d>e) (fd) | (cA) (GF) (GA) |"
+      "abc": "D3 z3 | (A/G/) FE | D2 (d>e) (fd) | (cA) (GF) (GA) |"
     },
     {
       "label": "B",
-      "abc": "B2 (AG) FE) | D3 Hx | (3A/B/c/ dd | d2 ef ec |"
+      "abc": "B2 (AG) FE) | D3 z3 | (3A/B/c/ dd | d2 ef ec |"
     },
     {
       "label": "",
-      "abc": "{e}d2 f.e dA | (G>F) (D.E.F.G) | A3 | (3A/B/c/ dd |"
+      "abc": "{e}d2 f.e dA | (G>F) (D.E.F.G) | A3 (3A/B/c/ dd | d2 ef ec |"
     },
     {
       "label": "",
-      "abc": "d2 ef ec | {e}d2 f.e dA | (G>F) (D.E.F.G) | A3 |"
+      "abc": "{e}d2 f.e dA | (G>F) (D.E.F.G) | A3 (3A/B/c/ dd |"
     }
   ]
 };

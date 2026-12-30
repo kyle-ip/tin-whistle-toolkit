@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2GG G2 | (3DEF | G2D2 G2D2 | GABG AGFD |"
+      "abc": "G2GG G2 (3DEF | G2D2 G2D2 | GABG AGFD | BGBd cBAG |"
     },
     {
       "label": "",
-      "abc": "BGBd cBAG | E2A2 AcBA | G2D2 G2D2 | GABG AFDc |"
+      "abc": "E2A2 AcBA | G2D2 G2D2 | GABG AFDc | BABc dBAB |"
     },
     {
       "label": "B",
-      "abc": "BABc dBAB | G2GG G2 | (dc) | BGBd gfga |"
+      "abc": "G2GG G2 (dc) | BGBd gfga | bagf gfed | efgf edcB |"
     },
     {
       "label": "",
-      "abc": "bagf gfed | efgf edcB | cBAG FAdF | G2D2 G2D2 |"
+      "abc": "cBAG FAdF | G2D2 G2D2 | GABG AFDc | BABc dBAB |"
     },
     {
       "label": "",
-      "abc": "GABG AFDc | BABc dBAB | G2GG G2 | (dc) |"
+      "abc": "G2GG G2 (dc) | BGBd gfga | bagf gfed | efgf edcB |"
     },
     {
       "label": "",
-      "abc": "BGBd gfga | bagf gfed | efgf edcB | cBAG FAdF |"
+      "abc": "cBAG FAdF | G2D2 G2D2 | GABG AFDc | BABc dBAB |"
     },
     {
       "label": "",
-      "abc": "G2D2 G2D2 | GABG AFDc | BABc dBAB | G2GG G2 |"
+      "abc": "G2GG G2 (dc) |"
     }
   ]
 };

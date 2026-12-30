@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "B6 z | B | e3 B (BABc) | (d4 B3)B |"
+      "abc": "B6 z B | e3 B (BABc) | (d4 B3)B | B3 B c3 c |"
     },
     {
       "label": "B",
-      "abc": "B3 B c3 c | Hd6 z | F | (F3B) (dcBA) |"
+      "abc": "Hd6 z F | (F3B) (dcBA) | (G4 F2) (B>c) | d2(d>e) f2(c>d) |"
     },
     {
       "label": "",
-      "abc": "(G4 F2) (B>c) | d2(d>e) f2(c>d) | e6 (fe) | d3c (BABc) |"
+      "abc": "e6 (fe) | d3c (BABc) | d4- d(cd efg) | g2- g/(f/A/B/) (d/c/) He2 d |"
     },
     {
       "label": "",
-      "abc": "d4- d(cd efg) | g2- g/(f/A/B/) (d/c/) He2 d | B4 z2z |"
+      "abc": "B4 z2z |"
     }
   ]
 };

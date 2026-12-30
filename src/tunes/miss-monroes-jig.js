@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | D | G2G AGA | Bcd efg |"
+      "abc": "BGG G2 D | G2G AGA | Bcd efg | GFG AGA |"
     },
     {
       "label": "",
-      "abc": "GFG AGA | BGE E2D | G2G AGA | Bcd efg |"
+      "abc": "BGE E2D | G2G AGA | Bcd efg | dcB AGA |"
     },
     {
       "label": "B",
-      "abc": "dcB AGA | BGG G2 | f | gfg efg |"
+      "abc": "BGG G2 f | gfg efg | fdd def | gfg aga |"
     },
     {
       "label": "",
-      "abc": "fdd def | gfg aga | bge e2f | gfg aga |"
+      "abc": "bge e2f | gfg aga | bge efg | dcB AGA |"
     },
     {
       "label": "",
-      "abc": "bge efg | dcB AGA | BGG G2 | f |"
+      "abc": "BGG G2 f | gfg efg | fdd def | gfg aga |"
     },
     {
       "label": "",
-      "abc": "gfg efg | fdd def | gfg aga | bge e2f |"
+      "abc": "bge e2f | gfg aga | bge efg | dcB AGA |"
     },
     {
       "label": "",
-      "abc": "gfg aga | bge efg | dcB AGA | BGG G2 |"
+      "abc": "BGG G2 f |"
     }
   ]
 };

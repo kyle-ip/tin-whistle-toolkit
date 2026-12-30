@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFE E2 | A | DED AFA | dcd AFD |"
+      "abc": "AFE E2 A | DED AFA | dcd AFD | AGF F2E |"
     },
     {
       "label": "",
-      "abc": "AGF F2E | AGF FG/4F/E/4E | DED AFA | dcd AFD |"
+      "abc": "AGF FG/4F/E/4E | DED AFA | dcd AFD | AFE E2B |"
     },
     {
       "label": "B",
-      "abc": "AFE E2B | AFE E2 | A | DED d2d |"
+      "abc": "AFE E2 A | DED d2d | edc d2B | AGF F2E |"
     },
     {
       "label": "",
-      "abc": "edc d2B | AGF F2E | AGF FG/4F/E/4E | DED d2d |"
+      "abc": "AGF FG/4F/E/4E | DED d2d | edc d2B | AFE E2B |"
     },
     {
       "label": "",
-      "abc": "edc d2B | AFE E2B | AFE E2 | A |"
+      "abc": "AFE E2 A | DED d2d | edc d2B | AGF F2E |"
     },
     {
       "label": "",
-      "abc": "DED d2d | edc d2B | AGF F2E | AGF FG/4F/E/4E |"
+      "abc": "AGF FG/4F/E/4E | edc dcB | cBA Bcd | AFE E2B |"
     },
     {
       "label": "",
-      "abc": "edc dcB | cBA Bcd | AFE E2B | AFE E2 |"
+      "abc": "AFE E2B |"
     }
   ]
 };

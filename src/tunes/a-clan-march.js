@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d>BB B2 | A | A>FA A>FA | A>FA A2 d |"
+      "abc": "d>BB B2 A | A>FA A>FA | A>FA A2 d | B>dB B>AB |"
     },
     {
       "label": "",
-      "abc": "B>dB B>AB | d>ef f2 e | e>fa b/2c'/2d'b | afe d>ef |"
+      "abc": "d>ef f2 e | e>fa b/2c'/2d'b | afe d>ef | f>ba f>ef |"
     },
     {
       "label": "B",
-      "abc": "f>ba f>ef | d>BB B2 | a | aba afa |"
+      "abc": "d>BB B2 a | aba afa | bc'b b2 a | afa bag |"
     },
     {
       "label": "",
-      "abc": "bc'b b2 a | afa bag | f2 e d2 b | d'ba baf |"
+      "abc": "f2 e d2 b | d'ba baf | afe def | fba fef |"
     },
     {
       "label": "",
-      "abc": "afe def | fba fef | d>BB B2 | a |"
+      "abc": "d>BB B2 a | aba afa | bc'b b2 a | afa bag |"
     },
     {
       "label": "",
-      "abc": "aba afa | bc'b b2 a | afa bag | f2 e d2 b |"
+      "abc": "f2 e d2 b | d'ba baf | afe def | fba fef |"
     },
     {
       "label": "",
-      "abc": "d'ba baf | afe def | fba fef | d>BB B2 |"
+      "abc": "d>BB B2 a |"
     }
   ]
 };

@@ -32,35 +32,31 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "A2 F>B ABd(e/2f/2) | gfed B(d/2c/2 B/2A/2G/2F/2) | (EF)A>B ABd (3e/2f/2g/2 | f2 {g}e>d d2 z |"
+      "abc": "A2 F>B ABd(e/2f/2) | gfed B(d/2c/2 B/2A/2G/2F/2) | (EF)A>B ABd (3e/2f/2g/2 | f2 {g}e>d d2 z f |"
     },
     {
       "label": "",
-      "abc": "A2 F>B ABd(e/2f/2) | gfed B(d/2c/2 B/2A/2G/2F/2) | (EF)A>B ABd (3e/2f/2g/2 | f2 {g}e>d d2 z |"
+      "abc": "A2 F>B ABd(e/2f/2) | gfed B(d/2c/2 B/2A/2G/2F/2) | (EF)A>B ABd (3e/2f/2g/2 | f2 {g}e>d d2 z f |"
     },
     {
       "label": "",
-      "abc": "f | a>(g f/2e/2d/2c/2) d2 dB | (Afe>d) B(d/2c/2 B/2A/2G/2F/2) | 1 a>(g f/2e/2d/2c/2) d2 dB |"
-    },
-    {
-      "label": "",
-      "abc": "Afe>d d2 z | f | a>(g f/2e/2d/2c/2) d2 dB | (Afe>d) B(d/2c/2 B/2A/2G/2F/2) |"
+      "abc": "a>(g f/2e/2d/2c/2) d2 dB | (Afe>d) B(d/2c/2 B/2A/2G/2F/2) | 1 a>(g f/2e/2d/2c/2) d2 dB | Afe>d d2 z f |"
     },
     {
       "label": "B",
-      "abc": "1 a>(g f/2e/2d/2c/2) d2 dB | Afe>d d2 z | 2 (3EFA A>B (ABd) (3e/2f/2g/2 | f2 {f}e>d d2 z |"
+      "abc": "a>(g f/2e/2d/2c/2) d2 dB | (Afe>d) B(d/2c/2 B/2A/2G/2F/2) | 1 a>(g f/2e/2d/2c/2) d2 dB | Afe>d d2 z f |"
     },
     {
       "label": "",
-      "abc": "e | (fg)(ab) (af)(ed) | gfed B(d/2c/2 B/2A/2G/2F/2) | (fgab) (af)(ed) |"
+      "abc": "2 (3EFA A>B (ABd) (3e/2f/2g/2 | f2 {f}e>d d2 z e | (fg)(ab) (af)(ed) | gfed B(d/2c/2 B/2A/2G/2F/2) |"
     },
     {
       "label": "",
-      "abc": "(B/2g/2f/2e/2) Bc d2 z e | (fgab) (af)(ed) | (gfed) B(d/2c/2 B/2A/2G/2F/2) | (3EFA A>B (ABd) (3e/2f/2g/2 |"
+      "abc": "(fgab) (af)(ed) | (B/2g/2f/2e/2) Bc d2 z e | (fgab) (af)(ed) | (gfed) B(d/2c/2 B/2A/2G/2F/2) |"
     },
     {
       "label": "",
-      "abc": "f2 {g}e>d d2 z |"
+      "abc": "(3EFA A>B (ABd) (3e/2f/2g/2 | f2 {g}e>d d2 z f |"
     }
   ]
 };

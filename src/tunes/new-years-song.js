@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D3- D2 | D | D2G G2A | B2d d2B |"
+      "abc": "D3- D2 D | D2G G2A | B2d d2B | c2A A2A |"
     },
     {
       "label": "",
-      "abc": "c2A A2A | A3- A2A | B2A G2B | d2G G2A |"
+      "abc": "A3- A2A | B2A G2B | d2G G2A | {A}G2F D2D |"
     },
     {
       "label": "B",
-      "abc": "{A}G2F D2D | D3- D2 | (B/c/) | d2d e2d |"
+      "abc": "D3- D2 (B/c/) | d2d e2d | B2c d2B | c2c d2c |"
     },
     {
       "label": "",
-      "abc": "B2c d2B | c2c d2c | A3- A2(B/c/) | d2c B2G |"
+      "abc": "A3- A2(B/c/) | d2c B2G | A2G F2D | C2D G2G |"
     },
     {
       "label": "",
-      "abc": "A2G F2D | C2D G2G | G3- G2 | (B/c/) |"
+      "abc": "G3- G2 (B/c/) | d2d e2d | B2c d2B | c2c d2c |"
     },
     {
       "label": "",
-      "abc": "d2d e2d | B2c d2B | c2c d2c | A3- A2(B/c/) |"
+      "abc": "A3- A2(B/c/) | d2c B2G | A2G F2D | C2D G2G |"
     },
     {
       "label": "",
-      "abc": "d2c B2G | A2G F2D | C2D G2G | G3- G2 |"
+      "abc": "G3- G2 (B/c/) |"
     }
   ]
 };

@@ -48,27 +48,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "F4 | A2 | Pde d3 A | Pfg f3 A |"
+      "abc": "F4 A2 | Pde d3 A | Pfg f3 A | PB2 PA2 PG2 |"
     },
     {
       "label": "B",
-      "abc": "PB2 PA2 PG2 | F{A}G F3F | G2 G2 G2 | A4 A>A |"
+      "abc": "F{A}G F3F | G2 G2 G2 | A4 A>A | B2 A2 G2 |"
     },
     {
       "label": "",
-      "abc": "B2 A2 G2 | (F2{GF}E2) AB | c>d c3 (A/F/) | f4 z f |"
+      "abc": "(F2{GF}E2) AB | c>d c3 (A/F/) | f4 z f | (gf) (ed) (cB) |"
     },
     {
       "label": "",
-      "abc": "(gf) (ed) (cB) | d2 c3 c/c/ | c2 (BA) (GF) | B2A2 G2 |"
+      "abc": "d2 c3 c/c/ | c2 (BA) (GF) | B2A2 G2 | F2 G2 A2 |"
     },
     {
       "label": "",
-      "abc": "F2 G2 A2 | HB4 c>d | cf A3c | cd F3D |"
+      "abc": "HB4 c>d | cf A3c | cd F3D | C2 A2 G2 |"
     },
     {
       "label": "",
-      "abc": "C2 A2 G2 | F4 |"
+      "abc": "F4 A2 |"
     }
   ]
 };

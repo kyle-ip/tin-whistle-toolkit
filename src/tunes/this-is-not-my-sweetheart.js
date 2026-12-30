@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "c>AG>F EC C | G | EGGA c2 (cG) | (A/B/c) GE ({G}FD)DG |"
+      "abc": "c>AG>F EC C G | EGGA c2 (cG) | (A/B/c) GE ({G}FD)DG | EGGA c2 (g>e) |"
     },
     {
       "label": "B",
-      "abc": "EGGA c2 (g>e) | c>AG>F EC C | G | EGGc AcGE |"
+      "abc": "c>AG>F EC C G | EGGc AcGE | FAGC (B,D)DG | EGGc AcGE |"
     },
     {
       "label": "",
-      "abc": "FAGC (B,D)DG | EGGc AcGE | (FA)G>F (EC)CG | EGGc AcGE |"
+      "abc": "(FA)G>F (EC)CG | EGGc AcGE | (FA)GC (B,D)(DG) | EGGA c2 (g>e) |"
     },
     {
       "label": "",
-      "abc": "(FA)GC (B,D)(DG) | EGGA c2 (g>e) | c>AG>F EC C |"
+      "abc": "c>AG>F EC C |"
     }
   ]
 };

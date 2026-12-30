@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | (A/G/) | FDD FEF | DGG G2A |"
+      "abc": "AGG G2 (A/G/) | FDD FEF | DGG G2A | BAB GBd |"
     },
     {
       "label": "",
-      "abc": "BAB GBd | cAG F2A | BAB Bcd | cBc ABc |"
+      "abc": "cAG F2A | BAB Bcd | cBc ABc | (d/e/f)d cAF |"
     },
     {
       "label": "B",
-      "abc": "(d/e/f)d cAF | AGG G2 | d | gfe fdc |"
+      "abc": "AGG G2 d | gfe fdc | BGG G2g | fef (d/e/f)d |"
     },
     {
       "label": "",
-      "abc": "BGG G2g | fef (d/e/f)d | cAG F2c | BAB Bcd |"
+      "abc": "cAG F2c | BAB Bcd | cBc ABc | (d/e/f)d cAF |"
     },
     {
       "label": "",
-      "abc": "cBc ABc | (d/e/f)d cAF | AGG G2 | d |"
+      "abc": "AGG G2 d | gfe fdc | BGG G2g | fef (d/e/f)d |"
     },
     {
       "label": "",
-      "abc": "gfe fdc | BGG G2g | fef (d/e/f)d | cAG F2c |"
+      "abc": "cAG F2c | BAB Bcd | cBc ABc | (d/e/f)d cAF |"
     },
     {
       "label": "",
-      "abc": "BAB Bcd | cBc ABc | (d/e/f)d cAF | AGG G2 |"
+      "abc": "AGG G2 d |"
     }
   ]
 };

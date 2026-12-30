@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | (F/G/) | AFD DFA | Bcd B2A |"
+      "abc": "FDD D2 (F/G/) | AFD DFA | Bcd B2A | Bcd AGF |"
     },
     {
       "label": "",
-      "abc": "Bcd AGF | GFG EFG | AFD DFA | Bcd B2A |"
+      "abc": "GFG EFG | AFD DFA | Bcd B2A | Bcd F2E |"
     },
     {
       "label": "B",
-      "abc": "Bcd F2E | FDD D2 | e | fef dBG |"
+      "abc": "FDD D2 e | fef dBG | Bdd d2e | fef def |"
     },
     {
       "label": "",
-      "abc": "Bdd d2e | fef def | gfg e2a | fed B2d |"
+      "abc": "gfg e2a | fed B2d | A2d F2A | Bdd F2E |"
     },
     {
       "label": "",
-      "abc": "A2d F2A | Bdd F2E | FDD D2 | e |"
+      "abc": "FDD D2 e | fef dBG | Bdd d2e | fef def |"
     },
     {
       "label": "",
-      "abc": "fef dBG | Bdd d2e | fef def | gfg e2a |"
+      "abc": "gfg e2a | fed B2d | A2d F2A | Bdd F2E |"
     },
     {
       "label": "",
-      "abc": "fed B2d | A2d F2A | Bdd F2E | FDD D2 |"
+      "abc": "FDD D2 e |"
     }
   ]
 };

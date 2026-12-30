@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGB cAF G2 | D | DGG GAG FGA | BGB cAB c2c |"
+      "abc": "BGB cAF G2 D | DGG GAG FGA | BGB cAB c2c | DGG GAG FGA |"
     },
     {
       "label": "",
-      "abc": "DGG GAG FGA | BGB cAF G2(G/F/) | DGG GAG FGA | BGB cAB c2(B/c/) |"
+      "abc": "BGB cAF G2(G/F/) | DGG GAG FGA | BGB cAB c2(B/c/) | ded cAG FGA |"
     },
     {
       "label": "B",
-      "abc": "ded cAG FGA | BGB cAF G2 | (B/c/) | ded cAG FGA |"
+      "abc": "BGB cAF G2 (B/c/) | ded cAG FGA | ded cAB c2(B/c/) | ded cAG FGA |"
     },
     {
       "label": "",
-      "abc": "ded cAB c2(B/c/) | ded cAG FGA | BGB cAF G2(B/c/) | ded cAG FGA |"
+      "abc": "BGB cAF G2(B/c/) | ded cAG FGA | ded cAB c2(d/e/) | fed cAG FGA |"
     },
     {
       "label": "",
-      "abc": "ded cAB c2(d/e/) | fed cAG FGA | BdB cAF G2 | (B/c/) |"
+      "abc": "BdB cAF G2 (B/c/) | ded cAG FGA | ded cAB c2(B/c/) | ded cAG FGA |"
     },
     {
       "label": "",
-      "abc": "ded cAG FGA | ded cAB c2(B/c/) | ded cAG FGA | BGB cAF G2(B/c/) |"
+      "abc": "BGB cAF G2(B/c/) | ded cAG FGA | ded cAB c2(d/e/) | fed cAG FGA |"
     },
     {
       "label": "",
-      "abc": "ded cAG FGA | ded cAB c2(d/e/) | fed cAG FGA | BdB cAF G2 |"
+      "abc": "BdB cAF G2 (B/c/) |"
     }
   ]
 };

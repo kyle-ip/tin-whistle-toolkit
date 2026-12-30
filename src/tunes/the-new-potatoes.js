@@ -32,11 +32,11 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "(EB)(BA) FAFA | (EB)(BA) FD E2 | (EB)(BA) FAFA | (BA)(dA) FD E2 Hx |"
+      "abc": "(EB)(BA) FAFA | (EB)(BA) FD E2 | (EB)(BA) FAFA | (BA)(dA) FD E2 |"
     },
     {
       "label": "",
-      "abc": "(EB)(BA) FAFA | (EB)(BA) FD E2 | (EB)(BA) FAFA | (BA)(dA) FD E2 Hx |"
+      "abc": "(EB)(BA) FAFA | (EB)(BA) FD E2 | (EB)(BA) FAFA | (BA)(dA) FD E2 |"
     },
     {
       "label": "B",

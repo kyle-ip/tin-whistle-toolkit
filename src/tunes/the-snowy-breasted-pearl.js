@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3 (cBA) | G4 BG | A2 (EDEG) | G4 |"
+      "abc": "d3 (cBA) | G4 BG | A2 (EDEG) | G4 BG |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | G | Gcc BGA | (G3 G2) G |"
+      "abc": "G3 G2 G | Gcc BGA | (G3 G2) G | (Gc).c (Bc).d |"
     },
     {
       "label": "",
-      "abc": "(Gc).c (Bc).d | e2 c d2B | Gcc cBc | def edc |"
+      "abc": "e2 c d2B | Gcc cBc | def edc | dBG FEF |"
     },
     {
       "label": "B",
-      "abc": "dBG FEF | G3 G2 | G | (Gc).c B(GA) |"
+      "abc": "G3 G2 G | (Gc).c B(GA) | G3 G2 G | (Gc).c Bcd |"
     },
     {
       "label": "",
-      "abc": "G3 G2 G | (Gc).c Bcd | e2 c d2B | (Gc).c .c(Bc) |"
+      "abc": "e2 c d2B | (Gc).c .c(Bc) | def edc | dBG {G}FEF |"
     },
     {
       "label": "",
-      "abc": "def edc | dBG {G}FEF | G3 G2 | G |"
+      "abc": "G3 G2 G | (Gc).c B(GA) | G3 G2 G | (Gc).c Bcd |"
     },
     {
       "label": "",
-      "abc": "(Gc).c B(GA) | G3 G2 G | (Gc).c Bcd | e2 c d2B |"
+      "abc": "e2 c d2B | (Gc).c .c(Bc) | def edc | dBG {G}FEF |"
     },
     {
       "label": "",
-      "abc": "(Gc).c .c(Bc) | def edc | dBG {G}FEF | G3 G2 |"
+      "abc": "G3 G2 |"
     }
   ]
 };

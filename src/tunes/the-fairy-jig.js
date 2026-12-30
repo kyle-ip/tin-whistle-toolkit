@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | (g/e/) | dBA BGA | GBd g2a |"
+      "abc": "BGG G2 (g/e/) | dBA BGA | GBd g2a | bgd dBG |"
     },
     {
       "label": "",
-      "abc": "bgd dBG | FAA A2 (g/e/) | dBA BGA | GBd gab |"
+      "abc": "FAA A2 (g/e/) | dBA BGA | GBd gab | age dBA |"
     },
     {
       "label": "B",
-      "abc": "age dBA | BGG G2 | d | edd deg |"
+      "abc": "BGG G2 d | edd deg | baa aga | bge dBG |"
     },
     {
       "label": "",
-      "abc": "baa aga | bge dBG | FAA A2d | edd deg |"
+      "abc": "FAA A2d | edd deg | baa aga | bge dBA |"
     },
     {
       "label": "",
-      "abc": "baa aga | bge dBA | BGG G2 | d |"
+      "abc": "BGG G2 d | edd deg | baa aga | bge dBG |"
     },
     {
       "label": "",
-      "abc": "edd deg | baa aga | bge dBG | FAA A2d |"
+      "abc": "FAA A2d | edd deg | baa aga | bge dBA |"
     },
     {
       "label": "",
-      "abc": "edd deg | baa aga | bge dBA | BGG G2 |"
+      "abc": "BGG G2 d |"
     }
   ]
 };

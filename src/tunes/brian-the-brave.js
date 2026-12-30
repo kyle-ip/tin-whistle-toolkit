@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "A6 | (e>d) | c2A>B A2(G(3A/B/c/) | (d>c) (AG/F/) G2 (Ac/d/) |"
+      "abc": "A6 (e>d) | c2A>B A2(G(3A/B/c/) | (d>c) (AG/F/) G2 (Ac/d/) | (e>d) (c<A) (d>c) (A<G) |"
     },
     {
       "label": "B",
-      "abc": "(e>d) (c<A) (d>c) (A<G) | A6 | (ef) | (gfga) g2(ef) |"
+      "abc": "A6 (ef) | (gfga) g2(ef) | (gag)e d2 ((3efg) | (ab)(ag) ed ((3efg) |"
     },
     {
       "label": "",
-      "abc": "(gag)e d2 ((3efg) | (ab)(ag) ed ((3efg) | a6 (ba/g/) | f2 (fe/d/) e2 (ed/c/) |"
+      "abc": "a6 (ba/g/) | f2 (fe/d/) e2 (ed/c/) | (dcde) (a3g) | (eage) d2(e<d) |"
     },
     {
       "label": "",
-      "abc": "(dcde) (a3g) | (eage) d2(e<d) | c2A>G A2 |"
+      "abc": "c2A>G A2 |"
     }
   ]
 };

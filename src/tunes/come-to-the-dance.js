@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cdefg2 | D2 | GBdB cAFA | G2(ge) dBGB |"
+      "abc": "cdefg2 D2 | GBdB cAFA | G2(ge) dBGB | cdec BcdB |"
     },
     {
       "label": "",
-      "abc": "cdec BcdB | ABcA GFED | GBdB cAFA | .G(gfg) edBd |"
+      "abc": "ABcA GFED | GBdB cAFA | .G(gfg) edBd | cedc BcdB |"
     },
     {
       "label": "B",
-      "abc": "cedc BcdB | cdefg2 | d2 | gdBd cBcd |"
+      "abc": "cdefg2 d2 | gdBd cBcd | edef gfga | bgaf gfed |"
     },
     {
       "label": "",
-      "abc": "edef gfga | bgaf gfed | egfag2(ga) | bgaf gage |"
+      "abc": "egfag2(ga) | bgaf gage | dBGB dBcd | egfa gedB |"
     },
     {
       "label": "",
-      "abc": "dBGB dBcd | egfa gedB | cdefg2 | d2 |"
+      "abc": "cdefg2 d2 | gdBd cBcd | edef gfga | bgaf gfed |"
     },
     {
       "label": "",
-      "abc": "gdBd cBcd | edef gfga | bgaf gfed | egfag2(ga) |"
+      "abc": "egfag2(ga) | bgaf gage | dBGB dBcd | egfa gedB |"
     },
     {
       "label": "",
-      "abc": "bgaf gage | dBGB dBcd | egfa gedB | cdefg2 |"
+      "abc": "cdefg2 d2 |"
     }
   ]
 };

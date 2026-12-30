@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "{B}c4 c2 | GF | (E2G2) (D2G2) | (FEDC) E2G2 |"
+      "abc": "{B}c4 c2 GF | (E2G2) (D2G2) | (FEDC) E2G2 | (AB)c2 (dedc) |"
     },
     {
       "label": "B",
-      "abc": "(AB)c2 (dedc) | cBAB G2(ed) | c2g2 ((ga)(gf)) | (ed)(ef) g2(fe) |"
+      "abc": "cBAB G2(ed) | c2g2 ((ga)(gf)) | (ed)(ef) g2(fe) | .f(edc) .c(BAB) |"
     },
     {
       "label": "",
-      "abc": ".f(edc) .c(BAB) | {B}c4 c2 | (cd) | .e2.g2 .g(agf) |"
+      "abc": "{B}c4 c2 (cd) | .e2.g2 .g(agf) | efge c'2c2 | .e(fge) .c'(bag) |"
     },
     {
       "label": "",
-      "abc": "efge c'2c2 | .e(fge) .c'(bag) | .a(gfe) d2z2 | {g}f(efe) d2(eg) |"
+      "abc": ".a(gfe) d2z2 | {g}f(efe) d2(eg) | .f(edc) .c(BAB) | .c(Bce) .d(BGB) |"
     },
     {
       "label": "",
-      "abc": ".f(edc) .c(BAB) | .c(Bce) .d(BGB) | E E |"
+      "abc": "c4 c2 |"
     }
   ]
 };

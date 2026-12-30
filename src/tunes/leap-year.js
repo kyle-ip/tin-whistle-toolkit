@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>AG G2 | (B/c/) | d>ed de=f | fee ege/e/ |"
+      "abc": "G>AG G2 (B/c/) | d>ed de=f | fee ege/e/ | dBG GEF |"
     },
     {
       "label": "",
-      "abc": "dBG GEF | AGE ED (B/c/) | d>ed de=f | fee eHge/e/ |"
+      "abc": "AGE ED (B/c/) | d>ed de=f | fee eHge/e/ | dBG GEF |"
     },
     {
       "label": "B",
-      "abc": "dBG GEF | G>AG G2 | (B/c/) | ded efg |"
+      "abc": "G>AG G2 (B/c/) | ded efg | fed {f}edc | dcB {d}cBA |"
     },
     {
       "label": "",
-      "abc": "fed {f}edc | dcB {d}cBA | BAG {g}FED | BAG {d}cBA |"
+      "abc": "BAG {g}FED | BAG {d}cBA | dcB Hege | dBG {A}GEF |"
     },
     {
       "label": "",
-      "abc": "dcB Hege | dBG {A}GEF | G3 z2 | (B/c/) |"
+      "abc": "G3 z2 (B/c/) | ded efg | fed {f}edc | dcB {d}cBA |"
     },
     {
       "label": "",
-      "abc": "ded efg | fed {f}edc | dcB {d}cBA | BAG {g}FED |"
+      "abc": "BAG {g}FED | BAG {d}cBA | dcB Hege | dBG {A}GEF |"
     },
     {
       "label": "",
-      "abc": "BAG {d}cBA | dcB Hege | dBG {A}GEF | G3 z2 |"
+      "abc": "G3 z2 |"
     }
   ]
 };

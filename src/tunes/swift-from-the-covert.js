@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | (DG).G (G^FG) | (AGA) f2 =e |"
+      "abc": "G3 G2 D | (DG).G (G^FG) | (AGA) f2 =e | (fed) (dcA) |"
     },
     {
       "label": "",
-      "abc": "(fed) (dcA) | (AGA) F2 D | (DG).G (G^FG) | (AGA) fd=e |"
+      "abc": "(AGA) F2 D | (DG).G (G^FG) | (AGA) fd=e | f2 d (cA).^F |"
     },
     {
       "label": "B",
-      "abc": "f2 d (cA).^F | G3 G2 | d | g>dd g>dd |"
+      "abc": "G3 G2 d | g>dd g>dd | gd=e f3 | F(f=e) f_ed |"
     },
     {
       "label": "",
-      "abc": "gd=e f3 | F(f=e) f_ed | cAG F2 (G/F/) | (DG).G (G^FG) |"
+      "abc": "cAG F2 (G/F/) | (DG).G (G^FG) | (AGA) fd=e | f2 d (cA).^F |"
     },
     {
       "label": "",
-      "abc": "(AGA) fd=e | f2 d (cA).^F | G3 G2 | d |"
+      "abc": "G3 G2 d | g>dd g>dd | gd=e f3 | F(f=e) f_ed |"
     },
     {
       "label": "",
-      "abc": "g>dd g>dd | gd=e f3 | F(f=e) f_ed | cAG F2 (G/F/) |"
+      "abc": "cAG F2 (G/F/) | (DG).G (G^FG) | (AGA) fd=e | f2 d (cA).^F |"
     },
     {
       "label": "",
-      "abc": "(DG).G (G^FG) | (AGA) fd=e | f2 d (cA).^F | G3 G2 |"
+      "abc": "G3 G2 d |"
     }
   ]
 };

@@ -44,27 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2-E/F/ G2-F/G/ | A2A Ade | {g}fed cAG | Adc d2H |"
+      "abc": "F2-E/F/ G2-F/G/ | A2A Ade | {g}fed cAG | Adc d2H (3A/B/c/ |"
     },
     {
       "label": "B",
-      "abc": "(3A/B/c/ | d2e {e}f2g | (3e/f/e/ f/4e/4-e/d cAG | d2e {e}f2g |"
+      "abc": "d2e {e}f2g | (3e/f/e/ f/4e/4-e/d cAG | d2e {e}f2g | (f/g/a)f gec |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)f gec | d2e {e}f2g | e2d cde | fed cAG |"
+      "abc": "d2e {e}f2g | e2d cde | fed cAG | ABc d2 (3A/B/c/ |"
     },
     {
       "label": "",
-      "abc": "ABc d2 (3A/B/c/ | d2e {e}f2g | (3e/f/e/ f/4e/4-e/d cAG | d2e {e}f2g |"
+      "abc": "d2e {e}f2g | (3e/f/e/ f/4e/4-e/d cAG | d2e {e}f2g | (f/g/a)f gec |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)f gec | d2e fe(d/f/) | ed(c/e/) {c}d2e | {e}fed {B}cAG |"
-    },
-    {
-      "label": "",
-      "abc": "Adc (d>cA/G/) |"
+      "abc": "d2e fe(d/f/) | ed(c/e/) {c}d2e | {e}fed {B}cAG | Adc (d>cA/G/) |"
     }
   ]
 };

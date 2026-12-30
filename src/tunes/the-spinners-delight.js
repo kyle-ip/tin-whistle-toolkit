@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "AcBG A2 | (cd) | e2 (ag) aecA | B2 (Bc) dcBc |"
+      "abc": "AcBG A2 (cd) | e2 (ag) aecA | B2 (Bc) dcBc | Aced ceba |"
     },
     {
       "label": "",
-      "abc": "Aced ceba | ge^de fe=dB | e2 (ag) aecA | d2 (fg) fgaf |"
+      "abc": "ge^de fe=dB | e2 (ag) aecA | d2 (fg) fgaf | e2 (gf) edcB |"
     },
     {
       "label": "",
-      "abc": "e2 (gf) edcB | AcBG A2 |"
+      "abc": "AcBG A2 (cd) |"
     }
   ]
 };

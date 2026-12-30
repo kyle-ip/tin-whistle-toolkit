@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "c2=B2 c2 | fe | (ed)(dc) (cAGF) | (FA/c/) ff f2(g/f/d) |"
+      "abc": "c2=B2 c2 fe | (ed)(dc) (cAGF) | (FA/c/) ff f2(g/f/d) | (c>BAG) (BAGF) |"
     },
     {
       "label": "",
-      "abc": "(c>BAG) (BAGF) | (DF)FG F2fe | (ed)(dc) (cAGF) | Acf2 f2(g/f/e/d/) |"
+      "abc": "(DF)FG F2fe | (ed)(dc) (cAGF) | Acf2 f2(g/f/e/d/) | c2AG (BAGF) |"
     },
     {
       "label": "",
-      "abc": "c2AG (BAGF) | (DF)FG HF2 |"
+      "abc": "(DF)FG HF2 |"
     }
   ]
 };

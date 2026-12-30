@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "F2 F2 F2 | GA | B>ABc d2cA | cAG^F G2=FG |"
+      "abc": "F2 F2 F2 GA | B>ABc d2cA | cAG^F G2=FG | A>GFD F2DC |"
     },
     {
       "label": "",
-      "abc": "A>GFD F2DC | F2 F2 F2 |"
+      "abc": "F2 F2 F2 GA |"
     }
   ]
 };

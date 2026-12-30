@@ -33,6 +33,7 @@ export default defineConfig({
       input: {
         main: resolve(root, 'index.html'),
         resources: resolve(root, 'resources.html'),
+        practice: resolve(root, 'practice.html'),
         ...tuneInput,
       },
     },

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G2 G2 | (Bc) | d^c.ed =cBAG | BAGF GABc |"
+      "abc": "G2 G2 G2 (Bc) | d^c.ed =cBAG | BAGF GABc | dgfg edcB |"
     },
     {
       "label": "",
-      "abc": "dgfg edcB | AGFE D2 (Bc) | d^ced =cBAG | BAGF GABc |"
+      "abc": "AGFE D2 (Bc) | d^ced =cBAG | BAGF GABc | dgfg ecAF |"
     },
     {
       "label": "B",
-      "abc": "dgfg ecAF | G2 G2 G2 | (Bc) | dgfg edBd |"
+      "abc": "G2 G2 G2 (Bc) | dgfg edBd | e^def g2 (fg) | edcB cBAG |"
     },
     {
       "label": "",
-      "abc": "e^def g2 (fg) | edcB cBAG | AGFE D2 (EF) | GFGB A^GAc |"
+      "abc": "AGFE D2 (EF) | GFGB A^GAc | B^ABd efge | BdBG AcAF |"
     },
     {
       "label": "",
-      "abc": "B^ABd efge | BdBG AcAF | G2 G2 G2 | (Bc) |"
+      "abc": "G2 G2 G2 (Bc) | dgfg edBd | e^def g2 (fg) | edcB cBAG |"
     },
     {
       "label": "",
-      "abc": "dgfg edBd | e^def g2 (fg) | edcB cBAG | AGFE D2 (EF) |"
+      "abc": "AGFE D2 (EF) | GFGB A^GAc | B^ABd efge | BdBG AcAF |"
     },
     {
       "label": "",
-      "abc": "GFGB A^GAc | B^ABd efge | BdBG AcAF | G2 G2 G2 |"
+      "abc": "G2 G2 G2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gedB A2 | (AB) | cAeA cAeA | BGGA BcdB |"
+      "abc": "gedB A2 (AB) | cAeA cAeA | BGGA BcdB | cAeA cAeA |"
     },
     {
       "label": "",
-      "abc": "cAeA cAeA | dBGB A2AB | cAeA cAeA | BGGA BcdB |"
+      "abc": "dBGB A2AB | cAeA cAeA | BGGA BcdB | cBAB cde^f |"
     },
     {
       "label": "B",
-      "abc": "cBAB cde^f | gedB A2 | ab | c'bag age^f |"
+      "abc": "gedB A2 ab | c'bag age^f | gedc BGGb | c'bag aged |"
     },
     {
       "label": "",
-      "abc": "gedc BGGb | c'bag aged | (3(e^fg) ab a2(ab) | c'ba^f gbaf |"
+      "abc": "(3(e^fg) ab a2(ab) | c'ba^f gbaf | gedc BGG2 | ABcd ede^f |"
     },
     {
       "label": "",
-      "abc": "gedc BGG2 | ABcd ede^f | gedB A2 | ab |"
+      "abc": "gedB A2 ab | c'bag age^f | gedc BGGb | c'bag aged |"
     },
     {
       "label": "",
-      "abc": "c'bag age^f | gedc BGGb | c'bag aged | (3(e^fg) ab a2(ab) |"
+      "abc": "(3(e^fg) ab a2(ab) | c'ba^f gbaf | gedc BGG2 | ABcd ede^f |"
     },
     {
       "label": "",
-      "abc": "c'ba^f gbaf | gedc BGG2 | ABcd ede^f | gedB A2 |"
+      "abc": "gedB A2 ab |"
     }
   ]
 };

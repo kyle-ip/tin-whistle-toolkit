@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "fgaf edcB | A2A2A2 | (fg) | agfe dcBA |"
+      "abc": "fgaf edcB | A2A2A2 (fg) | agfe dcBA | B2G2 G2(ga) |"
     },
     {
       "label": "",
-      "abc": "B2G2 G2(ga) | bagf gfed | c2A2 A2(fg) | afaf gbgb |"
+      "abc": "bagf gfed | c2A2 A2(fg) | afaf gbgb | afaf gbgb |"
     },
     {
       "label": "",
-      "abc": "afaf gbgb | afdf gece | d2d2d2 | (fg) |"
+      "abc": "afdf gece | d2d2d2 (fg) | agfe dcBA | B2G2 G2(ga) |"
     },
     {
       "label": "",
-      "abc": "agfe dcBA | B2G2 G2(ga) | bagf gfed | c2A2 A2(fg) |"
+      "abc": "bagf gfed | c2A2 A2(fg) | afaf gbgb | afaf gbgb |"
     },
     {
       "label": "",
-      "abc": "afaf gbgb | afaf gbgb | afdf gece | d2d2 dBAF |"
+      "abc": "afdf gece | d2d2 dBAF |"
     }
   ]
 };

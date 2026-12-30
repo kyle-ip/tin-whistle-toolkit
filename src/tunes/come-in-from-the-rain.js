@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "e3 e2 | A | B2E EFE | d3 A2G |"
+      "abc": "e3 e2 A | B2E EFE | d3 A2G | F2D DED |"
     },
     {
       "label": "",
-      "abc": "F2D DED | F2G A2c | B2E EFE | d3 e2f |"
+      "abc": "F2G A2c | B2E EFE | d3 e2f | g2e f2d |"
     },
     {
       "label": "B",
-      "abc": "g2e f2d | e3 e2 | f | gfe b2e |"
+      "abc": "e3 e2 f | gfe b2e | gfe b2e | f2d A2g |"
     },
     {
       "label": "",
-      "abc": "gfe b2e | f2d A2g | f2g a2f | gfe b2e |"
+      "abc": "f2g a2f | gfe b2e | gfe b2e | f2d Bcd |"
     },
     {
       "label": "",
-      "abc": "gfe b2e | f2d Bcd | e3 e2 | f |"
+      "abc": "e3 e2 f | gfe b2e | gfe b2e | f2d A2g |"
     },
     {
       "label": "",
-      "abc": "gfe b2e | gfe b2e | f2d A2g | f2g a2f |"
+      "abc": "f2g a2f | gfe b2e | gfe b2e | f2d Bcd |"
     },
     {
       "label": "",
-      "abc": "gfe b2e | gfe b2e | f2d Bcd | e3 e2 |"
+      "abc": "e3 e2 f |"
     }
   ]
 };

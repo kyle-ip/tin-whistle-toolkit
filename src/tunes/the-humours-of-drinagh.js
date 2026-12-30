@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Add d2 | (A/G/) | FDF ABc | dfd ecA |"
+      "abc": "Add d2 (A/G/) | FDF ABc | dfd ecA | FDF ABc |"
     },
     {
       "label": "",
-      "abc": "FDF ABc | dcA GAG | FDF ABc | dfd ece |"
+      "abc": "dcA GAG | FDF ABc | dfd ece | fdf gec |"
     },
     {
       "label": "",
-      "abc": "fdf gec | Add d2 | e | fdf gfg |"
+      "abc": "Add d2 e | fdf gfg | aba gfe | fdf gfg |"
     },
     {
       "label": "",
-      "abc": "aba gfe | fdf gfg | aba gfg | aba gag |"
+      "abc": "aba gfg | aba gag | fgf ecA | fdf gec |"
     },
     {
       "label": "",
-      "abc": "fgf ecA | fdf gec | Add d2 | e |"
+      "abc": "Add d2 e | fdf gfg | aba gfe | fdf gfg |"
     },
     {
       "label": "",
-      "abc": "fdf gfg | aba gfe | fdf gfg | aba gfg |"
-    },
-    {
-      "label": "",
-      "abc": "aba gag | fgf ecA | fdf gec | Add d2 |"
+      "abc": "aba gfg | aba gag | fgf ecA | fdf gec |"
     },
     {
       "label": "B",
-      "abc": "(c/B/) | AFD DBc | dfd cBc | AFD DBc |"
+      "abc": "Add d2 (c/B/) | AFD DBc | dfd cBc | AFD DBc |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Add d2 | (c/B/) | AFD DBc | dfd cBc |"
+      "abc": "Add d2 (c/B/) | AFD DBc | dfd cBc | AFD DBc |"
     },
     {
       "label": "",
-      "abc": "AFD DBc | dcB GcB | AFD DBc | dfd ecA |"
+      "abc": "dcB GcB | AFD DBc | dfd ecA | fdf gec |"
     },
     {
       "label": "",
-      "abc": "fdf gec | Add d2 | (f/g/) | agf gag |"
+      "abc": "Add d2 (f/g/) | agf gag | fed ecA | agf gag |"
     },
     {
       "label": "",
-      "abc": "fed ecA | agf gag | fdd d2(f/g/) | (a/g/f)a gfe |"
+      "abc": "fdd d2(f/g/) | (a/g/f)a gfe | (f/e/d)f ecA | fed gec |"
     },
     {
       "label": "",
-      "abc": "(f/e/d)f ecA | fed gec | Add d2 | (f/g/) |"
+      "abc": "Add d2 (f/g/) | agf gag | fed ecA | agf gag |"
     },
     {
       "label": "",
-      "abc": "agf gag | fed ecA | agf gag | fdd d2(f/g/) |"
+      "abc": "fdd d2(f/g/) | (a/g/f)a gfe | (f/e/d)f ecA | fed gec |"
     },
     {
       "label": "",
-      "abc": "(a/g/f)a gfe | (f/e/d)f ecA | fed gec | Add d2 |"
+      "abc": "Add d2 (f/g/) |"
     }
   ]
 };

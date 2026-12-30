@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 G2 G2 | sdBs | cBAc BAGA | Bdef g2 safs |"
+      "abc": "B2 G2 G2 sdBs | cBAc BAGA | Bdef g2 safs | gedB cdef |"
     },
     {
       "label": "",
-      "abc": "gedB cdef | gedB A2 sdBs | cBAc BAGA | Bdef g2 (3agf |"
+      "abc": "gedB A2 sdBs | cBAc BAGA | Bdef g2 (3agf | gedB cBAc |"
     },
     {
       "label": "B",
-      "abc": "gedB cBAc | B2 G2 G2 | (3def | gbaf gdBd |"
+      "abc": "B2 G2 G2 (3def | gbaf gdBd | gbaf g2 (3agf | gedB cdef |"
     },
     {
       "label": "",
-      "abc": "gbaf g2 (3agf | gedB cdef | gedB A2 dB | cBAc BAGA |"
+      "abc": "gedB A2 dB | cBAc BAGA | Bdef g2 safs | gedB cBAc |"
     },
     {
       "label": "",
-      "abc": "Bdef g2 safs | gedB cBAc | B2 G2 G2 | (3def |"
+      "abc": "B2 G2 G2 (3def | gbaf gdBd | gbaf g2 (3agf | gedB cdef |"
     },
     {
       "label": "",
-      "abc": "gbaf gdBd | gbaf g2 (3agf | gedB cdef | gedB A2 dB |"
+      "abc": "gedB A2 dB | cBAc BAGA | Bdef g2 safs | gedB cBAc |"
     },
     {
       "label": "",
-      "abc": "cBAc BAGA | Bdef g2 safs | gedB cBAc | B2 G2 G2 |"
+      "abc": "B2 G2 G2 (3def |"
     }
   ]
 };

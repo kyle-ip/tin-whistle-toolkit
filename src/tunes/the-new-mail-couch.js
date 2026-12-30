@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "fgecd2 | (dB) | A>G (3FED FAAg | fgec dcBd |"
+      "abc": "fgecd2 (dB) | A>G (3FED FAAg | fgec dcBd | A>G (3FED FAAg |"
     },
     {
       "label": "B",
-      "abc": "A>G (3FED FAAg | fgecd2 | (3ABc | d2faa2fd |"
+      "abc": "fgecd2 (3ABc | d2faa2fd | cded (3cBA Bc | d2faa2fd |"
     },
     {
       "label": "",
-      "abc": "cded (3cBA Bc | d2faa2fd | (3cBA Bcd2(3ABc | d2faa2fd |"
+      "abc": "(3cBA Bcd2(3ABc | d2faa2fd | cded (3cBA Bc | defg abag |"
     },
     {
       "label": "",
-      "abc": "cded (3cBA Bc | defg abag | fgec dcdB |"
+      "abc": "fgec dcdB |"
     }
   ]
 };

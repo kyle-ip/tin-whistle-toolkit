@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | F | DGG GFG | BGc BAF |"
+      "abc": "AGG G2 F | DGG GFG | BGc BAF | DFE FEF |"
     },
     {
       "label": "",
-      "abc": "DFE FEF | A2d cAF | DGA GFG | BAG Bcd |"
+      "abc": "A2d cAF | DGA GFG | BAG Bcd | fed cAF |"
     },
     {
       "label": "",
-      "abc": "fed cAF | AGG G2 | d | dgg gfg |"
+      "abc": "AGG G2 d | dgg gfg | abg fed | cBc fef |"
     },
     {
       "label": "",
-      "abc": "abg fed | cBc fef | abg fed | dgg gdc |"
+      "abc": "abg fed | dgg gdc | BAG Bcd | fed cAF |"
     },
     {
       "label": "",
-      "abc": "BAG Bcd | fed cAF | AGG G2 | d |"
+      "abc": "AGG G2 d | dgg gfg | abg fed | cBc fef |"
     },
     {
       "label": "",
-      "abc": "dgg gfg | abg fed | cBc fef | abg fed |"
-    },
-    {
-      "label": "",
-      "abc": "dgg gdc | BAG Bcd | fed cAF | AGG G2 |"
+      "abc": "abg fed | dgg gdc | BAG Bcd | fed cAF |"
     },
     {
       "label": "B",
-      "abc": "F | DGA BAG | (d/c/B)d cAG | FGA cAF |"
+      "abc": "AGG G2 F | DGA BAG | (d/c/B)d cAG | FGA cAF |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | F | DGA BAG | (d/c/B)d cAG |"
+      "abc": "AGG G2 F | DGA BAG | (d/c/B)d cAG | FGA cAF |"
     },
     {
       "label": "",
-      "abc": "FGA cAF | (c/B/A)c BAF | (3G/A/G/FG BAB | cBc dbg |"
+      "abc": "(c/B/A)c BAF | (3G/A/G/FG BAB | cBc dbg | fed cAF |"
     },
     {
       "label": "",
-      "abc": "fed cAF | AGG G2 | d | gdg gbg |"
+      "abc": "AGG G2 d | gdg gbg | fdf (f/g/a)f | ede (e/f/g)e |"
     },
     {
       "label": "",
-      "abc": "fdf (f/g/a)f | ede (e/f/g)e | dBG GAc | (3B/c/B/AB cBc |"
+      "abc": "dBG GAc | (3B/c/B/AB cBc | (3d/e/d/cd eag | fed cAF |"
     },
     {
       "label": "",
-      "abc": "(3d/e/d/cd eag | fed cAF | AGG G2 | d |"
+      "abc": "AGG G2 d | gdg gbg | fdf (f/g/a)f | ede (e/f/g)e |"
     },
     {
       "label": "",
-      "abc": "gdg gbg | fdf (f/g/a)f | ede (e/f/g)e | dBG GAc |"
+      "abc": "dBG GAc | (3B/c/B/AB cBc | (3d/e/d/cd eag | fed cAF |"
     },
     {
       "label": "",
-      "abc": "(3B/c/B/AB cBc | (3d/e/d/cd eag | fed cAF | AGG G2 |"
+      "abc": "AGG G2 d |"
     }
   ]
 };

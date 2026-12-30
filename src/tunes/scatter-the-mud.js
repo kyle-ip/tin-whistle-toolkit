@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBA A2 | d | eAA B>(cB/A/) | eAA ABd |"
+      "abc": "dBA A2 d | eAA B>(cB/A/) | eAA ABd | eAA B>(cB/A/) |"
     },
     {
       "label": "",
-      "abc": "eAA B>(cB/A/) | dBG GBd | eAA B>(cB/A/) | eAA AGE |"
+      "abc": "dBG GBd | eAA B>(cB/A/) | eAA AGE | GAB Bge |"
     },
     {
       "label": "B",
-      "abc": "GAB Bge | dBA A2 | d | eaa egg |"
+      "abc": "dBA A2 d | eaa egg | dBA ABd | eaa egg |"
     },
     {
       "label": "",
-      "abc": "dBA ABd | eaa egg | dBG GBd | ea^f ({a}g2)e |"
+      "abc": "dBG GBd | ea^f ({a}g2)e | dBA AGE | GAB Bge |"
     },
     {
       "label": "",
-      "abc": "dBA AGE | GAB Bge | dBA A2 | d |"
+      "abc": "dBA A2 d | eaa egg | dBA ABd | eaa egg |"
     },
     {
       "label": "",
-      "abc": "eaa egg | dBA ABd | eaa egg | dBG GBd |"
+      "abc": "dBG GBd | ea^f ({a}g2)e | dBA AGE | GAB Bge |"
     },
     {
       "label": "",
-      "abc": "ea^f ({a}g2)e | dBA AGE | GAB Bge | dBA A2 |"
+      "abc": "dBA A2 |"
     }
   ]
 };

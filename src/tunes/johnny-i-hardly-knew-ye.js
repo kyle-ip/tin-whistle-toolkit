@@ -56,7 +56,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3-A2 |"
+      "abc": "A3-A2 B |"
     }
   ]
 };

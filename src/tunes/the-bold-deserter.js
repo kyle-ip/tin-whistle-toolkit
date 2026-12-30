@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "D6 | (DE) | F2A2 d2(ef) | g2f2 e2(de) |"
+      "abc": "D6 (DE) | F2A2 d2(ef) | g2f2 e2(de) | (fe)(dB) (AF)(EF) |"
     },
     {
       "label": "B",
-      "abc": "(fe)(dB) (AF)(EF) | A6 (DE) | F2A2 d2(ef) | g2f2 e2(de) |"
+      "abc": "A6 (DE) | F2A2 d2(ef) | g2f2 e2(de) | (fe)(dB) (AF)(EF) |"
     },
     {
       "label": "",
-      "abc": "(fe)(dB) (AF)(EF) | A6 (fe) | d2A2 B2(AF) | (AB)(de) (fe)(dB) |"
+      "abc": "A6 (fe) | d2A2 B2(AF) | (AB)(de) (fe)(dB) | (AF)(EF) D2D2 |"
     },
     {
       "label": "",
-      "abc": "(AF)(EF) D2D2 | D6 |"
+      "abc": "D6 (DE) |"
     }
   ]
 };

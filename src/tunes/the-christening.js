@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fgec d2 | (3(ABc) | d3B BAFA | BcdB BAFA |"
+      "abc": "fgec d2 (3(ABc) | d3B BAFA | BcdB BAFA | BEED EFGe |"
     },
     {
       "label": "",
-      "abc": "BEED EFGe | fgec dcBc | d>D (3DDD (FD)FA | Bcec BAFA |"
+      "abc": "fgec dcBc | d>D (3DDD (FD)FA | Bcec BAFA | BEED EFGe |"
     },
     {
       "label": "B",
-      "abc": "BEED EFGe | fgec d2 | (3(ABc) | d2(fd) Adfd |"
+      "abc": "fgec d2 (3(ABc) | d2(fd) Adfd | Adfd cdec | d2(fd) Adfd |"
     },
     {
       "label": "",
-      "abc": "Adfd cdec | d2(fd) Adfd | fgaf gfec | d2(fd) Adfd |"
+      "abc": "fgaf gfec | d2(fd) Adfd | Adfd cdeg | (3f/g/f/ (3g/f/g/ f2 (3e/f/e/ (3f/e/f/ e2 |"
     },
     {
       "label": "",
-      "abc": "Adfd cdeg | (3f/g/f/ (3g/f/g/ f2 (3e/f/e/ (3f/e/f/ e2 | a3f gfec | (3(ABc) |"
+      "abc": "a3f gfec | (3(ABc) | d2(fd) Adfd | Adfd cdec |"
     },
     {
       "label": "",
-      "abc": "d2(fd) Adfd | Adfd cdec | d2(fd) Adfd | fgaf gfec |"
+      "abc": "d2(fd) Adfd | fgaf gfec | d2(fd) Adfd | Adfd cdeg |"
     },
     {
       "label": "",
-      "abc": "d2(fd) Adfd | Adfd cdeg | (3f/g/f/ (3g/f/g/ f2 (3e/f/e/ (3f/e/f/ e2 | a3f gfec |"
+      "abc": "(3f/g/f/ (3g/f/g/ f2 (3e/f/e/ (3f/e/f/ e2 | a3f gfec |"
     }
   ]
 };

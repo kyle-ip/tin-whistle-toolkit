@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2D2D2 | (dB) | (3ABA FA DFA,E | (3DED FA dfab |"
+      "abc": "F2D2D2 (dB) | (3ABA FA DFA,E | (3DED FA dfab | afdf gfec |"
     },
     {
       "label": "",
-      "abc": "afdf gfec | dcBA GFEd | AdFA DFA,E | (3DED FA dfab |"
+      "abc": "dcBA GFEd | AdFA DFA,E | (3DED FA dfab | afdA CEAG |"
     },
     {
       "label": "B",
-      "abc": "afdA CEAG | F2D2D2 | (F>G) | A>d ({e}(3dcd) f>(d {e}(3dcd) |"
+      "abc": "F2D2D2 (F>G) | A>d ({e}(3dcd) f>(d {e}(3dcd) | baga f>(d {e}(3dcd) | (3Acd F>A dAFA |"
     },
     {
       "label": "",
-      "abc": "baga f>(d {e}(3dcd) | (3Acd F>A dAFA | GFED CEA,2 | A>d (3ddd f>d (3ddd |"
+      "abc": "GFED CEA,2 | A>d (3ddd f>d (3ddd | baga f>(d {e}(3dcd) | (3Acd FD CEAG |"
     },
     {
       "label": "",
-      "abc": "baga f>(d {e}(3dcd) | (3Acd FD CEAG | F2D2D2 | (F>G) |"
+      "abc": "F2D2D2 (F>G) | A>d ({e}(3dcd) f>(d {e}(3dcd) | baga f>(d {e}(3dcd) | (3Acd F>A dAFA |"
     },
     {
       "label": "",
-      "abc": "A>d ({e}(3dcd) f>(d {e}(3dcd) | baga f>(d {e}(3dcd) | (3Acd F>A dAFA | GFED CEA,2 |"
+      "abc": "GFED CEA,2 | A>d (3ddd f>d (3ddd | baga f>(d {e}(3dcd) | (3Acd FD CEAG |"
     },
     {
       "label": "",
-      "abc": "A>d (3ddd f>d (3ddd | baga f>(d {e}(3dcd) | (3Acd FD CEAG | F2D2D2 |"
+      "abc": "F2D2D2 (F>G) |"
     }
   ]
 };

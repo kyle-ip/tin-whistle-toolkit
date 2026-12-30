@@ -44,43 +44,43 @@ export default {
     },
     {
       "label": "",
-      "abc": ".A(G{A}GF) G2 | (dc) | B2cA (BG)cA | BdcA B2(AG) |"
+      "abc": ".A(G{A}GF) G2 (dc) | B2cA (BG)cA | BdcA B2(AG) | d2ec d2ec |"
     },
     {
       "label": "",
-      "abc": "d2ec d2ec | dfec dcBA | e2fd (ed)cA | Adde dcBA |"
+      "abc": "dfec dcBA | e2fd (ed)cA | Adde dcBA | BGcA B2(AG) |"
     },
     {
       "label": "",
-      "abc": "BGcA B2(AG) | FGAB cBcA | G2(ge) fdcA | FGAB ({d}c)AFG |"
+      "abc": "FGAB cBcA | G2(ge) fdcA | FGAB ({d}c)AFG | .A(G{A}GF) G2FG |"
     },
     {
       "label": "B",
-      "abc": ".A(G{A}GF) G2FG | .A(G{A}GF) G2 | (GF) | G2=f2 e2f2 |"
+      "abc": ".A(G{A}GF) G2 (GF) | G2=f2 e2f2 | G2(=fg) fdcA | G2g2 f2g2 |"
     },
     {
       "label": "",
-      "abc": "G2(=fg) fdcA | G2g2 f2g2 | d2(ga) gfdc | A2=f2 e2f2 |"
+      "abc": "d2(ga) gfdc | A2=f2 e2f2 | d^cde fefg | agfa gfdc |"
     },
     {
       "label": "",
-      "abc": "d^cde fefg | agfa gfdc | BGcA B2(AG) | G2(ge) fdcA |"
+      "abc": "BGcA B2(AG) | G2(ge) fdcA | FGAB ({d}c)AFG | .A(G{A}GF) G2FG |"
     },
     {
       "label": "",
-      "abc": "FGAB ({d}c)AFG | .A(G{A}GF) G2FG | .A(G{A}GF) G2 | (GF) |"
+      "abc": ".A(G{A}GF) G2 (GF) | G2=f2 e2f2 | G2(=fg) fdcA | G2g2 f2g2 |"
     },
     {
       "label": "",
-      "abc": "G2=f2 e2f2 | G2(=fg) fdcA | G2g2 f2g2 | d2(ga) gfdc |"
+      "abc": "d2(ga) gfdc | A2=f2 e2f2 | d^cde fefg | agfa gfdc |"
     },
     {
       "label": "",
-      "abc": "A2=f2 e2f2 | d^cde fefg | agfa gfdc | BGcA B2(AG) |"
+      "abc": "BGcA B2(AG) | G2(ge) fdcA | FGAB ({d}c)AFG | .A(G{A}GF) G2FG |"
     },
     {
       "label": "",
-      "abc": "G2(ge) fdcA | FGAB ({d}c)AFG | .A(G{A}GF) G2FG | .A(G{A}GF) G2 |"
+      "abc": ".A(G{A}GF) G2FG |"
     }
   ]
 };

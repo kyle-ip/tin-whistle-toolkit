@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | d | efe edB | dBA BGE |"
+      "abc": "AGG G2 d | efe edB | dBA BGE | GAG BdB |"
     },
     {
       "label": "",
-      "abc": "GAG BdB | BAA ABd | efe edB | dBA BGE |"
+      "abc": "BAA ABd | efe edB | dBA BGE | GFG BdB |"
     },
     {
       "label": "B",
-      "abc": "GFG BdB | AGG G2 | A | GBd ga/4g/f/4g |"
+      "abc": "AGG G2 A | GBd ga/4g/f/4g | agf ({a}g2)e | gfe edB |"
     },
     {
       "label": "",
-      "abc": "agf ({a}g2)e | gfe edB | dBA BGE | GBd ga/4g/f/4g |"
+      "abc": "dBA BGE | GBd ga/4g/f/4g | agf ({a}g2)e | dBA BGE |"
     },
     {
       "label": "",
-      "abc": "agf ({a}g2)e | dBA BGE | DGG G2 | A |"
+      "abc": "DGG G2 A | GBd ga/4g/f/4g | agf ({a}g2)e | gfe edB |"
     },
     {
       "label": "",
-      "abc": "GBd ga/4g/f/4g | agf ({a}g2)e | gfe edB | dBA BGE |"
+      "abc": "dBA BGE | GBd ga/4g/f/4g | agf ({a}g2)e | dBA BGE |"
     },
     {
       "label": "",
-      "abc": "GBd ga/4g/f/4g | agf ({a}g2)e | dBA BGE | DGG G2 |"
+      "abc": "DGG G2 A |"
     }
   ]
 };

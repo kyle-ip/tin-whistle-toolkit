@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG G2 | d | efe edB | def gfe |"
+      "abc": "dBG G2 d | efe edB | def gfe | dBA ABA |"
     },
     {
       "label": "",
-      "abc": "dBA ABA | dBA ABd | efe edB | def gfe |"
+      "abc": "dBA ABd | efe edB | def gfe | dBG GAG |"
     },
     {
       "label": "",
-      "abc": "dBG GAG | dBG G2 | d | gbg faf |"
+      "abc": "dBG G2 d | gbg faf | ege dBG | dBA ABA |"
     },
     {
       "label": "",
-      "abc": "ege dBG | dBA ABA | dBA ABd | gbg faf |"
-    },
-    {
-      "label": "",
-      "abc": "ege dBG | dBG GAG | dBG G2 | d |"
+      "abc": "dBA ABd | gbg faf | ege dBG | dBG GAG |"
     },
     {
       "label": "B",
-      "abc": "gbg faf | ege dBG | dBA ABA | dBA ABd |"
+      "abc": "dBG G2 d | gbg faf | ege dBG | dBA ABA |"
     },
     {
       "label": "",
-      "abc": "gbg faf | ege dBG | dBG GAG | dBG G2 |"
+      "abc": "dBA ABd | gbg faf | ege dBG | dBG GAG |"
     },
     {
       "label": "",
-      "abc": "d | g2a bge | g2a bge | dBA ABA |"
+      "abc": "dBG G2 d | g2a bge | g2a bge | dBA ABA |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG G2 | d | g2a bge | g2a bge |"
+      "abc": "dBG G2 d | g2a bge | g2a bge | dBA ABA |"
     },
     {
       "label": "",
-      "abc": "dBA ABA | dBA ABd | g2a bge | g2a bge |"
+      "abc": "dBA ABd | g2a bge | g2a bge | dBG GAG |"
     },
     {
       "label": "",
-      "abc": "dBG GAG | dBG G2 |"
+      "abc": "dBG G2 |"
     }
   ]
 };

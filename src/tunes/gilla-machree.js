@@ -39,20 +39,16 @@ export default {
       "abc": "G2 G G2 B dBG | E2 A ABG FED | 1G2 G G2 A Bcd | efg agf g2 z |"
     },
     {
-      "label": "",
-      "abc": "2G3 GFG Bcd | efg agf g2 | d | gag gfe dcB |"
-    },
-    {
       "label": "B",
-      "abc": "A2 A ABG FED | 1gag gfe dBd | efg agf g2 | d |"
+      "abc": "2G3 GFG Bcd | efg agf g2 d | gag gfe dcB | A2 A ABG FED |"
     },
     {
       "label": "",
-      "abc": "gag gfe dcB | A2 A ABG FED | 1gag gfe dBd | efg agf g2 |"
+      "abc": "1gag gfe dBd | efg agf g2 d | gag gfe dcB | A2 A ABG FED |"
     },
     {
       "label": "",
-      "abc": "2gag bag afd | efg agf g2z |"
+      "abc": "1gag gfe dBd | efg agf g2 d | 2gag bag afd | efg agf g2z |"
     }
   ]
 };

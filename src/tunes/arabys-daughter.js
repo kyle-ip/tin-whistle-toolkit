@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ede d2 | d | fzd f>ed | e>de fdd |"
+      "abc": "ede d2 d | fzd f>ed | e>de fdd | d>cB Adf |"
     },
     {
       "label": "",
-      "abc": "d>cB Adf | egf e2(d/e/) | f>ed f>ed | e>de fdd |"
+      "abc": "egf e2(d/e/) | f>ed f>ed | e>de fdd | dcB Adf |"
     },
     {
       "label": "B",
-      "abc": "dcB Adf | ede d2 | A | AAA BAA |"
+      "abc": "ede d2 A | AAA BAA | AAA dAA | AAA f>ed |"
     },
     {
       "label": "",
-      "abc": "AAA dAA | AAA f>ed | c<HeG A2A | f>ed f>ed |"
+      "abc": "c<HeG A2A | f>ed f>ed | e>de fdd | dcB Adf |"
     },
     {
       "label": "",
-      "abc": "e>de fdd | dcB Adf | ede d2 | A |"
+      "abc": "ede d2 A | AAA BAA | AAA dAA | AAA f>ed |"
     },
     {
       "label": "",
-      "abc": "AAA BAA | AAA dAA | AAA f>ed | c<HeG A2A |"
+      "abc": "c<HeG A2A | f>ed f>ed | e>de fdd | dcB Adf |"
     },
     {
       "label": "",
-      "abc": "f>ed f>ed | e>de fdd | dcB Adf | ede d2 |"
+      "abc": "ede d2 A |"
     }
   ]
 };

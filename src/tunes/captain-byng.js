@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAB G2G | d | gfgd BGG2 | eaag fdef |"
+      "abc": "dBAB G2G d | gfgd BGG2 | eaag fdef | gfgd BGGB |"
     },
     {
       "label": "",
-      "abc": "gfgd BGGB | cAdB G2Gd | gfgd BGG2 | eaag fdcA |"
+      "abc": "cAdB G2Gd | gfgd BGG2 | eaag fdcA | Bdef gage |"
     },
     {
       "label": "B",
-      "abc": "Bdef gage | dBAB G2G | c | BGdG BGGB |"
+      "abc": "dBAB G2G c | BGdG BGGB | cAeA cAAc | BGdG BGGB |"
     },
     {
       "label": "",
-      "abc": "cAeA cAAc | BGdG BGGB | cAdB G2GA | BGdG BGGB |"
+      "abc": "cAdB G2GA | BGdG BGGB | cAeA cAAc | Bdef gage |"
     },
     {
       "label": "",
-      "abc": "cAeA cAAc | Bdef gage | dBAB G2G | c |"
+      "abc": "dBAB G2G c | BGdG BGGB | cAeA cAAc | BGdG BGGB |"
     },
     {
       "label": "",
-      "abc": "BGdG BGGB | cAeA cAAc | BGdG BGGB | cAdB G2GA |"
+      "abc": "cAdB G2GA | BGdG BGGB | cAeA cAAc | Bdef gage |"
     },
     {
       "label": "",
-      "abc": "BGdG BGGB | cAeA cAAc | Bdef gage | dBAB G2G |"
+      "abc": "dBAB G2G c |"
     }
   ]
 };

@@ -32,23 +32,19 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "d3 (e/d/) (B/A/B/d/) | e2 (g<e) (d<B) | ((3A3 G) (B/4A/4G3/2) | G4 |"
+      "abc": "d3 (e/d/) (B/A/B/d/) | e2 (g<e) (d<B) | ((3A3 G) (B/4A/4G3/2) | G4 d(3d/e/f/ |"
     },
     {
       "label": "",
-      "abc": "d(3d/e/f/ | g2 (gb) (ag) | f2 (gf) (ed) | (e3 g) (g/e/d/B/) |"
+      "abc": "g2 (gb) (ag) | f2 (gf) (ed) | (e3 g) (g/e/d/B/) | d4- d(3d/e/f/ |"
     },
     {
       "label": "B",
-      "abc": "d4- d(3d/e/f/ | g2 (gb) (ag) | f2 f2 (ed) | e3 (dBd) |"
+      "abc": "g2 (gb) (ag) | f2 f2 (ed) | e3 (dBd) | (e4 d)(3d/e/f/ |"
     },
     {
       "label": "",
-      "abc": "(e4 d)(3d/e/f/ | (g>f) (e3 d) | e2 (g<e) (d<B) | ((3A3 G) (B/4A/4G3/2) |"
-    },
-    {
-      "label": "",
-      "abc": "G4 |"
+      "abc": "(g>f) (e3 d) | e2 (g<e) (d<B) | ((3A3 G) (B/4A/4G3/2) | G4 d(3d/e/f/ |"
     }
   ]
 };

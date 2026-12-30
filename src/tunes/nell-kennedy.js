@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3) G2 | A | (B2G) (A2F) | GFD FGA |"
+      "abc": "G3) G2 A | (B2G) (A2F) | GFD FGA | BAG (A2F) |"
     },
     {
       "label": "",
-      "abc": "BAG (A2F) | G2(g f)dc | (B2G) (A2F) | GFD FGA |"
+      "abc": "G2(g f)dc | (B2G) (A2F) | GFD FGA | BAG FD(F |"
     },
     {
       "label": "B",
-      "abc": "BAG FD(F | G3) G2 | A | (B/c/d)(e f)df |"
+      "abc": "G3) G2 A | (B/c/d)(e f)df | gag fdc | (B/c/d)(e f)df |"
     },
     {
       "label": "",
-      "abc": "gag fdc | (B/c/d)(e f)df | ga/4g/f/4g (ga) | (B/c/d)(e f)df |"
+      "abc": "ga/4g/f/4g (g2a) | (B/c/d)(e f)df | gag fdc | BAG FD(F |"
     },
     {
       "label": "",
-      "abc": "gag fdc | BAG FD(F | G3) G2 | A |"
+      "abc": "G3) G2 A | (B/c/d)(e f)df | gag fdc | (B/c/d)(e f)df |"
     },
     {
       "label": "",
-      "abc": "(B/c/d)(e f)df | gag fdc | (B/c/d)(e f)df | ga/4g/f/4g (ga) |"
+      "abc": "ga/4g/f/4g (g2a) | bag ga(g | f)dB (cd)e | fed cA(F |"
     },
     {
       "label": "",
-      "abc": "bag ga(g | f)dB (cd)e | fed cA(F | G3) G2 |"
+      "abc": "G3) G2 |"
     }
   ]
 };

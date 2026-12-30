@@ -44,35 +44,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A (G3 G) g | g D (D3 D)G | B3 (BA2) | G4 z |"
+      "abc": "A (G3 G) g | g D (D3 D)G | B3 (BA2) | G4 z B |"
     },
     {
       "label": "",
-      "abc": "B | g4 fe | f f3 d2 | e4 de |"
+      "abc": "g4 fe | f f3 d2 | e4 de | (c B3) A2 |"
     },
     {
       "label": "B",
-      "abc": "(c B3) A2 | G4 FE | E E3 E2 | G4 G>G |"
+      "abc": "G4 FE | E E3 E2 | G4 G>G | F4 z D |"
     },
     {
       "label": "",
-      "abc": "F4 z D | B4 AG | d4 cB | g2 a3 g |"
+      "abc": "B4 AG | d4 cB | g2 a3 g | g e3 (fg) |"
     },
     {
       "label": "",
-      "abc": "g e3 (fg) | (g3 d) BG | GF B3 A | A2 d3 c |"
+      "abc": "(g3 d) BG | GF B3 A | A2 d3 c | B4 B2 |"
     },
     {
       "label": "",
-      "abc": "B4 B2 | (B3A) ce | d2 g3 e | d A3 c2 |"
+      "abc": "(B3A) ce | d2 g3 e | d A3 c2 | c B3 B2 |"
     },
     {
       "label": "",
-      "abc": "c B3 B2 | B3 A ce | (g2 G4) | E2 D3 d |"
-    },
-    {
-      "label": "",
-      "abc": "d2 G4 |"
+      "abc": "B3 A ce | (g2 G4) | E2 D3 d | d2 G4 |"
     }
   ]
 };

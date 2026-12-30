@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "Bee ef^d e2 | (g/f/) | edB BAB G2A | Bdd deB d2(g/f/) |"
+      "abc": "Bee ef^d e2 (g/f/) | edB BAB G2A | Bdd deB d2(g/f/) | edB BAB G2A |"
     },
     {
       "label": "B",
-      "abc": "edB BAB G2A | Bee ef^d e2 | z | def gaf g2d |"
+      "abc": "Bee ef^d e2 z | def gaf g2d | Bdd deB d3 | efg agf edB |"
     },
     {
       "label": "",
-      "abc": "Bdd deB d3 | efg agf edB | B2e ef^d e3 | def gaf g2d |"
+      "abc": "B2e ef^d e3 | def gaf g2d | Bdd deB d2(f/g/) | agf gfe edB |"
     },
     {
       "label": "",
-      "abc": "Bdd deB d2(f/g/) | agf gfe edB | B2e ef^d e2 |"
+      "abc": "B2e ef^d e2 |"
     }
   ]
 };

@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "cB A z/A/ | G>G G^F GA Bc | d>e fd | cA F |"
+      "abc": "cB A z/A/ | G>G G^F | GA Bc | d>e fd |"
     },
     {
       "label": "",
-      "abc": "c | c>f fe | fe {e}dc | c>f fe |"
+      "abc": "cA F c | c>f fe | fe {e}dc | c>f fe |"
     },
     {
       "label": "B",
@@ -52,7 +52,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "cB A2 | G2 G>G GA HBc | d>e fd | cA F2 |"
+      "abc": "cB A2 | G2 G>G | GA HBc | d>e fd |"
+    },
+    {
+      "label": "",
+      "abc": "cA F2 |"
     }
   ]
 };

@@ -48,39 +48,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 | B/2c/2 | d g f | g a g |"
+      "abc": "G2 B/2c/2 | d g f | g a g | =f d e |"
     },
     {
       "label": "",
-      "abc": "=f d e | =fzd | g f d | c d c |"
+      "abc": "=fzd | g f d | c d c | d B G |"
     },
     {
       "label": "B",
-      "abc": "d B G | F2 c/2B/2 | B G G | F G A |"
+      "abc": "F2 c/2B/2 | B G G | F G A | B G B |"
     },
     {
       "label": "",
-      "abc": "B G B | c2 B/2c/2 | d g g | d e =f |"
+      "abc": "c2 B/2c/2 | d g g | d e =f | A G G |"
     },
     {
       "label": "",
-      "abc": "A G G | G2 | B/2c/2 | d g f |"
+      "abc": "G2 B/2c/2 | d g f | g a g | =f d e |"
     },
     {
       "label": "",
-      "abc": "g a g | =f d e | =fzd | g f d |"
+      "abc": "=fzd | g f d | c d c | d B G |"
     },
     {
       "label": "",
-      "abc": "c d c | d B G | F2 c/2B/2 | B G G |"
+      "abc": "F2 c/2B/2 | B G G | F G A | B G B |"
     },
     {
       "label": "",
-      "abc": "F G A | B G B | c2 B/2c/2 | d g g |"
+      "abc": "c2 B/2c/2 | d g g | d e =f | A G G |"
     },
     {
       "label": "",
-      "abc": "d e =f | A G G | G2 |"
+      "abc": "G2 B/2c/2 |"
     }
   ]
 };

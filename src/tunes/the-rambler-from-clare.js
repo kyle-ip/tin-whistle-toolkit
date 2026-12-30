@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/B/) | cAB GAE | DEG GAB |"
+      "abc": "cAA A2 (A/B/) | cAB GAE | DEG GAB | cBA GED |"
     },
     {
       "label": "",
-      "abc": "cBA GED | EAA A2B | cAB GAE | DEG GAB |"
+      "abc": "EAA A2B | cAB GAE | DEG GAB | cde fed |"
     },
     {
       "label": "B",
-      "abc": "cde fed | cAA A2 | B | (c>de/^f/) gef |"
+      "abc": "cAA A2 B | (c>de/^f/) gef | gea ged | e^f^g aba |"
     },
     {
       "label": "",
-      "abc": "gea ged | e^f^g aba | ge^f ged | (c>de/^f/) ge^g |"
+      "abc": "ge^f ged | (c>de/^f/) ge^g | aba ged | cde =fed |"
     },
     {
       "label": "",
-      "abc": "aba ged | cde =fed | cAA A2 | B |"
+      "abc": "cAA A2 B | (c>de/^f/) gef | gea ged | e^f^g aba |"
     },
     {
       "label": "",
-      "abc": "(c>de/^f/) gef | gea ged | e^f^g aba | ge^f ged |"
+      "abc": "ge^f ged | (c>de/^f/) ge^g | aba ged | cde =fed |"
     },
     {
       "label": "",
-      "abc": "(c>de/^f/) ge^g | aba ged | cde =fed | cAA A2 |"
+      "abc": "cAA A2 B |"
     }
   ]
 };

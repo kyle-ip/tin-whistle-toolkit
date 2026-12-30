@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 | A | FDD ADD | def gfe |"
+      "abc": "fdd d2 A | FDD ADD | def gfe | edd fdd |"
     },
     {
       "label": "",
-      "abc": "edd fdd | eEE E2A | FDD ADD | def {a}g2f |"
+      "abc": "eEE E2A | FDD ADD | def {a}g2f | eag fge |"
     },
     {
       "label": "B",
-      "abc": "eag fge | fdd d2 | e | faa fba |"
+      "abc": "fdd d2 e | faa fba | faf edd | faa fba |"
     },
     {
       "label": "",
-      "abc": "faf edd | faa fba | fdd e2g | faa fba |"
+      "abc": "fdd e2g | faa fba | faf edd | efg fge |"
     },
     {
       "label": "",
-      "abc": "faf edd | efg fge | fdd d2 | e |"
+      "abc": "fdd d2 e | faa fba | faf edd | faa fba |"
     },
     {
       "label": "",
-      "abc": "faa fba | faf edd | faa fba | fdd e2g |"
+      "abc": "fdd e2g | faa fba | faf edd | efg fge |"
     },
     {
       "label": "",
-      "abc": "faa fba | faf edd | efg fge | fdd d2 |"
+      "abc": "fdd d2 e |"
     }
   ]
 };

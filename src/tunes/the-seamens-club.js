@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d>cA>B G2 | D2 | D>GG>B A>GE>G | D>GG>B e2 d>B |"
+      "abc": "d>cA>B G2 D2 | D>GG>B A>GE>G | D>GG>B e2 d>B | d2 g>f e>dc>B |"
     },
     {
       "label": "",
-      "abc": "d2 g>f e>dc>B | c>Bc>e d>BA>G | D>GG>B A>GE>G | D>GG>B e2 d>B |"
+      "abc": "c>Bc>e d>BA>G | D>GG>B A>GE>G | D>GG>B e2 d>B | d2 g>f e>dc>B |"
     },
     {
       "label": "B",
-      "abc": "d2 g>f e>dc>B | d>cA>B G2 | g>a | b>gf>g e>gd>B |"
+      "abc": "d>cA>B G2 g>a | b>gf>g e>gd>B | c>BA>G F>GA>B | B>GB>d e>ce>g |"
     },
     {
       "label": "",
-      "abc": "c>BA>G F>GA>B | B>GB>d e>ce>g | a>gf>e d2 B>A | .G(gfg) .e(gfg) |"
+      "abc": "a>gf>e d2 B>A | .G(gfg) .e(gfg) | .d(gfg) .b(gfg) | d>gf>e d>cB>A |"
     },
     {
       "label": "",
-      "abc": ".d(gfg) .b(gfg) | d>gf>e d>cB>A | G2 G2 G2 | g>a |"
+      "abc": "G2 G2 G2 g>a | b>gf>g e>gd>B | c>BA>G F>GA>B | B>GB>d e>ce>g |"
     },
     {
       "label": "",
-      "abc": "b>gf>g e>gd>B | c>BA>G F>GA>B | B>GB>d e>ce>g | a>gf>e d2 B>A |"
+      "abc": "a>gf>e d2 B>A | .G(gfg) .e(gfg) | .d(gfg) .b(gfg) | d>gf>e d>cB>A |"
     },
     {
       "label": "",
-      "abc": ".G(gfg) .e(gfg) | .d(gfg) .b(gfg) | d>gf>e d>cB>A | G2 G2 G2 |"
+      "abc": "G2 G2 G2 g>a |"
     }
   ]
 };

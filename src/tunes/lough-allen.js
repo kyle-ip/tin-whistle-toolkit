@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "gedB A2 | (AG) | Beef gedB | agab a2(ba) |"
+      "abc": "gedB A2 (AG) | Beef gedB | agab a2(ba) | gaba gedB |"
     },
     {
       "label": "",
-      "abc": "gaba gedB | AcBG A2 | (AG) | Beef gedB |"
+      "abc": "AcBG A2 (AG) | Beef gedB | agab a2(ba) | gaba gedB |"
     },
     {
       "label": "",
-      "abc": "agab a2(ba) | gaba gedB | AcBG A2 |"
+      "abc": "AcBG A2 (AG) |"
     }
   ]
 };

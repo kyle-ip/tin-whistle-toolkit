@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "EAAB A2 | AB | cABG AGE^F | GABc dBGB |"
+      "abc": "EAAB A2 AB | cABG AGE^F | GABc dBGB | cABG AGED |"
     },
     {
       "label": "B",
-      "abc": "cABG AGED | EAAB A2 | E2 | ABcd e2e^f |"
+      "abc": "EAAB A2 E2 | ABcd e2e^f | ge^fd ecAG | ABcd e2e^d |"
     },
     {
       "label": "",
-      "abc": "ge^fd ecAG | ABcd e2e^d | eaag a2a2 | ABcd ede^f |"
+      "abc": "eaag a2a2 | ABcd ede^f | ge^fd ecAB | cABG AGED |"
     },
     {
       "label": "",
-      "abc": "ge^fd ecAB | cABG AGED | EAAB A2 |"
+      "abc": "EAAB A2 E2 |"
     }
   ]
 };

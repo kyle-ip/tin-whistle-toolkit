@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "((3F/G/F/ E/F/D) D2 | (3A/B/c/ | ded cAG | (3F/G/F/ E/F/D- DFD |"
+      "abc": "((3F/G/F/ E/F/D) D2 (3A/B/c/ | ded cAG | (3F/G/F/ E/F/D- DFD | E2 (c {d}c).B.c |"
     },
     {
       "label": "",
-      "abc": "E2 (c {d}c).B.c | ded cAG | (A/B/c)d cAG | (3F/G/F/ E/F/D- DFD |"
+      "abc": "ded cAG | (A/B/c)d cAG | (3F/G/F/ E/F/D- DFD | (3E/F/E/ D/E/A- ABG |"
     },
     {
       "label": "B",
-      "abc": "(3E/F/E/ D/E/A- ABG | ((3F/G/F/ E/F/D) D2 | D | DGG FDD |"
+      "abc": "((3F/G/F/ E/F/D) D2 D | DGG FDD | DGG FDD | DGG AGF |"
     },
     {
       "label": "",
-      "abc": "DGG FDD | DGG AGF | cAG AFD | DGG FDD |"
+      "abc": "cAG AFD | DGG FDD | DGG FDD | DGGcAF |"
     },
     {
       "label": "",
-      "abc": "DGG FDD | DGGcAF | AGG G2 | D |"
+      "abc": "AGG G2 D | DGG FDD | DGG FDD | DGG AGF |"
     },
     {
       "label": "",
-      "abc": "DGG FDD | DGG FDD | DGG AGF | cAG AFD |"
+      "abc": "cAG AFD | DGG FDD | DGG FDD | DGGcAF |"
     },
     {
       "label": "",
-      "abc": "DGG FDD | DGG FDD | DGGcAF | AGG G2 |"
+      "abc": "AGG G2 D |"
     }
   ]
 };

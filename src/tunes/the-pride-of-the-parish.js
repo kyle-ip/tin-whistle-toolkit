@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGEF G2 | G-A | B>AGE DEGA | ~B-AGBA2 G-A |"
+      "abc": "AGEF G2 G-A | B>AGE DEGA | ~B-AGBA2 G-A | B>AGE DEGA |"
     },
     {
       "label": "",
-      "abc": "B>AGE DEGA | BGAF G2G-A | B>AGE DEGA | ~B-AGB A2GA |"
+      "abc": "BGAF G2G-A | B>AGE DEGA | ~B-AGB A2GA | Bdde dBGB |"
     },
     {
       "label": "B",
-      "abc": "Bdde dBGB | AGEF G2 | G-A | B>cde dBAG |"
+      "abc": "AGEF G2 G-A | B>cde dBAG | (3ABc de d2B-A | B.cde dBGB |"
     },
     {
       "label": "",
-      "abc": "(3ABc de d2B-A | B.cde dBGB | AGEF G2G-A | B>cde dBAG |"
+      "abc": "AGEF G2G-A | B>cde dBAG | (3ABc ded2 (3def | g>ag>e d>BGB |"
     },
     {
       "label": "",
-      "abc": "(3ABc ded2 (3def | g>ag>e d>BGB | AGEF G2 | G-A |"
+      "abc": "AGEF G2 G-A | B>cde dBAG | (3ABc de d2B-A | B.cde dBGB |"
     },
     {
       "label": "",
-      "abc": "B>cde dBAG | (3ABc de d2B-A | B.cde dBGB | AGEF G2G-A |"
+      "abc": "AGEF G2G-A | B>cde dBAG | (3ABc ded2 (3def | g>ag>e d>BGB |"
     },
     {
       "label": "",
-      "abc": "B>cde dBAG | (3ABc ded2 (3def | g>ag>e d>BGB | AGEF G2 |"
+      "abc": "AGEF G2 |"
     }
   ]
 };

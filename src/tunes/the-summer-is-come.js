@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "E/D/G/>E/) DD D |"
+      "abc": "E/D/G/>E/) DD D(D/E/) |"
     }
   ]
 };

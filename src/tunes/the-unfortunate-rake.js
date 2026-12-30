@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGF E2 | B | Bee efg | dcB AGF |"
+      "abc": "AGF E2 B | Bee efg | dcB AGF | Eee efg |"
     },
     {
       "label": "",
-      "abc": "Eee efg | f^df e2E | Eee efg | dcB AGF |"
+      "abc": "f^df e2E | Eee efg | dcB AGF | GAB B^cd |"
     },
     {
       "label": "B",
-      "abc": "GAB B^cd | AGF E2 | F | GBB B>AG |"
+      "abc": "AGF E2 F | GBB B>AG | FDF A>GF | GAB B^cd |"
     },
     {
       "label": "",
-      "abc": "FDF A>GF | GAB B^cd | AGF E2F | GBB B>AG |"
+      "abc": "AGF E2F | GBB B>AG | FDF ABd | f>ed edB |"
     },
     {
       "label": "",
-      "abc": "FDF ABd | f>ed edB | A>GF E2 | F |"
+      "abc": "A>GF E2 F | GBB B>AG | FDF A>GF | GAB B^cd |"
     },
     {
       "label": "",
-      "abc": "GBB B>AG | FDF A>GF | GAB B^cd | AGF E2F |"
+      "abc": "AGF E2F | GBB B>AG | FDF ABd | f>ed edB |"
     },
     {
       "label": "",
-      "abc": "GBB B>AG | FDF ABd | f>ed edB | A>GF E2 |"
+      "abc": "A>GF E2 F |"
     }
   ]
 };

@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(.G.G) G2 |"
+      "abc": "(.G.G) G2 (.B.B) |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "edcB A2 | (cd) | eaag efge | dBge dBGB |"
+      "abc": "edcB A2 (cd) | eaag efge | dBge dBGB | AGAB cBcd |"
     },
     {
       "label": "",
-      "abc": "AGAB cBcd | e^def gfed | eaag efge | dBge dBGB |"
+      "abc": "e^def gfed | eaag efge | dBge dBGB | ABcd efge |"
     },
     {
       "label": "",
-      "abc": "ABcd efge | dBGB A2 |"
+      "abc": "dBGB A2 |"
     }
   ]
 };

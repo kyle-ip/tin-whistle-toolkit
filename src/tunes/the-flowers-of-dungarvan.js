@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "f)dd d2 | G | AFD DdB | AdF (FE)D |"
+      "abc": "f)dd d2 G | AFD DdB | AdF (FE)D | Bcd ge(d |"
     },
     {
       "label": "",
-      "abc": "Bcd ge(d | c)AA A2B | ABG FED | BdB ABc |"
+      "abc": "c)AA A2B | ABG FED | BdB ABc | dfa gf(e |"
     },
     {
       "label": "B",
-      "abc": "dfa gf(e | f)dd d2 | e | fed afd |"
+      "abc": "f)dd d2 e | fed afd | edc Bcd | AFA Da(f |"
     },
     {
       "label": "",
-      "abc": "edc Bcd | AFA Da(f | g)fg e2a | fed ec(A |"
+      "abc": "g)fg e2a | fed ec(A | d)AG (FG)A | Bcd ea(g |"
     },
     {
       "label": "",
-      "abc": "d)AG (FG)A | Bcd ea(g | f)dd d2 | e |"
+      "abc": "f)dd d2 e | fed afd | edc Bcd | AFA Da(f |"
     },
     {
       "label": "",
-      "abc": "fed afd | edc Bcd | AFA Da(f | g)fg e2a |"
+      "abc": "g)fg e2a | fed ec(A | d)AG (FG)A | Bcd ea(g |"
     },
     {
       "label": "",
-      "abc": "fed ec(A | d)AG (FG)A | Bcd ea(g | f)dd d2 |"
+      "abc": "f)dd d2 e |"
     }
   ]
 };

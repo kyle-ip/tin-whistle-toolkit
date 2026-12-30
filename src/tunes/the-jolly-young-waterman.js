@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fge d2 | (f/2g/2) | (a>b)g (f>ge) | (dc).d (ec).A |"
+      "abc": "fge d2 (f/2g/2) | (a>b)g (f>ge) | (dc).d (ec).A | (A>BA) (Adc) |"
     },
     {
       "label": "",
-      "abc": "(A>BA) (Adc) | (Bgf) e2 (f/2g/2) | (a>bg) (f>ge) | dcd ecA |"
+      "abc": "(Bgf) e2 (f/2g/2) | (a>bg) (f>ge) | dcd ecA | ABc deg |"
     },
     {
       "label": "B",
-      "abc": "ABc deg | fge d2 | d | (dg).b .b(ag) |"
+      "abc": "fge d2 d | (dg).b .b(ag) | (df).a .a(fd) | (dg).b .b(ag) |"
     },
     {
       "label": "",
-      "abc": "(df).a .a(fd) | (dg).b .b(ag) | (d2 f) (afd) | (gab) (bag) |"
+      "abc": "(d2 f) (afd) | (gab) (bag) | (fga) (afd) | (Bgf) (edc) |"
     },
     {
       "label": "",
-      "abc": "(fga) (afd) | (Bgf) (edc) | d3 d2 | d |"
+      "abc": "d3 d2 d | (dg).b .b(ag) | (df).a .a(fd) | (dg).b .b(ag) |"
     },
     {
       "label": "",
-      "abc": "(dg).b .b(ag) | (df).a .a(fd) | (dg).b .b(ag) | (d2 f) (afd) |"
+      "abc": "(d2 f) (afd) | (gab) (bag) | (fga) (afd) | (Bgf) (edc) |"
     },
     {
       "label": "",
-      "abc": "(gab) (bag) | (fga) (afd) | (Bgf) (edc) | d3 d2 |"
+      "abc": "d3 d2 d |"
     }
   ]
 };

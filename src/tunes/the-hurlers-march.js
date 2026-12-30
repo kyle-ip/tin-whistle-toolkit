@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2D2 D2 | (AG) | F2A2 ABAF | G2B2 BcBG |"
+      "abc": "F2D2 D2 (AG) | F2A2 ABAF | G2B2 BcBG | F2A2 efed |"
     },
     {
       "label": "",
-      "abc": "F2A2 efed | c2A2 ABAG | F2A2 ABAF | G2B2 B2((3ABc) |"
+      "abc": "c2A2 ABAG | F2A2 ABAF | G2B2 B2((3ABc) | dedc ABAG |"
     },
     {
       "label": "B",
-      "abc": "dedc ABAG | F2D2 D2 | (de) | f2d2 f2d2 |"
+      "abc": "F2D2 D2 (de) | f2d2 f2d2 | fdfg a2a2 | ecAc ecAc |"
     },
     {
       "label": "",
-      "abc": "fdfg a2a2 | ecAc ecAc | e2f2 g2ag | f2d2 f2d2 |"
+      "abc": "e2f2 g2ag | f2d2 f2d2 | fdfg a2a2 | dedc ABAG |"
     },
     {
       "label": "",
-      "abc": "fdfg a2a2 | dedc ABAG | F2D2 D2 | (de) |"
+      "abc": "F2D2 D2 (de) | f2d2 f2d2 | fdfg a2a2 | ecAc ecAc |"
     },
     {
       "label": "",
-      "abc": "f2d2 f2d2 | fdfg a2a2 | ecAc ecAc | e2f2 g2ag |"
+      "abc": "e2f2 g2ag | f2d2 f2d2 | fdfg a2a2 | dedc ABAG |"
     },
     {
       "label": "",
-      "abc": "f2d2 f2d2 | fdfg a2a2 | dedc ABAG | F2D2 D2 |"
+      "abc": "F2D2 D2 (de) |"
     }
   ]
 };

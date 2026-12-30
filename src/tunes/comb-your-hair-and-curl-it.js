@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "[ | g2e efe (e2f) | g2e e2(g a)fd | g2e efe edc |"
+      "abc": "g2e efe (e2f) | g2e e2(g a)fd | g2e efe edc |"
     },
     {
       "label": "",

@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE G2A | B2AB^cd | edB cBA | BGE E2 |"
+      "abc": "EFE G2A | B2AB^cd | edB cBA | BGE E2 d |"
     },
     {
       "label": "",
@@ -44,27 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE G2A | B2AB^cd | edB cBA | BGE E2 |"
+      "abc": "EFE G2A | B2AB^cd | edB cBA | BGE E2 d |"
     },
     {
       "label": "B",
-      "abc": "d | e2f gfg | eag fed | e2f gfg |"
+      "abc": "e2f gfg | eag fed | e2f gfg | fdB B3 |"
     },
     {
       "label": "",
-      "abc": "fdB B3 | e2f gfg | eag fed | edB cBA |"
+      "abc": "e2f gfg | eag fed | edB cBA | BGE E2 d |"
     },
     {
       "label": "",
-      "abc": "BGE E2 | d | e2f gfg | eag fed |"
+      "abc": "e2f gfg | eag fed | e2f gfg | fdB B3 |"
     },
     {
       "label": "",
-      "abc": "e2f gfg | fdB B3 | e2f gfg | eag fed |"
-    },
-    {
-      "label": "",
-      "abc": "edB cBA | BGE E2 |"
+      "abc": "e2f gfg | eag fed | edB cBA | BGE E2 d |"
     }
   ]
 };

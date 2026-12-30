@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2({A}G)F G2 | (Bc) | dBeB dBAB | GFGA GDGA |"
+      "abc": "G2({A}G)F G2 (Bc) | dBeB dBAB | GFGA GDGA | BGBd cBAG |"
     },
     {
       "label": "",
-      "abc": "BGBd cBAG | FGAF D2(Bc) | dBeB dBAB | GFGA GABc |"
+      "abc": "FGAF D2(Bc) | dBeB dBAB | GFGA GABc | defe dcAF |"
     },
     {
       "label": "B",
-      "abc": "defe dcAF | G2({A}G)F G2 | (3(DEF) | GFGA B2(AG) |"
+      "abc": "G2({A}G)F G2 (3(DEF) | GFGA B2(AG) | FGAF DEFD | GFGA B2(AG) |"
     },
     {
       "label": "",
-      "abc": "FGAF DEFD | GFGA B2(AG) | Adde dcBA | GFGA B2(AG) |"
+      "abc": "Adde dcBA | GFGA B2(AG) | FGAB c2(Bc) | defe dcAF |"
     },
     {
       "label": "",
-      "abc": "FGAB c2(Bc) | defe dcAF | G2({A}G)F G2 | (3(DEF) |"
+      "abc": "G2({A}G)F G2 (3(DEF) | GFGA B2(AG) | FGAF DEFD | GFGA B2(AG) |"
     },
     {
       "label": "",
-      "abc": "GFGA B2(AG) | FGAF DEFD | GFGA B2(AG) | Adde dcBA |"
+      "abc": "Adde dcBA | GFGA B2(AG) | FGAB c2(Bc) | defe dcAF |"
     },
     {
       "label": "",
-      "abc": "GFGA B2(AG) | FGAB c2(Bc) | defe dcAF | G2({A}G)F G2 |"
+      "abc": "G2({A}G)F G2 (3(DEF) |"
     }
   ]
 };

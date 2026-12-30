@@ -44,15 +44,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "f2f fga | b2b bag | f2g fdB FGA B2z | B,DF BAB |"
+      "abc": "f2f fga | b2b bag | f2g fdB | FGA B2z |"
     },
     {
       "label": "",
-      "abc": "cAF FGA | Bcd dcB | cAF EDC | B,DF BAB |"
+      "abc": "B,DF BAB | cAF FGA | Bcd dcB | cAF EDC |"
     },
     {
       "label": "",
-      "abc": "cde edc | f2F FGA | B3 B2z |"
+      "abc": "B,DF BAB | cde edc | f2F FGA | B3 B2z |"
     }
   ]
 };

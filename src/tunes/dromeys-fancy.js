@@ -40,39 +40,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEE E2 | E/2F/2 | GEE BEE | GEE BAG |"
+      "abc": "GEE E2 E/2F/2 | GEE BEE | GEE BAG | FDD ADD |"
     },
     {
       "label": "",
-      "abc": "FDD ADD | dcB AGF | GEE BEE | GEE B2 c |"
+      "abc": "dcB AGF | GEE BEE | GEE B2 c | ded BAF |"
     },
     {
       "label": "",
-      "abc": "ded BAF | GEE E2 | A | Bef gfe |"
+      "abc": "GEE E2 A | Bef gfe | fed BAG | FDD ADD |"
     },
     {
       "label": "B",
-      "abc": "fed BAG | FDD ADD | A2 G FED | 1Bef gfe |"
+      "abc": "A2 G FED | 1Bef gfe | fed BAG | GEE BAF |"
     },
     {
       "label": "",
-      "abc": "fed BAG | GEE BAF | GEE E2 | A |"
+      "abc": "GEE E2 A | Bef gfe | fed BAG | FDD ADD |"
     },
     {
       "label": "",
-      "abc": "Bef gfe | fed BAG | FDD ADD | A2 G FED |"
+      "abc": "A2 G FED | 1Bef gfe | fed BAG | GEE BAF |"
     },
     {
       "label": "",
-      "abc": "1Bef gfe | fed BAG | GEE BAF | GEE E2 |"
+      "abc": "GEE E2 A | 2EDE G2 A | BAB def | edB BAF |"
     },
     {
       "label": "",
-      "abc": "2EDE G2 A | BAB def | edB BAF | GEE E2 |"
+      "abc": "GEE E2 A | 2EDE G2 A | BAB def | edB BAF |"
     },
     {
       "label": "",
-      "abc": "2EDE G2 A | BAB def | edB BAF | GEE E2 |"
+      "abc": "GEE E2 A |"
     }
   ]
 };

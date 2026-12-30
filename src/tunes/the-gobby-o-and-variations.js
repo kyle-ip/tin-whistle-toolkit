@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2G2G2 G4 | D2 | G4 A2 B4 c2 | d3efa g4 a2 |"
+      "abc": "D2G2G2 G4 D2 | G4 A2 B4 c2 | d3efa g4 a2 | bagabg fedefd |"
     },
     {
       "label": "",
-      "abc": "bagabg fedefd | cAdcAG F2G2A2 | BAGABG B2A2G2 | AFDEFG A2B2c2 |"
+      "abc": "cAdcAG F2G2A2 | BAGABG B2A2G2 | AFDEFG A2B2c2 | dcdefe dcBAGF |"
     },
     {
       "label": "",
-      "abc": "dcdefe dcBAGF | D2G2G2 G4 | ga | bagabg ag^fgaf |"
+      "abc": "D2G2G2 G4 ga | bagabg ag^fgaf | d2g2g2 g2^f2g2 | a2abab a2g2f2 |"
     },
     {
       "label": "",
-      "abc": "d2g2g2 g2^f2g2 | a2abab a2g2f2 | c'2a2ag f2g2a2 | bagabg ag^fgag |"
+      "abc": "c'2a2ag f2g2a2 | bagabg ag^fgag | f2d2B2 g2c'2ag | f2d2c2 A2G2F2 |"
     },
     {
       "label": "",
-      "abc": "f2d2B2 g2c'2ag | f2d2c2 A2G2F2 | A2G2G2 G4 | g2 |"
-    },
-    {
-      "label": "",
-      "abc": "gbag^fa gbagfa | g2d2B2 g2d2B2 | fgagfe f2g2a2 | f2c2A2 f2c2A2 |"
+      "abc": "A2G2G2 G4 g2 | gbag^fa gbagfa | g2d2B2 g2d2B2 | fgagfe f2g2a2 |"
     },
     {
       "label": "B",
-      "abc": "g2e2c2 a2f2d2 | b2g2b2 d'2a2g2 | f2d2c2 A2G2F2 | A2G2G2 G4 |"
+      "abc": "f2c2A2 f2c2A2 | g2e2c2 a2f2d2 | b2g2b2 d'2a2g2 | f2d2c2 A2G2F2 |"
     },
     {
       "label": "",
-      "abc": "Bc | dcBcdB GABcdB | dcBcdB GABcdB | cBABcA FGABcA |"
+      "abc": "A2G2G2 G4 Bc | dcBcdB GABcdB | dcBcdB GABcdB | cBABcA FGABcA |"
     },
     {
       "label": "",
@@ -76,23 +72,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2G2G2 G4 | GF | D2B2B2 D2G2A2 | D2G2F2 G2A2GF |"
+      "abc": "D2G2G2 G4 GF | D2B2B2 D2G2A2 | D2G2F2 G2A2GF | D2B2B2 D2A2A2 |"
     },
     {
       "label": "",
-      "abc": "D2B2B2 D2A2A2 | F2GFED F2G2A2 | D2B2B2 cBABcA | fedefd gfgbag |"
+      "abc": "F2GFED F2G2A2 | D2B2B2 cBABcA | fedefd gfgbag | fedefe dcBAGF |"
     },
     {
       "label": "",
-      "abc": "fedefe dcBAGF | D2G2G2 G4 | Bc | dedcdc B2G2G2 |"
+      "abc": "D2G2G2 G4 Bc | dedcdc B2G2G2 | AFDEFG A2B2c2 | dcde^fa g2f2g2 |"
     },
     {
       "label": "",
-      "abc": "AFDEFG A2B2c2 | dcde^fa g2f2g2 | agbag^f gfagfe | dcedcd B2G2G2 |"
+      "abc": "agbag^f gfagfe | dcedcd B2G2G2 | AFDEFG A2B2c2 | dcdefe dcBAGF |"
     },
     {
       "label": "",
-      "abc": "AFDEFG A2B2c2 | dcdefe dcBAGF | D2G2G2 G4 |"
+      "abc": "D2G2G2 G4 Bc |"
     }
   ]
 };

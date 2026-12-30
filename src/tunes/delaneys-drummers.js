@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAA A2 | g/f/ | eAA fAA | gfg age |"
+      "abc": "BAA A2 g/f/ | eAA fAA | gfg age | dBG GFG |"
     },
     {
       "label": "",
-      "abc": "dBG GFG | BAG Bcd | eAA FAA | BAB gfe |"
+      "abc": "BAG Bcd | eAA FAA | BAB gfe | def gdB |"
     },
     {
       "label": "B",
-      "abc": "def gdB | BAA A2 | d | efg a2a |"
+      "abc": "BAA A2 d | efg a2a | baf gfe | def gfg |"
     },
     {
       "label": "",
-      "abc": "baf gfe | def gfg | agf ged | efg abc' |"
+      "abc": "agf ged | efg abc' | baf gfe | def gdB |"
     },
     {
       "label": "",
-      "abc": "baf gfe | def gdB | BAA A2 | d |"
+      "abc": "BAA A2 d | efg a2a | baf gfe | def gfg |"
     },
     {
       "label": "",
-      "abc": "efg a2a | baf gfe | def gfg | agf ged |"
+      "abc": "agf ged | bag agf | gfe fdB | def gdB |"
     },
     {
       "label": "",
-      "abc": "bag agf | gfe fdB | def gdB | BAA A2 |"
+      "abc": "BAA A2 d |"
     }
   ]
 };

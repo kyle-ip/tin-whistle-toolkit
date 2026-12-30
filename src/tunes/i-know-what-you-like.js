@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGGG2 | D | DGG GAG | FGA (3c/d/c/ d/4c/4-c/A |"
+      "abc": "BGGG2 D | DGG GAG | FGA (3c/d/c/ d/4c/4-c/A | Bdg ecA |"
     },
     {
       "label": "",
-      "abc": "Bdg ecA | BGd AFD | DGG GAG | FGA cBA |"
+      "abc": "BGd AFD | DGG GAG | FGA cBA | Bdg ecA |"
     },
     {
       "label": "B",
-      "abc": "Bdg ecA | BGGG2 | c | (B/c/d)(e/f/ g)dc |"
+      "abc": "BGGG2 c | (B/c/d)(e/f/ g)dc | BGG GAG | FGA cAG |"
     },
     {
       "label": "",
-      "abc": "BGG GAG | FGA cAG | FDDD2c | (B/c/d)(e/f/ g)dc |"
+      "abc": "FDDD2c | (B/c/d)(e/f/ g)dc | BGB cBA | Bdg ecA |"
     },
     {
       "label": "",
-      "abc": "BGB cBA | Bdg ecA | BGGG2 | c |"
+      "abc": "BGGG2 c | (B/c/d)(e/f/ g)dc | BGG GAG | FGA cAG |"
     },
     {
       "label": "",
-      "abc": "(B/c/d)(e/f/ g)dc | BGG GAG | FGA cAG | FDDD2c |"
+      "abc": "FDDD2c | (B/c/d)(e/f/ g)dc | BGB cBA | Bdg ecA |"
     },
     {
       "label": "",
-      "abc": "(B/c/d)(e/f/ g)dc | BGB cBA | Bdg ecA | BGGG2 |"
+      "abc": "BGGG2 c |"
     }
   ]
 };

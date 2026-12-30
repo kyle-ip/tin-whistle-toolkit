@@ -48,15 +48,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3cBA (3dcB ecA(a | g)edB BAA | d | eA (3AAA (ed)ce |"
+      "abc": "(3cBA (3dcB ecA(a | g)edB BAA d | eA (3AAA (ed)ce | dG (3GGG (BG)Bd |"
     },
     {
       "label": "",
-      "abc": "dG (3GGG (BG)Bd | e(Acd) edBa | (3gfe dB A(Bcd) | eA (3AAA (ed)ce |"
+      "abc": "e(Acd) edBa | (3gfe dB A(Bcd) | eA (3AAA (ed)ce | d(edB) GABd |"
     },
     {
       "label": "",
-      "abc": "d(edB) GABd | (3cBA (3dcB ecA(a | (3g)fe dB BAA |"
+      "abc": "(3cBA (3dcB ecA(a | (3g)fe dB BAA |"
     }
   ]
 };

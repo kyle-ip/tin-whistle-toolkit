@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "fgec d2 | AA | dfaf gfeg | fdAG FGA=c |"
+      "abc": "fgec d2 AA | dfaf gfeg | fdAG FGA=c | BGFG EFGg |"
     },
     {
       "label": "",
-      "abc": "BGFG EFGg | fdec dcBA | dfaf gfeg | fdAG FGA=c |"
+      "abc": "fdec dcBA | dfaf gfeg | fdAG FGA=c | BGFG EFGg |"
     },
     {
       "label": "B",
-      "abc": "BGFG EFGg | fgec defg | a2(fd) dfaf | dfaf bagf |"
+      "abc": "fgec defg | a2(fd) dfaf | dfaf bagf | gfge =cege |"
     },
     {
       "label": "",
-      "abc": "gfge =cege | =cege agfe | a^gaf dfaf | dfaf bagf |"
+      "abc": "=cege agfe | a^gaf dfaf | dfaf bagf | gfgf gbag |"
     },
     {
       "label": "",
-      "abc": "gfgf gbag | fdec defg | a2(fd) dfaf | dfaf bagf |"
+      "abc": "fdec defg | a2(fd) dfaf | dfaf bagf | gfge =cege |"
     },
     {
       "label": "",
-      "abc": "gfge =cege | =cege agfe | a^gaf dfaf | dfaf bagf |"
+      "abc": "=cege agfe | a^gaf dfaf | dfaf bagf | gfgf gbag |"
     },
     {
       "label": "",
-      "abc": "gfgf gbag | fgec d2 |"
+      "abc": "fgec d2 |"
     }
   ]
 };

@@ -72,27 +72,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "G zB | F zA | G2 G2 ED | {C}B,4 (GF) |"
+      "abc": "G zB F zA | G2 G2 ED | {C}B,4 (GF) | (E>DE)(FED) |"
     },
     {
       "label": "",
-      "abc": "(E>DE)(FED) | ({C}B,A,G,A,)(B,D) | {D}E6 | z2 z2 (d/e/f) |"
+      "abc": "({C}B,A,G,A,)(B,D) | {D}E6 | z2 z2 (d/e/f) | g2 g2 f2 |"
     },
     {
       "label": "",
-      "abc": "g2 g2 f2 | e2 d2 c2 | (BdgB)(Ag) | G4 (~FE/F/) |"
+      "abc": "e2 d2 c2 | (BdgB)(Ag) | G4 (~FE/F/) | (GFEDEF) |"
     },
     {
       "label": "",
-      "abc": "(GFEDEF) | (GFEFGA) | G | z2 zBcd |"
+      "abc": "(GFEFGA) | G | z2 zBcd | (edef)(ef) |"
     },
     {
       "label": "",
-      "abc": "(edef)(ef) | ({a}gfga)(gf) | (edef)(ed) | HB4 (gf) |"
+      "abc": "({a}gfga)(gf) | (edef)(ed) | HB4 (gf) | (edef) g>d |"
     },
     {
       "label": "",
-      "abc": "(edef) g>d | (e<B) A4 | G2 G4- | G6 |"
+      "abc": "(e<B) A4 | G2 G4- | G6 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAB G2 | (BA) | GFGA (Bd {e}(3dcd | ef)ge dB ({c}(3(B)AB) |"
+      "abc": "dBAB G2 (BA) | GFGA (Bd {e}(3dcd | ef)ge dB ({c}(3(B)AB) | efge dBGA |"
     },
     {
       "label": "",
-      "abc": "efge dBGA | BAAG AcBA | GFGA (Bd {e}(3dcd) | efge dB(3B/c/B/ A/B/ |"
+      "abc": "BAAG AcBA | GFGA (Bd {e}(3dcd) | efge dB(3B/c/B/ A/B/ | ({a}g)fge dBge |"
     },
     {
       "label": "B",
-      "abc": "({a}g)fge dBge | dBAB G2 | (Bc) | dbag efge |"
+      "abc": "dBAB G2 (Bc) | dbag efge | dBgB ((3B/c/B/A)A2 | dbag efge |"
     },
     {
       "label": "",
-      "abc": "dBgB ((3B/c/B/A)A2 | dbag efge | dgfa g2ga | (3(bag) af gfed |"
+      "abc": "dgfa g2ga | (3(bag) af gfed | (3(efg) dB cBAF | GFGA Bcdg |"
     },
     {
       "label": "",
-      "abc": "(3(efg) dB cBAF | GFGA Bcdg | fdcA G2 | (Bc) |"
+      "abc": "fdcA G2 (Bc) | dbag efge | dBgB ((3B/c/B/A)A2 | dbag efge |"
     },
     {
       "label": "",
-      "abc": "dbag efge | dBgB ((3B/c/B/A)A2 | dbag efge | dgfa g2ga |"
+      "abc": "dgfa g2ga | (3(bag) af gfed | (3(efg) dB cBAF | GFGA Bcdg |"
     },
     {
       "label": "",
-      "abc": "(3(bag) af gfed | (3(efg) dB cBAF | GFGA Bcdg | fdcA G2 |"
+      "abc": "fdcA G2 (Bc) |"
     }
   ]
 };

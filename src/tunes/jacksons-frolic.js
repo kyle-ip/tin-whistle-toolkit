@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | B | A2 D FED | F/2G/2AD FED |"
+      "abc": "DED D2 B | A2 D FED | F/2G/2AD FED | GBG FAF |"
     },
     {
       "label": "",
-      "abc": "GBG FAF | EFE E2 B | A2 D FED | F/2G/2AD FED |"
+      "abc": "EFE E2 B | A2 D FED | F/2G/2AD FED | B2 G A2 F |"
     },
     {
       "label": "B",
-      "abc": "B2 G A2 F | DED D2 | d | f2 d edB |"
+      "abc": "DED D2 d | f2 d edB | d2 c BAF | EFE EFA |"
     },
     {
       "label": "",
-      "abc": "d2 c BAF | EFE EFA | e3 efa | fed edB |"
+      "abc": "e3 efa | fed edB | d2 B BAF | AFF d2 D |"
     },
     {
       "label": "",
-      "abc": "d2 B BAF | AFF d2 D | DED D2 | d |"
+      "abc": "DED D2 d | f2 d edB | d2 c BAF | EFE EFA |"
     },
     {
       "label": "",
-      "abc": "f2 d edB | d2 c BAF | EFE EFA | e3 efa |"
+      "abc": "e3 efa | fed edB | d2 B BAF | AFF d2 D |"
     },
     {
       "label": "",
-      "abc": "fed edB | d2 B BAF | AFF d2 D | DED D2 |"
+      "abc": "DED D2 d |"
     }
   ]
 };

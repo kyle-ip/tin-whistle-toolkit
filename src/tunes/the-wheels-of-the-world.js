@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | G | FDD ADD | BGB cBA |"
+      "abc": "AGG G2 G | FDD ADD | BGB cBA | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "Bcd ecA | ABG FED | GA/4G/F/4G A2A | BGB cBA |"
+      "abc": "ABG FED | GA/4G/F/4G A2A | BGB cBA | Bcd ecA |"
     },
     {
       "label": "B",
-      "abc": "Bcd ecA | AGG G2 | B | def gdB |"
+      "abc": "AGG G2 B | def gdB | dBG c2A | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "dBG c2A | Bcd ecA | ABG FED | def gdB |"
+      "abc": "ABG FED | def gdB | dBG c2A | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "dBG c2A | Bcd ecA | AGG G2 | B |"
+      "abc": "AGG G2 B | def gdB | dBG c2A | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "def gdB | dBG c2A | Bcd ecA | ABG FED |"
+      "abc": "ABG FED | GA/4G/F/4G A2A | BGB cBA | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "GA/4G/F/4G A2A | BGB cBA | Bcd ecA | AGG G2 |"
+      "abc": "AGG G2 B |"
     }
   ]
 };

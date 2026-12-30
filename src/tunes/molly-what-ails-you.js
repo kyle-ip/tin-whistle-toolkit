@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "f)gec d2 | FG | A3F (AB)d(e | f)dg(f e)dBd |"
+      "abc": "f)gec d2 FG | A3F (AB)d(e | f)dg(f e)dBd | A2(AF) ABde |"
     },
     {
       "label": "",
-      "abc": "A2(AF) ABde | f(gef) d2(dB) | A(BAF) ABde | f(3d/e/d/-d2 edBd |"
+      "abc": "f(gef) d2(dB) | A(BAF) ABde | f(3d/e/d/-d2 edBd | A2(AF) ABd(e |"
     },
     {
       "label": "B",
-      "abc": "A2(AF) ABd(e | f)gec d2 | (de) | faa(f g)bbg |"
+      "abc": "f)gec d2 (de) | faa(f g)bbg | a(fef) d(3B/c/B/-B2 | faa(f g)bb(g |"
     },
     {
       "label": "",
-      "abc": "a(fef) d(3B/c/B/-B2 | faa(f g)bb(g | a)fef d2(de) | faa(f g)bbg |"
+      "abc": "a)fef d2(de) | faa(f g)bbg | afe(f d)BBd | A2(AF) ABd(e |"
     },
     {
       "label": "",
-      "abc": "afe(f d)BBd | A2(AF) ABd(e | f)gec d2 | (de) |"
+      "abc": "f)gec d2 (de) | faa(f g)bbg | a(fef) d(3B/c/B/-B2 | faa(f g)bb(g |"
     },
     {
       "label": "",
-      "abc": "faa(f g)bbg | a(fef) d(3B/c/B/-B2 | faa(f g)bb(g | a)fef d2(de) |"
+      "abc": "a)fef d2(de) | faa(f g)bbg | afe(f d)BBd | A2(AF) ABd(e |"
     },
     {
       "label": "",
-      "abc": "faa(f g)bbg | afe(f d)BBd | A2(AF) ABd(e | f)gec d2 |"
+      "abc": "f)gec d2 (de) |"
     }
   ]
 };

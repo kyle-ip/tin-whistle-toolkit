@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(~cB).A G2 | B | (dg).g (~gf).g | (abc') (bag) |"
+      "abc": "(~cB).A G2 B | (dg).g (~gf).g | (abc') (bag) | (dg)g (~gf).g |"
     },
     {
       "label": "",
-      "abc": "(dg)g (~gf).g | (afd) (d2B) | (dg)g ~gfg | (abc') (bag) |"
+      "abc": "(afd) (d2B) | (dg)g ~gfg | (abc') (bag) | (~gf).g afd |"
     },
     {
       "label": "B",
-      "abc": "(~gf).g afd | (~cB).A G2 | d | G>AG B2 B |"
+      "abc": "(~cB).A G2 d | G>AG B2 B | cAe d2 d | G>AG B2 d |"
     },
     {
       "label": "",
-      "abc": "cAe d2 d | G>AG B2 d | (~cA).F G2 d | G>AG ABc |"
+      "abc": "(~cA).F G2 d | G>AG ABc | def g2 g | gbg afd |"
     },
     {
       "label": "",
-      "abc": "def g2 g | gbg afd | (~cB)A G2 | d |"
+      "abc": "(~cB)A G2 d | G>AG B2 B | cAe d2 d | G>AG B2 d |"
     },
     {
       "label": "",
-      "abc": "G>AG B2 B | cAe d2 d | G>AG B2 d | (~cA).F G2 d |"
+      "abc": "(~cA).F G2 d | G>AG ABc | def g2 g | gbg afd |"
     },
     {
       "label": "",
-      "abc": "G>AG ABc | def g2 g | gbg afd | (~cB)A G2 |"
+      "abc": "(~cB)A G2 d |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4 | (d>B) | g2 (g>f) {f}(e>d) | (d2 B2) (d>B) |"
+      "abc": "G4 (d>B) | g2 (g>f) {f}(e>d) | (d2 B2) (d>B) | g2 (gfe^d) |"
     },
     {
       "label": "",
-      "abc": "g2 (gfe^d) | e2 ~Hg2 (G>A) | B2 g2 {f}(e>d) | (d B3) (G>A) |"
+      "abc": "e2 ~Hg2 (G>A) | B2 g2 {f}(e>d) | (d B3) (G>A) | B2 {d}(c>B) {B}(A>G) |"
     },
     {
       "label": "",
-      "abc": "B2 {d}(c>B) {B}(A>G) | G4 |"
+      "abc": "G4 (d>B) |"
     }
   ]
 };

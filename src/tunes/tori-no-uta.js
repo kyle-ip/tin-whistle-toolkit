@@ -44,7 +44,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "z2 z A2 B c g | e2 {/f}e d/2 e/2 e4 | e2 d e g e g c | ~b8 | \"^@f\"a8 |]"
+      "abc": "z2 z A2 B c g | e2 {/f}e d/2 e/2 e4 | e2 d e g e g c | ~b8 | \"^@f\"a8 |"
     }
   ]
 };

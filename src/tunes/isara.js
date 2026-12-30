@@ -40,11 +40,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "|: {/c}B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 f/2 | g g g/2 a/2 g/2 f/2 g/2 f/2 e/2 d/2 B/2 e/2 e/2 \"^@b\"f/2 |"
+      "abc": ": {/c}B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 f/2 | g g g/2 a/2 g/2 f/2 g/2 f/2 e/2 d/2 B/2 e/2 e/2 \"^@b\"f/2 |"
     },
     {
       "label": "",
-      "abc": "{/c}B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 c'/2 | d d d/2 e/2 d/2 c'/2 d/2 c'/2 B/2 A/2 F/2 B/2 c/2 \"^@b\"d/2 :|"
+      "abc": "{/c}B/2 e/2 e/2 d/2 e B/2 e/2 e/2 d/2 B/2 A/2 B B/2 c'/2 | d d d/2 e/2 d/2 c'/2 d/2 c'/2 B/2 A/2 F/2 B/2 c/2 \"^@b\"d/2 : |"
     },
     {
       "label": "C",
@@ -56,7 +56,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "~B8 |]"
+      "abc": "~B8 |"
     }
   ]
 };

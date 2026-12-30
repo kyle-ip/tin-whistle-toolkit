@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>AG G2 | B/A/ | G>AG G2g | dBd dBd |"
+      "abc": "G>AG G2 B/A/ | G>AG G2g | dBd dBd | ege dBd |"
     },
     {
       "label": "",
-      "abc": "ege dBd | ABA ABA | G>AG G2g | dBd dBd |"
+      "abc": "ABA ABA | G>AG G2g | dBd dBd | ege dBd |"
     },
     {
       "label": "B",
-      "abc": "ege dBd | G>AG G2 | G/B/ | d3 e3 |"
+      "abc": "G>AG G2 G/B/ | d3 e3 | d>ed dBG | cdc BdB |"
     },
     {
       "label": "",
-      "abc": "d>ed dBG | cdc BdB | AGA BGE | d3 B3 |"
+      "abc": "AGA BGE | d3 B3 | {B}AGA Bge | dBd gdB |"
     },
     {
       "label": "",
-      "abc": "{B}AGA Bge | dBd gdB | G>AG G2 | G/B/ |"
+      "abc": "G>AG G2 G/B/ | d3 e3 | d>ed dBG | cdc BdB |"
     },
     {
       "label": "",
-      "abc": "d3 e3 | d>ed dBG | cdc BdB | AGA BGE |"
+      "abc": "AGA BGE | d3 B3 | {B}AGA Bge | dBd gdB |"
     },
     {
       "label": "",
-      "abc": "d3 B3 | {B}AGA Bge | dBd gdB | G>AG G2 |"
+      "abc": "G>AG G2 G/B/ |"
     }
   ]
 };

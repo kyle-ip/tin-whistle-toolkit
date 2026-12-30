@@ -44,19 +44,19 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d3 d2 | G | FDD F2D | GEE G2A |"
+      "abc": "d3 d2 G | FDD F2D | GEE G2A | FAA A2A |"
     },
     {
       "label": "",
-      "abc": "FAA A2A | FAA A2f | fef g2e | f2d ecA |"
+      "abc": "FAA A2f | fef g2e | f2d ecA | B2c d2e |"
     },
     {
       "label": "",
-      "abc": "B2c d2e | d2B AFD | B2E E2E | EFE E>FA |"
+      "abc": "d2B AFD | B2E E2E | EFE E>FA | B2B edc |"
     },
     {
       "label": "",
-      "abc": "B2B edc | d3 d2 |"
+      "abc": "d3 d2 G |"
     }
   ]
 };

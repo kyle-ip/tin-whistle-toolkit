@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cA)Bc d2 | (dB) | AD (3(FED) A2(AB) | A(DFA) (3B/c/B/E-E2 |"
+      "abc": "cA)Bc d2 (dB) | AD (3(FED) A2(AB) | A(DFA) (3B/c/B/E-E2 | ADFA Bee(d |"
     },
     {
       "label": "",
-      "abc": "ADFA Bee(d | cAB)c d(edB) | AD (3(FED) A2(AB) | ADFA (3B/c/B/E-E2 |"
+      "abc": "cAB)c d(edB) | AD (3(FED) A2(AB) | ADFA (3B/c/B/E-E2 | A(DFA) Bee(d |"
     },
     {
       "label": "B",
-      "abc": "A(DFA) Bee(d | cA)Bc d2 | A2 | d2 e/4d/c/4d d(fed) |"
+      "abc": "cA)Bc d2 A2 | d2 e/4d/c/4d d(fed) | cA (3AAA (ecA)c | d2(dc) dfe(d |"
     },
     {
       "label": "",
-      "abc": "cA (3AAA (ecA)c | d2(dc) dfe(d | cA)Bc d2A2 | de(fg a)fed |"
+      "abc": "cA)Bc d2A2 | de(fg a)fed | cA (3AAA (ec)Ag | afg(e f)de(d |"
     },
     {
       "label": "",
-      "abc": "cA (3AAA (ec)Ag | afg(e f)de(d | c)ABc d(edB) | A2 |"
+      "abc": "c)ABc d(edB) | A2 | d2 e/4d/c/4d d(fed) | cA (3AAA (ecA)c |"
     },
     {
       "label": "",
-      "abc": "d2 e/4d/c/4d d(fed) | cA (3AAA (ecA)c | d2(dc) dfe(d | cA)Bc d2A2 |"
+      "abc": "d2(dc) dfe(d | cA)Bc d2A2 | de(fg a)fed | cA (3AAA (ec)Ag |"
     },
     {
       "label": "",
-      "abc": "de(fg a)fed | cA (3AAA (ec)Ag | afg(e f)de(d | c)ABc d(edB) |"
+      "abc": "afg(e f)de(d | c)ABc d(edB) |"
     }
   ]
 };

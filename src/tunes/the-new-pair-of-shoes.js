@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FAF G2 | d/c/ | BGG dGG | BAG G2g/f/ |"
+      "abc": "FAF G2 d/c/ | BGG dGG | BAG G2g/f/ | efg dBG |"
     },
     {
       "label": "",
-      "abc": "efg dBG | FAA A2d/c/ | BGG dGG | BGG g2g/f/ |"
+      "abc": "FAA A2d/c/ | BGG dGG | BGG g2g/f/ | efg dBG |"
     },
     {
       "label": "B",
-      "abc": "efg dBG | FAF G2 | d | gfg afd |"
+      "abc": "FAF G2 d | gfg afd | gfe dBd | efg dBG |"
     },
     {
       "label": "",
-      "abc": "gfe dBd | efg dBG | FAA A2d | gfg afd |"
+      "abc": "FAA A2d | gfg afd | gfe dgf | ecA dBG |"
     },
     {
       "label": "",
-      "abc": "gfe dgf | ecA dBG | FAF G2 | d |"
+      "abc": "FAF G2 d | gfg afd | gfe dBd | efg dBG |"
     },
     {
       "label": "",
-      "abc": "gfg afd | gfe dBd | efg dBG | FAA A2d |"
+      "abc": "FAA A2d | gfg afd | gfe dgf | ecA dBG |"
     },
     {
       "label": "",
-      "abc": "gfg afd | gfe dgf | ecA dBG | FAF G2 |"
+      "abc": "FAF G2 d |"
     }
   ]
 };

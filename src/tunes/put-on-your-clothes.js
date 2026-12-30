@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (e/d/) | cGE cGE | {F}EDE CEG |"
+      "abc": "cAA A2 (e/d/) | cGE cGE | {F}EDE CEG | cGE cGE |"
     },
     {
       "label": "",
-      "abc": "cGE cGE | Add ded | cGE cGE | {F}EDE CEG |"
+      "abc": "Add ded | cGE cGE | {F}EDE CEG | cee e2d |"
     },
     {
       "label": "B",
-      "abc": "cee e2d | cAA A2 | z | gag ged |"
+      "abc": "cAA A2 z | gag ged | ecc cde | aba age |"
     },
     {
       "label": "",
-      "abc": "ecc cde | aba age | edd d2e | gag ged |"
+      "abc": "edd d2e | gag ged | ecc cde | fed fed |"
     },
     {
       "label": "",
-      "abc": "ecc cde | fed fed | ecA A2 | z |"
+      "abc": "ecA A2 z | gag ged | ecc cde | aba age |"
     },
     {
       "label": "",
-      "abc": "gag ged | ecc cde | aba age | edd d2e |"
+      "abc": "edd d2e | gfe agf | gfe dcB | cee e2d |"
     },
     {
       "label": "",
-      "abc": "gfe agf | gfe dcB | cee e2d | cAA A2 |"
+      "abc": "cAA A2 z |"
     }
   ]
 };

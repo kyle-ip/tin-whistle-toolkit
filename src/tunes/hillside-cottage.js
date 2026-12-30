@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d/B/A/B/ G | D | G>B A/G/E/D/ | G/B/d/g/ e>f |"
+      "abc": "d/B/A/B/ G D | G>B A/G/E/D/ | G/B/d/g/ e>f | ({a}g/)f/g/e/ d/B/A/c/ |"
     },
     {
       "label": "",
-      "abc": "({a}g/)f/g/e/ d/B/A/c/ | B/G/A/F/ G/F/E/D/ | G>B A/G/E/D/ | G/B/d/g/ e>f |"
+      "abc": "B/G/A/F/ G/F/E/D/ | G>B A/G/E/D/ | G/B/d/g/ e>f | ({a}g/)f/g/e/ d/B/g/e/ |"
     },
     {
       "label": "B",
-      "abc": "({a}g/)f/g/e/ d/B/g/e/ | d/B/A/B/ G | z | gd/g/ e/d/g/d/ |"
+      "abc": "d/B/A/B/ G z | gd/g/ e/d/g/d/ | e/a/a/b/ a/g/e/f/ | gd/g/ e/d/g/d/ |"
     },
     {
       "label": "",
-      "abc": "e/a/a/b/ a/g/e/f/ | gd/g/ e/d/g/d/ | e/g/f/a/ g(g/a/) | b/a/g/b/ a/g/(f/a/) |"
+      "abc": "e/g/f/a/ g(g/a/) | b/a/g/b/ a/g/(f/a/) | g/a/g/e/ de/f/ | ({a}g/)f/g/e/ d/B/g/e/ |"
     },
     {
       "label": "",
-      "abc": "g/a/g/e/ de/f/ | ({a}g/)f/g/e/ d/B/g/e/ | d/B/A/B/ G | z |"
+      "abc": "d/B/A/B/ G z | gd/g/ e/d/g/d/ | e/a/a/b/ a/g/e/f/ | gd/g/ e/d/g/d/ |"
     },
     {
       "label": "",
-      "abc": "gd/g/ e/d/g/d/ | e/a/a/b/ a/g/e/f/ | gd/g/ e/d/g/d/ | e/g/f/a/ g(g/a/) |"
+      "abc": "e/g/f/a/ g(g/a/) | b/a/g/b/ a/g/(f/a/) | g/a/g/e/ de/f/ | ({a}g/)f/g/e/ d/B/g/e/ |"
     },
     {
       "label": "",
-      "abc": "b/a/g/b/ a/g/(f/a/) | g/a/g/e/ de/f/ | ({a}g/)f/g/e/ d/B/g/e/ | d/B/A/B/ G |"
+      "abc": "d/B/A/B/ G z |"
     }
   ]
 };

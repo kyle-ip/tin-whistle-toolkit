@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2 F G2 E A2 | E | A2 A BcA GFE | A2 A B2 B e2 E |"
+      "abc": "F2 F G2 E A2 E | A2 A BcA GFE | A2 A B2 B e2 E | A2 A BcA GFE |"
     },
     {
       "label": "B",
-      "abc": "A2 A BcA GFE | F2 F G2 E A2 | E | AGF EDC DE(F/G/) |"
+      "abc": "F2 F G2 E A2 E | AGF EDC DE(F/G/) | A2 E G2 A B2 E | A2 A BcA GFE |"
     },
     {
       "label": "",
-      "abc": "A2 E G2 A B2 E | A2 A BcA GFE | F2 F G2 E A2 | E |"
+      "abc": "F2 F G2 E A2 E | AGF EDC DE(F/G/) | A2 E G2 A B2 E | A2 A BcA GFE |"
     },
     {
       "label": "",
-      "abc": "AGF EDC DE(F/G/) | A2 E G2 A B2 E | A2 A BcA GFE | F2 F G2 E A2 |"
+      "abc": "F2 F G2 E A2 |"
     }
   ]
 };

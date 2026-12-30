@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(e3/2d/c/B/) A2 | (A/G/) | EAA A>Bc | BAG (B>d)d |"
+      "abc": "(e3/2d/c/B/) A2 (A/G/) | EAA A>Bc | BAG (B>d)d | efe dge |"
     },
     {
       "label": "",
-      "abc": "efe dge | dBG G2(A/G/) | EAA A>Bc | BAG (B>d)d |"
+      "abc": "dBG G2(A/G/) | EAA A>Bc | BAG (B>d)d | efe deg |"
     },
     {
       "label": "B",
-      "abc": "efe deg | (e3/2d/c/B/) A2 | (B/A/) | GBd gab |"
+      "abc": "(e3/2d/c/B/) A2 (B/A/) | GBd gab | B>AG (B>d)d | eaa a^ga |"
     },
     {
       "label": "",
-      "abc": "B>AG (B>d)d | eaa a^ga | (b3/2a/g/^f/) e2f | gag gab |"
+      "abc": "(b3/2a/g/^f/) e2f | gag gab | B>AG (B>d)d | efe deg |"
     },
     {
       "label": "",
-      "abc": "B>AG (B>d)d | efe deg | (e3/2d/c/B/) A2 | (B/A/) |"
+      "abc": "(e3/2d/c/B/) A2 (B/A/) | GBd gab | B>AG (B>d)d | eaa a^ga |"
     },
     {
       "label": "",
-      "abc": "GBd gab | B>AG (B>d)d | eaa a^ga | (b3/2a/g/^f/) e2f |"
+      "abc": "(b3/2a/g/^f/) e2f | gag gab | B>AG (B>d)d | efe deg |"
     },
     {
       "label": "",
-      "abc": "gag gab | B>AG (B>d)d | efe deg | (e3/2d/c/B/) A2 |"
+      "abc": "(e3/2d/c/B/) A2 (B/A/) |"
     }
   ]
 };

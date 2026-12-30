@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "edcB A2 | (3EFG | A2 (ce) agfe | dcBA GBEc |"
+      "abc": "edcB A2 (3EFG | A2 (ce) agfe | dcBA GBEc | B2 GB EBGB |"
     },
     {
       "label": "",
-      "abc": "B2 GB EBGB | AABc dcdB | A2 (ce) agfe | dcBA GBEB |"
+      "abc": "AABc dcdB | A2 (ce) agfe | dcBA GBEB | Aceg agaf |"
     },
     {
       "label": "B",
-      "abc": "Aceg agaf | edcB A2 | (cd) | e2 (ce) Aece |"
+      "abc": "edcB A2 (cd) | e2 (ce) Aece | f2 (df) Bfdf | e2 (ce) Aece |"
     },
     {
       "label": "",
-      "abc": "f2 (df) Bfdf | e2 (ce) Aece | dcBA GABc | e2 (ce) Aece |"
+      "abc": "dcBA GABc | e2 (ce) Aece | dcde fgaf | eagf edcB |"
     },
     {
       "label": "",
-      "abc": "dcde fgaf | eagf edcB | AdcB A2 | (cd) |"
+      "abc": "AdcB A2 (cd) | e2 (ce) Aece | f2 (df) Bfdf | e2 (ce) Aece |"
     },
     {
       "label": "",
-      "abc": "e2 (ce) Aece | f2 (df) Bfdf | e2 (ce) Aece | dcBA GABc |"
+      "abc": "dcBA GABc | e2 (ce) Aece | dcde fgaf | eagf edcB |"
     },
     {
       "label": "",
-      "abc": "e2 (ce) Aece | dcde fgaf | eagf edcB | AdcB A2 |"
+      "abc": "AdcB A2 (cd) |"
     }
   ]
 };

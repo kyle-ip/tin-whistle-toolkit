@@ -127,7 +127,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "A F G F E C D E | F G F E D C D2 |]"
+      "abc": "A F G F E C D E | F G F E D C D2 |"
     }
   ]
 };

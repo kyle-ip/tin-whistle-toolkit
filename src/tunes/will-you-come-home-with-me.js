@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D>GG G2 | G | FGA AFD | BAG AFD |"
+      "abc": "D>GG G2 G | FGA AFD | BAG AFD | ABA ABG |"
     },
     {
       "label": "",
-      "abc": "ABA ABG | ABA ABG | FGA AFD | BAG AFD |"
+      "abc": "ABA ABG | FGA AFD | BAG AFD | D>GG GAF |"
     },
     {
       "label": "B",
-      "abc": "D>GG GAF | D>GG G2 | A | Bc/4B/A/4B cBc |"
+      "abc": "D>GG G2 A | Bc/4B/A/4B cBc | ded cAG | ABA ABG |"
     },
     {
       "label": "",
-      "abc": "ded cAG | ABA ABG | ABA ABG | Bc/4B/A/4B cBc |"
+      "abc": "ABA ABG | Bc/4B/A/4B cBc | ded cAF | D>GG GAF |"
     },
     {
       "label": "",
-      "abc": "ded cAF | D>GG GAF | D>GG G2 | A |"
+      "abc": "D>GG G2 A | Bc/4B/A/4B cBc | ded cAG | ABA ABG |"
     },
     {
       "label": "",
-      "abc": "Bc/4B/A/4B cBc | ded cAG | ABA ABG | ABA ABG |"
+      "abc": "ABA ABG | Bc/4B/A/4B cBc | ded cAF | D>GG GAF |"
     },
     {
       "label": "",
-      "abc": "Bc/4B/A/4B cBc | ded cAF | D>GG GAF | D>GG G2 |"
+      "abc": "D>GG G2 A |"
     }
   ]
 };

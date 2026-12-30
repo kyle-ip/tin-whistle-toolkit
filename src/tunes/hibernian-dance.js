@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | d | g2 d B2 G | A>GA fef |"
+      "abc": "BGG G2 d | g2 d B2 G | A>GA fef | g2 d ded |"
     },
     {
       "label": "",
-      "abc": "g2 d ded | c2 A A2 d | g2 d B2 G | A>GA f2 e/2f/2 |"
+      "abc": "c2 A A2 d | g2 d B2 G | A>GA f2 e/2f/2 | g2 d dec |"
     },
     {
       "label": "B",
-      "abc": "g2 d dec | BGG G2 | d | gfg efg |"
+      "abc": "BGG G2 d | gfg efg | abg fed | gfg aga |"
     },
     {
       "label": "",
-      "abc": "abg fed | gfg aga | bgg gab | c'bc' efg |"
+      "abc": "bgg gab | c'bc' efg | abg fed | g2 d dec |"
     },
     {
       "label": "",
-      "abc": "abg fed | g2 d dec | BGG G2 | d |"
+      "abc": "BGG G2 d | gfg efg | abg fed | gfg aga |"
     },
     {
       "label": "",
-      "abc": "gfg efg | abg fed | gfg aga | bgg gab |"
+      "abc": "bgg gab | c'bc' efg | abg fed | g2 d dec |"
     },
     {
       "label": "",
-      "abc": "c'bc' efg | abg fed | g2 d dec | BGG G2 |"
+      "abc": "BGG G2 |"
     }
   ]
 };

@@ -40,47 +40,47 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG A2 | (a/g/) | ecA A>BA | {d}cBA Aaf |"
+      "abc": "dBG A2 (a/g/) | ecA A>BA | {d}cBA Aaf | ecA A>BA |"
     },
     {
       "label": "",
-      "abc": "ecA A>BA | dBG GBd | {d}cBA A>BA | ecA Ace |"
+      "abc": "dBG GBd | {d}cBA A>BA | ecA Ace | {g}fed ed^c |"
     },
     {
       "label": "",
-      "abc": "{g}fed ed^c | dBG A2 | c/B/ | A>aa aea |"
+      "abc": "dBG A2 c/B/ | A>aa aea | {d}cBA ABA | A>aa efg |"
     },
     {
       "label": "",
-      "abc": "{d}cBA ABA | A>aa efg | dBG GcB | Aaa aea |"
+      "abc": "dBG GcB | Aaa aea | fga efg | {g}fed ed^c |"
     },
     {
       "label": "B",
-      "abc": "fga efg | {g}fed ed^c | dBG A2 (c/B/) | c/B/ |"
+      "abc": "dBG A2 (c/B/) | c/B/ | A>aa aea | {d}cBA ABA |"
     },
     {
       "label": "",
-      "abc": "A>aa aea | {d}cBA ABA | A>aa efg | dBG GcB |"
+      "abc": "A>aa efg | dBG GcB | Aaa aea | fga efg |"
     },
     {
       "label": "",
-      "abc": "Aaa aea | fga efg | {g}fed ed^c | dBG A2 (c/B/) |"
+      "abc": "{g}fed ed^c | dBG A2 (c/B/) | A>aa e2a | {d}cBA A>cB |"
     },
     {
       "label": "",
-      "abc": "A>aa e2a | {d}cBA A>cB | A>aa efg | dBG GcB |"
+      "abc": "A>aa efg | dBG GcB | Aaa efg | fga efg |"
     },
     {
       "label": "",
-      "abc": "Aaa efg | fga efg | {g}fed ed^c | dBG A2 |"
+      "abc": "{g}fed ed^c | dBG A2 (c/B/) | A>aa e2a | {d}cBA A>cB |"
     },
     {
       "label": "",
-      "abc": "A>aa e2a | {d}cBA A>cB | A>aa efg | dBG GcB |"
+      "abc": "A>aa efg | dBG GcB | Aaa efg | fga efg |"
     },
     {
       "label": "",
-      "abc": "Aaa efg | fga efg | {g}fed ed^c | dBG A2 |"
+      "abc": "{g}fed ed^c | dBG A2 (c/B/) |"
     }
   ]
 };

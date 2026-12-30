@@ -40,47 +40,47 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3) d2 | e | d2B BcB | A2A A2A |"
+      "abc": "d3) d2 e | d2B BcB | A2A A2A | B2B BcB |"
     },
     {
       "label": "",
-      "abc": "B2B BcB | g3f2e | d2B BcB | A2A A2c |"
+      "abc": "g3f2e | d2B BcB | A2A A2c | Bcd ec(A |"
     },
     {
       "label": "",
-      "abc": "Bcd ec(A | d3) d2 | A | d2(e f2g) |"
+      "abc": "d3) d2 A | d2(e f2g) | aba (a2f) | d2(e f2g) |"
     },
     {
       "label": "",
-      "abc": "aba (a2f) | d2(e f2g) | a3 (f2a) | bab (a2f) |"
+      "abc": "a3 (f2a) | bab (a2f) | gag (f2e) | d2B BcB |"
     },
     {
       "label": "B",
-      "abc": "gag (f2e) | d2B BcB | g3 f2e | d2B BcB |"
+      "abc": "g3 f2e | d2B BcB | A2A A2A | b2B BcB |"
     },
     {
       "label": "",
-      "abc": "A2A A2A | b2B BcB | g3 f2e | d2B BcB |"
+      "abc": "g3 f2e | d2B BcB | A2A A2c | Bcd ec(A |"
     },
     {
       "label": "",
-      "abc": "A2A A2c | Bcd ec(A | d3)d2 | A |"
+      "abc": "d3)d2 A | d2(e f2g) | aba (a2f) | d2(e f2g) |"
     },
     {
       "label": "",
-      "abc": "d2(e f2g) | aba (a2f) | d2(e f2g) | a3 (f2a) |"
+      "abc": "a3 (f2a) | bab (a2f) | gag (f2e) | d2B BcB |"
     },
     {
       "label": "",
-      "abc": "bab (a2f) | gag (f2e) | d2B BcB | g3 f2e |"
+      "abc": "g3 f2e | d2B BcB | A2A A2A | b2B BcB |"
     },
     {
       "label": "",
-      "abc": "d2B BcB | A2A A2A | b2B BcB | g3 f2e |"
+      "abc": "g3 f2e | d2B BcB | A2A A2c | Bcd ec(A |"
     },
     {
       "label": "",
-      "abc": "d2B BcB | A2A A2c | Bcd ec(A | d3)d2 |"
+      "abc": "d3)d2 A |"
     }
   ]
 };

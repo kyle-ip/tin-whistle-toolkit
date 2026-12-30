@@ -40,47 +40,47 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBG A2 | (A/B/) | cdc BcB | ABA Ace |"
+      "abc": "dBG A2 (A/B/) | cdc BcB | ABA Ace | fga edc |"
     },
     {
       "label": "",
-      "abc": "fga edc | c>BB Bed | c3 BAB | A>BA Ace |"
+      "abc": "c>BB Bed | c3 BAB | A>BA Ace | fga edc |"
     },
     {
       "label": "",
-      "abc": "fga edc | dBG A2 | (e/d/) | cde e2 e |"
+      "abc": "dBG A2 (e/d/) | cde e2 e | efe fga | e>dc cBA |"
     },
     {
       "label": "",
-      "abc": "efe fga | e>dc cBA | G>AB B2 e | cde e2 e |"
+      "abc": "G>AB B2 e | cde e2 e | e>fe fga | e>dc cBA |"
     },
     {
       "label": "B",
-      "abc": "e>fe fga | e>dc cBA | G>AB Bed | c3 BAB |"
+      "abc": "G>AB Bed | c3 BAB | A2 A Ace | f>ga edc |"
     },
     {
       "label": "",
-      "abc": "A2 A Ace | f>ga edc | c>BB B2 (e/d/) | cdc BcB |"
+      "abc": "c>BB B2 (e/d/) | cdc BcB | ABA Ace | fga edc |"
     },
     {
       "label": "",
-      "abc": "ABA Ace | fga edc | dBG A2 | (e/d/) |"
+      "abc": "dBG A2 (e/d/) | cde e2 e | efe fga | e>dc cBA |"
     },
     {
       "label": "",
-      "abc": "cde e2 e | efe fga | e>dc cBA | G>AB B2 e |"
+      "abc": "G>AB B2 e | cde e2 e | e>fe fga | e>dc cBA |"
     },
     {
       "label": "",
-      "abc": "cde e2 e | e>fe fga | e>dc cBA | G>AB Bed |"
+      "abc": "G>AB Bed | c3 BAB | A2 A Ace | f>ga edc |"
     },
     {
       "label": "",
-      "abc": "c3 BAB | A2 A Ace | f>ga edc | c>BB B2 (e/d/) |"
+      "abc": "c>BB B2 (e/d/) | cdc BcB | ABA Ace | fga edc |"
     },
     {
       "label": "",
-      "abc": "cdc BcB | ABA Ace | fga edc | dBG A2 |"
+      "abc": "dBG A2 (e/d/) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2G2G2 | (Bc) | dcdf gecA | GFGB D2(EF) |"
+      "abc": "A2G2G2 (Bc) | dcdf gecA | GFGB D2(EF) | GFGA BCBc |"
     },
     {
       "label": "",
-      "abc": "GFGA BCBc | dcdf A2(Bc) | dcdf gecA | GFGB D2(EF) |"
+      "abc": "dcdf A2(Bc) | dcdf gecA | GFGB D2(EF) | Gedc BAGF |"
     },
     {
       "label": "B",
-      "abc": "Gedc BAGF | A2G2G2 | (cB) | AGAB cBcd |"
+      "abc": "A2G2G2 (cB) | AGAB cBcd | edef g2(gf) | edcB cBAG |"
     },
     {
       "label": "",
-      "abc": "edef g2(gf) | edcB cBAG | F2D2 D2(Bc) | dcdf gecA |"
+      "abc": "F2D2 D2(Bc) | dcdf gecA | GFGB D2(EF) | Gedc BAGF |"
     },
     {
       "label": "",
-      "abc": "GFGB D2(EF) | Gedc BAGF | A2G2G2 | (cB) |"
+      "abc": "A2G2G2 (cB) | AGAB cBcd | edef g2(gf) | edcB cBAG |"
     },
     {
       "label": "",
-      "abc": "AGAB cBcd | edef g2(gf) | edcB cBAG | F2D2 D2(Bc) |"
+      "abc": "F2D2 D2(Bc) | dcdf gecA | GFGB D2(EF) | Gedc BAGF |"
     },
     {
       "label": "",
-      "abc": "dcdf gecA | GFGB D2(EF) | Gedc BAGF | A2G2G2 |"
+      "abc": "A2G2G2 (cB) |"
     }
   ]
 };

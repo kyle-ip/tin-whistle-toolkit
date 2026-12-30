@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A4 | A2 | d3 (fed) | c2 A2 (de) |"
+      "abc": "A4 A2 | d3 (fed) | c2 A2 (de) | f2 f2 f2 |"
     },
     {
       "label": "",
-      "abc": "f2 f2 f2 | e2e2e2 | (dc) (BA) (GF) | G3 BAG |"
+      "abc": "e2e2e2 | (dc) (BA) (GF) | G3 BAG | F2 D2 D2 |"
     },
     {
       "label": "B",
-      "abc": "F2 D2 D2 | D4 | (DE) | F2 (FG) (FG) |"
+      "abc": "D4 (DE) | F2 (FG) (FG) | c2 A2 A2 | B2 G2 G2 |"
     },
     {
       "label": "",
-      "abc": "c2 A2 A2 | B2 G2 G2 | c2 A2 A2 | F2 (FA) (ce) |"
+      "abc": "c2 A2 A2 | F2 (FA) (ce) | f3 ed2 | c2 AG FG |"
     },
     {
       "label": "",
-      "abc": "f3 ed2 | c2 AG FG | F2 D2 | (DE) |"
+      "abc": "F2 D2 (DE) | F2 (FG) (FG) | c2 A2 A2 | B2 G2 G2 |"
     },
     {
       "label": "",
-      "abc": "F2 (FG) (FG) | c2 A2 A2 | B2 G2 G2 | A2 f2 f2 |"
+      "abc": "A2 f2 f2 | (dc) (BA) (GF) | GF GB AG | F2 D2 D2 |"
     },
     {
       "label": "",
-      "abc": "(dc) (BA) (GF) | GF GB AG | F2 D2 D2 | D4 |"
+      "abc": "D4 (DE) |"
     }
   ]
 };

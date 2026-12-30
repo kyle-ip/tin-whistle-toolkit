@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/B/) | cBA eBd | cAA A2(A/B/) |"
+      "abc": "cAA A2 (A/B/) | cBA eBd | cAA A2(A/B/) | cBA e^fg |"
     },
     {
       "label": "",
-      "abc": "cBA e^fg | BGG G2(A/B/) | cBA eBd | cea e2d |"
+      "abc": "BGG G2(A/B/) | cBA eBd | cea e2d | cBA GAB |"
     },
     {
       "label": "B",
-      "abc": "cBA GAB | cAA A2 | e | a^ga e=fd |"
+      "abc": "cAA A2 e | a^ga e=fd | cAA A2 (A/B/) | cBA e^fg |"
     },
     {
       "label": "",
-      "abc": "cAA A2 (A/B/) | cBA e^fg | BGG G2e | a^ga e=fd |"
+      "abc": "BGG G2e | a^ga e=fd | cAA Aed | cBA GAB |"
     },
     {
       "label": "",
-      "abc": "cAA Aed | cBA GAB | cAA A2 | e |"
+      "abc": "cAA A2 e | a^ga e=fd | cAA A2(A/B/) | cBA e^fg |"
     },
     {
       "label": "",
-      "abc": "a^ga e=fd | cAA A2(A/B/) | cBA e^fg | BGG G2e |"
+      "abc": "BGG G2e | aeg fdB | ecA B^GE | ABc dBe |"
     },
     {
       "label": "",
-      "abc": "aeg fdB | ecA B^GE | ABc dBe | cAA A2 |"
+      "abc": "cAA A2 |"
     }
   ]
 };

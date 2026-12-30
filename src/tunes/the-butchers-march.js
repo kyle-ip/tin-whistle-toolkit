@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3d/e/d/ e/4d/4-d/B G2 | g | fAA eAA | (3d/e/d/ e/4d/4-d/B A2g |"
+      "abc": "(3d/e/d/ e/4d/4-d/B G2 g | fAA eAA | (3d/e/d/ e/4d/4-d/B A2g | fAA eAA |"
     },
     {
       "label": "",
-      "abc": "fAA eAA | (3d/e/d/ e/4d/4-d/B G2g | fAA eAA | fAA efg |"
+      "abc": "(3d/e/d/ e/4d/4-d/B G2g | fAA eAA | fAA efg | faf gfe |"
     },
     {
       "label": "B",
-      "abc": "faf gfe | (3d/e/d/ e/4d/4-d/B G2 | (B/c/) | ded BAB |"
+      "abc": "(3d/e/d/ e/4d/4-d/B G2 (B/c/) | ded BAB | (3d/e/d/ e/4d/4-d/B A2B | ded BAB |"
     },
     {
       "label": "",
-      "abc": "(3d/e/d/ e/4d/4-d/B A2B | ded BAB | (3d/e/d/ e/4d/4-d/B G2B | ded BAB |"
+      "abc": "(3d/e/d/ e/4d/4-d/B G2B | ded BAB | (3d/e/d/ e/4d/4-d/B A2g | faf gfe |"
     },
     {
       "label": "",
-      "abc": "(3d/e/d/ e/4d/4-d/B A2g | faf gfe | (3d/e/d/ e/4d/4-d/B G2 | (B/c/) |"
+      "abc": "(3d/e/d/ e/4d/4-d/B G2 (B/c/) | ded BAB | (3d/e/d/ e/4d/4-d/B A2B | ded BAB |"
     },
     {
       "label": "",
-      "abc": "ded BAB | (3d/e/d/ e/4d/4-d/B A2B | ded BAB | (3d/e/d/ e/4d/4-d/B G2B |"
+      "abc": "(3d/e/d/ e/4d/4-d/B G2B | ded BAB | (3d/e/d/ e/4d/4-d/B A2g | faf gfe |"
     },
     {
       "label": "",
-      "abc": "ded BAB | (3d/e/d/ e/4d/4-d/B A2g | faf gfe | (3d/e/d/ e/4d/4-d/B G2 |"
+      "abc": "(3d/e/d/ e/4d/4-d/B G2B |"
     }
   ]
 };

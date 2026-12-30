@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFD D2 | c | BAB G2F | E2F G2c |"
+      "abc": "AFD D2 c | BAB G2F | E2F G2c | BAB G2B |"
     },
     {
       "label": "",
-      "abc": "BAB G2B | AFD D2c | BAB G2F | E2F G2c |"
+      "abc": "AFD D2c | BAB G2F | E2F G2c | BGB dcB |"
     },
     {
       "label": "B",
-      "abc": "BGB dcB | AFD D2 | c | BGB d2c |"
+      "abc": "AFD D2 c | BGB d2c | BGB d2c | BGB dcB |"
     },
     {
       "label": "",
-      "abc": "BGB d2c | BGB dcB | AFD D2c | BGB d2c |"
+      "abc": "AFD D2c | BGB d2c | BGB def | gfe dcB |"
     },
     {
       "label": "",
-      "abc": "BGB def | gfe dcB | AFD D2 | c |"
+      "abc": "AFD D2 c | BGB d2c | BGB d2c | BGB dcB |"
     },
     {
       "label": "",
-      "abc": "BGB d2c | BGB d2c | BGB dcB | AFD D2c |"
+      "abc": "AFD D2c | BGB d2c | BGB def | gfe dcB |"
     },
     {
       "label": "",
-      "abc": "BGB d2c | BGB def | gfe dcB | AFD D2 |"
+      "abc": "AFD D2 |"
     }
   ]
 };

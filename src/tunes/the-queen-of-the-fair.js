@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | (A/G/) | ((3F/G/F/EF) DA,A, | DFA dAF |"
+      "abc": "FDD D2 (A/G/) | ((3F/G/F/EF) DA,A, | DFA dAF | GdG FGA |"
     },
     {
       "label": "",
-      "abc": "GdG FGA | BGE EFG | ((3F/G/F/EF) DA,A, | (.DF(3A/B/c/ d)AF |"
+      "abc": "BGE EFG | ((3F/G/F/EF) DA,A, | (.DF(3A/B/c/ d)AF | GdG EFG |"
     },
     {
       "label": "",
-      "abc": "GdG EFG | FDD D2 | (3b/a/g/ | fdf ece |"
+      "abc": "FDD D2 (3b/a/g/ | fdf ece | dAG FED | (DF(3A/B/c/ d)AF |"
     },
     {
       "label": "",
-      "abc": "dAG FED | (DF(3A/B/c/ d)AF | GBG EFG | fda ece |"
-    },
-    {
-      "label": "",
-      "abc": "dAG FED | DFd EFG | FDD D2 | (3b/a/g/ |"
+      "abc": "GBG EFG | fda ece | dAG FED | DFd EFG |"
     },
     {
       "label": "B",
-      "abc": "fdf ece | dAG FED | (DF(3A/B/c/ d)AF | GBG EFG |"
+      "abc": "FDD D2 (3b/a/g/ | fdf ece | dAG FED | (DF(3A/B/c/ d)AF |"
     },
     {
       "label": "",
-      "abc": "fda ece | dAG FED | DFd EFG | FDD D2 |"
+      "abc": "GBG EFG | fda ece | dAG FED | DFd EFG |"
     },
     {
       "label": "",
-      "abc": "A | (3.d/.d/.d/dd fdd | add fdd | (B/c/d/e/f) (3g/a/g/ f/g/e |"
+      "abc": "FDD D2 A | (3.d/.d/.d/dd fdd | add fdd | (B/c/d/e/f) (3g/a/g/ f/g/e |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | A | (3.d/.d/.d/dd fdd | add fdd |"
+      "abc": "FDD D2 A | (3.d/.d/.d/dd fdd | add fdd | (B/c/d/e/f) (3g/a/g/ f/g/e |"
     },
     {
       "label": "",
-      "abc": "(B/c/d/e/f) (3g/a/g/ f/g/e | fda ecA | (a/g/f).a geg | fda ecA |"
+      "abc": "fda ecA | (a/g/f).a geg | fda ecA | EFG dAG |"
     },
     {
       "label": "",
-      "abc": "EFG dAG | FDD D2 |"
+      "abc": "FDD D2 A |"
     }
   ]
 };

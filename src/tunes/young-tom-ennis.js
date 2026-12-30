@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/B/) | cBA B>cB | AGE G>AB |"
+      "abc": "cAA A2 (A/B/) | cBA B>cB | AGE G>AB | cBA Bed |"
     },
     {
       "label": "",
-      "abc": "cBA Bed | BAA A2 (A/B/) | cBA B>cB | AGE GAB |"
+      "abc": "BAA A2 (A/B/) | cBA B>cB | AGE GAB | cde ded |"
     },
     {
       "label": "B",
-      "abc": "cde ded | cAA A2 | (e/^f/) | g^fe age |"
+      "abc": "cAA A2 (e/^f/) | g^fe age | dBG G2 (e/^f/) | g^fe agf |"
     },
     {
       "label": "",
-      "abc": "dBG G2 (e/^f/) | g^fe agf | e^f^g a2 (e/f/) | g^fe age |"
+      "abc": "e^f^g a2 (e/f/) | g^fe age | dBG G2 (A/B/) | cBA Bed |"
     },
     {
       "label": "",
-      "abc": "dBG G2 (A/B/) | cBA Bed | cAA G2 | (e/^f/) |"
+      "abc": "cAA G2 (e/^f/) | g^fe age | dBG G2 (e/^f/) | g^fe agf |"
     },
     {
       "label": "",
-      "abc": "g^fe age | dBG G2 (e/^f/) | g^fe agf | e^f^g a2 (e/f/) |"
+      "abc": "e^f^g a2 (e/f/) | g^fe age | dBG G2 (A/B/) | cBA Bed |"
     },
     {
       "label": "",
-      "abc": "g^fe age | dBG G2 (A/B/) | cBA Bed | cAA G2 |"
+      "abc": "cAA G2 (e/^f/) |"
     }
   ]
 };

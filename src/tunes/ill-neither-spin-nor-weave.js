@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | c | BAG AFD | D2D DEG |"
+      "abc": "G3 G2 c | BAG AFD | D2D DEG | G2B c2e |"
     },
     {
       "label": "",
-      "abc": "G2B c2e | dBG A2c | BAG AFD | D2D DEG |"
+      "abc": "dBG A2c | BAG AFD | D2D DEG | BAG AFD |"
     },
     {
       "label": "B",
-      "abc": "BAG AFD | G3 G2 | G | G>AG GBd |"
+      "abc": "G3 G2 G | G>AG GBd | ege dBG | c2B ABd |"
     },
     {
       "label": "",
-      "abc": "ege dBG | c2B ABd | BAG AFD | G>AG GBd |"
+      "abc": "BAG AFD | G>AG GBd | ege dBG | BAG AFD |"
     },
     {
       "label": "",
-      "abc": "ege dBG | BAG AFD | G3 G2 | G |"
+      "abc": "G3 G2 G | G>AG GBd | ege dBG | c2B ABd |"
     },
     {
       "label": "",
-      "abc": "G>AG GBd | ege dBG | c2B ABd | BAG AFD |"
+      "abc": "BAG AFD | G>AG GBd | ege dBG | BAG AFD |"
     },
     {
       "label": "",
-      "abc": "G>AG GBd | ege dBG | BAG AFD | G3 G2 |"
+      "abc": "G3 G2 G |"
     }
   ]
 };

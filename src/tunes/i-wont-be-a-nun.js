@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G>A G2 | (fg) | afd>f d2 ga | bge>f e2 ga |"
+      "abc": "G2 G>A G2 (fg) | afd>f d2 ga | bge>f e2 ga | ((3bg) ((3af) ((3ge) ((3fd) |"
     },
     {
       "label": "B",
-      "abc": "((3bg) ((3af) ((3ge) ((3fd) | ((3BA)AB A2 G>A | Bdg>a g>a b/a/g/f/ | edB>c B2 AG |"
+      "abc": "((3BA)AB A2 G>A | Bdg>a g>a b/a/g/f/ | edB>c B2 AG | Bdge dBAB |"
     },
     {
       "label": "",
-      "abc": "Bdge dBAB | G2 G>A G2 | (ab) | c'baf gedc |"
+      "abc": "G2 G>A G2 (ab) | c'baf gedc | B(G/B/) d(B/d/) g2 (ab) | c'baf gedB |"
     },
     {
       "label": "",
-      "abc": "B(G/B/) d(B/d/) g2 (ab) | c'baf gedB | ((3BA)AB A2 G>A | Bdg>a g>a b/a/g/f/ |"
+      "abc": "((3BA)AB A2 G>A | Bdg>a g>a b/a/g/f/ | edB>c B2 AG | Bdge dBAB |"
     },
     {
       "label": "",
-      "abc": "edB>c B2 AG | Bdge dBAB | G2 G>A G2 |"
+      "abc": "G2 G>A G2 (ab) |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A2 A>B A2 | (e^f/^g/) | a>=ged cde^f | gega g2 (e^f/^g/) |"
+      "abc": "A2 A>B A2 (e^f/^g/) | a>=ged cde^f | gega g2 (e^f/^g/) | a>=ged cAGE |"
     },
     {
       "label": "",
-      "abc": "a>=ged cAGE | G>^FGA G2 (E^F/^G/) | AB{d}cB AGEG | cdec d2 (e^f/^g/) |"
+      "abc": "G>^FGA G2 (E^F/^G/) | AB{d}cB AGEG | cdec d2 (e^f/^g/) | a>=ged cAGE |"
     },
     {
       "label": "",
-      "abc": "a>=ged cAGE | A2 A>B A2 |"
+      "abc": "A2 A>B A2 (e^f/^g/) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BAGB A2 | (gf) | eA (3.A.A.A e2(dc) | BAGA BcdB |"
+      "abc": "BAGB A2 (gf) | eA (3.A.A.A e2(dc) | BAGA BcdB | eA (3.A.A.A (ec)dc |"
     },
     {
       "label": "",
-      "abc": "eA (3.A.A.A (ec)dc | BAGB Agfg | eA (3.A.A.A (3(efg) (dc) | BAGA Bcdf |"
+      "abc": "BAGB Agfg | eA (3.A.A.A (3(efg) (dc) | BAGA Bcdf | eaag (3(efg) dc |"
     },
     {
       "label": "B",
-      "abc": "eaag (3(efg) dc | BAGB A2 | z2 | BGBd gfga |"
+      "abc": "BAGB A2 z2 | BGBd gfga | bgaf gedf | eaab agab |"
     },
     {
       "label": "",
-      "abc": "bgaf gedf | eaab agab | c'2(ba) gedc | BGBd gfga |"
+      "abc": "c'2(ba) gedc | BGBd gfga | bgaf gedf | eaag (3(efg) (dc) |"
     },
     {
       "label": "",
-      "abc": "bgaf gedf | eaag (3(efg) (dc) | BAGB A2 | z2 |"
+      "abc": "BAGB A2 z2 | BGBd gfga | bgaf gedf | eaab agab |"
     },
     {
       "label": "",
-      "abc": "BGBd gfga | bgaf gedf | eaab agab | c'2(ba) gedc |"
+      "abc": "c'2(ba) gedc | BGBd gfga | bgaf gedf | eaag (3(efg) (dc) |"
     },
     {
       "label": "",
-      "abc": "BGBd gfga | bgaf gedf | eaag (3(efg) (dc) | BAGB A2 |"
+      "abc": "BAGB A2 z2 |"
     }
   ]
 };

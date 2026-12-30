@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G2 G2 | D2 | GFGA BGBd | gfga bgdB |"
+      "abc": "G2 G2 G2 D2 | GFGA BGBd | gfga bgdB | A^GAB cBce |"
     },
     {
       "label": "",
-      "abc": "A^GAB cBce | (3agf (3gfe (3dcB (3cBA | GFGA BGBd | gfga bgdB |"
+      "abc": "(3agf (3gfe (3dcB (3cBA | GFGA BGBd | gfga bgdB | Aedc BGAF |"
     },
     {
       "label": "B",
-      "abc": "Aedc BGAF | G2 G2 G2 | Bc | dcde d2 ef |"
+      "abc": "G2 G2 G2 Bc | dcde d2 ef | gfga bgdB | dcde fgaf |"
     },
     {
       "label": "",
-      "abc": "gfga bgdB | dcde fgaf | (3agf (3gfe (3dcB (3cBA | GFGA BGBd |"
+      "abc": "(3agf (3gfe (3dcB (3cBA | GFGA BGBd | gfga bgdB | Aedc BGAF |"
     },
     {
       "label": "",
-      "abc": "gfga bgdB | Aedc BGAF | G2 G2 G2 | Bc |"
+      "abc": "G2 G2 G2 Bc | dcde d2 ef | gfga bgdB | dcde fgaf |"
     },
     {
       "label": "",
-      "abc": "dcde d2 ef | gfga bgdB | dcde fgaf | (3agf (3gfe (3dcB (3cBA |"
+      "abc": "(3agf (3gfe (3dcB (3cBA | GFGA BGBd | gfga bgdB | Aedc BGAF |"
     },
     {
       "label": "",
-      "abc": "GFGA BGBd | gfga bgdB | Aedc BGAF | G2 G2 G2 |"
+      "abc": "G2 G2 G2 Bc |"
     }
   ]
 };

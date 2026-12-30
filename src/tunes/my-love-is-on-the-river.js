@@ -48,19 +48,19 @@ export default {
     },
     {
       "label": "B",
-      "abc": "f>g ag | f2 ed | {d}c2 AG A4 | f>g ag |"
+      "abc": "f>g ag | f2 ed | {d}c2 AG | A4 |"
     },
     {
       "label": "",
-      "abc": "f2 ed | cd e>f | d4 | .A.A .A.G |"
+      "abc": "f>g ag | f2 ed | cd e>f | d4 |"
     },
     {
       "label": "",
-      "abc": ".F.G .A.B | .=c.c (BG) | .A.A f>e | dc AG |"
+      "abc": ".A.A .A.G | .F.G .A.B | .=c.c (BG) | .A.A f>e |"
     },
     {
       "label": "",
-      "abc": "FG Ac/d/ | e2 f>e | d3 z |"
+      "abc": "dc AG | FG Ac/d/ | e2 f>e | d3 z |"
     }
   ]
 };

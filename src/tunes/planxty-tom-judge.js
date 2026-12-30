@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDD D2 | c | Add ded | cde (f<a)g |"
+      "abc": "FDD D2 c | Add ded | cde (f<a)g | fed cAG |"
     },
     {
       "label": "",
-      "abc": "fed cAG | FDF GAG | FDg fed | cde a2g |"
+      "abc": "FDF GAG | FDg fed | cde a2g | f>de cAG |"
     },
     {
       "label": "B",
-      "abc": "f>de cAG | FDD D2 | c | Add def |"
+      "abc": "FDD D2 c | Add def | AGF EDE | CAB cAG |"
     },
     {
       "label": "",
-      "abc": "AGF EDE | CAB cAG | (A/B/c).e d2D | (D/E/F).D (D/E/F).D |"
+      "abc": "(A/B/c).e d2D | (D/E/F).D (D/E/F).D | (C/D/E).C (C/D/E).C | DAG FED |"
     },
     {
       "label": "",
-      "abc": "(C/D/E).C (C/D/E).C | DAG FED | CA,A, A,2A, | D/D/DE D/D/DE |"
+      "abc": "CA,A, A,2A, | D/D/DE D/D/DE | C/C/CE C/C/CE | D/D/DB cAG |"
     },
     {
       "label": "",
-      "abc": "C/C/CE C/C/CE | D/D/DB cAG | (A/B/c/d/e/f/) (g/a/g/f/.e) | (d/e/d/c/).B (c/d/c/B/).A |"
+      "abc": "(A/B/c/d/e/f/) (g/a/g/f/.e) | (d/e/d/c/).B (c/d/c/B/).A | GEc GEC | D/D/Dc AdE |"
     },
     {
       "label": "",
-      "abc": "GEc GEC | D/D/Dc AdE | {F}EDD D2 |"
+      "abc": "{F}EDD D2 |"
     }
   ]
 };

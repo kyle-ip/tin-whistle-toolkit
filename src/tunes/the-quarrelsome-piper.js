@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>BA>F G2 | (EF) | (3GAG (3FGF (3EFE (3DED | B>DG>B A>GE>F |"
+      "abc": "G>BA>F G2 (EF) | (3GAG (3FGF (3EFE (3DED | B>DG>B A>GE>F | G>Bd>f e>dc>A |"
     },
     {
       "label": "",
-      "abc": "G>Bd>f e>dc>A | G>gf>e (3ded (3cBA | (3GAG (3FGF (3EFE (3DED | B>DG>B A>GE>F |"
+      "abc": "G>gf>e (3ded (3cBA | (3GAG (3FGF (3EFE (3DED | B>DG>B A>GE>F | G>Bd>f e>d (3cAF |"
     },
     {
       "label": "B",
-      "abc": "G>Bd>f e>d (3cAF | G>BA>F G2 | B2 | e>B (3BcB g>B (3BcB |"
+      "abc": "G>BA>F G2 B2 | e>B (3BcB g>B (3BcB | e>Bg>B e>B (3BcB | d>A (3ABA f>A (3ABA |"
     },
     {
       "label": "",
-      "abc": "e>Bg>B e>B (3BcB | d>A (3ABA f>A (3ABA | d>gf>e (3ded (3cBA | (3GAG (3FGF (3EFE (3DED |"
+      "abc": "d>gf>e (3ded (3cBA | (3GAG (3FGF (3EFE (3DED | B>DG>B A>GE>F | G>Bd>f e>d (3cAF |"
     },
     {
       "label": "",
-      "abc": "B>DG>B A>GE>F | G>Bd>f e>d (3cAF | G>BA>F G2 | B2 |"
+      "abc": "G>BA>F G2 B2 | e>B (3BcB g>B (3BcB | e>Bg>B e>B (3BcB | d>A (3ABA f>A (3ABA |"
     },
     {
       "label": "",
-      "abc": "e>B (3BcB g>B (3BcB | e>Bg>B e>B (3BcB | d>A (3ABA f>A (3ABA | d>gf>e (3ded (3cBA |"
+      "abc": "d>gf>e (3ded (3cBA | (3GAG (3FGF (3EFE (3DED | B>DG>B A>GE>F | G>Bd>f e>d (3cAF |"
     },
     {
       "label": "",
-      "abc": "(3GAG (3FGF (3EFE (3DED | B>DG>B A>GE>F | G>Bd>f e>d (3cAF | G>BA>F G2 |"
+      "abc": "G>BA>F G2 B2 |"
     }
   ]
 };

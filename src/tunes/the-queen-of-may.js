@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2GG G2 | (Bc) | dBcA Ggfe | edce d2(cB) |"
+      "abc": "G2GG G2 (Bc) | dBcA Ggfe | edce d2(cB) | Aced cBAG |"
     },
     {
       "label": "",
-      "abc": "Aced cBAG | FAGE D2(Bc) | dBcA Ggfe | edce dgfe |"
+      "abc": "FAGE D2(Bc) | dBcA Ggfe | edce dgfe | dBcA BGAF |"
     },
     {
       "label": "B",
-      "abc": "dBcA BGAF | G2GG G2 | (cB) | ADFA GBdg |"
+      "abc": "G2GG G2 (cB) | ADFA GBdg | edce dgdB | ADFA GBdg |"
     },
     {
       "label": "",
-      "abc": "edce dgdB | ADFA GBdg | edce dgba | gbfa egdf |"
+      "abc": "edce dgba | gbfa egdf | ceBd AcGB | A2(cB) ADFA |"
     },
     {
       "label": "",
-      "abc": "ceBd AcGB | A2(cB) ADFA | G2GG G2 | (cB) |"
+      "abc": "G2GG G2 (cB) | ADFA GBdg | edce dgdB | ADFA GBdg |"
     },
     {
       "label": "",
-      "abc": "ADFA GBdg | edce dgdB | ADFA GBdg | edce dgba |"
+      "abc": "edce dgba | gbfa egdf | ceBd AcGB | A2(cB) ADFA |"
     },
     {
       "label": "",
-      "abc": "gbfa egdf | ceBd AcGB | A2(cB) ADFA | G2GG G2 |"
+      "abc": "G2GG G2 (cB) |"
     }
   ]
 };

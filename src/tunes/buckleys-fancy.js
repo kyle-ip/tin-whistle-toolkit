@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GBAF G2 | D2 | G2 (BG) dGBG | ABcd (3efg dB |"
+      "abc": "GBAF G2 D2 | G2 (BG) dGBG | ABcd (3efg dB | G2 (BG) dGBG |"
     },
     {
       "label": "",
-      "abc": "G2 (BG) dGBG | ABAG FDEF | G2 (BG) dGBG | ABcd e2 g2 |"
+      "abc": "ABAG FDEF | G2 (BG) dGBG | ABcd e2 g2 | (3bag (3agf gedB |"
     },
     {
       "label": "B",
-      "abc": "(3bag (3agf gedB | GBAF G2 | (ef) | gfga gede |"
+      "abc": "GBAF G2 (ef) | gfga gede | gabg ageg | ({b}a)gab agef |"
     },
     {
       "label": "",
-      "abc": "gabg ageg | ({b}a)gab agef | gabg e2de | gfga gede |"
+      "abc": "gabg e2de | gfga gede | gabg agef | gfga gedB |"
     },
     {
       "label": "",
-      "abc": "gabg agef | gfga gedB | GBAF G2 | (ef) |"
+      "abc": "GBAF G2 (ef) | gfga gede | gabg ageg | ({b}a)gab agef |"
     },
     {
       "label": "",
-      "abc": "gfga gede | gabg ageg | ({b}a)gab agef | gabg e2de |"
+      "abc": "gabg e2de | gfga gede | gabg agef | gfga gedB |"
     },
     {
       "label": "",
-      "abc": "gfga gede | gabg agef | gfga gedB | GBAF G2 |"
+      "abc": "GBAF G2 (ef) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABA A2F G2 | D- | D2G- G2A B3 | A2A- A2B c3 |"
+      "abc": "ABA A2F G2 D- | D2G- G2A B3 | A2A- A2B c3 | BcB B2A G3 |"
     },
     {
       "label": "",
-      "abc": "BcB B2A G3 | ABA A2G F2D | D2G- G2A B3 | A2A- A2B c3 |"
+      "abc": "ABA A2G F2D | D2G- G2A B3 | A2A- A2B c3 | ded d2c B2G |"
     },
     {
       "label": "B",
-      "abc": "ded d2c B2G | ABA A2F G2 | z | B2d- d2d d3 |"
+      "abc": "ABA A2F G2 z | B2d- d2d d3 | e2e- e2f g3 | d2d- d2c B2G |"
     },
     {
       "label": "",
-      "abc": "e2e- e2f g3 | d2d- d2c B2G | ABA A2G F2D | B2d- d2d d3 |"
+      "abc": "ABA A2G F2D | B2d- d2d d3 | e2e- e2f g3 | dedd2c B2G |"
     },
     {
       "label": "",
-      "abc": "e2e- e2f g3 | dedd2c B2G | ABA A2F G2 | z |"
+      "abc": "ABA A2F G2 z | B2d- d2d d3 | e2e- e2f g3 | d2d- d2c B2G |"
     },
     {
       "label": "",
-      "abc": "B2d- d2d d3 | e2e- e2f g3 | d2d- d2c B2G | ABA A2G F2D |"
+      "abc": "ABA A2G F2D | B2d- d2d d3 | e2e- e2f g3 | dedd2c B2G |"
     },
     {
       "label": "",
-      "abc": "B2d- d2d d3 | e2e- e2f g3 | dedd2c B2G | ABA A2F G2 |"
+      "abc": "ABA A2F G2 z |"
     }
   ]
 };

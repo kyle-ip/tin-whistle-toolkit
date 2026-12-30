@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/B/) | c>de ede | cAF G2 E |"
+      "abc": "cAA A2 (A/B/) | c>de ede | cAF G2 E | EAB (~cB)c |"
     },
     {
       "label": "",
-      "abc": "EAB (~cB)c | Add d2 B | {d}cBA G^F^G | Ade (~fe)d |"
+      "abc": "Add d2 B | {d}cBA G^F^G | Ade (~fe)d | eaa ged |"
     },
     {
       "label": "B",
-      "abc": "eaa ged | cAA A2 | (c/B/) | A2 ^G AE^F |"
+      "abc": "cAA A2 (c/B/) | A2 ^G AE^F | GAF GEF | E^F^G AB(c/d/) |"
     },
     {
       "label": "",
-      "abc": "GAF GEF | E^F^G AB(c/d/) | ege dcB | A2 B {d}cBA |"
+      "abc": "ege dcB | A2 B {d}cBA | ^G2 A Bcd | (e^f)(g/a/) ged |"
     },
     {
       "label": "",
-      "abc": "^G2 A Bcd | (e^f)(g/a/) ged | cAA A2 | (c/B/) |"
+      "abc": "cAA A2 (c/B/) | A2 ^G AE^F | GAF GEF | E^F^G AB(c/d/) |"
     },
     {
       "label": "",
-      "abc": "A2 ^G AE^F | GAF GEF | E^F^G AB(c/d/) | ege dcB |"
+      "abc": "ege dcB | A2 B {d}cBA | ^G2 A Bcd | (e^f)(g/a/) ged |"
     },
     {
       "label": "",
-      "abc": "A2 B {d}cBA | ^G2 A Bcd | (e^f)(g/a/) ged | cAA A2 |"
+      "abc": "cAA A2 (c/B/) |"
     }
   ]
 };

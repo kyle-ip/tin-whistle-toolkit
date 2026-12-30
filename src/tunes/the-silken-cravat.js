@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "D3 | (A/G/) FE | D2 (d>e) fd | (cA) (GF) (GA) |"
+      "abc": "D3 (A/G/) FE | D2 (d>e) fd | (cA) (GF) (GA) | B2 (AG) FE |"
     },
     {
       "label": "B",
-      "abc": "B2 (AG) FE | D3 | A2 {=B^c}dd | (d2 e)f ec |"
+      "abc": "D3 (A/G/) FE | A2 {=B^c}dd | (d2 e)f ec | {f}g2 (fe) (dA) |"
     },
     {
       "label": "",
-      "abc": "{f}g2 (fe) (dA) | G>F .DR(.E .F.G) | A3 (A/G/) FE | D2 de fd |"
+      "abc": "G>F .DR(.E .F.G) | A3 (A/G/) FE | D2 de fd | cA GF GA |"
     },
     {
       "label": "",
-      "abc": "cA GF GA | B2 AG F{F}E | D3 |"
+      "abc": "B2 AG F{F}E | D3 |"
     }
   ]
 };

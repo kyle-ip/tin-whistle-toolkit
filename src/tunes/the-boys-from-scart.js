@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 G2 G2 | (dc) | BGBd BGBd | gfge dBGB |"
+      "abc": "D2 G2 G2 (dc) | BGBd BGBd | gfge dBGB | ecdB cABG |"
     },
     {
       "label": "",
-      "abc": "ecdB cABG | EAAB A2 (dc) | BGBd BGBd | gfge dBGB |"
+      "abc": "EAAB A2 (dc) | BGBd BGBd | gfge dBGB | ecdB cABG |"
     },
     {
       "label": "B",
-      "abc": "ecdB cABG | D2 G2 G2 | z2 | d(g {a}(3gfg) d(g {a}(3gfg) |"
+      "abc": "D2 G2 G2 z2 | d(g {a}(3gfg) d(g {a}(3gfg) | dgba gfed | e(a {b}(3aga) e(a {b}(3aga) |"
     },
     {
       "label": "",
-      "abc": "dgba gfed | e(a {b}(3aga) e(a {b}(3aga) | eaaf gfef | d(g {a}(3gfg) d(g {a}(3gfg) |"
+      "abc": "eaaf gfef | d(g {a}(3gfg) d(g {a}(3gfg) | dgba gfef | dfaf gfef |"
     },
     {
       "label": "",
-      "abc": "dgba gfef | dfaf gfef | g2 gf g2 | z2 |"
+      "abc": "g2 gf g2 z2 | d(g {a}(3gfg) d(g {a}(3gfg) | dgba gfed | e(a {b}(3aga) e(a {b}(3aga) |"
     },
     {
       "label": "",
-      "abc": "d(g {a}(3gfg) d(g {a}(3gfg) | dgba gfed | e(a {b}(3aga) e(a {b}(3aga) | eaaf gfef |"
+      "abc": "eaaf gfef | d(g {a}(3gfg) d(g {a}(3gfg) | dgba gfef | dfaf gfef |"
     },
     {
       "label": "",
-      "abc": "d(g {a}(3gfg) d(g {a}(3gfg) | dgba gfef | dfaf gfef | g2 gf g2 |"
+      "abc": "g2 gf g2 z2 |"
     }
   ]
 };

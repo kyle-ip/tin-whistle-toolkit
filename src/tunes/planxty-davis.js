@@ -48,55 +48,55 @@ export default {
     },
     {
       "label": "",
-      "abc": "E4D2 | (FG) | A2(AB) A2(FG) | AFAB A3B |"
+      "abc": "E4D2 (FG) | A2(AB) A2(FG) | AFAB A3B | AGF(E DE)FG |"
     },
     {
       "label": "",
-      "abc": "AGF(E DE)FG | A2(AB) A2(dc) | B2(Bd) B2(Ac) | BcBd B2(dB) |"
+      "abc": "A2(AB) A2(dc) | B2(Bd) B2(Ac) | BcBd B2(dB) | AGFE DEFA |"
     },
     {
       "label": "",
-      "abc": "AGFE DEFA | B2(Bd) B2b2 | bag(b a)feg | fedf e2(de) |"
+      "abc": "B2(Bd) B2b2 | bag(b a)feg | fedf e2(de) | fedB B(AdF) |"
     },
     {
       "label": "",
-      "abc": "fedB B(AdF) | A2(AB) A2(dc) | (B2A)(B d2)Bd | (e2d)(e f2)ed |"
+      "abc": "A2(AB) A2(dc) | (B2A)(B d2)Bd | (e2d)(e f2)ed | B(ABc) d2F2 |"
     },
     {
       "label": "B",
-      "abc": "B(ABc) d2F2 | E4D2 | (fg) | a2(ab) a2(fg) |"
+      "abc": "E4D2 (fg) | a2(ab) a2(fg) | agab a2(fg) | agf(e de)fg |"
     },
     {
       "label": "",
-      "abc": "agab a2(fg) | agf(e de)fg | a2(ab) a2(fa) | b3b b2(fa) |"
+      "abc": "a2(ab) a2(fa) | b3b b2(fa) | bafa b2(bg) | agf(e de)fa |"
     },
     {
       "label": "",
-      "abc": "bafa b2(bg) | agf(e de)fa | b2(ba) b2(fa) | baf(b a)feg |"
+      "abc": "b2(ba) b2(fa) | baf(b a)feg | fedf e2(de) | f(edB) BAdF |"
     },
     {
       "label": "",
-      "abc": "fedf e2(de) | f(edB) BAdF | A2(AB) A2(dc) | (B2A)(B d2)cd |"
+      "abc": "A2(AB) A2(dc) | (B2A)(B d2)cd | e2(de) f2(ed) | B(ABc) (d2F2) |"
     },
     {
       "label": "",
-      "abc": "e2(de) f2(ed) | B(ABc) (d2F2) | E4D2 | (fg) |"
+      "abc": "E4D2 (fg) | a2(ab) a2(fg) | agab a2(fg) | agf(e de)fg |"
     },
     {
       "label": "",
-      "abc": "a2(ab) a2(fg) | agab a2(fg) | agf(e de)fg | a2(ab) a2(fa) |"
+      "abc": "a2(ab) a2(fa) | b3b b2(fa) | bafa b2(bg) | agf(e de)fa |"
     },
     {
       "label": "",
-      "abc": "b3b b2(fa) | bafa b2(bg) | agf(e de)fa | b2(ba) b2(fa) |"
+      "abc": "b2(ba) b2(fa) | baf(b a)feg | fedf e2(de) | f(edB) BAdF |"
     },
     {
       "label": "",
-      "abc": "baf(b a)feg | fedf e2(de) | f(edB) BAdF | A2(AB) A2(dc) |"
+      "abc": "A2(AB) A2(dc) | (B2A)(B d2)cd | e2(de) f2(ed) | B(ABc) (d2F2) |"
     },
     {
       "label": "",
-      "abc": "(B2A)(B d2)cd | e2(de) f2(ed) | B(ABc) (d2F2) | E4D2 |"
+      "abc": "E4D2 (fg) |"
     }
   ]
 };

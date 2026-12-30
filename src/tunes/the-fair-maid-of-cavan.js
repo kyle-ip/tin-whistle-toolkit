@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 Hx | AF | DE FG | AB cA |"
+      "abc": "D2 z2 | AF | DE FG | AB cA |"
     },
     {
       "label": "",
@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "F2 D2 | D2 Hx | de | f2 d2 |"
+      "abc": "F2 D2 | D2 z2 | de | f2 d2 |"
     },
     {
       "label": "",
@@ -64,7 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "AB cA | d4- | d2 |"
+      "abc": "AB cA | d4- | d2 (de) |"
     }
   ]
 };

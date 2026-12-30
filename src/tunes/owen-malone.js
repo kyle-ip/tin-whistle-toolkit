@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G>AG G2 | (B/c/) | dBG Gge | dBG Gge |"
+      "abc": "G>AG G2 (B/c/) | dBG Gge | dBG Gge | dcB dcB |"
     },
     {
       "label": "",
-      "abc": "dcB dcB | ABA {B}ABc | dBG Gge | dBG Gge |"
+      "abc": "ABA {B}ABc | dBG Gge | dBG Gge | def gdB |"
     },
     {
       "label": "B",
-      "abc": "def gdB | G>AG G2 | Bdd Add | gag f2d |"
+      "abc": "G>AG G2 (B/c/) | Bdd Add | gag f2d | Bdd Add |"
     },
     {
       "label": "",
-      "abc": "Bdd Add | ge^c de=c | Bdd Add | gag f2e |"
+      "abc": "ge^c de=c | Bdd Add | gag f2e | def gdB |"
     },
     {
       "label": "",
-      "abc": "def gdB | G>AG G2 | Bdd Add | gag f2d |"
+      "abc": "G>AG G2 (B/c/) | Bdd Add | gag f2d | Bdd Add |"
     },
     {
       "label": "",
-      "abc": "Bdd Add | ge^c de=c | Bdd Add | gag f2e |"
+      "abc": "ge^c de=c | Bdd Add | gag f2e | def gdB |"
     },
     {
       "label": "",
-      "abc": "def gdB | G>AG G2 |"
+      "abc": "G>AG G2 |"
     }
   ]
 };

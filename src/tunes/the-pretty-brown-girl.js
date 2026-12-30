@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | A | B2d cAA | BGG (cA)G |"
+      "abc": "BGG G2 A | B2d cAA | BGG (cA)G | B2d cAA |"
     },
     {
       "label": "",
-      "abc": "B2d cAA | BGG G2A | B2d cAA | Bd(e d)BG |"
+      "abc": "BGG G2A | B2d cAA | Bd(e d)BG | B2d cBA |"
     },
     {
       "label": "B",
-      "abc": "B2d cBA | BGG G2 | f | gee fdd |"
+      "abc": "BGG G2 f | gee fdd | ece dBG | gfe fd(f |"
     },
     {
       "label": "",
-      "abc": "ece dBG | gfe fd(f | e)ce d2 (e/f/) | gfe fdf |"
+      "abc": "e)ce d2 (e/f/) | gfe fdf | (e/f/g)(e d)BG | B2d cBA |"
     },
     {
       "label": "",
-      "abc": "(e/f/g)(e d)BG | B2d cBA | BGG G2 | f |"
+      "abc": "BGG G2 f | gee fdd | ece dBG | gfe fd(f |"
     },
     {
       "label": "",
-      "abc": "gee fdd | ece dBG | gfe fd(f | e)ce d2 (e/f/) |"
+      "abc": "e)ce d2 (e/f/) | gfe fdf | (e/f/g)(e d)BG | B2d cBA |"
     },
     {
       "label": "",
-      "abc": "gfe fdf | (e/f/g)(e d)BG | B2d cBA | BGG G2 |"
+      "abc": "BGG G2 f |"
     }
   ]
 };

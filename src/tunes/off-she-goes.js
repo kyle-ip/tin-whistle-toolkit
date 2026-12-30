@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2A G2B | ABc d2e | f2d g2f | edc d2 |"
+      "abc": "F2A G2B | ABc d2e | f2d g2f | edc d2 e |"
     },
     {
       "label": "",
@@ -44,27 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2A G2B | ABc d2e | f2d g2f | edc d2 |"
+      "abc": "F2A G2B | ABc d2e | f2d g2f | edc d2 e |"
     },
     {
       "label": "B",
-      "abc": "e | faf def | gbg efg | faf def |"
+      "abc": "faf def | gbg efg | faf def | ecA A2g |"
     },
     {
       "label": "",
-      "abc": "ecA A2g | faf def | gbg efg | f2d g2f |"
+      "abc": "faf def | gbg efg | f2d g2f | edc d2 e |"
     },
     {
       "label": "",
-      "abc": "edc d2 | e | faf def | gbg efg |"
+      "abc": "faf def | gbg efg | faf def | ecA A2g |"
     },
     {
       "label": "",
-      "abc": "faf def | ecA A2g | faf def | gbg efg |"
-    },
-    {
-      "label": "",
-      "abc": "f2d g2f | edc d2 |"
+      "abc": "faf def | gbg efg | f2d g2f | edc d2 e |"
     }
   ]
 };

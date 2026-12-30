@@ -40,39 +40,39 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2D2D2 | A2 | d2df edcB | A2A2A2F2 |"
+      "abc": "D2D2D2 A2 | d2df edcB | A2A2A2F2 | DFAF DFAF |"
     },
     {
       "label": "",
-      "abc": "DFAF DFAF | G2FG E2A2 | d2df edcB | A2A2A2F2 |"
+      "abc": "G2FG E2A2 | d2df edcB | A2A2A2F2 | DFAF G2EF |"
     },
     {
       "label": "",
-      "abc": "DFAF G2EF | D2D2D2 | A2 | defg agfe |"
+      "abc": "D2D2D2 A2 | defg agfe | defg a2af | g2eg f2df |"
     },
     {
       "label": "B",
-      "abc": "defg a2af | g2eg f2df | edcB ABcA | f2f2g2g2 |"
+      "abc": "edcB ABcA | f2f2g2g2 | e2e2 f2(fe) | dfaf dfaf |"
     },
     {
       "label": "",
-      "abc": "e2e2 f2(fe) | dfaf dfaf | g2fg e2 z2 | f2f2g2g2 |"
+      "abc": "g2fg e2 z2 | f2f2g2g2 | e2e2 f2fe | dfaf bgec |"
     },
     {
       "label": "",
-      "abc": "e2e2 f2fe | dfaf bgec | d2de dcBA | A2 |"
+      "abc": "d2de dcBA | A2 | defg agfe | defg a2af |"
     },
     {
       "label": "",
-      "abc": "defg agfe | defg a2af | g2eg f2df | edcB ABcA |"
+      "abc": "g2eg f2df | edcB ABcA | f2f2g2g2 | e2e2 f2(fe) |"
     },
     {
       "label": "",
-      "abc": "f2f2g2g2 | e2e2 f2(fe) | dfaf dfaf | g2fg e2 z2 |"
+      "abc": "dfaf dfaf | g2fg e2 z2 | f2f2g2g2 | e2e2 f2fe |"
     },
     {
       "label": "",
-      "abc": "f2f2g2g2 | e2e2 f2fe | dfaf bgec | d2de dcBA |"
+      "abc": "dfaf bgec | d2de dcBA |"
     }
   ]
 };

@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d3d2 | g | f2 d- ded | faa afd |"
+      "abc": "d3d2 g | f2 d- ded | faa afd | cAA eAA |"
     },
     {
       "label": "",
-      "abc": "cAA eAA | cBc efg | f2 d- ded | faa afd |"
+      "abc": "cBc efg | f2 d- ded | faa afd | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "Bcd ecA | d3 d2 | g | f2 d- ded |"
+      "abc": "d3 d2 g | f2 d- ded | faa afd | cAA eAA |"
     },
     {
       "label": "",
-      "abc": "faa afd | cAA eAA | cBc efg | f2 d- ded |"
+      "abc": "cBc efg | f2 d- ded | faa afd | Bcd ecA |"
     },
     {
       "label": "",
-      "abc": "faa afd | Bcd ecA | d3 d2 |"
+      "abc": "d3 d2 g |"
     }
   ]
 };

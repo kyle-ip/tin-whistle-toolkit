@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 GG G2 | DE/2F/2 | G2 G2 GBAc | B2 B2 Bdce |"
+      "abc": "G2 GG G2 DE/2F/2 | G2 G2 GBAc | B2 B2 Bdce | dgfe dcBA |"
     },
     {
       "label": "",
-      "abc": "dgfe dcBA | BGdB cAFD | G2 G2 GBAc | B2 B2 Bdce |"
+      "abc": "BGdB cAFD | G2 G2 GBAc | B2 B2 Bdce | dgfe dcBA |"
     },
     {
       "label": "B",
-      "abc": "dgfe dcBA | G2 GG G2 | dc | Bgdg Bgdg |"
+      "abc": "G2 GG G2 dc | Bgdg Bgdg | cgeg cgeg | c'afd c'afd |"
     },
     {
       "label": "",
-      "abc": "cgeg cgeg | c'afd c'afd | b2 g2 g2 dc | Bgdg Bgdg |"
+      "abc": "b2 g2 g2 dc | Bgdg Bgdg | cgeg cgeg | c'afd c'afd |"
     },
     {
       "label": "",
-      "abc": "cgeg cgeg | c'afd c'afd | g2 gg g2 | dc |"
+      "abc": "g2 gg g2 dc | Bgdg Bgdg | cgeg cgeg | c'afd c'afd |"
     },
     {
       "label": "",
-      "abc": "Bgdg Bgdg | cgeg cgeg | c'afd c'afd | b2 g2 g2 dc |"
+      "abc": "b2 g2 g2 dc | Bgdg Bgdg | cgeg cgeg | c'afd c'afd |"
     },
     {
       "label": "",
-      "abc": "Bgdg Bgdg | cgeg cgeg | c'afd c'afd | g2 gg g2 |"
+      "abc": "g2 gg g2 dc |"
     }
   ]
 };

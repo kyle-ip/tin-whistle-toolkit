@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DED D2 | (A/F/) | DED DdB | AGF G2A |"
+      "abc": "DED D2 (A/F/) | DED DdB | AGF G2A | BGG AFD |"
     },
     {
       "label": "",
-      "abc": "BGG AFD | EFE E2 (A/F/) | DED d2B | AGF G2A |"
+      "abc": "EFE E2 (A/F/) | DED d2B | AGF G2A | BGB AFA |"
     },
     {
       "label": "B",
-      "abc": "BGB AFA | DED D2 | (d/e/) | fdB ABd |"
+      "abc": "DED D2 (d/e/) | fdB ABd | efg fed | fdB ABd |"
     },
     {
       "label": "",
-      "abc": "efg fed | fdB ABd | fee e2 (e/f/) | fdB ABd |"
+      "abc": "fee e2 (e/f/) | fdB ABd | e(f/e/d) eag | fdB Ade |"
     },
     {
       "label": "",
-      "abc": "e(f/e/d) eag | fdB Ade | fdd d2 | (d/e/) |"
+      "abc": "fdd d2 (d/e/) | fdB ABd | efg fed | fdB ABd |"
     },
     {
       "label": "",
-      "abc": "fdB ABd | efg fed | fdB ABd | fee e2 (e/f/) |"
+      "abc": "fee e2 (e/f/) | fdB ABd | e(f/e/d) eag | fdB Ade |"
     },
     {
       "label": "",
-      "abc": "fdB ABd | e(f/e/d) eag | fdB Ade | fdd d2 |"
+      "abc": "fdd d2 (d/e/) |"
     }
   ]
 };

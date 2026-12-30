@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BG)AF G2 | (dc) | B(3G/A/G/-G2 dBGA | (3BAG (Bd) egdB |"
+      "abc": "BG)AF G2 (dc) | B(3G/A/G/-G2 dBGA | (3BAG (Bd) egdB | cA (3AAA (fc)AB |"
     },
     {
       "label": "",
-      "abc": "cA (3AAA (fc)AB | cde(f ge)dc | B(3G/A/G/-G2 d(3G/A/G/-G2 | BGB(d eg)dB |"
+      "abc": "cde(f ge)dc | B(3G/A/G/-G2 d(3G/A/G/-G2 | BGB(d eg)dB | cde(f ge)d(c |"
     },
     {
       "label": "B",
-      "abc": "cde(f ge)d(c | BG)AF G2 | (Bc) | (d(3g/a/g/g2) (b(3g/a/g/g2) |"
+      "abc": "BG)AF G2 (Bc) | (d(3g/a/g/g2) (b(3g/a/g/g2) | d(ggf) (3efg (dB) | cA (3AAA eA (3AAA |"
     },
     {
       "label": "",
-      "abc": "d(ggf) (3efg (dB) | cA (3AAA eA (3AAA | cde(f gf)ef | (d(3g/a/g/g2) (b(3g/a/g/g2) |"
+      "abc": "cde(f gf)ef | (d(3g/a/g/g2) (b(3g/a/g/g2) | dgf(g ec)dB | cde(f ge)d(c |"
     },
     {
       "label": "",
-      "abc": "dgf(g ec)dB | cde(f ge)d(c | BG)AFG2 | (Bc) |"
+      "abc": "BG)AFG2 (Bc) | (d(3g/a/g/g2) (b(3g/a/g/g2) | d(ggf) (3efg (dB) | cA (3AAA eA (3AAA |"
     },
     {
       "label": "",
-      "abc": "(d(3g/a/g/g2) (b(3g/a/g/g2) | d(ggf) (3efg (dB) | cA (3AAA eA (3AAA | cde(f gf)ef |"
+      "abc": "cde(f gf)ef | (d(3g/a/g/g2) (b(3g/a/g/g2) | dgf(g ec)dB | cde(f ge)d(c |"
     },
     {
       "label": "",
-      "abc": "(d(3g/a/g/g2) (b(3g/a/g/g2) | dgf(g ec)dB | cde(f ge)d(c | BG)AFG2 |"
+      "abc": "BG)AFG2 (Bc) |"
     }
   ]
 };

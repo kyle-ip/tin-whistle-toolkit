@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GAG G2 | (G/E/) | DB,D G2A | B>cB A>GA |"
+      "abc": "GAG G2 (G/E/) | DB,D G2A | B>cB A>GA | BGE EGA |"
     },
     {
       "label": "",
-      "abc": "BGE EGA | BGE E2 (G/E/) | DB,D G2A | B>cB AGA |"
+      "abc": "BGE E2 (G/E/) | DB,D G2A | B>cB AGA | BGE DEF |"
     },
     {
       "label": "B",
-      "abc": "BGE DEF | GAG G2 | (G/A/) | BGG AFF |"
+      "abc": "GAG G2 (G/A/) | BGG AFF | GEE FDD | E<FE E2(G/A/) |"
     },
     {
       "label": "",
-      "abc": "GEE FDD | E<FE E2(G/A/) | BGE E2 (G/E/) | DB,D G2A |"
+      "abc": "BGE E2 (G/E/) | DB,D G2A | B>cB A>GA | BGE DEF |"
     },
     {
       "label": "",
-      "abc": "B>cB A>GA | BGE DEF | GAG G2 | (G/A/) |"
+      "abc": "GAG G2 (G/A/) | BGG AFF | GEE FDD | E<FE E2(G/A/) |"
     },
     {
       "label": "",
-      "abc": "BGG AFF | GEE FDD | E<FE E2(G/A/) | BGE E2 (G/E/) |"
+      "abc": "BGE E2 (G/E/) | DB,D G2A | B>cB A>GA | BGE DEF |"
     },
     {
       "label": "",
-      "abc": "DB,D G2A | B>cB A>GA | BGE DEF | GAG G2 |"
+      "abc": "GAG G2 (G/A/) |"
     }
   ]
 };

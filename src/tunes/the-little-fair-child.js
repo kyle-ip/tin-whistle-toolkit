@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D3 D2 | G | A-d.d ~(dcd) | (efg) f2 e |"
+      "abc": "D3 D2 G | A-d.d ~(dcd) | (efg) f2 e | ~(dcA) (AGA) |"
     },
     {
       "label": "",
-      "abc": "~(dcA) (AGA) | {A}B2 G A2z/2G/2 | A-d.d ~(dcd) | (efg) f2-e |"
+      "abc": "{A}B2 G A2z/2G/2 | A-d.d ~(dcd) | (efg) f2-e | (dcA) ~(GEA) |"
     },
     {
       "label": "B",
-      "abc": "(dcA) ~(GEA) | D3 D2 | D | (FGA) B-F.G |"
+      "abc": "D3 D2 D | (FGA) B-F.G | c-A.G A-F.D | .F.G.A .c.A.G |"
     },
     {
       "label": "",
-      "abc": "c-A.G A-F.D | .F.G.A .c.A.G | A-d.e d2 D | (FGA) (cAG) |"
+      "abc": "A-d.e d2 D | (FGA) (cAG) | ~(AGA) ~(fde) | dcA ~(GEA) |"
     },
     {
       "label": "",
-      "abc": "~(AGA) ~(fde) | dcA ~(GEA) | D3 D2 | D |"
+      "abc": "D3 D2 D | (FGA) B-F.G | c-A.G A-F.D | .F.G.A .c.A.G |"
     },
     {
       "label": "",
-      "abc": "(FGA) B-F.G | c-A.G A-F.D | .F.G.A .c.A.G | A-d.e d2 D |"
+      "abc": "A-d.e d2 D | (FGA) (cAG) | ~(AGA) ~(fde) | dcA ~(GEA) |"
     },
     {
       "label": "",
-      "abc": "(FGA) (cAG) | ~(AGA) ~(fde) | dcA ~(GEA) | D3 D2 |"
+      "abc": "D3 D2 D |"
     }
   ]
 };

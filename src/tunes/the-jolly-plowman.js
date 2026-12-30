@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAG A2z | E | A2(c>A) (d<B)AG | (Ac)e>e (e2c>e) |"
+      "abc": "dBAG A2z E | A2(c>A) (d<B)AG | (Ac)e>e (e2c>e) | (ed)Bd (dc)Ac |"
     },
     {
       "label": "B",
-      "abc": "(ed)Bd (dc)Ac | dBAG A2z | e | (e>d)cd (eagf) |"
+      "abc": "dBAG A2z e | (e>d)cd (eagf) | (e>d)cd e2a>a | (a2fa)ag2e |"
     },
     {
       "label": "",
-      "abc": "(e>d)cd e2a>a | (a2fa)ag2e | gfed .e(g/2f/2 e/2d/2c/2B/2) | A2(c>A) dBAG |"
+      "abc": "gfed .e(g/2f/2 e/2d/2c/2B/2) | A2(c>A) dBAG | (Ace2) (e2c>e) | edBd dcAc |"
     },
     {
       "label": "",
-      "abc": "(Ace2) (e2c>e) | edBd dcAc | dBAG A2 |"
+      "abc": "dBAG A2z e |"
     }
   ]
 };

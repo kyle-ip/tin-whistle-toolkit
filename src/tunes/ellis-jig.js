@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 G2 | D | G>AG B2G | c2A F2D |"
+      "abc": "G3 G2 D | G>AG B2G | c2A F2D | G>AG B2c |"
     },
     {
       "label": "",
-      "abc": "G>AG B2c | d2g B2c | dge =f2d | cAG F2A |"
+      "abc": "d2g B2c | dge =f2d | cAG F2A | d>ed cBA |"
     },
     {
       "label": "B",
-      "abc": "d>ed cBA | G3 G2 | d | g2d B2G |"
+      "abc": "G3 G2 d | g2d B2G | c2A F2D | g2d B2c |"
     },
     {
       "label": "",
-      "abc": "c2A F2D | g2d B2c | dde f2e | dge f2d |"
+      "abc": "dde f2e | dge f2d | cAG F2A | d>ed cBA |"
     },
     {
       "label": "",
-      "abc": "cAG F2A | d>ed cBA | G3 G2 | d |"
+      "abc": "G3 G2 d | g2d B2G | c2A F2D | g2d B2c |"
     },
     {
       "label": "",
-      "abc": "g2d B2G | c2A F2D | g2d B2c | dde f2e |"
+      "abc": "dde f2e | dge f2d | cAG F2A | d>ed cBA |"
     },
     {
       "label": "",
-      "abc": "dge f2d | cAG F2A | d>ed cBA | G3 G2 |"
+      "abc": "G3 G2 d |"
     }
   ]
 };

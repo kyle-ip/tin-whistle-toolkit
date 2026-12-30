@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FEF G2 | D | GBA G2 B | def gdB |"
+      "abc": "FEF G2 D | GBA G2 B | def gdB | GBA G2 B |"
     },
     {
       "label": "",
-      "abc": "GBA G2 B | AFD DEF | GBA G2 B | def gfg |"
+      "abc": "AFD DEF | GBA G2 B | def gfg | ecA GAG |"
     },
     {
       "label": "B",
-      "abc": "ecA GAG | FEF G2 | B | d3 dcd |"
+      "abc": "FEF G2 B | d3 dcd | e2 f gfe | ded/2c/2 Bcd |"
     },
     {
       "label": "",
-      "abc": "e2 f gfe | ded/2c/2 Bcd | ecA GFE | d3 dcd |"
+      "abc": "ecA GFE | d3 dcd | e2 f gfg | ecA GAG |"
     },
     {
       "label": "",
-      "abc": "e2 f gfg | ecA GAG | FEF G2 | B |"
+      "abc": "FEF G2 B | d3 dcd | e2 f gfe | ded/2c/2 Bcd |"
     },
     {
       "label": "",
-      "abc": "d3 dcd | e2 f gfe | ded/2c/2 Bcd | ecA GFE |"
+      "abc": "ecA GFE | d3 dcd | e2 f gfg | ecA GAG |"
     },
     {
       "label": "",
-      "abc": "d3 dcd | e2 f gfg | ecA GAG | FEF G2 |"
+      "abc": "FEF G2 B |"
     }
   ]
 };

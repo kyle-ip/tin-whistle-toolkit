@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D4 | D2 | A,2D2 (DE) | D4 (EF) |"
+      "abc": "D4 D2 | A,2D2 (DE) | D4 (EF) | G2 (FE) (D>E) |"
     },
     {
       "label": "",
-      "abc": "G2 (FE) (D>E) | A,4 (c>B) | A2G2 ((3A=Bc) | C2 C>D E>D |"
+      "abc": "A,4 (c>B) | A2G2 ((3A=Bc) | C2 C>D E>D | D4 D2 |"
     },
     {
       "label": "B",
-      "abc": "D4 D2 | D4 | A2 | .A2.d2.d2 |"
+      "abc": "D4 A2 | .A2.d2.d2 | d4 (cd) | (e2>d2) (d>c) |"
     },
     {
       "label": "",
-      "abc": "d4 (cd) | (e2>d2) (d>c) | c4 (c=B) | A2G2 ((3A=Bc) |"
+      "abc": "c4 (c=B) | A2G2 ((3A=Bc) | C2 C>D E>D | D4 D2 |"
     },
     {
       "label": "",
-      "abc": "C2 C>D E>D | D4 D2 | HD4 | A2 |"
+      "abc": "HD4 A2 | .A2.d2.d2 | d4 (cd) | (e2>d2) (d>c) |"
     },
     {
       "label": "",
-      "abc": ".A2.d2.d2 | d4 (cd) | (e2>d2) (d>c) | c4 (c=B) |"
+      "abc": "c4 (c=B) | A2G2 ((3A=Bc) | C2 C>D E>D | D4 D2 |"
     },
     {
       "label": "",
-      "abc": "A2G2 ((3A=Bc) | C2 C>D E>D | D4 D2 | HD4 |"
+      "abc": "HD4 A2 |"
     }
   ]
 };

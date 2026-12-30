@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FED G2 | (B/c/) | d2 e {e}d2 c | BAG G2 A |"
+      "abc": "FED G2 (B/c/) | d2 e {e}d2 c | BAG G2 A | (Bdc) (BAG) |"
     },
     {
       "label": "",
-      "abc": "(Bdc) (BAG) | FGE D2 (B/c/) | d2 e edB | BAG G2 A |"
+      "abc": "FGE D2 (B/c/) | d2 e edB | BAG G2 A | .B(dc) (BA).G |"
     },
     {
       "label": "B",
-      "abc": ".B(dc) (BA).G | FED G2 | D | (F<E)G G2 B |"
+      "abc": "FED G2 D | (F<E)G G2 B | (BAG) (FE).c | (B>AB) d2 e |"
     },
     {
       "label": "",
-      "abc": "(BAG) (FE).c | (B>AB) d2 e | edB A2 (B/c/) | d2 e (e<d).B |"
+      "abc": "edB A2 (B/c/) | d2 e (e<d).B | BAG G2 A | (Bdc) (BA).G |"
     },
     {
       "label": "",
-      "abc": "BAG G2 A | (Bdc) (BA).G | FED G2 | D |"
+      "abc": "FED G2 D | (F<E)G G2 B | (BAG) (FE).c | (B>AB) d2 e |"
     },
     {
       "label": "",
-      "abc": "(F<E)G G2 B | (BAG) (FE).c | (B>AB) d2 e | edB A2 (B/c/) |"
+      "abc": "edB A2 (B/c/) | d2 e (e<d).B | BAG G2 A | (Bdc) (BA).G |"
     },
     {
       "label": "",
-      "abc": "d2 e (e<d).B | BAG G2 A | (Bdc) (BA).G | FED G2 |"
+      "abc": "FED G2 D |"
     }
   ]
 };

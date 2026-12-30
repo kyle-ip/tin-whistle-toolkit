@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "efg fed e3 | def | gdB (3B/c/B/ A/B/A (3B/c/B/ A/B/A Bcd | efe edB dBA ABd |"
+      "abc": "efg fed e3 def | gdB (3B/c/B/ A/B/A (3B/c/B/ A/B/A Bcd | efe edB dBA ABd | gdB (3B/c/B/ A/B/A (3B/c/B/ A/B/A Bcd |"
     },
     {
       "label": "B",
-      "abc": "gdB (3B/c/B/ A/B/A (3B/c/B/ A/B/A Bcd | efg fed e3 | e2f | gbg faf gfg edB |"
+      "abc": "efg fed e3 e2f | gbg faf gfg edB | edB Bed BAA A2(e/f/) | gbg faf gfg efg |"
     },
     {
       "label": "",
-      "abc": "edB Bed BAA A2(e/f/) | gbg faf gfg efg | aga Bcd e3 | e2f |"
+      "abc": "aga Bcd e3 e2f | gbg faf gfg edB | edB Bed BAA A2(e/f/) | gbg faf gfg efg |"
     },
     {
       "label": "",
-      "abc": "gbg faf gfg edB | edB Bed BAA A2(e/f/) | gbg faf gfg efg | aga Bcd e3 |"
+      "abc": "aga Bcd e3 e2f |"
     }
   ]
 };

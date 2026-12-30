@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AFDF E2 | (EF) | GBEF GEBE | FADE FDAD |"
+      "abc": "AFDF E2 (EF) | GBEF GEBE | FADE FDAD | GBEF GEBE |"
     },
     {
       "label": "",
-      "abc": "GBEF GEBE | FADA E2(EF) | GBEF GEBE | FAEF FDAD |"
+      "abc": "FADA E2(EF) | GBEF GEBE | FAEF FDAD | G2(GF) GBdB |"
     },
     {
       "label": "B",
-      "abc": "G2(GF) GBdB | AFDF E2 | (EF) | G2(GF) GBdB |"
+      "abc": "AFDF E2 (EF) | G2(GF) GBdB | ABAG FAAF | Eee^d e2(ef) |"
     },
     {
       "label": "",
-      "abc": "ABAG FAAF | Eee^d e2(ef) | gefd Beef | gfge dedB |"
+      "abc": "gefd Beef | gfge dedB | ABAG FGAF | Beed BcdB |"
     },
     {
       "label": "",
-      "abc": "ABAG FGAF | Beed BcdB | AFDFE2 | (EF) |"
+      "abc": "AFDFE2 (EF) | G2(GF) GBdB | ABAG FAAF | Eee^d e2(ef) |"
     },
     {
       "label": "",
-      "abc": "G2(GF) GBdB | ABAG FAAF | Eee^d e2(ef) | gefd Beef |"
+      "abc": "gefd Beef | gfge dedB | ABAG FGAF | Beed BcdB |"
     },
     {
       "label": "",
-      "abc": "gfge dedB | ABAG FGAF | Beed BcdB | AFDFE2 |"
+      "abc": "AFDFE2 |"
     }
   ]
 };

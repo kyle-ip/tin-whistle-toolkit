@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2D2D2 | A>G | F>DF>A d>fe>d | c>de>c A>BA>G |"
+      "abc": "F2D2D2 A>G | F>DF>A d>fe>d | c>de>c A>BA>G | F>DF>A d>fe>d |"
     },
     {
       "label": "",
-      "abc": "F>DF>A d>fe>d | c2A2A2A>G | F>DF>A d>fe>d | c>de>c A>BA>G |"
+      "abc": "c2A2A2A>G | F>DF>A d>fe>d | c>de>c A>BA>G | (3Bcd A>B G>F (3EFG |"
     },
     {
       "label": "",
-      "abc": "(3Bcd A>B G>F (3EFG | F2D2D2 | g2 | f>df>g a>fd>f |"
+      "abc": "F2D2D2 g2 | f>df>g a>fd>f | e>de>f g>ec>e | d>cB>A d>fe>d |"
     },
     {
       "label": "",
-      "abc": "e>de>f g>ec>e | d>cB>A d>fe>d | c2A2A2d>c | (3BcB (3ABA G>AG>A |"
-    },
-    {
-      "label": "",
-      "abc": "(3Bcd (3ABA F>GF>A | (3Bcd A>B G>F (3EFG | F2D2D2 | g2 |"
+      "abc": "c2A2A2d>c | (3BcB (3ABA G>AG>A | (3Bcd (3ABA F>GF>A | (3Bcd A>B G>F (3EFG |"
     },
     {
       "label": "B",
-      "abc": "f>df>g a>fd>f | e>de>f g>ec>e | d>cB>A d>fe>d | c2A2A2d>c |"
+      "abc": "F2D2D2 g2 | f>df>g a>fd>f | e>de>f g>ec>e | d>cB>A d>fe>d |"
     },
     {
       "label": "",
-      "abc": "(3BcB (3ABA G>AG>A | (3Bcd (3ABA F>GF>A | (3Bcd A>B G>F (3EFG | F2D2D2 |"
+      "abc": "c2A2A2d>c | (3BcB (3ABA G>AG>A | (3Bcd (3ABA F>GF>A | (3Bcd A>B G>F (3EFG |"
     },
     {
       "label": "",
-      "abc": "AG | (3FGF (3EFE D>FA>d | (3cBA B>c A>ce>g | (3fff d>f g>fe>d |"
+      "abc": "F2D2D2 AG | (3FGF (3EFE D>FA>d | (3cBA B>c A>ce>g | (3fff d>f g>fe>d |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2D2D2 | AG | (3FGF (3EFE D>FA>d | (3cBA B>c A>ce>g |"
+      "abc": "F2D2D2 AG | (3FGF (3EFE D>FA>d | (3cBA B>c A>ce>g | (3fff d>f g>fe>d |"
     },
     {
       "label": "",
-      "abc": "(3fff d>f g>fe>d | c2A2A2 d>c | (3BcB (3ABA G>AG>A | (3Bcd (3ABA F>GF>A |"
+      "abc": "c2A2A2 d>c | (3BcB (3ABA G>AG>A | (3Bcd (3ABA F>GF>A | (3Bcd A>B G>F (3EFG |"
     },
     {
       "label": "",
-      "abc": "(3Bcd A>B G>F (3EFG | F2D2D2 |"
+      "abc": "F2D2D2 AG |"
     }
   ]
 };

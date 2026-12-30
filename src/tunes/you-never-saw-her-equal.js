@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gedBA2 | (Bc) | dBGB (3ABA GB | dBGBA2(Bc) |"
+      "abc": "gedBA2 (Bc) | dBGB (3ABA GB | dBGBA2(Bc) | dBGB (3ABA GB |"
     },
     {
       "label": "",
-      "abc": "dBGB (3ABA GB | cABGA2(Bc) | dBGB (3ABA GB | dBGBA2(Bd) |"
+      "abc": "cABGA2(Bc) | dBGB (3ABA GB | dBGBA2(Bd) | gfga bagf |"
     },
     {
       "label": "B",
-      "abc": "gfga bagf | gedBA2 | (Bd) | (3efe de gedg |"
+      "abc": "gedBA2 (Bd) | (3efe de gedg | (3efe dBA2(Bd) | (3efe de gedB |"
     },
     {
       "label": "",
-      "abc": "(3efe dBA2(Bd) | (3efe de gedB | cABGA2(Bd) | (3efe de gedg |"
+      "abc": "cABGA2(Bd) | (3efe de gedg | (3efe dBA2(Bd) | (3efg (3fga gedB |"
     },
     {
       "label": "",
-      "abc": "(3efe dBA2(Bd) | (3efg (3fga gedB | cABGA2 | (Bd) |"
+      "abc": "cABGA2 (Bd) | (3efe de gedg | (3efe dBA2(Bd) | (3efe de gedB |"
     },
     {
       "label": "",
-      "abc": "(3efe de gedg | (3efe dBA2(Bd) | (3efe de gedB | cABGA2(Bd) |"
+      "abc": "cABGA2(Bd) | (3efe de gedg | (3efe dBA2(Bd) | (3efg (3fga gedB |"
     },
     {
       "label": "",
-      "abc": "(3efe de gedg | (3efe dBA2(Bd) | (3efg (3fga gedB | cABGA2 |"
+      "abc": "cABGA2(Bd) |"
     }
   ]
 };

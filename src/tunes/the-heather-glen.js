@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "F2D2 D2 | (AG) | FEFG A2(GA) | BABc dcde |"
+      "abc": "F2D2 D2 (AG) | FEFG A2(GA) | BABc dcde | fdec dBAF |"
     },
     {
       "label": "",
-      "abc": "fdec dBAF | B2E2 E2(AG) | FEFG A2(GA) | BABc dcde |"
+      "abc": "B2E2 E2(AG) | FEFG A2(GA) | BABc dcde | fdec dBAG |"
     },
     {
       "label": "B",
-      "abc": "fdec dBAG | F2D2 D2 | g2 | fefg afdf |"
+      "abc": "F2D2 D2 g2 | fefg afdf | ecA2 A2dc | BABc dfed |"
     },
     {
       "label": "",
-      "abc": "ecA2 A2dc | BABc dfed | c2A2 ABAG | FGAB A2(GA) |"
+      "abc": "c2A2 ABAG | FGAB A2(GA) | BABc dcde | fdec dBAG |"
     },
     {
       "label": "",
-      "abc": "BABc dcde | fdec dBAG | F2D2 D2 | g2 |"
+      "abc": "F2D2 D2 g2 | fefg afdf | ecA2 A2dc | BABc dfed |"
     },
     {
       "label": "",
-      "abc": "fefg afdf | ecA2 A2dc | BABc dfed | c2A2 ABAG |"
+      "abc": "c2A2 ABAG | FGAB A2(GA) | BABc dcde | fdec dBAG |"
     },
     {
       "label": "",
-      "abc": "FGAB A2(GA) | BABc dcde | fdec dBAG | F2D2 D2 |"
+      "abc": "F2D2 D2 g2 |"
     }
   ]
 };

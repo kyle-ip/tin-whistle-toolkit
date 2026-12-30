@@ -36,19 +36,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG AGG | BGG g2 e | dBG E2 D | EGG G2 |"
+      "abc": "BGG AGG | BGG g2 e | dBG E2 D | EGG G2 d |"
     },
     {
       "label": "B",
-      "abc": "d | gfg agf | gfe dBG | cBA BAG |"
+      "abc": "gfg agf | gfe dBG | cBA BAG | EAA A2 D |"
     },
     {
       "label": "",
-      "abc": "EAA A2 D | E/2F/2GA G2 e | dBG A2 B | DGc B2 A |"
-    },
-    {
-      "label": "",
-      "abc": "B>GG G3 |"
+      "abc": "E/2F/2GA G2 e | dBG A2 B | DGc B2 A | B>GG G3 |"
     }
   ]
 };

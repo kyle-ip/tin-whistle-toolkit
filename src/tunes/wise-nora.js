@@ -96,7 +96,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "GBd fef | A2B cBA | GBd gfg | agf g2 |"
+      "abc": "GBd fef | A2B cBA | GBd gfg | agf g2 g/a/ |"
     },
     {
       "label": "",
@@ -104,7 +104,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "bag agf | A2B cBA | GBd gfg | agf g2 |"
+      "abc": "bag agf | A2B cBA | GBd gfg | agf g2 g/a/ |"
     },
     {
       "label": "",

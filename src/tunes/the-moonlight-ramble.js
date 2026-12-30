@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2D2 D4 | d2{e}d>c | (B4 A2)A>B =c2A2 | G2({G}F>E) D4 (DE)(FG) |"
+      "abc": "D2D2 D4 d2{e}d>c | (B4 A2)A>B =c2A2 | G2({G}F>E) D4 (DE)(FG) | (ABAG) F2(AG) E2(GF) |"
     },
     {
       "label": "B",
-      "abc": "(ABAG) F2(AG) E2(GF) | D2D2 D4 | (ABcd) | e3f (.g2.f2.e2.d2) |"
+      "abc": "D2D2 D4 (ABcd) | e3f (.g2.f2.e2.d2) | (3c3B A4 (ef)(ge) | d3(c/B/) A3(B/A/) ((AG)(EF)) |"
     },
     {
       "label": "",
-      "abc": "(3c3B A4 (ef)(ge) | d3(c/B/) A3(B/A/) ((AG)(EF)) | D2D2D2 z2 d2(d>c) | (B4 A2)(A>B) =c2A2 |"
+      "abc": "D2D2D2 z2 d2(d>c) | (B4 A2)(A>B) =c2A2 | G2({G}F>E) D4 (DEFG) | (ABAG) (FAGF) (EGFE) |"
     },
     {
       "label": "",
-      "abc": "G2({G}F>E) D4 (DEFG) | (ABAG) (FAGF) (EGFE) | D2D2 D4 |"
+      "abc": "D2D2 D4 (ABcd) |"
     }
   ]
 };

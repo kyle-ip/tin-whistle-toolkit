@@ -32,7 +32,7 @@ export default {
   "lines": [
     {
       "label": "A",
-      "abc": "de | fA AB | d2 cd | e2de |"
+      "abc": "de fd | fA AB | d2 cd | e2de |"
     },
     {
       "label": "",
@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2 | de | fA AB | d2 cd |"
+      "abc": "d2 de | fA AB | d2 cd | e2de |"
     },
     {
       "label": "",
-      "abc": "e2de | f2de | fA AB | de fd |"
+      "abc": "f2de | fA AB | de fd | e2 d>d |"
     },
     {
       "label": "B",
-      "abc": "e2 d>d | d2 | ef | gf ga |"
+      "abc": "d2 ef | gf ga | b2 af | af ed |"
     },
     {
       "label": "",
-      "abc": "b2 af | af ed | e2 ef | gf ga |"
+      "abc": "e2 ef | gf ga | b2 af | f2 e2 |"
     },
     {
       "label": "",
-      "abc": "b2 af | f2 e2 | e2 ef | gf ga |"
+      "abc": "e2 ef | gf ga | b2 af | af ed |"
     },
     {
       "label": "",
-      "abc": "b2 af | af ed | e2 de | fA AB |"
+      "abc": "e2 de | fA AB | de fd | e2 d>d |"
     },
     {
       "label": "",
-      "abc": "de fd | e2 d>d | d2 |"
+      "abc": "d2 ef |"
     }
   ]
 };

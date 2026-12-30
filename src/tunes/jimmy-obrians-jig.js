@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | B | c3 BdB | AGA BGE |"
+      "abc": "BGG G2 B | c3 BdB | AGA BGE | DEG GAB |"
     },
     {
       "label": "",
-      "abc": "DEG GAB | AGA BGE | cec BdB | AGA BGE |"
+      "abc": "AGA BGE | cec BdB | AGA BGE | DEG AGA |"
     },
     {
       "label": "",
-      "abc": "DEG AGA | BGG G2 | d | gfe dBd |"
+      "abc": "BGG G2 d | gfe dBd | edc Bcd | gfe dBd |"
     },
     {
       "label": "",
-      "abc": "edc Bcd | gfe dBd | ecA A2 d | gfe dBd |"
-    },
-    {
-      "label": "",
-      "abc": "edc Bcd | DEG AGA | BGG G2 | d |"
+      "abc": "ecA A2 d | gfe dBd | edc Bcd | DEG AGA |"
     },
     {
       "label": "B",
-      "abc": "gfe dBd | edc Bcd | gfe dBd | ecA A2 d |"
+      "abc": "BGG G2 d | gfe dBd | edc Bcd | gfe dBd |"
     },
     {
       "label": "",
-      "abc": "gfe dBd | edc Bcd | DEG AGA | BGG G2 |"
+      "abc": "ecA A2 d | gfe dBd | edc Bcd | DEG AGA |"
     },
     {
       "label": "",
-      "abc": "D | GBd GBd | FAA FAA | GBd GBd |"
+      "abc": "BGG G2 D | GBd GBd | FAA FAA | GBd GBd |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | D | GBd GBd | FAA FAA |"
+      "abc": "BGG G2 D | GBd GBd | FAA FAA | GBd GBd |"
     },
     {
       "label": "",
-      "abc": "GBd GBd | eAA A2 D | GBd GBd | FAA FAA |"
+      "abc": "eAA A2 D | GBd GBd | FAA FAA | DEG AGA |"
     },
     {
       "label": "",
-      "abc": "DEG AGA | BGG G2 |"
+      "abc": "BGG G2 D |"
     }
   ]
 };

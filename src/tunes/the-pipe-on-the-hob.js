@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABAA2 | B | c3 edc | edc BAG |"
+      "abc": "ABAA2 B | c3 edc | edc BAG | ABA {a}g z e |"
     },
     {
       "label": "",
-      "abc": "ABA {a}g z e | eaa ged | c d/c/ (3B/c/d/ edc | edc deg |"
+      "abc": "eaa ged | c d/c/ (3B/c/d/ edc | edc deg | age dBe |"
     },
     {
       "label": "",
-      "abc": "age dBe | ABAA2 | ^f | g3 {a}gea |"
+      "abc": "ABAA2 ^f | g3 {a}gea | age edB | ABA {a}g z e |"
     },
     {
       "label": "",
-      "abc": "age edB | ABA {a}g z e | aba eg^f | g3 {a}gea |"
-    },
-    {
-      "label": "",
-      "abc": "age e^fg | age dBe | ABA A2 | ^f |"
+      "abc": "aba eg^f | g3 {a}gea | age e^fg | age dBe |"
     },
     {
       "label": "B",
-      "abc": "g3 {a}gea | age edB | ABA {a}g z e | aba eg^f |"
+      "abc": "ABA A2 ^f | g3 {a}gea | age edB | ABA {a}g z e |"
     },
     {
       "label": "",
-      "abc": "g3 {a}gea | age e^fg | age dBe | ABA A2 |"
+      "abc": "aba eg^f | g3 {a}gea | age e^fg | age dBe |"
     },
     {
       "label": "",
-      "abc": "B | c2cd2d | ecA AGE | c2cd2d |"
+      "abc": "ABA A2 B | c2cd2d | ecA AGE | c2cd2d |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "ABAA2 | B | c2cd2d | ecA AGE |"
+      "abc": "ABAA2 B | c2cd2d | ecA AGE | c2cd2d |"
     },
     {
       "label": "",
-      "abc": "c2cd2d | ecA A2B | c2cd2d | e2e ^gab |"
+      "abc": "ecA A2B | c2cd2d | e2e ^gab | a=ge dBe |"
     },
     {
       "label": "",
-      "abc": "a=ge dBe | ABAA2 |"
+      "abc": "ABAA2 |"
     }
   ]
 };

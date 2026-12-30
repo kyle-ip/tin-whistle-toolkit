@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "Adce d2 | ((3ABc) | dcdA GFED | GEFD EDB,A, |"
+      "abc": "Adce d2 ((3ABc) | dcdA GFED | GEFD EDB,A, | DFEG FAGB |"
     },
     {
       "label": "",
-      "abc": "DFEG FAGB | Adce dfeg | fdAF GFED | DEFD EDB,A, |"
+      "abc": "Adce dfeg | fdAF GFED | DEFD EDB,A, | DFEG FAGB |"
     },
     {
       "label": "B",
-      "abc": "DFEG FAGB | Adce d2 | ((3ABc) | dcdf edBA |"
+      "abc": "Adce d2 ((3ABc) | dcdf edBA | dfaf gfge | dcdf ecAc |"
     },
     {
       "label": "",
-      "abc": "dfaf gfge | dcdf ecAc | BAGA A2((3ABc) | dcdg edBA |"
+      "abc": "BAGA A2((3ABc) | dcdg edBA | dfaf gfge | afge fdec |"
     },
     {
       "label": "",
-      "abc": "dfaf gfge | afge fdec | Agfe d2 | ((3ABc) |"
+      "abc": "Agfe d2 ((3ABc) | dcdf edBA | dfaf gfge | dcdf ecAc |"
     },
     {
       "label": "",
-      "abc": "dcdf edBA | dfaf gfge | dcdf ecAc | BAGA A2((3ABc) |"
+      "abc": "BAGA A2((3ABc) | dcdg edBA | dfaf gfge | afge fdec |"
     },
     {
       "label": "",
-      "abc": "dcdg edBA | dfaf gfge | afge fdec | Agfe d2 |"
+      "abc": "Agfe d2 |"
     }
   ]
 };

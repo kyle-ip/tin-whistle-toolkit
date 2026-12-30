@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4 | fe | d2c2A2 | (.G2.G2) (AB) |"
+      "abc": "G4 fe | d2c2A2 | (.G2.G2) (AB) | c2d2 (BG) |"
     },
     {
       "label": "",
-      "abc": "c2d2 (BG) | A4 (d>c) | (d2 g2 f2) | (d2c2) (BG) |"
+      "abc": "A4 (d>c) | (d2 g2 f2) | (d2c2) (BG) | (A2G2) G2 |"
     },
     {
       "label": "",
-      "abc": "(A2G2) G2 | G4 (f>e) | (d2c2A2) | G2 G2 (AB) |"
+      "abc": "G4 (f>e) | (d2c2A2) | G2 G2 (AB) | c2d2 (BG) |"
     },
     {
       "label": "",
-      "abc": "c2d2 (BG) | A4 (dc) | d2g2 (f/g/a) | g2 (dc) (Bc) |"
+      "abc": "A4 (dc) | d2g2 (f/g/a) | g2 (dc) (Bc) | (A2G2) .G2 |"
     },
     {
       "label": "",
-      "abc": "(A2G2) .G2 | G4 |"
+      "abc": "G4 (f>e) |"
     }
   ]
 };

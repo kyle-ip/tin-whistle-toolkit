@@ -43,60 +43,60 @@ export default {
       "abc": "d4 f2 | B4 e2 | A4 d2 | F4 E2 |"
     },
     {
+      "label": "B",
+      "abc": "D4 f2 | B4 e2 | A4 d c | d6 |"
+    },
+    {
+      "label": "",
+      "abc": "d4 d e | f2 f e d2 | d2 d e d2 | B4 A2 |"
+    },
+    {
+      "label": "",
+      "abc": "F4 A2 | B A B c d2 | e4 d e | f2 f2 e2 |"
+    },
+    {
+      "label": "C",
+      "abc": "d4 f2 | B4 e2 | A4 d2 | F4 E2 |"
+    },
+    {
       "label": "",
       "abc": "D4 f2 | B4 e2 | A4 d c | d6 |"
     },
     {
-      "label": "B",
-      "abc": "d4 | d e | f2 f e d2 | d2 d e d2 |"
+      "label": "",
+      "abc": "d4 d e | f2 f e d2 | e d e f a2 | b4 a2 |"
     },
     {
       "label": "",
-      "abc": "B4 A2 | F4 A2 | B A B c d2 | e4 d e |"
-    },
-    {
-      "label": "",
-      "abc": "f2 f2 e2 | d4 f2 | B4 e2 | A4 d2 |"
-    },
-    {
-      "label": "",
-      "abc": "F4 E2 | D4 f2 | B4 e2 | A4 d c |"
-    },
-    {
-      "label": "C",
-      "abc": "d6 | d4 | d e | f2 f e d2 |"
-    },
-    {
-      "label": "",
-      "abc": "e d e f a2 | b4 a2 | f4 e d | e4 a2 |"
-    },
-    {
-      "label": "",
-      "abc": "f4 e d | d4 B2 | B4 B A | F4 E2 |"
-    },
-    {
-      "label": "",
-      "abc": "D4 f2 | B4 e2 | A4 a2 | b a g f e d |"
+      "abc": "f4 e d | e4 a2 | f4 e d | d4 B2 |"
     },
     {
       "label": "D",
-      "abc": "e4 d c | d6 | d4 | d e |"
+      "abc": "B4 B A | F4 E2 | D4 f2 | B4 e2 |"
     },
     {
       "label": "",
-      "abc": "f2 f e d2 | e d e f a2 | b4 a2 | f4 e d |"
+      "abc": "A4 a2 | b a g f e d | e4 d c | d6 |"
     },
     {
       "label": "",
-      "abc": "e4 a2 | f4 e d | d4 B2 | B4 B A |"
-    },
-    {
-      "label": "",
-      "abc": "F4 E2 | D4 f2 | B4 e2 | A4 a2 |"
+      "abc": "d4 d e | f2 f e d2 | e d e f a2 | b4 a2 |"
     },
     {
       "label": "E",
-      "abc": "b a g f e d | e4 d c | d6 | d4 |"
+      "abc": "f4 e d | e4 a2 | f4 e d | d4 B2 |"
+    },
+    {
+      "label": "",
+      "abc": "B4 B A | F4 E2 | D4 f2 | B4 e2 |"
+    },
+    {
+      "label": "",
+      "abc": "A4 a2 | b a g f e d | e4 d c | d6 |"
+    },
+    {
+      "label": "",
+      "abc": "d4 B2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D)FA d2 | B | (A/B/c)A- AFE | FG/4F/E/4F FED |"
+      "abc": "D)FA d2 B | (A/B/c)A- AFE | FG/4F/E/4F FED | (A/B/c)A- AFA |"
     },
     {
       "label": "",
-      "abc": "(A/B/c)A- AFA | DFA dcB | (A/B/c)A- AFE | FGF FEF |"
+      "abc": "DFA dcB | (A/B/c)A- AFE | FGF FEF | DED FE(F |"
     },
     {
       "label": "B",
-      "abc": "DED FE(F | D)FA d2 | B | (A/B/c)d e2d |"
+      "abc": "D)FA d2 B | (A/B/c)d e2d | (e/f/e)(d c)BA | (A/B/c)d e2(f |"
     },
     {
       "label": "",
-      "abc": "(e/f/e)(d c)BA | (A/B/c)d e(f | g)fe d2A | def gfe |"
+      "abc": "g)fe d2A | def gfe | ded dcB | (A/B/c)A- AFA |"
     },
     {
       "label": "",
-      "abc": "ded dcB | (A/B/c)A- AFA | (DF)A d2 | B |"
+      "abc": "(DF)A d2 B | (A/B/c)d e2d | (e/f/e)(d c)BA | (A/B/c)d e2(f |"
     },
     {
       "label": "",
-      "abc": "(A/B/c)d e2d | (e/f/e)(d c)BA | (A/B/c)d e(f | g)fe d2A |"
+      "abc": "g)fe d2A | def gfe | ded dcB | (A/B/c)A- AFA |"
     },
     {
       "label": "",
-      "abc": "def gfe | ded dcB | (A/B/c)A- AFA | (DF)A d2 |"
+      "abc": "(DF)A d2 |"
     }
   ]
 };

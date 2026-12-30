@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(E<G-) G | D | G>G B>d | =f>f eg |"
+      "abc": "(E<G-) G D | G>G B>d | =f>f eg | d>B AG |"
     },
     {
       "label": "",
-      "abc": "d>B AG | EG (G<D) | G>G Bd | =f>f eg |"
+      "abc": "EG (G<D) | G>G Bd | =f>f eg | d>B AG |"
     },
     {
       "label": "B",
-      "abc": "d>B AG | (E<G-) G | (d/e/) | =f>f (ed) |"
+      "abc": "(E<G-) G (d/e/) | =f>f (ed) | (e>^f) (ge) | (e>d) (BG) |"
     },
     {
       "label": "",
-      "abc": "(e>^f) (ge) | (e>d) (BG) | AG (E/D/) z/D/ | D>E GA |"
+      "abc": "AG (E/D/) z/D/ | D>E GA | B>c de | d>B AG |"
     },
     {
       "label": "",
-      "abc": "B>c de | d>B AG | (E<G-) G | (d/e/) |"
+      "abc": "(E<G-) G (d/e/) | =f>f (ed) | (e>^f) (ge) | (e>d) (BG) |"
     },
     {
       "label": "",
-      "abc": "=f>f (ed) | (e>^f) (ge) | (e>d) (BG) | AG (E/D/) z/D/ |"
+      "abc": "AG (E/D/) z/D/ | D>E GA | B>c de | d>B AG |"
     },
     {
       "label": "",
-      "abc": "D>E GA | B>c de | d>B AG | (E<G-) G |"
+      "abc": "(E<G-) G (d/e/) |"
     }
   ]
 };

@@ -60,7 +60,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 |"
+      "abc": "G4 z A ((3BAG) |"
     }
   ]
 };

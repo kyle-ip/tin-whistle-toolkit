@@ -44,7 +44,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(F>A) G2- G |"
+      "abc": "(F>A) G2- G ((3d/e/f/) |"
     }
   ]
 };

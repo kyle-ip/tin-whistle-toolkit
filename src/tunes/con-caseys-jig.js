@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EDD D2 | (A/G/) | EAE AEA | GA/4G/F/4G GEG |"
+      "abc": "EDD D2 (A/G/) | EAE AEA | GA/4G/F/4G GEG | EAE AEd |"
     },
     {
       "label": "",
-      "abc": "EAE AEd | AGE EDC | EAE AEA | GA/4G/F/4G GAB |"
+      "abc": "AGE EDC | EAE AEA | GA/4G/F/4G GAB | cBA BGE |"
     },
     {
       "label": "B",
-      "abc": "cBA BGE | EDD D2 | e | fed ecA |"
+      "abc": "EDD D2 e | fed ecA | GEE Gce | fed ecA |"
     },
     {
       "label": "",
-      "abc": "GEE Gce | fed ecA | GEG A2e | fed ecA |"
+      "abc": "GEG A2e | fed ecA | GA/4G/F/4E GAB | cBA BGE |"
     },
     {
       "label": "",
-      "abc": "GA/4G/F/4E GAB | cBA BGE | EDD D2 | e |"
+      "abc": "EDD D2 e | fed ecA | GEE Gce | fed ecA |"
     },
     {
       "label": "",
-      "abc": "fed ecA | GEE Gce | fed ecA | GEG A2e |"
+      "abc": "GEG A2e | fed ecA | GA/4G/F/4E GAB | cBA BGE |"
     },
     {
       "label": "",
-      "abc": "fed ecA | GA/4G/F/4E GAB | cBA BGE | EDD D2 |"
+      "abc": "EDD D2 e |"
     }
   ]
 };

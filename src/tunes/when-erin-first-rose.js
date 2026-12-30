@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | D | DGG G^FD | BAB c2 c |"
+      "abc": "BGG G2 D | DGG G^FD | BAB c2 c | dfd cBA |"
     },
     {
       "label": "",
-      "abc": "dfd cBA | BGG FDC | DGG G^FD | BAB c2 (=B/2c/2) |"
+      "abc": "BGG FDC | DGG G^FD | BAB c2 (=B/2c/2) | dfd cBA |"
     },
     {
       "label": "B",
-      "abc": "dfd cBA | BGG G2 | d/2d/2 | dgg fdc |"
+      "abc": "BGG G2 d/2d/2 | dgg fdc | Bcd f2 f/2f/2 | dfd c>BA |"
     },
     {
       "label": "",
-      "abc": "Bcd f2 f/2f/2 | dfd c>BA | B>GG FDC | dgg fdc |"
+      "abc": "B>GG FDC | dgg fdc | Bcd f2 f | dfd cBA |"
     },
     {
       "label": "",
-      "abc": "Bcd f2 f | dfd cBA | BGG G2 | d/2d/2 |"
+      "abc": "BGG G2 d/2d/2 | dgg fdc | Bcd f2 f/2f/2 | dfd c>BA |"
     },
     {
       "label": "",
-      "abc": "dgg fdc | Bcd f2 f/2f/2 | dfd c>BA | B>GG FDC |"
+      "abc": "B>GG FDC | dgg fdc | Bcd f2 f | dfd cBA |"
     },
     {
       "label": "",
-      "abc": "dgg fdc | Bcd f2 f | dfd cBA | BGG G2 |"
+      "abc": "BGG G2 d/2d/2 |"
     }
   ]
 };

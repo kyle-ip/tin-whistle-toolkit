@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2d2B2 | F2 | B2Bc d2cB | Bdfg f2d-f |"
+      "abc": "B2d2B2 F2 | B2Bc d2cB | Bdfg f2d-f | bfdf gfdB |"
     },
     {
       "label": "",
-      "abc": "bfdf gfdB | cBcd cedc | B2Bc d2cB | Bdfg f2d-f |"
+      "abc": "cBcd cedc | B2Bc d2cB | Bdfg f2d-f | gbfd cBcd |"
     },
     {
       "label": "B",
-      "abc": "gbfd cBcd | B2d2B2 | B-A | G2{A}-G^F G2{A}-G^F |"
+      "abc": "B2d2B2 B-A | G2{A}-G^F G2{A}-G^F | G=FGA B2Bc | d2{e}-d^c d2{e}-d^c |"
     },
     {
       "label": "",
-      "abc": "G=FGA B2Bc | d2{e}-d^c d2{e}-d^c | d=cBd f2B-d | fgfd f2df |"
+      "abc": "d=cBd f2B-d | fgfd f2df | gag^f g2 bg | fdBd cedc |"
     },
     {
       "label": "",
-      "abc": "gag^f g2 bg | fdBd cedc | B2d2B2 | B-A |"
+      "abc": "B2d2B2 B-A | G2{A}-G^F G2{A}-G^F | G=FGA B2Bc | d2{e}-d^c d2{e}-d^c |"
     },
     {
       "label": "",
-      "abc": "G2{A}-G^F G2{A}-G^F | G=FGA B2Bc | d2{e}-d^c d2{e}-d^c | d=cBd f2B-d |"
+      "abc": "d=cBd f2B-d | fgfd f2df | gag^f g2 bg | fdBd cedc |"
     },
     {
       "label": "",
-      "abc": "fgfd f2df | gag^f g2 bg | fdBd cedc | B2d2B2 |"
+      "abc": "B2d2B2 B-A |"
     }
   ]
 };

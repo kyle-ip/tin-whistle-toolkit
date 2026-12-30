@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(B2 d2) ((3{d}cAG) | A2 G2 G2 | G4 Hx | (G>F) |"
+      "abc": "(B2 d2) ((3{d}cAG) | A2 G2 G2 | G4 z2 | (G>F) |"
     },
     {
       "label": "B",

@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGF G2 | (3D/E/F/ | G3 g2e | dBG AGE |"
+      "abc": "AGF G2 (3D/E/F/ | G3 g2e | dBG AGE | DEG BAG |"
     },
     {
       "label": "",
-      "abc": "DEG BAG | BAA (A2B/A/) | G3 g2e | dBG AGE |"
+      "abc": "BAA (A2B/A/) | G3 g2e | dBG AGE | DEG BAG |"
     },
     {
       "label": "",
-      "abc": "DEG BAG | AGF G2 | d | e^de gfg |"
+      "abc": "AGF G2 d | e^de gfg | e^de gfg | e^de gfg |"
     },
     {
       "label": "",
-      "abc": "e^de gfg | e^de gfg | fdB B2d | e^de gfg |"
-    },
-    {
-      "label": "",
-      "abc": "agf gfe | BcB AGA | BGE E2 | d |"
+      "abc": "fdB B2d | e^de gfg | agf gfe | BcB AGA |"
     },
     {
       "label": "B",
-      "abc": "e^de gfg | e^de gfg | e^de gfg | fdB B2d |"
+      "abc": "BGE E2 d | e^de gfg | e^de gfg | e^de gfg |"
     },
     {
       "label": "",
-      "abc": "e^de gfg | agf gfe | BcB AGA | BGE E2 |"
+      "abc": "fdB B2d | e^de gfg | agf gfe | BcB AGA |"
     },
     {
       "label": "",
-      "abc": "(3D/E/F/ | G2g gdB | G2g gdB | DFA cBA |"
+      "abc": "BGE E2 (3D/E/F/ | G2g gdB | G2g gdB | DFA cBA |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGE E2 | (3D/E/F/ | G2g gdB | G2g gdB |"
+      "abc": "BGE E2 (3D/E/F/ | G2g gdB | G2g gdB | DFA cBA |"
     },
     {
       "label": "",
-      "abc": "DFA cBA | BFA GFE | D2g gdB | G2g gdB |"
+      "abc": "BFA GFE | D2g gdB | G2g gdB | BcB AGA |"
     },
     {
       "label": "",
-      "abc": "BcB AGA | BGE E2 |"
+      "abc": "BGE E2 |"
     }
   ]
 };

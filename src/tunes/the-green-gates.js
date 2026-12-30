@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAF G2 z |"
+      "abc": "BGAF G2 z2 |"
     }
   ]
 };

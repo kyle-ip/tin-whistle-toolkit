@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "E3 E2 | D | EFE EDB, | G3 G2 A |"
+      "abc": "E3 E2 D | EFE EDB, | G3 G2 A | BcB BAB |"
     },
     {
       "label": "",
-      "abc": "BcB BAB | d3 dge | dBG BdB | AFD DFA |"
+      "abc": "d3 dge | dBG BdB | AFD DFA | BGE DB,D |"
     },
     {
       "label": "B",
-      "abc": "BGE DB,D | E3 E2 | d | efe edB |"
+      "abc": "E3 E2 d | efe edB | g3 f2 e | dBG GAB |"
     },
     {
       "label": "",
-      "abc": "g3 f2 e | dBG GAB | d3 d2 B | G/2A/2Bc d2 B |"
+      "abc": "d3 d2 B | G/2A/2Bc d2 B | AFD DFA | BGE DB,D |"
     },
     {
       "label": "",
-      "abc": "AFD DFA | BGE DB,D | E3 E2 | d |"
+      "abc": "E3 E2 d | efe edB | g3 f2 e | dBG GAB |"
     },
     {
       "label": "",
-      "abc": "efe edB | g3 f2 e | dBG GAB | d3 d2 B |"
+      "abc": "d3 d2 B | G/2A/2Bc d2 B | AFD DFA | BGE DB,D |"
     },
     {
       "label": "",
-      "abc": "G/2A/2Bc d2 B | AFD DFA | BGE DB,D | E3 E2 |"
+      "abc": "E3 E2 d |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "g3 g2 | (B/2A/2) | G2 g gfe | (dcB AG^F) |"
+      "abc": "g3 g2 (B/2A/2) | G2 g gfe | (dcB AG^F) | G2 g (g/2a/2b).a |"
     },
     {
       "label": "",
-      "abc": "G2 g (g/2a/2b).a | (g2 ^f g2) (B/2A/2) | G2 g gfe | (dcB AG^F) |"
+      "abc": "(g2 ^f g2) (B/2A/2) | G2 g gfe | (dcB AG^F) | G2 g (g/2a/2b).a |"
     },
     {
       "label": "B",
-      "abc": "G2 g (g/2a/2b).a | g3 g2 | A | B>cB (d<f)B |"
+      "abc": "g3 g2 A | B>cB (d<f)B | A>GA FGA | B>AB G2 d |"
     },
     {
       "label": "",
-      "abc": "A>GA FGA | B>AB G2 d | gab d2 a | bag fed |"
+      "abc": "gab d2 a | bag fed | (cdB AG^F) | G2 g (g/2a/2b).a |"
     },
     {
       "label": "",
-      "abc": "(cdB AG^F) | G2 g (g/2a/2b).a | g3 g2 | A |"
+      "abc": "g3 g2 A | B>cB (d<f)B | A>GA FGA | B>AB G2 d |"
     },
     {
       "label": "",
-      "abc": "B>cB (d<f)B | A>GA FGA | B>AB G2 d | gab d2 a |"
+      "abc": "gab d2 a | bag fed | (cdB AG^F) | G2 g (g/2a/2b).a |"
     },
     {
       "label": "",
-      "abc": "bag fed | (cdB AG^F) | G2 g (g/2a/2b).a | g3 g2 |"
+      "abc": "g3 g2 A |"
     }
   ]
 };

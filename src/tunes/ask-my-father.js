@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G3 | A2G | F2D DED | A2D DED |"
+      "abc": "G3 A2G | F2D DED | A2D DED | ABA B2G |"
     },
     {
       "label": "",
-      "abc": "ABA B2G | ABA A2G | F2D DED | A2D DED |"
+      "abc": "ABA A2G | F2D DED | A2D DED | G2B A2F |"
     },
     {
       "label": "B",
-      "abc": "G2B A2F | G3 | z2 g | f2d efg |"
+      "abc": "G3 z2 g | f2d efg | f2d cAG | ABA B2G |"
     },
     {
       "label": "",
-      "abc": "f2d cAG | ABA B2G | ABA A2g | f2d efg |"
+      "abc": "ABA A2g | f2d efg | f2d cAF | G2B A2F |"
     },
     {
       "label": "",
-      "abc": "f2d cAF | G2B A2F | G3 | z2 g |"
+      "abc": "G3 z2 g | f2d efg | f2d cAG | ABA B2G |"
     },
     {
       "label": "",
-      "abc": "f2d efg | f2d cAG | ABA B2G | ABA A2g |"
+      "abc": "ABA A2g | f2d efg | f2d cAF | G2B A2F |"
     },
     {
       "label": "",
-      "abc": "f2d efg | f2d cAF | G2B A2F | G3 |"
+      "abc": "G3 z2 g |"
     }
   ]
 };

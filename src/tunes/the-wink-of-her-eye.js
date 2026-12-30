@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cBA G2 | (g/a/) | b2g {a}gfe | d>cB cde |"
+      "abc": "cBA G2 (g/a/) | b2g {a}gfe | d>cB cde | dBd gfe |"
     },
     {
       "label": "",
-      "abc": "dBd gfe | dBG A2 (g/a/) | b>ag {a}gfe | dcB cde |"
+      "abc": "dBG A2 (g/a/) | b>ag {a}gfe | dcB cde | dge dcB |"
     },
     {
       "label": "B",
-      "abc": "dge dcB | cBA G2 | (f/g/) | a2b {d'}c'ba |"
+      "abc": "cBA G2 (f/g/) | a2b {d'}c'ba | gfe d3 | cBA Bcd |"
     },
     {
       "label": "",
-      "abc": "gfe d3 | cBA Bcd | age d2(f/g/) | a2b {d'}c'ba |"
+      "abc": "age d2(f/g/) | a2b {d'}c'ba | bd'b g2e | dge dcB |"
     },
     {
       "label": "",
-      "abc": "bd'b g2e | dge dcB | cBA G2 | (f/g/) |"
+      "abc": "cBA G2 (f/g/) | a2b {d'}c'ba | gfe d3 | cBA Bcd |"
     },
     {
       "label": "",
-      "abc": "a2b {d'}c'ba | gfe d3 | cBA Bcd | age d2(f/g/) |"
+      "abc": "age d2(f/g/) | a2b {d'}c'ba | bd'b g2e | dge dcB |"
     },
     {
       "label": "",
-      "abc": "a2b {d'}c'ba | bd'b g2e | dge dcB | cBA G2 |"
+      "abc": "cBA G2 (f/g/) |"
     }
   ]
 };

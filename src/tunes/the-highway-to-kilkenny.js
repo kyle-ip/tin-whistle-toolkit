@@ -44,7 +44,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "e2f g2e fdB | e2f g2a bge | faf gbf dBG | (A/B/c).A BGE E2 |"
+      "abc": "e2f g2e fdB | e2f g2a bge | faf gbf dBG | (A/B/c).A BGE E2z |"
     }
   ]
 };

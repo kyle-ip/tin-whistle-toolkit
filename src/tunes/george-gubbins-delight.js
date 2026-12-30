@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "(e^f/g/) (dB) (B{cB}A) A | G/F/ | (EA)AB c2 (Ac) | (B{cB}A)(GB) (dBG).A |"
+      "abc": "(e^f/g/) (dB) (B{cB}A) A G/F/ | (EA)AB c2 (Ac) | (B{cB}A)(GB) (dBG).A | (EA)(AB) (c2 d2) |"
     },
     {
       "label": "B",
-      "abc": "(EA)(AB) (c2 d2) | (e^f/g/) (dB) (B{cB}A) A | d | (ea)(ag) (e^fg).e |"
+      "abc": "(e^f/g/) (dB) (B{cB}A) A d | (ea)(ag) (e^fg).e | (dBG).B (~AG) E2 | (ea)(ag) (e^f^ga) |"
     },
     {
       "label": "",
-      "abc": "(dBG).B (~AG) E2 | (ea)(ag) (e^f^ga) | (~bagb) a2 (ab) | (c'ba)g (e^fg).e |"
+      "abc": "(~bagb) a2 (ab) | (c'ba)g (e^fg).e | (dB)gd (~BG) ~GF | (EA)(AB) (c2 d2) |"
     },
     {
       "label": "",
-      "abc": "(dB)gd (~BG) ~GF | (EA)(AB) (c2 d2) | (e^f/g/) (dB) (~BA) A2 |"
+      "abc": "(e^f/g/) (dB) (~BA) A2 |"
     }
   ]
 };

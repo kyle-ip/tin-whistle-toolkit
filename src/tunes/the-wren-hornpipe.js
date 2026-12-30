@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2)AB A2 | (ed) | cBA(G Ac)BA | GEDE G(3G/A/G/ F/G/B |"
+      "abc": "A2)AB A2 (ed) | cBA(G Ac)BA | GEDE G(3G/A/G/ F/G/B | cBA(G AB)cd |"
     },
     {
       "label": "",
-      "abc": "cBA(G AB)cd | eaag (3(efe) de | cBA(G Ac)BA | G(EDE) GABd |"
+      "abc": "eaag (3(efe) de | cBA(G Ac)BA | G(EDE) GABd | c2(BA) GAB(G |"
     },
     {
       "label": "B",
-      "abc": "c2(BA) GAB(G | A2)AB A2 | g2 | a2a2 ac'b(a |"
+      "abc": "A2)AB A2 g2 | a2a2 ac'b(a | ge)de g(3g/a/g/ f/g/(^f | g)^fga b2a2 |"
     },
     {
       "label": "",
-      "abc": "ge)de g(3g/a/g/ f/g/(^f | g)^fga b2a2 | g(ede) d(3d/e/d/ c/d/B | cBA(G Ac)BA |"
+      "abc": "g(ede) d(3d/e/d/ c/d/B | cBA(G Ac)BA | G(EDE) GAB(d | c2)B(A GA)B(G |"
     },
     {
       "label": "",
-      "abc": "G(EDE) GAB(d | c2)B(A GA)B(G | A2)ABA2 | g2 |"
+      "abc": "A2)ABA2 g2 | a2a2 ac'b(a | ge)de g(3g/a/g/ f/g/(^f | g)^fga b2a2 |"
     },
     {
       "label": "",
-      "abc": "a2a2 ac'b(a | ge)de g(3g/a/g/ f/g/(^f | g)^fga b2a2 | g(ede) d(3d/e/d/ c/d/B |"
+      "abc": "g(ede) d(3d/e/d/ c/d/B | cBA(G Ac)BA | G(EDE) GAB(d | c2)B(A GA)B(G |"
     },
     {
       "label": "",
-      "abc": "cBA(G Ac)BA | G(EDE) GAB(d | c2)B(A GA)B(G | A2)ABA2 |"
+      "abc": "A2)ABA2 g2 |"
     }
   ]
 };

@@ -64,39 +64,39 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D2) | D | D2-G | (G A B) |"
+      "abc": "D2) D | D2-G | (G A B) | =c2-B |"
     },
     {
       "label": "",
-      "abc": "=c2-B | (A G F) | G2-F | DzD |"
+      "abc": "(A G F) | G2-F | DzD | (D3 |"
     },
     {
       "label": "",
-      "abc": "(D3 | D)z=c | B2-G | (A B ^c) |"
+      "abc": "D)z=c | B2-G | (A B ^c) | d2-e |"
     },
     {
       "label": "",
-      "abc": "d2-e | B2-A | (B c d) | (A G F) |"
+      "abc": "B2-A | (B c d) | (A G F) | (G3 |"
     },
     {
       "label": "",
-      "abc": "(G3 | G2) =c | B2-G | (A B ^c) |"
+      "abc": "G2) =c | B2-G | (A B ^c) | d2-e |"
     },
     {
       "label": "",
-      "abc": "d2-e | B2-A | (B c d) | A2-F |"
+      "abc": "B2-A | (B c d) | A2-F | (G3 |"
     },
     {
       "label": "",
-      "abc": "(G3 | G) F-G | (A B c) | d2-e |"
+      "abc": "G) F-G | (A B c) | d2-e | =c2-B |"
     },
     {
       "label": "",
-      "abc": "=c2-B | (A G F) | G2-F | D2 D |"
+      "abc": "(A G F) | G2-F | D2 D | (D3 |"
     },
     {
       "label": "",
-      "abc": "(D3 | D2) |"
+      "abc": "D2) |"
     }
   ]
 };

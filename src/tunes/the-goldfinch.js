@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BABcA2 | (Ac) | e2(ea)f2(af) | e2(ae) fece |"
+      "abc": "BABcA2 (Ac) | e2(ea)f2(af) | e2(ae) fece | e2(af) ecAc |"
     },
     {
       "label": "",
-      "abc": "e2(af) ecAc | {c}BABc BAFB | A2(ea)f2(af) | e2(ae) fecf |"
+      "abc": "{c}BABc BAFB | A2(ea)f2(af) | e2(ae) fecf | e2(af) ecAc |"
     },
     {
       "label": "B",
-      "abc": "e2(af) ecAc | BABcA2 | c2 | ecBcA2(Ac) |"
+      "abc": "BABcA2 c2 | ecBcA2(Ac) | B2(Bd) ceaf | ecBcA2(ce) |"
     },
     {
       "label": "",
-      "abc": "B2(Bd) ceaf | ecBcA2(ce) | fbba geaf | ecBeA2(Ac) |"
+      "abc": "fbba geaf | ecBeA2(Ac) | B2Bd ceaf | ecBcA2(ce) |"
     },
     {
       "label": "",
-      "abc": "B2Bd ceaf | ecBcA2(ce) | fagea2 | c2 |"
+      "abc": "fagea2 c2 | ecBcA2(Ac) | B2(Bd) ceaf | ecBcA2(ce) |"
     },
     {
       "label": "",
-      "abc": "ecBcA2(Ac) | B2(Bd) ceaf | ecBcA2(ce) | fbba geaf |"
+      "abc": "fbba geaf | ecBeA2(Ac) | B2Bd ceaf | ecBcA2(ce) |"
     },
     {
       "label": "",
-      "abc": "ecBeA2(Ac) | B2Bd ceaf | ecBcA2(ce) | fagea2 |"
+      "abc": "fagea2 c2 |"
     }
   ]
 };

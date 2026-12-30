@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "cA A | (c/d/) | eaaa | aeee |"
+      "abc": "cA A (c/d/) | eaaa | aeee | fbbb |"
     },
     {
       "label": "",
-      "abc": "fbbb | geeg | agfe | fedc |"
+      "abc": "geeg | agfe | fedc | dfed |"
     },
     {
       "label": "",
-      "abc": "dfed | cAcd | eaaa | aeee |"
+      "abc": "cAcd | eaaa | aeee | fbbb |"
     },
     {
       "label": "",
-      "abc": "fbbb | geeg | agfe | (f/g/a) ec |"
+      "abc": "geeg | agfe | (f/g/a) ec | dfed |"
     },
     {
       "label": "",
-      "abc": "dfed | cA A |"
+      "abc": "cA A (c/d/) |"
     }
   ]
 };

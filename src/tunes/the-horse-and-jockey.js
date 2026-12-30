@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2G2G2 (ed) | cAB(G EF)GB | cBcA a2(ag)edce (3(gfe) (dB) | c2A2A2 |"
+      "abc": "B2G2G2 (ed) | cAB(G EF)GB | cBcA a2(ag) | edce (3(gfe) (dB) |"
     },
     {
       "label": "",
-      "abc": "(ed) | c(ABG) A2(ed) | cBcA g2(fe) | dega (3(efg) (dc) |"
+      "abc": "c2A2A2 (ed) | c(ABG) A2(ed) | cBcA g2(fe) | dega (3(efg) (dc) |"
     },
     {
       "label": "",
-      "abc": "B2G2G2 (ed) | cAB(G EF)GB | cBcA a2(ag)edce (3(gfe) (dB) | c2A2A2 |"
+      "abc": "B2G2G2 (ed) | cAB(G EF)GB | cBcA a2(ag) | edce (3(gfe) (dB) |"
     },
     {
       "label": "B",
-      "abc": "(3(efg) | a(gab) age(d | cd)eg b(age) | dBG(B ce)dc |"
+      "abc": "c2A2A2 (3(efg) | a(gab) age(d | cd)eg b(age) | dBG(B ce)dc |"
     },
     {
       "label": "",
@@ -56,15 +56,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "c2A2A2 | (3(efg) | a(gab) age(d | cd)eg b(age) |"
+      "abc": "c2A2A2 (3(efg) | a(gab) age(d | cd)eg b(age) | dBG(B ce)dc |"
     },
     {
       "label": "",
-      "abc": "dBG(B ce)dc | B2G2G2 (3(efg) | a(ged) gedc | d(edB) GABd |"
+      "abc": "B2G2G2 (3(efg) | a(ged) gedc | d(edB) GABd | (cB)(cd) e(dcB) |"
     },
     {
       "label": "",
-      "abc": "(cB)(cd) e(dcB) | c2A2A2 |"
+      "abc": "c2A2A2 (3(efg) |"
     }
   ]
 };

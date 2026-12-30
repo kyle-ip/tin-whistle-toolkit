@@ -36,11 +36,11 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d2 {f}ed/e/ fd d | g | fefg a2gf | ebba be ef/e/ |"
+      "abc": "d2 {f}ed/e/ fd d g | fefg a2gf | ebba be ef/e/ | dBAF A2AB |"
     },
     {
       "label": "",
-      "abc": "dBAF A2AB | df ed/e/ fd d |"
+      "abc": "df ed/e/ fd d |"
     }
   ]
 };

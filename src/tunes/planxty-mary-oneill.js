@@ -52,7 +52,11 @@ export default {
     },
     {
       "label": "",
-      "abc": "GEC (E/F/G)E | FED d2D | e2A f2D | g2A f2D GE=C (E/F/G)E |"
+      "abc": "GEC (E/F/G)E | FED d2D | e2A f2D | g2A f2D |"
+    },
+    {
+      "label": "",
+      "abc": "GE=C (E/F/G)E |"
     }
   ]
 };

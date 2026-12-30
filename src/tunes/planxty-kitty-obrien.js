@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2d2 d2ef | g4 B | efed B2d2 | e2f2 g2z2 |"
+      "abc": "B2d2 d2ef | g4 g4 | efed B2d2 | e2f2 g2z2 |"
     },
     {
       "label": "",

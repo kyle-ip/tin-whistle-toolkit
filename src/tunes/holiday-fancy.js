@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 G | d | gg gd/2B/2 | dc/2B/2 A/2c/2B/2A/2 |"
+      "abc": "G2 G d | gg gd/2B/2 | dc/2B/2 A/2c/2B/2A/2 | GG BB |"
     },
     {
       "label": "",
-      "abc": "GG BB | AF/2D/2 Dd | gg gd/2B/2 | dc/2B/2 A/2c/2B/2A/2 |"
+      "abc": "AF/2D/2 Dd | gg gd/2B/2 | dc/2B/2 A/2c/2B/2A/2 | Bd de |"
     },
     {
       "label": "B",
-      "abc": "Bd de | dc BA | GG BB | dc/2B/2 A/2c/2B/2A/2 |"
+      "abc": "dc BA | GG BB | dc/2B/2 A/2c/2B/2A/2 | GG BB |"
     },
     {
       "label": "",
-      "abc": "GG BB | GF/2E/2 D/2E/2F/2D/2 | GG BB | dc/2B/2 A/2c/2B/2A/2 |"
+      "abc": "GF/2E/2 D/2E/2F/2D/2 | GG BB | dc/2B/2 A/2c/2B/2A/2 | GG AF |"
     },
     {
       "label": "",
-      "abc": "GG AF | G2 G | d | cA AB/2c/2 |"
+      "abc": "G2 G d | cA AB/2c/2 | dd de/2f/2 | gf ag |"
     },
     {
       "label": "",
-      "abc": "dd de/2f/2 | gf ag | fd d/2f/2e/2d/2 | cA AB/2c/2 |"
+      "abc": "fd d/2f/2e/2d/2 | cA AB/2c/2 | dd de/2f/2 | ge d^c |"
     },
     {
       "label": "",
-      "abc": "dd de/2f/2 | ge d^c | d=c BA |"
+      "abc": "d=c BA |"
     }
   ]
 };

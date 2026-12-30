@@ -44,43 +44,43 @@ export default {
     },
     {
       "label": "",
-      "abc": "A4 | A2 | G2 A2 A2 | A2 B2 AG |"
+      "abc": "A4 A2 | G2 A2 A2 | A2 B2 AG | A2 B2 d2 |"
     },
     {
       "label": "",
-      "abc": "A2 B2 d2 | e2 ^f2 g2 | d2 B2 BA | G4 ed |"
+      "abc": "e2 ^f2 g2 | d2 B2 BA | G4 ed | B2 A2 A2 |"
     },
     {
       "label": "",
-      "abc": "B2 A2 A2 | A2 B2 AG | A2 B 2d2 | e2 ^f2 g2 |"
+      "abc": "A2 B2 AG | A2 B 2d2 | e2 ^f2 g2 | B4 A2 |"
     },
     {
       "label": "B",
-      "abc": "B4 A2 | A4 | ed | e2 a2 a2 |"
+      "abc": "A4 ed | e2 a2 a2 | a2 b2 ag | a4 ba |"
     },
     {
       "label": "",
-      "abc": "a2 b2 ag | a4 ba | g2 e2 g2 | d2 B2 BA |"
+      "abc": "g2 e2 g2 | d2 B2 BA | G4 ed | B2 A2 A2 |"
     },
     {
       "label": "",
-      "abc": "G4 ed | B2 A2 A2 | A2 B2 AG | A2 B2 d2 |"
+      "abc": "A2 B2 AG | A2 B2 d2 | e2 ^f2 g2 | B4 A2 |"
     },
     {
       "label": "",
-      "abc": "e2 ^f2 g2 | B4 A2 | A4 | ed |"
+      "abc": "A4 ed | e2 a2 a2 | a2 b2 ag | a4 ba |"
     },
     {
       "label": "",
-      "abc": "e2 a2 a2 | a2 b2 ag | a4 ba | g2 e2 g2 |"
+      "abc": "g2 e2 g2 | d2 B2 BA | G4 ed | B2 A2 A2 |"
     },
     {
       "label": "",
-      "abc": "d2 B2 BA | G4 ed | B2 A2 A2 | A2 B2 AG |"
+      "abc": "A2 B2 AG | A2 B2 d2 | e2 ^f2 g2 | B4 A2 |"
     },
     {
       "label": "",
-      "abc": "A2 B2 d2 | e2 ^f2 g2 | B4 A2 | A4 |"
+      "abc": "A4 ed |"
     }
   ]
 };

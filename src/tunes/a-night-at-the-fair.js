@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | A | B2A GED | EGG G2A |"
+      "abc": "BGG G2 A | B2A GED | EGG G2A | BGG dGG |"
     },
     {
       "label": "",
-      "abc": "BGG dGG | BAA ABc | B2A GED | EGG G2A |"
+      "abc": "BAA ABc | B2A GED | EGG G2A | BGB Adc |"
     },
     {
       "label": "B",
-      "abc": "BGB Adc | BGG G2 | d | egg eaa |"
+      "abc": "BGG G2 d | egg eaa | egg ged | edB AGA |"
     },
     {
       "label": "",
-      "abc": "egg ged | edB AGA | BAA A2d | egg eaa |"
+      "abc": "BAA A2d | egg eaa | egg ged | ced cBA |"
     },
     {
       "label": "",
-      "abc": "egg ged | ced cBA | BGG G2 | d |"
+      "abc": "BGG G2 d | egg eaa | egg ged | edB AGA |"
     },
     {
       "label": "",
-      "abc": "egg eaa | egg ged | edB AGA | BAA A2d |"
+      "abc": "BAA A2d | egg eaa | egg ged | ced cBA |"
     },
     {
       "label": "",
-      "abc": "egg eaa | egg ged | ced cBA | BGG G2 |"
+      "abc": "BGG G2 d |"
     }
   ]
 };

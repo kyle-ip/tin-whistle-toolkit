@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d4 | (df) | .g.gf2(fe) | .f.aa2(fe) |"
+      "abc": "d4 (df) | .g.gf2(fe) | .f.aa2(fe) | .d.de2(dB) |"
     },
     {
       "label": "",
-      "abc": ".d.de2(dB) | A4f2 | a2(fedB) | (de)f4 |"
+      "abc": "A4f2 | a2(fedB) | (de)f4 | (F2A2)(Bd) |"
     },
     {
       "label": "",
-      "abc": "(F2A2)(Bd) | d4 |"
+      "abc": "d4 (df) |"
     }
   ]
 };

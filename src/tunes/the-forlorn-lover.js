@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | G2 | B2 B2 B2 | B3 A G2 |"
+      "abc": "G4 G2 | B2 B2 B2 | B3 A G2 | e2 A2 A2 |"
     },
     {
       "label": "",
-      "abc": "e2 A2 A2 | A4 (GA) | B2 (dB) (AG) | .E2 D2 (GA) |"
+      "abc": "A4 (GA) | B2 (dB) (AG) | .E2 D2 (GA) | (B3 c) BA |"
     },
     {
       "label": "B",
-      "abc": "(B3 c) BA | G4 | B2 | d2 d2 d2 |"
+      "abc": "G4 B2 | d2 d2 d2 | d2 (cB) (AG) | G2 g2 g2 |"
     },
     {
       "label": "",
-      "abc": "d2 (cB) (AG) | G2 g2 g2 | g4 Bc | d2 d2 d2 |"
+      "abc": "g4 Bc | d2 d2 d2 | (ed) (cB) (AG) | G2 g2 f2 |"
     },
     {
       "label": "",
-      "abc": "(ed) (cB) (AG) | G2 g2 f2 | g4 (de) | =f3 g f2 |"
+      "abc": "g4 (de) | =f3 g f2 | e4 g2 | d2 (cB) (AG) |"
     },
     {
       "label": "",
-      "abc": "e4 g2 | d2 (cB) (AG) | A4 GA | B2 dB AG |"
+      "abc": "A4 GA | B2 dB AG | E2 D2 GA | B3 c BA |"
     },
     {
       "label": "",
-      "abc": "E2 D2 GA | B3 c BA | G4 |"
+      "abc": "G4 B2 |"
     }
   ]
 };

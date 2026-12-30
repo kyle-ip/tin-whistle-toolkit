@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | D | G>AB BcA | AGG G2 (B/c/) |"
+      "abc": "BGG G2 D | G>AB BcA | AGG G2 (B/c/) | dBG FGA |"
     },
     {
       "label": "",
-      "abc": "dBG FGA | FDD D2D | G>AB BcA | AGG fed |"
+      "abc": "FDD D2D | G>AB BcA | AGG fed | cAG FGA |"
     },
     {
       "label": "B",
-      "abc": "cAG FGA | BGG G2 | d | gfg afd |"
+      "abc": "BGG G2 d | gfg afd | c>Bc dBG | gfg afd |"
     },
     {
       "label": "",
-      "abc": "c>Bc dBG | gfg afd | cBc d2d | gfg gfg |"
+      "abc": "cBc d2d | gfg gfg | ece efg | d>ed cBA |"
     },
     {
       "label": "",
-      "abc": "ece efg | d>ed cBA | BGG G2 | d |"
+      "abc": "BGG G2 d | gfg afd | c>Bc dBG | gfg afd |"
     },
     {
       "label": "",
-      "abc": "gfg afd | c>Bc dBG | gfg afd | cBc d2d |"
+      "abc": "cBc d2d | gfg gfg | ece efg | d>ed cBA |"
     },
     {
       "label": "",
-      "abc": "gfg gfg | ece efg | d>ed cBA | BGG G2 |"
+      "abc": "BGG G2 d |"
     }
   ]
 };

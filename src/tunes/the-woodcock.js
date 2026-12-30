@@ -44,27 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGG BGG | dGG BGG | DGG ABc | BGG G2 |"
+      "abc": "DGG BGG | dGG BGG | DGG ABc | BGG G2 (3A/B/c/ |"
     },
     {
       "label": "B",
-      "abc": "(3A/B/c/ | d2g B2d | (A/B/c).A BGE | DGG {c}BAG |"
+      "abc": "d2g B2d | (A/B/c).A BGE | DGG {c}BAG | FAA ABc |"
     },
     {
       "label": "",
-      "abc": "FAA ABc | d2g B2d | (A/B/c).A BGE | DGG ABc |"
+      "abc": "d2g B2d | (A/B/c).A BGE | DGG ABc | BGG GA(B/c/) |"
     },
     {
       "label": "",
-      "abc": "BGG GA(B/c/) | dgf edc | (A/B/c).A BGE | DGG {c}BAG |"
+      "abc": "dgf edc | (A/B/c).A BGE | DGG {c}BAG | FAA ABc |"
     },
     {
       "label": "",
-      "abc": "FAA ABc | dgf edc | (A/B/c).A BGE | DGG ABc |"
-    },
-    {
-      "label": "",
-      "abc": "BGG G2 |"
+      "abc": "dgf edc | (A/B/c).A BGE | DGG ABc | BGG G2 (3A/B/c/ |"
     }
   ]
 };

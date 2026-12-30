@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "fdd d2 | e | dBA ABA | def dBA |"
+      "abc": "fdd d2 e | dBA ABA | def dBA | BdA B2g |"
     },
     {
       "label": "B",
-      "abc": "BdA B2g | ada gfe | dBA ABA | (d/e/f)e dBA |"
+      "abc": "ada gfe | dBA ABA | (d/e/f)e dBA | dBA eag |"
     },
     {
       "label": "",
-      "abc": "dBA eag | fdd d2 | A | def {a}gfg |"
+      "abc": "fdd d2 A | def {a}gfg | agf fef | def gfg |"
     },
     {
       "label": "",
-      "abc": "agf fef | def gfg | f2d edB | def {a}gfg |"
+      "abc": "f2d edB | def {a}gfg | agf fef | dBA B2g |"
     },
     {
       "label": "",
-      "abc": "agf fef | dBA B2g | ada gfe |"
+      "abc": "ada gfe |"
     }
   ]
 };

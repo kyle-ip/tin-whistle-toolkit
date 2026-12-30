@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 | D | (G/2A/2)(B/2c/2)(d/2e/2) | (=f2a/2g/2) |"
+      "abc": "G2 D | (G/2A/2)(B/2c/2)(d/2e/2) | (=f2a/2g/2) | ^fdB |"
     },
     {
       "label": "B",
-      "abc": "^fdB | (c2B/2A/2) | GBd | (g2a/2g/2) |"
+      "abc": "(c2B/2A/2) | GBd | (g2a/2g/2) | fdf |"
     },
     {
       "label": "",
-      "abc": "fdf | g2(B/2A/2) | .G.B.B | .A.c.c |"
+      "abc": "g2(B/2A/2) | .G.B.B | .A.c.c | .G.B.B |"
     },
     {
       "label": "",
-      "abc": ".G.B.B | .c.e.g | (e/2d/2) (c/2B/2) (A/2G/2) | (F/2G/2) (A/2B/2) (C/2A/2) |"
+      "abc": ".c.e.g | (e/2d/2) (c/2B/2) (A/2G/2) | (F/2G/2) (A/2B/2) (C/2A/2) | BGG |"
     },
     {
       "label": "",
-      "abc": "BGG | G2 |"
+      "abc": "G2 D |"
     }
   ]
 };

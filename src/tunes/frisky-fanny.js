@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(3EFG AF G2 | (3def | g2 gf g2 d2 | edBc dBGB |"
+      "abc": "(3EFG AF G2 (3def | g2 gf g2 d2 | edBc dBGB | A2 AG A2 B2 |"
     },
     {
       "label": "",
-      "abc": "A2 AG A2 B2 | DEGA BG G2 | gfaf g2 d2 | edBc dBGB |"
+      "abc": "DEGA BG G2 | gfaf g2 d2 | edBc dBGB | A2 AG A2 D2 |"
     },
     {
       "label": "B",
-      "abc": "A2 AG A2 D2 | (3EFG AF G2 | D2 | GABc dg ~g2 |"
+      "abc": "(3EFG AF G2 D2 | GABc dg ~g2 | edBc dg ~g2 | edce dcBd |"
     },
     {
       "label": "",
-      "abc": "edBc dg ~g2 | edce dcBd | (3cBA BG AGEF | GABc dggd |"
+      "abc": "(3cBA BG AGEF | GABc dggd | edBc dg g2 | edce dcBd |"
     },
     {
       "label": "",
-      "abc": "edBc dg g2 | edce dcBd | cBAB G2 | D2 |"
+      "abc": "cBAB G2 D2 | GABc dg ~g2 | edBc dg ~g2 | edce dcBd |"
     },
     {
       "label": "",
-      "abc": "GABc dg ~g2 | edBc dg ~g2 | edce dcBd | (3cBA BG AGEF |"
+      "abc": "(3cBA BG AGEF | GABc dggd | edBc dg g2 | edce dcBd |"
     },
     {
       "label": "",
-      "abc": "GABc dggd | edBc dg g2 | edce dcBd | cBAB G2 |"
+      "abc": "cBAB G2 D2 |"
     }
   ]
 };

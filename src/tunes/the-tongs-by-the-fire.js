@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "{g}fef g2 | D | GBd cAF | G(ge) dBG |"
+      "abc": "{g}fef g2 D | GBd cAF | G(ge) dBG | (c<e)c BdB |"
     },
     {
       "label": "",
-      "abc": "(c<e)c BdB | ABG FED | GBd cAF | G(ge) dBG |"
+      "abc": "ABG FED | GBd cAF | G(ge) dBG | cec Bag |"
     },
     {
       "label": "B",
-      "abc": "cec Bag | {g}fef g2 | d | gdB gdB |"
+      "abc": "{g}fef g2 d | gdB gdB | gfa gdB | {a}gfg eag |"
     },
     {
       "label": "",
-      "abc": "gfa gdB | {a}gfg eag | fdd def | gbg faf |"
+      "abc": "fdd def | gbg faf | ege def | gdB AGA |"
     },
     {
       "label": "",
-      "abc": "ege def | gdB AGA | BGG G2 | d |"
+      "abc": "BGG G2 d | gdB gdB | gfa gdB | {a}gfg eag |"
     },
     {
       "label": "",
-      "abc": "gdB gdB | gfa gdB | {a}gfg eag | fdd def |"
+      "abc": "fdd def | gbg faf | ege def | gdB AGA |"
     },
     {
       "label": "",
-      "abc": "gbg faf | ege def | gdB AGA | BGG G2 |"
+      "abc": "BGG G2 d |"
     }
   ]
 };

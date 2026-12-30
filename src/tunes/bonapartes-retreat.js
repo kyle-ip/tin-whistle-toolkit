@@ -40,55 +40,55 @@ export default {
     },
     {
       "label": "",
-      "abc": "E2D2D2 | (DC) | A,DD(E FE)DC | DEGA c(3c/d/c/ B/c/d |"
+      "abc": "E2D2D2 (DC) | A,DD(E FE)DC | DEGA c(3c/d/c/ B/c/d | edc(B cA)BG |"
     },
     {
       "label": "",
-      "abc": "edc(B cA)BG | AGF(E FD)EC | A,DD(E FE)DC | DEGA c(Bcd) |"
+      "abc": "AGF(E FD)EC | A,DD(E FE)DC | DEGA c(Bcd) | e(dcA) GECD |"
     },
     {
       "label": "",
-      "abc": "e(dcA) GECD | E2D2D2 | (AB) | cBc(B cd)cA |"
+      "abc": "E2D2D2 (AB) | cBc(B cd)cA | d(cde) dfed | cBc(d cA)BG |"
     },
     {
       "label": "",
-      "abc": "d(cde) dfed | cBc(d cA)BG | AGF(E FD)EC | cBc(B cd)cA |"
+      "abc": "AGF(E FD)EC | cBc(B cd)cA | d(cde) defg | afg(e fd)ec |"
     },
     {
       "label": "",
-      "abc": "d(cde) defg | afg(e fd)ec | Adce d2(de) | fef(g fe)df |"
+      "abc": "Adce d2(de) | fef(g fe)df | edd(f ed)cA | dfe(d cA)BG |"
     },
     {
       "label": "B",
-      "abc": "edd(f ed)cA | dfe(d cA)BG | AGF(E FD)EC | A,DD(E FE)DC |"
+      "abc": "AGF(E FD)EC | A,DD(E FE)DC | DEGA c(3c/d/c/ B/c/d | edc(B cA)BG |"
     },
     {
       "label": "",
-      "abc": "DEGA c(3c/d/c/ B/c/d | edc(B cA)BG | AGF(E FD)EC | A,DD(E FE)DC |"
+      "abc": "AGF(E FD)EC | A,DD(E FE)DC | DEGA c(Bcd) | e(dcA) GECD |"
     },
     {
       "label": "",
-      "abc": "DEGA c(Bcd) | e(dcA) GECD | E2D2D2 | (AB) |"
+      "abc": "E2D2D2 (AB) | cBc(B cd)cA | d(cde) dfed | cBc(d cA)BG |"
     },
     {
       "label": "",
-      "abc": "cBc(B cd)cA | d(cde) dfed | cBc(d cA)BG | AGF(E FD)EC |"
+      "abc": "AGF(E FD)EC | cBc(B cd)cA | d(cde) defg | afg(e fd)ec |"
     },
     {
       "label": "",
-      "abc": "cBc(B cd)cA | d(cde) defg | afg(e fd)ec | Adce d2(de) |"
+      "abc": "Adce d2(de) | fef(g fe)df | edd(f ed)cA | dfe(d cA)BG |"
     },
     {
       "label": "",
-      "abc": "fef(g fe)df | edd(f ed)cA | dfe(d cA)BG | AGF(E FD)EC |"
+      "abc": "AGF(E FD)EC | A,DD(E FE)DC | DEGA c(3c/d/c/ B/c/d | edc(B cA)BG |"
     },
     {
       "label": "",
-      "abc": "A,DD(E FE)DC | DEGA c(3c/d/c/ B/c/d | edc(B cA)BG | AGF(E FD)EC |"
+      "abc": "AGF(E FD)EC | A,DD(E FE)DC | DEGA c(Bcd) | e(dcA) GECD |"
     },
     {
       "label": "",
-      "abc": "A,DD(E FE)DC | DEGA c(Bcd) | e(dcA) GECD | E2D2D2 |"
+      "abc": "E2D2D2 (AB) |"
     }
   ]
 };

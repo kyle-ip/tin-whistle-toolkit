@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "d3 d2 | F/2G/2 | A2 d dcd | efe efg |"
+      "abc": "d3 d2 F/2G/2 | A2 d dcd | efe efg | f2 d dfd |"
     },
     {
       "label": "",
-      "abc": "f2 d dfd | cde ABc | A2 d dcd | efe efg |"
+      "abc": "cde ABc | A2 d dcd | efe efg | fad edc |"
     },
     {
       "label": "B",
-      "abc": "fad edc | d3 d2 | f/2g/2 | aba f2 f |"
+      "abc": "d3 d2 f/2g/2 | aba f2 f | gfg e2 g | fdd ged |"
     },
     {
       "label": "",
-      "abc": "gfg e2 g | fdd ged | cde A2 f/2g/2 | aba f2 f |"
+      "abc": "cde A2 f/2g/2 | aba f2 f | gfg e2 g | faf gec |"
     },
     {
       "label": "",
-      "abc": "gfg e2 g | faf gec | d3 d2 | f/2g/2 |"
+      "abc": "d3 d2 f/2g/2 | aba f2 f | gfg e2 g | fdd ged |"
     },
     {
       "label": "",
-      "abc": "aba f2 f | gfg e2 g | fdd ged | cde A2 f/2g/2 |"
+      "abc": "cde A2 f/2g/2 | aba f2 f | gfg e2 g | faf gec |"
     },
     {
       "label": "",
-      "abc": "aba f2 f | gfg e2 g | faf gec | d3 d2 |"
+      "abc": "d3 d2 f/2g/2 |"
     }
   ]
 };

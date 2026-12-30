@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2G2G2 | (BA) | GFEF GABd | egfa gage |"
+      "abc": "G2G2G2 (BA) | GFEF GABd | egfa gage | dcBA G2(Bd) |"
     },
     {
       "label": "",
-      "abc": "dcBA G2(Bd) | cBAG EcBA | GFEF GABd | egfa gage |"
+      "abc": "cBAG EcBA | GFEF GABd | egfa gage | dcBA BGEF |"
     },
     {
       "label": "B",
-      "abc": "dcBA BGEF | G2G2G2 | (dc) | Bdef g2(fg) |"
+      "abc": "G2G2G2 (dc) | Bdef g2(fg) | agfg edge | dcBA G2(Bd) |"
     },
     {
       "label": "",
-      "abc": "agfg edge | dcBA G2(Bd) | cBAG EcBA | GFEF GABd |"
+      "abc": "cBAG EcBA | GFEF GABd | egfa gage | dcBA BGEF |"
     },
     {
       "label": "",
-      "abc": "egfa gage | dcBA BGEF | G2G2G2 | (dc) |"
+      "abc": "G2G2G2 (dc) | Bdef g2(fg) | agfg edge | dcBA G2(Bd) |"
     },
     {
       "label": "",
-      "abc": "Bdef g2(fg) | agfg edge | dcBA G2(Bd) | cBAG EcBA |"
+      "abc": "cBAG EcBA | GFEF GABd | egfa gage | dcBA BGEF |"
     },
     {
       "label": "",
-      "abc": "GFEF GABd | egfa gage | dcBA BGEF | G2G2G2 |"
+      "abc": "G2G2G2 (dc) |"
     }
   ]
 };

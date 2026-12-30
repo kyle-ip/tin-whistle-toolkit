@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | (B/c/) | ded edB | GAG {A}GED |"
+      "abc": "BGG G2 (B/c/) | ded edB | GAG {A}GED | DEG GAB |"
     },
     {
       "label": "",
-      "abc": "DEG GAB | BAA A2(B/c/) | dge dBA | GAG {A}GED |"
+      "abc": "BAA A2(B/c/) | dge dBA | GAG {A}GED | DEG ABc |"
     },
     {
       "label": "B",
-      "abc": "DEG ABc | BGG G2 | c | BAG Bcd |"
+      "abc": "BGG G2 c | BAG Bcd | (e<g)e dBG | BAG GFG |"
     },
     {
       "label": "",
-      "abc": "(e<g)e dBG | BAG GFG | BAA A2c | BGG dGG |"
+      "abc": "BAA A2c | BGG dGG | (e<g)e dBG | DEG ABc |"
     },
     {
       "label": "",
-      "abc": "(e<g)e dBG | DEG ABc | BGG G2 | c |"
+      "abc": "BGG G2 c | BAG Bcd | (e<g)e dBG | BAG GFG |"
     },
     {
       "label": "",
-      "abc": "BAG Bcd | (e<g)e dBG | BAG GFG | BAA A2c |"
+      "abc": "BAA A2c | BGG dGG | (e<g)e dBG | DEG ABc |"
     },
     {
       "label": "",
-      "abc": "BGG dGG | (e<g)e dBG | DEG ABc | BGG G2 |"
+      "abc": "BGG G2 c |"
     }
   ]
 };

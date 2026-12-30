@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 F A2 A | BGB A2 A | Bcd ecA | B2 c d2 |"
+      "abc": "D2 F A2 A | BGB A2 A | Bcd ecA | B2 c d2 (d/2e/2) |"
     },
     {
       "label": "",
@@ -44,10 +44,18 @@ export default {
     },
     {
       "label": "",
-      "abc": "D2 F A2 A | BGB A2 A | Bcd ecA | B2 c d2 |"
+      "abc": "D2 F A2 A | BGB A2 A | Bcd ecA | B2 c d2 (d/2e/2) |"
     },
     {
       "label": "B",
+      "abc": "fgf fgf | ecA Ace | fgf fgf | gfg e2 (d/2e/2) |"
+    },
+    {
+      "label": "",
+      "abc": "fgf fgf | ecA Ace | Bcd ecA | B2 c d2 z |"
+    },
+    {
+      "label": "",
       "abc": "(d/2e/2) | fgf fgf | ecA Ace | fgf fgf |"
     },
     {
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "B2 c d2 z | (d/2e/2) | fgf fgf | ecA Ace |"
-    },
-    {
-      "label": "",
-      "abc": "fgf fgf | gfg e2 (d/2e/2) | fgf fgf | ecA Ace |"
-    },
-    {
-      "label": "",
-      "abc": "Bcd ecA | B2 c d2 z |"
+      "abc": "B2 c d2 z |"
     }
   ]
 };

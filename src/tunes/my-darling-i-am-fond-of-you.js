@@ -48,55 +48,55 @@ export default {
     },
     {
       "label": "",
-      "abc": "D4 | D2 | F4 G2 | A2 B2 c2 |"
+      "abc": "D4 D2 | F4 G2 | A2 B2 c2 | d4 e2 |"
     },
     {
       "label": "",
-      "abc": "d4 e2 | f4 e2 | d4 c2 | A4-G2 |"
+      "abc": "f4 e2 | d4 c2 | A4-G2 | A4-d2 |"
     },
     {
       "label": "",
-      "abc": "A4-d2 | d4-c2 | A4-B2 | G4-A2 |"
+      "abc": "d4-c2 | A4-B2 | G4-A2 | F6 |"
     },
     {
       "label": "",
-      "abc": "F6 | E4 D2 | D4 E2 | F4-G2 |"
+      "abc": "E4 D2 | D4 E2 | F4-G2 | A4-d2 |"
     },
     {
       "label": "B",
-      "abc": "A4-d2 | d4-c2 | A4 B2 | G4-A2 |"
+      "abc": "d4-c2 | A4 B2 | G4-A2 | F6 |"
     },
     {
       "label": "",
-      "abc": "F6 | E4-D2 | D4 E2 | F4-A2 |"
+      "abc": "E4-D2 | D4 E2 | F4-A2 | E4-D2 |"
     },
     {
       "label": "",
-      "abc": "E4-D2 | D4 | D2 | F4 G2 |"
+      "abc": "D4 D2 | F4 G2 | A2 B2 c2 | d4 e2 |"
     },
     {
       "label": "",
-      "abc": "A2 B2 c2 | d4 e2 | f4 e2 | d4 c2 |"
+      "abc": "f4 e2 | d4 c2 | A4-G2 | A4-d2 |"
     },
     {
       "label": "",
-      "abc": "A4-G2 | A4-d2 | d4-c2 | A4-B2 |"
+      "abc": "d4-c2 | A4-B2 | G4-A2 | F6 |"
     },
     {
       "label": "",
-      "abc": "G4-A2 | F6 | E4 D2 | D4 E2 |"
+      "abc": "E4 D2 | D4 E2 | F4-G2 | A4-d2 |"
     },
     {
       "label": "",
-      "abc": "F4-G2 | A4-d2 | d4-c2 | A4 B2 |"
+      "abc": "d4-c2 | A4 B2 | G4-A2 | F6 |"
     },
     {
       "label": "",
-      "abc": "G4-A2 | F6 | E4-D2 | D4 E2 |"
+      "abc": "E4-D2 | D4 E2 | F4-A2 | E4-D2 |"
     },
     {
       "label": "",
-      "abc": "F4-A2 | E4-D2 | D4 |"
+      "abc": "D4 E2 |"
     }
   ]
 };

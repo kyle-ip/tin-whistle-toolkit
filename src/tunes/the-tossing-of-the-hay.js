@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "G2 |"
+      "abc": "G2 (3def |"
     }
   ]
 };

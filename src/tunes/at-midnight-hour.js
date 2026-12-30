@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "c-AB>-A A2z | A | GGcd e(.A.A.A) | EAcB A3 A |"
+      "abc": "c-AB>-A A2z A | GGcd e(.A.A.A) | EAcB A3 A | G2 B>-c d-gd-c |"
     },
     {
       "label": "",
-      "abc": "G2 B>-c d-gd-c | ~B-AE^F G3 G | A2 c>-B A3 E | c2 d>-e d3 d |"
+      "abc": "~B-AE^F G3 G | A2 c>-B A3 E | c2 d>-e d3 d | e-aa-e f-de-d |"
     },
     {
       "label": "",
-      "abc": "e-aa-e f-de-d | c2 B>-A A3 |"
+      "abc": "c2 B>-A A3 |"
     }
   ]
 };

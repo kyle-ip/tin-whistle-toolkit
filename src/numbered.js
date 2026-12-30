@@ -145,9 +145,16 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
     return { num: String(spelled[0]), acc: spelled[1], oct: oct };
   }
 
-  function shapeOf(duration) {
+  function shapeOf(duration, tuplet) {
     const q = duration / 0.25;
     const near = function (n) { return Math.abs(q - n) < 0.02; };
+    if (tuplet) {
+      // Jianpu writes the tuplet with the note value it replaces: triplet eighths keep one underline.
+      if (near(2 / 3)) return { dashes: 0, aug: false, under: 0, kind: "q" };
+      if (near(1 / 3)) return { dashes: 0, aug: false, under: 1, kind: "e" };
+      if (near(1 / 6)) return { dashes: 0, aug: false, under: 2, kind: "s" };
+      if (near(4 / 3)) return { dashes: 1, aug: false, under: 0, kind: "q" };
+    }
     if (near(Math.round(q)) && q >= 0.99) {
       return { dashes: Math.round(q) - 1, aug: false, under: 0, kind: "q" };
     }
@@ -166,7 +173,8 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
     const pitch = !rest && el.pitches && el.pitches[0];
     const midi = pitch ? midiOf(pitch, keyInfo, memory) : null;
     const jp = midi === null ? { num: "0", acc: "", oct: 0 } : jianpuOf(midi, keyInfo);
-    const shape = shapeOf(duration || 0);
+    const shape = shapeOf(duration || 0, !!el.tuplet);
+    const rawDuration = el.rawDuration == null ? (duration || 0) : el.rawDuration;
     if (pitch) el._midi = midi;
     const scratch = new Map(memory);
     const gracePitches = (el.gracenotes || []).map(function (g) {
@@ -185,6 +193,8 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
       rest: rest,
       midi: midi,
       duration: duration || 0,
+      rawDuration: rawDuration,
+      tuplet: !!el.tuplet,
       num: jp.num,
       acc: jp.acc,
       oct: jp.oct,
@@ -221,6 +231,8 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
       ending = null;
     }
 
+    let tupletLeft = 0;
+    let tupletMult = 1;
     voiceOf(tune).forEach(function (el) {
       if (el.el_type === "bar") {
         memory.clear();
@@ -242,9 +254,43 @@ const NATURAL = [0, 2, 4, 5, 7, 9, 11];
         if (el.startEnding) ending = String(el.startEnding);
         return;
       }
-      if (el.el_type === "note") notes.push(noteFrom(el, keyInfo, memory));
+      if (el.el_type === "note") {
+        if (el.startTriplet && el.tripletMultiplier) {
+          tupletLeft = el.tripletR || el.startTriplet || 0;
+          tupletMult = el.tripletMultiplier;
+        }
+        let played = el;
+        if (tupletLeft > 0) {
+          const raw = Array.isArray(el.duration) ? el.duration[0] : el.duration;
+          played = Object.assign({}, el, { duration: (raw || 0) * tupletMult, rawDuration: raw || 0, tuplet: true });
+          tupletLeft -= 1;
+          if (el.endTriplet || tupletLeft === 0) {
+            tupletLeft = 0;
+            tupletMult = 1;
+          }
+        }
+        notes.push(noteFrom(played, keyInfo, memory));
+      }
     });
     flush();
+    const barEighths = typeof tune.getBarLength === "function" ? tune.getBarLength() / 0.125 : 0;
+    if (barEighths > 0) {
+      bars.forEach(function (bar) {
+        const scaled = bar.notes.reduce(function (sum, note) { return sum + (note.duration || 0) / 0.125; }, 0);
+        const raw = bar.notes.reduce(function (sum, note) { return sum + (note.rawDuration || note.duration || 0) / 0.125; }, 0);
+        if (Math.abs(raw - barEighths) < 0.08 && Math.abs(scaled - barEighths) >= 0.08) {
+          bar.notes.forEach(function (note) {
+            note.duration = note.rawDuration || note.duration;
+            note.tuplet = false;
+            const shape = shapeOf(note.duration || 0, false);
+            note.dashes = shape.dashes;
+            note.aug = shape.aug;
+            note.under = shape.under;
+            note.kind = shape.kind;
+          });
+        }
+      });
+    }
     return bars;
   }
 

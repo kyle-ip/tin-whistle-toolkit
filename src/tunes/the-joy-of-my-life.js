@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGF G2 | D | GFG AGA | Bge dBA |"
+      "abc": "AGF G2 D | GFG AGA | Bge dBA | BAB GAB |"
     },
     {
       "label": "",
-      "abc": "BAB GAB | AGE GED | GFGAGA | Bge dBA |"
+      "abc": "AGE GED | GFGAGA | Bge dBA | BAB GAB |"
     },
     {
       "label": "B",
-      "abc": "BAB GAB | AGF G2 | f | gfe fed |"
+      "abc": "AGF G2 f | gfe fed | efg dBG | Bee dBA |"
     },
     {
       "label": "",
-      "abc": "efg dBG | Bee dBA | Bee e2f | gfe fed |"
+      "abc": "Bee e2f | gfe fed | efg dBA | BAB GAB |"
     },
     {
       "label": "",
-      "abc": "efg dBA | BAB GAB | AGF G2 | f |"
+      "abc": "AGF G2 f | gfe fed | efg dBG | Bee dBA |"
     },
     {
       "label": "",
-      "abc": "gfe fed | efg dBG | Bee dBA | Bee e2f |"
+      "abc": "Bee e2f | gbg faf | ege dBA | BAB GAB |"
     },
     {
       "label": "",
-      "abc": "gbg faf | ege dBA | BAB GAB | AGF G2 |"
+      "abc": "AGF G2 f |"
     }
   ]
 };

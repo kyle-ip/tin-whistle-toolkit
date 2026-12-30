@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDEF G2 | D2 | G2dG BBdG | AGFG ABcA |"
+      "abc": "FDEF G2 D2 | G2dG BBdG | AGFG ABcA | BAGF GABc |"
     },
     {
       "label": "",
-      "abc": "BAGF GABc | de=fd cA^FA | B(>G {A}(3G)FG BGAG | FGAB cBcA |"
+      "abc": "de=fd cA^FA | B(>G {A}(3G)FG BGAG | FGAB cBcA | BdGB cBAG |"
     },
     {
       "label": "B",
-      "abc": "BdGB cBAG | FDEF G2 | (Bd) | (3gag (fd) edBG |"
+      "abc": "FDEF G2 (Bd) | (3gag (fd) edBG | FDAD BDAD | E2(EF) GFGA |"
     },
     {
       "label": "",
-      "abc": "FDAD BDAD | E2(EF) GFGA | (3Bcd ce d2(Bd) | (3gag (fd) edBG |"
+      "abc": "(3Bcd ce d2(Bd) | (3gag (fd) edBG | (3FED (AD) BDAD | G2 (FE) DGBd |"
     },
     {
       "label": "",
-      "abc": "(3FED (AD) BDAD | G2 (FE) DGBd | cDEF G2 | (Bd) |"
+      "abc": "cDEF G2 (Bd) | (3gag (fd) edBG | FDAD BDAD | E2(EF) GFGA |"
     },
     {
       "label": "",
-      "abc": "(3gag (fd) edBG | FDAD BDAD | E2(EF) GFGA | (3Bcd ce d2(Bd) |"
+      "abc": "(3Bcd ce d2(Bd) | (3gag (fd) edBG | (3FED (AD) BDAD | G2 (FE) DGBd |"
     },
     {
       "label": "",
-      "abc": "(3gag (fd) edBG | (3FED (AD) BDAD | G2 (FE) DGBd | cDEF G2 |"
+      "abc": "cDEF G2 (Bd) |"
     }
   ]
 };

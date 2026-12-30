@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGA G2 | D | G>AG (FGA) | B>AG AD>E |"
+      "abc": "DGA G2 D | G>AG (FGA) | B>AG AD>E | FED (CB,C) |"
     },
     {
       "label": "",
-      "abc": "FED (CB,C) | DG{B}A G2D | G>AG (FGA) | BAG AD>E |"
+      "abc": "DG{B}A G2D | G>AG (FGA) | BAG AD>E | FED ((3CB,C) |"
     },
     {
       "label": "B",
-      "abc": "FED ((3CB,C) | DGA G2 | (B/c/) | dBd cBA |"
+      "abc": "DGA G2 (B/c/) | dBd cBA | GAG F<D (B/c/) | dBd cBA |"
     },
     {
       "label": "",
-      "abc": "GAG F<D (B/c/) | dBd cBA | ((3GFG) B2A | G>AG FGA |"
+      "abc": "((3GFG) B2A | G>AG FGA | B>AG AD>E | FED ((3CB,C) |"
     },
     {
       "label": "",
-      "abc": "B>AG AD>E | FED ((3CB,C) | DGA G2 | (B/c/) |"
+      "abc": "DGA G2 (B/c/) | dBd cBA | GAG F<D (B/c/) | dBd cBA |"
     },
     {
       "label": "",
-      "abc": "dBd cBA | GAG F<D (B/c/) | dBd cBA | ((3GFG) B2A |"
+      "abc": "((3GFG) B2A | G>AG FGA | B>AG AD>E | FED ((3CB,C) |"
     },
     {
       "label": "",
-      "abc": "G>AG FGA | B>AG AD>E | FED ((3CB,C) | DGA G2 |"
+      "abc": "DGA G2 (B/c/) |"
     }
   ]
 };

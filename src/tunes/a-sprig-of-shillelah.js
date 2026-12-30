@@ -36,18 +36,26 @@ export default {
     },
     {
       "label": "",
-      "abc": "AcB AGF | GAB EFG | (DE)F G2 | E |"
+      "abc": "AcB AGF | GAB EFG | (DE)F G2 E | DEF GFG |"
     },
     {
       "label": "",
-      "abc": "DEF GFG | ABA AGF | GBd dcB | AcB AGF |"
+      "abc": "ABA AGF | GBd dcB | AcB AGF | GAB EFG |"
     },
     {
       "label": "",
-      "abc": "GAB EFG | (DE)F G2 | c | BGB dBd |"
+      "abc": "(DE)F G2 c | BGB dBd | ece (d2c) | BGB def |"
     },
     {
       "label": "B",
+      "abc": "gfe dcB | cec BdB | AcB AGF | GBd dcB |"
+    },
+    {
+      "label": "",
+      "abc": "AcB AGF | GAB EFG | (DE)F G2 c | BGB dBd |"
+    },
+    {
+      "label": "",
       "abc": "ece (d2c) | BGB def | gfe dcB | cec BdB |"
     },
     {
@@ -56,15 +64,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "(DE)F G2 | c | BGB dBd | ece (d2c) |"
-    },
-    {
-      "label": "",
-      "abc": "BGB def | gfe dcB | cec BdB | AcB AGF |"
-    },
-    {
-      "label": "",
-      "abc": "GBd dcB | AcB AGF | GAB EFG | (DE)F G2 |"
+      "abc": "(DE)F G2 c |"
     }
   ]
 };

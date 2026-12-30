@@ -64,39 +64,39 @@ export default {
     },
     {
       "label": "B",
-      "abc": "A2) | c/2-d/2 | e2-f | d2-e |"
+      "abc": "A2) c/2-d/2 | e2-f | d2-e | c2-A |"
     },
     {
       "label": "",
-      "abc": "c2-A | (~d c A) | (~G F G) | A2 A |"
+      "abc": "(~d c A) | (~G F G) | A2 A | A3 |"
     },
     {
       "label": "",
-      "abc": "A3 | zzG | A2-B | c2-d |"
+      "abc": "zzG | A2-B | c2-d | e2-a |"
     },
     {
       "label": "",
-      "abc": "e2-a | g2-a | f2-e | (~d c d) |"
+      "abc": "g2-a | f2-e | (~d c d) | e3 |"
     },
     {
       "label": "",
-      "abc": "e3 | zzG | A2-B | c2-d |"
+      "abc": "zzG | A2-B | c2-d | e2-a |"
     },
     {
       "label": "",
-      "abc": "e2-a | g2-a | f2-e | (~d c d) |"
+      "abc": "g2-a | f2-e | (~d c d) | (e3 |"
     },
     {
       "label": "",
-      "abc": "(e3 | e2) c/2-d/2 | e2-f | d2-e |"
+      "abc": "e2) c/2-d/2 | e2-f | d2-e | c2-A |"
     },
     {
       "label": "",
-      "abc": "c2-A | (d c A) | (~G F G) | A2 A |"
+      "abc": "(d c A) | (~G F G) | A2 A | (A3 |"
     },
     {
       "label": "",
-      "abc": "(A3 | A2) |"
+      "abc": "A2) |"
     }
   ]
 };

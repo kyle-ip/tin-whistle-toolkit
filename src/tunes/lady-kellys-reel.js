@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGAF G2 | ef | g2 dg (3efg dg | bgag bgef |"
+      "abc": "BGAF G2 ef | g2 dg (3efg dg | bgag bgef | g2 dg (3efg dg |"
     },
     {
       "label": "B",
-      "abc": "g2 dg (3efg dg | bgag bg g2 | g2 dg (3efg dg | bgag bgef |"
+      "abc": "bgag bg g2 | g2 dg (3efg dg | bgag bgef | (3gag (3fgf (3efe (3dc |"
     },
     {
       "label": "",
-      "abc": "(3gag (3fgf (3efe (3dc | (3Bcd ef gfef | (3ggg dg (3efg dg | bgag bgef |"
+      "abc": "(3Bcd ef gfef | (3ggg dg (3efg dg | bgag bgef | (3ggg dg (3efg dg |"
     },
     {
       "label": "",
-      "abc": "(3ggg dg (3efg dg | bgag bg g2 | (3ggg dg (3efg dg | bgag bgef |"
+      "abc": "bgag bg g2 | (3ggg dg (3efg dg | bgag bgef | (3gag (3fgf (3efe dc |"
     },
     {
       "label": "",
-      "abc": "(3gag (3fgf (3efe dc | (3Bcd ef gfef |"
+      "abc": "(3Bcd ef gfef |"
     }
   ]
 };

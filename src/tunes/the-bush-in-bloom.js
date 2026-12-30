@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "GBAF G2 | ge | d2(BG) AGEF | G2(Bd) ef({a}g)e |"
+      "abc": "GBAF G2 ge | d2(BG) AGEF | G2(Bd) ef({a}g)e | d2(BG) AGEd |"
     },
     {
       "label": "",
-      "abc": "d2(BG) AGEd | eaag (fd)(e^c) | d2(BG) AGEF | G2(Bd) ef({a}g)e |"
+      "abc": "eaag (fd)(e^c) | d2(BG) AGEF | G2(Bd) ef({a}g)e | d2(BG) AGEF |"
     },
     {
       "label": "B",
-      "abc": "d2(BG) AGEF | GBAF G2 | (ef) | g2(dg) Bgdg |"
+      "abc": "GBAF G2 (ef) | g2(dg) Bgdg | g2(bg) agef | g2(dg) Bgdg |"
     },
     {
       "label": "",
-      "abc": "g2(bg) agef | g2(dg) Bgdg | egfa g2(ga) | b>g (3.g.g.g agef |"
+      "abc": "egfa g2(ga) | b>g (3.g.g.g agef | gage dega | bgaf gfed |"
     },
     {
       "label": "",
-      "abc": "gage dega | bgaf gfed | edef gage | (ef) |"
+      "abc": "edef gage | (ef) | g2(dg) Bgdg | g2(bg) agef |"
     },
     {
       "label": "",
-      "abc": "g2(dg) Bgdg | g2(bg) agef | g2(dg) Bgdg | egfa g2(ga) |"
+      "abc": "g2(dg) Bgdg | egfa g2(ga) | b>g (3.g.g.g agef | gage dega |"
     },
     {
       "label": "",
-      "abc": "b>g (3.g.g.g agef | gage dega | bgaf gfed | edef gage |"
+      "abc": "bgaf gfed | edef gage |"
     }
   ]
 };

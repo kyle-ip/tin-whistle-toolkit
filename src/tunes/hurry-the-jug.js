@@ -40,47 +40,47 @@ export default {
     },
     {
       "label": "",
-      "abc": "EGF E2 | D | EFE G2A | BGE FEF |"
+      "abc": "EGF E2 D | EFE G2A | BGE FEF | DED F2G |"
     },
     {
       "label": "",
-      "abc": "DED F2G | AdB AFD | EFE G2A | BGE FGA |"
+      "abc": "AdB AFD | EFE G2A | BGE FGA | BdB AdF |"
     },
     {
       "label": "",
-      "abc": "BdB AdF | EGF E2 | A | AFA d2d |"
+      "abc": "EGF E2 A | AFA d2d | ^cec d2A | AFA d2A |"
     },
     {
       "label": "",
-      "abc": "^cec d2A | AFA d2A | BAG FED | E2e e2f |"
+      "abc": "BAG FED | E2e e2f | g2e f2d | B2e e2f |"
     },
     {
       "label": "B",
-      "abc": "g2e f2d | B2e e2f | gfe fdB | AFA d2d |"
+      "abc": "gfe fdB | AFA d2d | ^cec d2A | AFA d2A |"
     },
     {
       "label": "",
-      "abc": "^cec d2A | AFA d2A | BAG FED | EFE G2A |"
+      "abc": "BAG FED | EFE G2A | BGE FGA | BdB AdF |"
     },
     {
       "label": "",
-      "abc": "BGE FGA | BdB AdF | EGF E2 | A |"
+      "abc": "EGF E2 A | AFA d2d | ^cec d2A | AFA d2A |"
     },
     {
       "label": "",
-      "abc": "AFA d2d | ^cec d2A | AFA d2A | BAG FED |"
+      "abc": "BAG FED | E2e e2f | g2e f2d | B2e e2f |"
     },
     {
       "label": "",
-      "abc": "E2e e2f | g2e f2d | B2e e2f | gfe fdB |"
+      "abc": "gfe fdB | AFA d2d | ^cec d2A | AFA d2A |"
     },
     {
       "label": "",
-      "abc": "AFA d2d | ^cec d2A | AFA d2A | BAG FED |"
+      "abc": "BAG FED | EFE G2A | BGE FGA | BdB AdF |"
     },
     {
       "label": "",
-      "abc": "EFE G2A | BGE FGA | BdB AdF | EGF E2 |"
+      "abc": "EGF E2 A |"
     }
   ]
 };

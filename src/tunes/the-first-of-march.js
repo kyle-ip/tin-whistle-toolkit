@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d2BG AGEA | Bdgde2 | (ef) | g2((3g/a/g/f) gbag |"
+      "abc": "d2BG AGEA | Bdgde2 (ef) | g2((3g/a/g/f) gbag | fdad fdfa |"
     },
     {
       "label": "",
-      "abc": "fdad fdfa | g2((3g/a/g/f) gbaf | gfed Beef | g2((3g/a/g/f) gbag |"
+      "abc": "g2((3g/a/g/f) gbaf | gfed Beef | g2((3g/a/g/f) gbag | fdad fdfa |"
     },
     {
       "label": "",
-      "abc": "fdad fdfa | (3(gab) ag (3(fga) fe | ((3B/c/B/A) (3(Bcd) efge |"
+      "abc": "(3(gab) ag (3(fga) fe | ((3B/c/B/A) (3(Bcd) efge |"
     }
   ]
 };

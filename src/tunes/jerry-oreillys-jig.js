@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | B/2c/2 | dgg bag | a/2a/2ba g/2f/2dc |"
+      "abc": "AGG G2 B/2c/2 | dgg bag | a/2a/2ba g/2f/2dc | {cB}AGG dGG |"
     },
     {
       "label": "",
-      "abc": "{cB}AGG dGG | FDd cAG | B/2d/2gg bag | a/2a/2ba g/2f/2dc |"
+      "abc": "FDd cAG | B/2d/2gg bag | a/2a/2ba g/2f/2dc | {cB}AGG FdF |"
     },
     {
       "label": "B",
-      "abc": "{cB}AGG FdF | AGG G2 | B/2c/2 | ded cAA |"
+      "abc": "AGG G2 B/2c/2 | ded cAA | dg/2f/2e/2d/2 cAG | G/2F/2DB cAG |"
     },
     {
       "label": "",
-      "abc": "dg/2f/2e/2d/2 cAG | G/2F/2DB cAG | (3F/2G/2F/2Dd cAG | (3d/2d/2d/2cA fef |"
+      "abc": "(3F/2G/2F/2Dd cAG | (3d/2d/2d/2cA fef | gfe cAG | DGG B>cA |"
     },
     {
       "label": "",
-      "abc": "gfe cAG | DGG B>cA | BGG G2 | B/2c/2 |"
+      "abc": "BGG G2 B/2c/2 | ded cAA | dg/2f/2e/2d/2 cAG | G/2F/2DB cAG |"
     },
     {
       "label": "",
-      "abc": "ded cAA | dg/2f/2e/2d/2 cAG | G/2F/2DB cAG | (3F/2G/2F/2Dd cAG |"
+      "abc": "(3F/2G/2F/2Dd cAG | (3d/2d/2d/2cA fef | gfe cAG | DGG B>cA |"
     },
     {
       "label": "",
-      "abc": "(3d/2d/2d/2cA fef | gfe cAG | DGG B>cA | BGG G2 |"
+      "abc": "BGG G2 |"
     }
   ]
 };

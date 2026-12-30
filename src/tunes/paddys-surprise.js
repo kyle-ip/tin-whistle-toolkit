@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "dBAB G2 | (3(DEF) | G2(BA) GABc | dBec dBAB |"
+      "abc": "dBAB G2 (3(DEF) | G2(BA) GABc | dBec dBAB | G2(BA) GABc |"
     },
     {
       "label": "",
-      "abc": "G2(BA) GABc | dBAB GFED | G2(BA) GABc | dBec d2(3(def) |"
+      "abc": "dBAB GFED | G2(BA) GABc | dBec d2(3(def) | gfge dBge |"
     },
     {
       "label": "B",
-      "abc": "gfge dBge | dBAB G2 | (3(def) | gfgd edBd |"
+      "abc": "dBAB G2 (3(def) | gfgd edBd | gabg agef | gfgd edBd |"
     },
     {
       "label": "",
-      "abc": "gabg agef | gfgd edBd | cABG AGEG | gfgd edBd |"
+      "abc": "cABG AGEG | gfgd edBd | gabg agef | gfge dBge |"
     },
     {
       "label": "",
-      "abc": "gabg agef | gfge dBge | dBAB G2 | (3(def) |"
+      "abc": "dBAB G2 (3(def) | gfgd edBd | gabg agef | gfgd edBd |"
     },
     {
       "label": "",
-      "abc": "gfgd edBd | gabg agef | gfgd edBd | cABG AGEG |"
+      "abc": "cABG AGEG | gfgd edBd | gabg agef | gfge dBge |"
     },
     {
       "label": "",
-      "abc": "gfgd edBd | gabg agef | gfge dBge | dBAB G2 |"
+      "abc": "dBAB G2 (3(def) |"
     }
   ]
 };

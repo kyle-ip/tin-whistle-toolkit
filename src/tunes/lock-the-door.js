@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE BAG | FDF AGF | (B/^c/d)B AGF | E3 E2 |"
+      "abc": "EFE BAG | FDF AGF | (B/^c/d)B AGF | E3 E2 A |"
     },
     {
       "label": "",
@@ -44,35 +44,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "EFE BAG | FDF AGF | (B/^c/d)B AGF | E3 E2 |"
+      "abc": "EFE BAG | FDF AGF | (B/^c/d)B AGF | E3 E2 A |"
     },
     {
       "label": "",
-      "abc": "A | B2^c d2e | d2B AFD | B2^c d2e |"
+      "abc": "B2^c d2e | d2B AFD | B2^c d2e | fdB fdB |"
     },
     {
       "label": "",
-      "abc": "fdB fdB | B2^c d2e | dcB AFA | (B/^c/d)B AGF |"
+      "abc": "B2^c d2e | dcB AFA | (B/^c/d)B AGF | E3 E2 A |"
     },
     {
       "label": "B",
-      "abc": "E3 E2 | A | B2^c d2e | d2B AFD |"
+      "abc": "B2^c d2e | d2B AFD | B2^c d2e | fdB fdB |"
     },
     {
       "label": "",
-      "abc": "B2^c d2e | fdB fdB | B2^c d2e | dcB AFA |"
-    },
-    {
-      "label": "",
-      "abc": "(B/^c/d)B AGF | E3 E2 | E | E2B E2B |"
-    },
-    {
-      "label": "",
-      "abc": "E2B BAB | E2B E2BB | AGF E3 | E2B E2B |"
-    },
-    {
-      "label": "",
-      "abc": "E2B BAB | dcB AGF | E3 E2 | E |"
+      "abc": "B2^c d2e | dcB AFA | (B/^c/d)B AGF | E3 E2 E |"
     },
     {
       "label": "",
@@ -80,7 +68,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "E2B E2B | E2B BAB | dcB AGF | E3 E2 |"
+      "abc": "E2B E2B | E2B BAB | dcB AGF | E3 E2 E |"
+    },
+    {
+      "label": "",
+      "abc": "E2B E2B | E2B BAB | E2B E2BB | AGF E3 |"
+    },
+    {
+      "label": "",
+      "abc": "E2B E2B | E2B BAB | dcB AGF | E3 E2 E |"
     }
   ]
 };

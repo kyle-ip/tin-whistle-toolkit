@@ -19,14 +19,14 @@ export default {
     "credit": "O'Neill《The Music of Ireland》（1903）第 424 首。旋律属公有领域。本页按原调写出，反复的段落已经写全。",
     "keyLabel": "G 大调",
     "level": "进阶",
-    "why": "一首慢板，G 大调，3/4 拍，音域 D4–A5。反复没有用反复记号，每一遍都写在谱上。",
+    "why": "一首慢板，G 大调，3/4 拍，音域 D4–G5。反复没有用反复记号，每一遍都写在谱上。",
     "tip": "先按小节把节奏数稳，再逐渐加快。超出当前哨笛音域的音会标成吹不到，可以换一支哨笛。句尾长音可以换气。"
   },
   "en": {
     "credit": "O'Neill, The Music of Ireland (1903), no. 424. The melody is in the public domain. This page keeps the source key, with repeated strains written out.",
     "keyLabel": "G major",
     "level": "Intermediate",
-    "why": "An air in G major, 3/4, spanning D4–A5. Repeats are written out, so each pass is on the page.",
+    "why": "An air in G major, 3/4, spanning D4–G5. Repeats are written out, so each pass is on the page.",
     "tip": "Count the bars steadily before raising the tempo. Notes outside the current whistle are marked unplayable; change whistle if you need them. Breathe on the long notes at phrase ends."
   },
   "lines": [
@@ -36,19 +36,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | (de/f/) | g2 ef {a}ge | d2 B2 GB |"
+      "abc": "G4 (de/f/) | g2 ef {a}ge | d2 B2 GB | c2 cd e^c |"
     },
     {
       "label": "B",
-      "abc": "c2 cd e^c | d4 (de/f/) | {a}g2 ef ge | d2 B2 (3GAB |"
+      "abc": "d4 (de/f/) | {a}g2 ef ge | d2 B2 (3GAB | c3 d (e/f/{a}g/e/) |"
     },
     {
       "label": "",
-      "abc": "c3 d (e/f/{a}g/e/) | d4 dc | B2 (3GAB AG | E2 DE (3GAB |"
+      "abc": "d4 dc | B2 (3GAB AG | E2 DE (3GAB | A2 G2 G2 |"
     },
     {
       "label": "",
-      "abc": "A2 G2 G2 | G4 |"
+      "abc": "G4 (de/f/) |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "E)AA A2 | B | cBA BA(G | A)GE (GE)D |"
+      "abc": "E)AA A2 B | cBA BA(G | A)GE (GE)D | cBA dB(G |"
     },
     {
       "label": "",
-      "abc": "cBA dB(G | E)AA A2B | cBA BA(G | A)GE (GE)(D |"
+      "abc": "E)AA A2B | cBA BA(G | A)GE (GE)(D | E)FE (3E/F/E/ D/E/(D |"
     },
     {
       "label": "B",
-      "abc": "E)FE (3E/F/E/ D/E/(D | E)AA A2 | B | cBc dc(d |"
+      "abc": "E)AA A2 B | cBc dc(d | e)cA (GE)D | cBc d=f(d |"
     },
     {
       "label": "",
-      "abc": "e)cA (GE)D | cBc d=f(d | c)AB (3c/d/c/ B/c/d | edc dcB |"
+      "abc": "c)AB (3c/d/c/ B/c/d | edc dcB | (cB)(A G)E(D | E)FE (3E/F/E/ D/E/(D |"
     },
     {
       "label": "",
-      "abc": "(cB)(A G)E(D | E)FE (3E/F/E/ D/E/(D | E)AA A2 | B |"
+      "abc": "E)AA A2 B | cBc dc(d | e)cA (GE)D | cBc d=f(d |"
     },
     {
       "label": "",
-      "abc": "cBc dc(d | e)cA (GE)D | cBc d=f(d | c)AB (3c/d/c/ B/c/d |"
+      "abc": "c)AB (3c/d/c/ B/c/d | edc dcB | (cB)(A G)E(D | E)FE (3E/F/E/ D/E/(D |"
     },
     {
       "label": "",
-      "abc": "edc dcB | (cB)(A G)E(D | E)FE (3E/F/E/ D/E/(D | E)AA A2 |"
+      "abc": "E)AA A2 |"
     }
   ]
 };

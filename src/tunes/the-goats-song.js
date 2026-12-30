@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "gfe {e}d2 | c | A>cd cAF | (A/B/c).A cGc |"
+      "abc": "gfe {e}d2 c | A>cd cAF | (A/B/c).A cGc | A>cd cAF |"
     },
     {
       "label": "",
-      "abc": "A>cd cAF | (3f2 e (3d2 c | A>cd cAF | (A/B/c)A cGc |"
+      "abc": "(3f2 e (3d2 c | A>cd cAF | (A/B/c)A cGc | A>GF AfHa |"
     },
     {
       "label": "B",
-      "abc": "A>GF AfHa | gfe {e}d2 | f | {d}cAA {g}fAA |"
+      "abc": "gfe {e}d2 f | {d}cAA {g}fAA | {g}aAA {d}cGG | {d}cAA {g}fAA |"
     },
     {
       "label": "",
-      "abc": "{g}aAA {d}cGG | {d}cAA {g}fAA | {g}af^c d2 f | {d}cAA {g}fAA |"
+      "abc": "{g}af^c d2 f | {d}cAA {g}fAA | {g}aAA cGc | A>GF AfHa |"
     },
     {
       "label": "",
-      "abc": "{g}aAA cGc | A>GF AfHa | gfe {e}d2 | f |"
+      "abc": "gfe {e}d2 f | {d}cAA {g}fAA | {g}aAA {d}cGG | {d}cAA {g}fAA |"
     },
     {
       "label": "",
-      "abc": "{d}cAA {g}fAA | {g}aAA {d}cGG | {d}cAA {g}fAA | {g}af^c d2 f |"
+      "abc": "{g}af^c d2 f | cde fga | gfe {g}fed | c>AF AfHa |"
     },
     {
       "label": "",
-      "abc": "cde fga | gfe {g}fed | c>AF AfHa | gfe {e}d2 |"
+      "abc": "gfe {e}d2 f |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "(G3 G2) | (G/2B/2) | ed(e/2d/2) B(G/2B/2A/2G/2) | EDD D2 (G/2B/2) |"
+      "abc": "(G3 G2) (G/2B/2) | ed(e/2d/2) B(G/2B/2A/2G/2) | EDD D2 (G/2B/2) | ed(B/2G/2) BAA |"
     },
     {
       "label": "",
-      "abc": "ed(B/2G/2) BAA | (A3 A2) (G/2B/2) | ed(e/2d/2) B(G/2B/2A/2G/2) | EDD D2 (G/2B/2) |"
+      "abc": "(A3 A2) (G/2B/2) | ed(e/2d/2) B(G/2B/2A/2G/2) | EDD D2 (G/2B/2) | ed (B/2G/2) AGG |"
     },
     {
       "label": "B",
-      "abc": "ed (B/2G/2) AGG | (G3 G2) | (B/2A/2) | Bd(e/2f/2) gf(e/2d/2) |"
+      "abc": "(G3 G2) (B/2A/2) | Bd(e/2f/2) gf(e/2d/2) | Bdd d2 (e/2f/2) | gf(e/2d/2) Bd (3fed |"
     },
     {
       "label": "",
-      "abc": "Bdd d2 (e/2f/2) | gf(e/2d/2) Bd (3fed | (e3 e2) (3d/2e/2f/2 | g2 (ef)(ge) dG (A/2G/2) |"
+      "abc": "(e3 e2) (3d/2e/2f/2 | g2 (ef)(ge) dG (A/2G/2) | EDD D2 (G/2B/2) | ed (B/2G/2) AGG |"
     },
     {
       "label": "",
-      "abc": "EDD D2 (G/2B/2) | ed (B/2G/2) AGG | (G3 G2) | (B/2A/2) |"
+      "abc": "(G3 G2) (B/2A/2) | Bd(e/2f/2) gf(e/2d/2) | Bdd d2 (e/2f/2) | gf(e/2d/2) Bd (3fed |"
     },
     {
       "label": "",
-      "abc": "Bd(e/2f/2) gf(e/2d/2) | Bdd d2 (e/2f/2) | gf(e/2d/2) Bd (3fed | (e3 e2) (3d/2e/2f/2 |"
+      "abc": "(e3 e2) (3d/2e/2f/2 | g2 (ef)(ge) dG (A/2G/2) | EDD D2 (G/2B/2) | ed (B/2G/2) AGG |"
     },
     {
       "label": "",
-      "abc": "g2 (ef)(ge) dG (A/2G/2) | EDD D2 (G/2B/2) | ed (B/2G/2) AGG | (G3 G2) |"
+      "abc": "(G3 G2) (B/2A/2) |"
     }
   ]
 };

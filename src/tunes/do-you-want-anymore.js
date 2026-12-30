@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "FDDD2 | G | DFA A2B | cAd cAG |"
+      "abc": "FDDD2 G | DFA A2B | cAd cAG | Adc deg |"
     },
     {
       "label": "",
-      "abc": "Adc deg | fed cAG | FDF GAB | cAd cAG |"
+      "abc": "fed cAG | FDF GAB | cAd cAG | Adc AGE |"
     },
     {
       "label": "B",
-      "abc": "Adc AGE | FDDD2 | g | fdg fdc |"
+      "abc": "FDDD2 g | fdg fdc | Adc Ade | fdg fdc |"
     },
     {
       "label": "",
-      "abc": "Adc Ade | fdg fdc | ABc d2e | aba gag |"
+      "abc": "ABc d2e | aba gag | fgf edc | Adc AGE |"
     },
     {
       "label": "",
-      "abc": "fgf edc | Adc AGE | FDDD2 | g |"
+      "abc": "FDDD2 g | fdg fdc | Adc Ade | fdg fdc |"
     },
     {
       "label": "",
-      "abc": "fdg fdc | Adc Ade | fdg fdc | ABc d2e |"
+      "abc": "ABc d2e | aba gag | fgf edc | Adc AGE |"
     },
     {
       "label": "",
-      "abc": "aba gag | fgf edc | Adc AGE | FDDD2 |"
+      "abc": "FDDD2 g |"
     }
   ]
 };

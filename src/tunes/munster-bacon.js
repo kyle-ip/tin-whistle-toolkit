@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "f)dd d2 | G | ABA AFD | dfe (d2c) |"
+      "abc": "f)dd d2 G | ABA AFD | dfe (d2c) | BGB dA(F |"
     },
     {
       "label": "",
-      "abc": "BGB dA(F | G)EE E2G | AFA dc(d | B)GB (e/f/g)e |"
+      "abc": "G)EE E2G | AFA dc(d | B)GB (e/f/g)e | agf ed(e |"
     },
     {
       "label": "B",
-      "abc": "agf ed(e | f)dd d2 | f | afd dfa |"
+      "abc": "f)dd d2 f | afd dfa | bge efg | (fa)(f g)e(d |"
     },
     {
       "label": "",
-      "abc": "bge efg | (fa)(f g)e(d | e)cA A2G | Fdd cee |"
+      "abc": "e)cA A2G | Fdd cee | dff efg | (f/g/a)(f e)d(e |"
     },
     {
       "label": "",
-      "abc": "dff efg | (f/g/a)(f e)d(e | f)dd d2 | f |"
+      "abc": "f)dd d2 f | afd dfa | bge efg | (fa)(f g)e(d |"
     },
     {
       "label": "",
-      "abc": "afd dfa | bge efg | (fa)(f g)e(d | e)cA A2G |"
+      "abc": "e)cA A2G | Fdd cee | dff efg | (f/g/a)(f e)d(e |"
     },
     {
       "label": "",
-      "abc": "Fdd cee | dff efg | (f/g/a)(f e)d(e | f)dd d2 |"
+      "abc": "f)dd d2 f |"
     }
   ]
 };

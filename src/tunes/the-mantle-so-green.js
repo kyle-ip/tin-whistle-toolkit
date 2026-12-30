@@ -48,7 +48,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 |"
+      "abc": "G4 GA |"
     }
   ]
 };

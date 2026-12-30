@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "g3- g2 | D | G2 A B2 c | d2 =e f>ef |"
+      "abc": "g3- g2 D | G2 A B2 c | d2 =e f>ef | g2 G G2 B |"
     },
     {
       "label": "",
-      "abc": "g2 G G2 B | (A<c)A F2 D | G2 A B2 c | d2 =e fdc |"
+      "abc": "(A<c)A F2 D | G2 A B2 c | d2 =e fdc | d=e^f g2 a |"
     },
     {
       "label": "B",
-      "abc": "d=e^f g2 a | g3- g2 | (^f/g/) | a2 =f d2 =e |"
+      "abc": "g3- g2 (^f/g/) | a2 =f d2 =e | g2 f d2 e | f2 d c2 B |"
     },
     {
       "label": "",
-      "abc": "g2 f d2 e | f2 d c2 B | (A<c)A F2 D | G2 A B2 c |"
+      "abc": "(A<c)A F2 D | G2 A B2 c | d=e^f g2 A | B2 A G2 ^F |"
     },
     {
       "label": "",
-      "abc": "d=e^f g2 A | B2 A G2 ^F | G3- G2 | (^f/g/) |"
+      "abc": "G3- G2 (^f/g/) | a2 =f d2 =e | g2 f d2 e | f2 d c2 B |"
     },
     {
       "label": "",
-      "abc": "a2 =f d2 =e | g2 f d2 e | f2 d c2 B | (A<c)A F2 D |"
+      "abc": "(A<c)A F2 D | G2 A B2 c | d=e^f g2 A | B2 A G2 ^F |"
     },
     {
       "label": "",
-      "abc": "G2 A B2 c | d=e^f g2 A | B2 A G2 ^F | G3- G2 |"
+      "abc": "G3- G2 (^f/g/) |"
     }
   ]
 };

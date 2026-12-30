@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "((3efg) dB A2 | D2 | G2 (G>B) dBGB | dBeB dBAB |"
+      "abc": "((3efg) dB A2 D2 | G2 (G>B) dBGB | dBeB dBAB | G2 (GB)d2 (Bd) |"
     },
     {
       "label": "",
-      "abc": "G2 (GB)d2 (Bd) | ((3efg) (dB) AcBA | G2 (G>B) dBGB | dBeB dBAB |"
+      "abc": "((3efg) (dB) AcBA | G2 (G>B) dBGB | dBeB dBAB | G2 (GB) dBGB |"
     },
     {
       "label": "B",
-      "abc": "G2 (GB) dBGB | ((3efg) dB A2 | (ga) | b2 (gb) a2 (fa) |"
+      "abc": "((3efg) dB A2 (ga) | b2 (gb) a2 (fa) | g2 (eg) (fd) B2 | b2 gb a2 fa |"
     },
     {
       "label": "",
-      "abc": "g2 (eg) (fd) B2 | b2 gb a2 fa | gfef d2 (ga) | bagb agfa |"
+      "abc": "gfef d2 (ga) | bagb agfa | gfeg dega | bgaf gfed |"
     },
     {
       "label": "",
-      "abc": "gfeg dega | bgaf gfed | ((3efg) dB AcBA | (ga) |"
+      "abc": "((3efg) dB AcBA | (ga) | b2 (gb) a2 (fa) | g2 (eg) (fd) B2 |"
     },
     {
       "label": "",
-      "abc": "b2 (gb) a2 (fa) | g2 (eg) (fd) B2 | b2 gb a2 fa | gfef d2 (ga) |"
+      "abc": "b2 gb a2 fa | gfef d2 (ga) | bagb agfa | gfeg dega |"
     },
     {
       "label": "",
-      "abc": "bagb agfa | gfeg dega | bgaf gfed | ((3efg) dB AcBA |"
+      "abc": "bgaf gfed | ((3efg) dB AcBA |"
     }
   ]
 };

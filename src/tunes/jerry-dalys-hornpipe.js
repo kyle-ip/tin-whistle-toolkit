@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 AA A2 | (ed) | cABG A2 (BA) | GEDE G2 (cd) |"
+      "abc": "A2 AA A2 (ed) | cABG A2 (BA) | GEDE G2 (cd) | (3efg (fa) gedc |"
     },
     {
       "label": "",
-      "abc": "(3efg (fa) gedc | B2 GG G2 (ed) | cABG A2 (BA) | GEDE G2 (cd) |"
+      "abc": "B2 GG G2 (ed) | cABG A2 (BA) | GEDE G2 (cd) | (3efg (fa) gedB |"
     },
     {
       "label": "B",
-      "abc": "(3efg (fa) gedB | A2 AA A2 | (3efg | a^gab a=gef |"
+      "abc": "A2 AA A2 (3efg | a^gab a=gef | gedB G2 (ef) | gfga gfef |"
     },
     {
       "label": "",
-      "abc": "gedB G2 (ef) | gfga gfef | gedB GABG | EAAG AcBA |"
+      "abc": "gedB GABG | EAAG AcBA | GFEF GABd | (3efg (fa) gedB |"
     },
     {
       "label": "",
-      "abc": "GFEF GABd | (3efg (fa) gedB | A2 AA A2 | (3efg |"
+      "abc": "A2 AA A2 (3efg | a^gab a=gef | gedB G2 (ef) | gfga gfef |"
     },
     {
       "label": "",
-      "abc": "a^gab a=gef | gedB G2 (ef) | gfga gfef | gedB GABG |"
+      "abc": "gedB GABG | EAAG AcBA | GFEF GABd | (3efg (fa) gedB |"
     },
     {
       "label": "",
-      "abc": "EAAG AcBA | GFEF GABd | (3efg (fa) gedB | A2 AA A2 |"
+      "abc": "A2 AA A2 (3efg |"
     }
   ]
 };

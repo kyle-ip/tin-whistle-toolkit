@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "DGBG A2 z | e | dBBA GEEG | DB,DE D3 e |"
+      "abc": "DGBG A2 z e | dBBA GEEG | DB,DE D3 e | dBBA GEEG |"
     },
     {
       "label": "",
-      "abc": "dBBA GEEG | DGBG A3 e | dBBA GEEG | DB,DE D3 e |"
+      "abc": "DGBG A3 e | dBBA GEEG | DB,DE D3 e | dBBA GEEG |"
     },
     {
       "label": "B",
-      "abc": "dBBA GEEG | DGBG A2 z | e | dBBe dBBe |"
+      "abc": "DGBG A2 z e | dBBe dBBe | dBBd e2 eg | dBBd efed |"
     },
     {
       "label": "",
-      "abc": "dBBd e2 eg | dBBd efed | BAGB A2 AB | deBe deBe |"
+      "abc": "BAGB A2 AB | deBe deBe | deBc d2 ef | gefd ecdB |"
     },
     {
       "label": "",
-      "abc": "deBc d2 ef | gefd ecdB | AGED G3 | e |"
+      "abc": "AGED G3 e | dBBe dBBe | dBBd e2 eg | dBBd efed |"
     },
     {
       "label": "",
-      "abc": "dBBe dBBe | dBBd e2 eg | dBBd efed | BAGB A2 AB |"
+      "abc": "BAGB A2 AB | deBe deBe | deBc d2 ef | gefd ecdB |"
     },
     {
       "label": "",
-      "abc": "deBe deBe | deBc d2 ef | gefd ecdB | AGED G3 |"
+      "abc": "AGED G3 |"
     }
   ]
 };

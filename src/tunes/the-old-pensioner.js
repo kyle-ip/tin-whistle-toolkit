@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "Bgecd2H | (3(ABc) | d2(fd) adfd | ddfd cdec |"
+      "abc": "Bgecd2H (3(ABc) | d2(fd) adfd | ddfd cdec | d2(fd) adfd |"
     },
     {
       "label": "",
-      "abc": "d2(fd) adfd | dBAF EFAc | d2(fd) adfd | (3ddd (fd) cdec |"
+      "abc": "dBAF EFAc | d2(fd) adfd | (3ddd (fd) cdec | defd cdec |"
     },
     {
       "label": "",
-      "abc": "defd cdec | dBAF EF (3(ABc) |"
+      "abc": "dBAF EF (3(ABc) |"
     }
   ]
 };

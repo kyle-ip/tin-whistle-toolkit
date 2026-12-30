@@ -40,7 +40,7 @@ export default {
     },
     {
       "label": "",
-      "abc": "d2 f2 d2 | ((3fe) | (df)(Ad) f2 ((3fe) | d2 (ba) ^gaed |"
+      "abc": "d2 f2 d2 A2 | ((3fe) | (df)(Ad) f2 ((3fe) | d2 (ba) ^gaed |"
     },
     {
       "label": "",
@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "ceAc eAce | d2 f2 d2 | A2 | B2 c2 (3d2 (cB) |"
+      "abc": "ceAc eAce | d2 f2 d2 A2 | B2 c2 (3d2 (cB) | BA^GA F2 (ed) |"
     },
     {
       "label": "",
-      "abc": "BA^GA F2 (ed) | ceAc eAce | dfba ^gafd | B2 c2 (3d2 (cB) |"
+      "abc": "ceAc eAce | dfba ^gafd | B2 c2 (3d2 (cB) | BA^GA F2 (ed) |"
     },
     {
       "label": "",
-      "abc": "BA^GA F2 (ed) | ceAc eAce | d2 f2 d2 | A2 |"
+      "abc": "ceAc eAce | d2 f2 d2 A2 | B2 c2 (3d2 (cB) | BA^GA F2 (ed) |"
     },
     {
       "label": "",
-      "abc": "B2 c2 (3d2 (cB) | BA^GA F2 (ed) | ceAc eAce | dfba ^gafd |"
+      "abc": "ceAc eAce | dfba ^gafd | B2 c2 (3d2 (cB) | BA^GA F2 (ed) |"
     },
     {
       "label": "",
-      "abc": "B2 c2 (3d2 (cB) | BA^GA F2 (ed) | ceAc eAce | d2 f2 d2 |"
+      "abc": "ceAc eAce | d2 f2 d2 A2 |"
     }
   ]
 };

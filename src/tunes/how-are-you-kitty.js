@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (A/F/) | EAA cAA | eAA cAA |"
+      "abc": "cAA A2 (A/F/) | EAA cAA | eAA cAA | EAA cBA |"
     },
     {
       "label": "",
-      "abc": "EAA cBA | dBB B2c | A3 cAA | eAA cBA |"
+      "abc": "dBB B2c | A3 cAA | eAA cBA | EFA Bcd |"
     },
     {
       "label": "",
-      "abc": "EFA Bcd | cAA A2 | (c/e/) | a3 gfe |"
+      "abc": "cAA A2 (c/e/) | a3 gfe | cef ecA | EAA cBA |"
     },
     {
       "label": "",
-      "abc": "cef ecA | EAA cBA | dBB Bce | a3 gfe |"
-    },
-    {
-      "label": "",
-      "abc": "c2f ecA | EFA Bcd | cAA A2 | (c/e/) |"
+      "abc": "dBB Bce | a3 gfe | c2f ecA | EFA Bcd |"
     },
     {
       "label": "B",
-      "abc": "a3 gfe | cef ecA | EAA cBA | dBB Bce |"
+      "abc": "cAA A2 (c/e/) | a3 gfe | cef ecA | EAA cBA |"
     },
     {
       "label": "",
-      "abc": "a3 gfe | c2f ecA | EFA Bcd | cAA A2 |"
+      "abc": "dBB Bce | a3 gfe | c2f ecA | EFA Bcd |"
     },
     {
       "label": "",
-      "abc": "(c/d/ | e2)(a/e/ c2)(e/c/ | A2)(c/A/ E2) z | A3 cBA |"
+      "abc": "cAA A2 (c/d/ | e2)(a/e/ c2)(e/c/ | A2)(c/A/ E2) z | A3 cBA |"
     },
     {
       "label": "",
@@ -76,15 +72,15 @@ export default {
     },
     {
       "label": "",
-      "abc": "cAA A2 | (c/d/ | e2)(a/e/ c2)(e/c/ | A2)(c/A/ E2) z |"
+      "abc": "cAA A2 (c/d/ | e2)(a/e/ c2)(e/c/ | A2)(c/A/ E2) z | A3 cBA |"
     },
     {
       "label": "",
-      "abc": "A3 cBA | cBB B2(c/d/ | e2)(a/e/ c2)(e/c/ | A2)(c/A/ E2) z |"
+      "abc": "cBB B2(c/d/ | e2)(a/e/ c2)(e/c/ | A2)(c/A/ E2) z | A3 Bcd |"
     },
     {
       "label": "",
-      "abc": "A3 Bcd | cAA A2 |"
+      "abc": "cAA A2 (c/d/ |"
     }
   ]
 };

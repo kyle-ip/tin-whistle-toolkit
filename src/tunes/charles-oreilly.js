@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "(.G.G G2) | uBvG | (.E.E .E2) (BG) | (.D.D .D2) (Bc) |"
+      "abc": "(.G.G G2) uBvG | (.E.E .E2) (BG) | (.D.D .D2) (Bc) | (.d.d .d2) (gB) |"
     },
     {
       "label": "",
-      "abc": "(.d.d .d2) (gB) | (cB) A2 (BG) | (.E.E .E2) (BG) | (.D.D .D2) (Bc) |"
+      "abc": "(cB) A2 (BG) | (.E.E .E2) (BG) | (.D.D .D2) (Bc) | ( .d.d) c2 (AF) |"
     },
     {
       "label": "",
-      "abc": "( .d.d) c2 (AF) | (.G.G G2) |"
+      "abc": "(.G.G G2) uBvG |"
     }
   ]
 };

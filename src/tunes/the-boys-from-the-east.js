@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2A2A2 | (3EFG | AGAE CEAc | e^dec Acea |"
+      "abc": "A2A2A2 (3EFG | AGAE CEAc | e^dec Acea | faeadaca |"
     },
     {
       "label": "",
-      "abc": "faeadaca | BABc dBGE | AGAE CEAc | e^dec Acea |"
+      "abc": "BABc dBGE | AGAE CEAc | e^dec Acea | (3fga ed cBAG |"
     },
     {
       "label": "B",
-      "abc": "(3fga ed cBAG | A2A2A2 | E-G | BABG EGBc |"
+      "abc": "A2A2A2 E-G | BABG EGBc | dcdB GBed | cBcA EAcd |"
     },
     {
       "label": "",
-      "abc": "dcdB GBed | cBcA EAcd | e^cef e2f-g | agae fdBG |"
+      "abc": "e^cef e2f-g | agae fdBG | ABcd eaec | dfed cBAG |"
     },
     {
       "label": "",
-      "abc": "ABcd eaec | dfed cBAG | A2A2A2 | E-G |"
+      "abc": "A2A2A2 E-G | BABG EGBc | dcdB GBed | cBcA EAcd |"
     },
     {
       "label": "",
-      "abc": "BABG EGBc | dcdB GBed | cBcA EAcd | e^cef e2f-g |"
+      "abc": "e^cef e2f-g | agae fdBG | ABcd eaec | dfed cBAG |"
     },
     {
       "label": "",
-      "abc": "agae fdBG | ABcd eaec | dfed cBAG | A2A2A2 |"
+      "abc": "A2A2A2 E-G |"
     }
   ]
 };

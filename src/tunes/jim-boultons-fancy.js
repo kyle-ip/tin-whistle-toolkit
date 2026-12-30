@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2A2A2 | E2 | ABcA BcdB | cdec A2(Bc) |"
+      "abc": "A2A2A2 E2 | ABcA BcdB | cdec A2(Bc) | defe dcBA |"
     },
     {
       "label": "",
-      "abc": "defe dcBA | GABG EFGE | ABcA BcdB | cdec defg |"
+      "abc": "GABG EFGE | ABcA BcdB | cdec defg | agae fdBG |"
     },
     {
       "label": "B",
-      "abc": "agae fdBG | A2A2A2 | (cd) | ecec a2(cd) |"
+      "abc": "A2A2A2 (cd) | ecec a2(cd) | ecec A2(Bc) | defe dcBA |"
     },
     {
       "label": "",
-      "abc": "ecec A2(Bc) | defe dcBA | GABG EFGE | ABcA BcdB |"
+      "abc": "GABG EFGE | ABcA BcdB | cdec defg | agae fdBG |"
     },
     {
       "label": "",
-      "abc": "cdec defg | agae fdBG | A2A2A2 | (cd) |"
+      "abc": "A2A2A2 (cd) | ecec a2(cd) | ecec A2(Bc) | defe dcBA |"
     },
     {
       "label": "",
-      "abc": "ecec a2(cd) | ecec A2(Bc) | defe dcBA | GABG EFGE |"
+      "abc": "GABG EFGE | ABcA BcdB | cdec defg | agae fdBG |"
     },
     {
       "label": "",
-      "abc": "ABcA BcdB | cdec defg | agae fdBG | A2A2A2 |"
+      "abc": "A2A2A2 (cd) |"
     }
   ]
 };

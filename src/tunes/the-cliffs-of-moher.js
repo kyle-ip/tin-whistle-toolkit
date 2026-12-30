@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "D G G G2 | d | g f g a g f | d g g f d c |"
-    },
-    {
-      "label": "",
-      "abc": "A G G A/ G/ F E | D G G A G G | g f g a g f | d g g f d c |"
+      "abc": "D G G G2 d | g f g a g f | d g g f d c | A G G A/ G/ F E |"
     },
     {
       "label": "B",
-      "abc": "A G G A/ G/ F E | D G G G2 | A | d e d c A A |"
+      "abc": "D G G A G G | g f g a g f | d g g f d c | A G G A/ G/ F E |"
     },
     {
       "label": "",
-      "abc": "d e d c A G | F/ G/ A B c A G | F/ G/ A B c2 A | d e d c A A |"
-    },
-    {
-      "label": "",
-      "abc": "d e d c A G | F/ G/ A B c A F | A G G G2 | A |"
-    },
-    {
-      "label": "",
-      "abc": "d e d c A A | d e d c A G | F/ G/ A B c A G | F/ G/ A B c2 A |"
+      "abc": "D G G G2 A | d e d c A A | d e d c A G | F/ G/ A B c A G |"
     },
     {
       "label": "C",
-      "abc": "d e d c A A | d e d c A G | F/ G/ A B c A F | A G G G2 |"
+      "abc": "F/ G/ A B c2 A | d e d c A A | d e d c A G | F/ G/ A B c A F |"
+    },
+    {
+      "label": "",
+      "abc": "A G G G2 A | d e d c A A | d e d c A G | F/ G/ A B c A G |"
+    },
+    {
+      "label": "",
+      "abc": "F/ G/ A B c2 A | d e d c A A | d e d c A G | F/ G/ A B c A F |"
+    },
+    {
+      "label": "",
+      "abc": "A G G G2 A |"
     }
   ]
 };

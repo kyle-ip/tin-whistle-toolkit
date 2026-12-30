@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "BGG G2 | B/2c/2 | ded dBd | dge dBG |"
+      "abc": "BGG G2 B/2c/2 | ded dBd | dge dBG | cee dBG |"
     },
     {
       "label": "",
-      "abc": "cee dBG | FAA A2 B/2c/2 | ded dBd | dge dBG |"
+      "abc": "FAA A2 B/2c/2 | ded dBd | dge dBG | cee dBA |"
     },
     {
       "label": "B",
-      "abc": "cee dBA | BGG G2 | d | gag gfg |"
+      "abc": "BGG G2 d | gag gfg | afd def | gag gfg |"
     },
     {
       "label": "",
-      "abc": "afd def | gag gfg | afd d2 e/2f/2 | gbg faf |"
+      "abc": "afd d2 e/2f/2 | gbg faf | ege def | gdB AGA |"
     },
     {
       "label": "",
-      "abc": "ege def | gdB AGA | BGG G2 | d |"
+      "abc": "BGG G2 d | gag gfg | afd def | gag gfg |"
     },
     {
       "label": "",
-      "abc": "gag gfg | afd def | gag gfg | afd d2 e/2f/2 |"
+      "abc": "afd d2 e/2f/2 | gbg faf | ege def | gdB AGA |"
     },
     {
       "label": "",
-      "abc": "gbg faf | ege def | gdB AGA | BGG G2 |"
+      "abc": "BGG G2 d |"
     }
   ]
 };

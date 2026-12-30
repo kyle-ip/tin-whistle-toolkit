@@ -48,23 +48,23 @@ export default {
     },
     {
       "label": "B",
-      "abc": "D2 | (A/G/) | (FGA) | (ABc) |"
+      "abc": "D2 (A/G/) | (FGA) | (ABc) | d2e |"
     },
     {
       "label": "",
-      "abc": "d2e | fed | cBA | ABc |"
+      "abc": "fed | cBA | ABc | d3- |"
     },
     {
       "label": "",
-      "abc": "d3- | d2(d/e/) | .f.e.d | .c.A.G |"
+      "abc": "d2(d/e/) | .f.e.d | .c.A.G | FDE |"
     },
     {
       "label": "",
-      "abc": "FDE | FGA | Add | cAG |"
+      "abc": "FGA | Add | cAG | FDD |"
     },
     {
       "label": "",
-      "abc": "FDD | D2 |"
+      "abc": "D2 |"
     }
   ]
 };

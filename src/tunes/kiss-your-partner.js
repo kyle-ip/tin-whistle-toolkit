@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "afdf g2 | (3(gfe) | d2Bd efge | dBGB AGEG |"
+      "abc": "afdf g2 (3(gfe) | d2Bd efge | dBGB AGEG | d2Bd efgb |"
     },
     {
       "label": "",
-      "abc": "d2Bd efgb | afdf g2(3(gfe) | d2Bd efge | dBGB AGEG |"
+      "abc": "afdf g2(3(gfe) | d2Bd efge | dBGB AGEG | d2Bd efgb |"
     },
     {
       "label": "B",
-      "abc": "d2Bd efgb | afdf g2 | d2 | g2({a}g)f gbag |"
+      "abc": "afdf g2 d2 | g2({a}g)f gbag | fdad bdad | g2({a}g)f gbag |"
     },
     {
       "label": "",
-      "abc": "fdad bdad | g2({a}g)f gbag | fdef g2d2 | g2({a}g)f gbag |"
+      "abc": "fdef g2d2 | g2({a}g)f gbag | fdad bdad | edeg fdfb |"
     },
     {
       "label": "",
-      "abc": "fdad bdad | edeg fdfb | afdf g2 | d2 |"
+      "abc": "afdf g2 d2 | g2({a}g)f gbag | fdad bdad | g2({a}g)f gbag |"
     },
     {
       "label": "",
-      "abc": "g2({a}g)f gbag | fdad bdad | g2({a}g)f gbag | fdef g2d2 |"
+      "abc": "fdef g2d2 | g2({a}g)f gbag | fdad bdad | edeg fdfb |"
     },
     {
       "label": "",
-      "abc": "g2({a}g)f gbag | fdad bdad | edeg fdfb | afdf g2 |"
+      "abc": "afdf g2 d2 |"
     }
   ]
 };

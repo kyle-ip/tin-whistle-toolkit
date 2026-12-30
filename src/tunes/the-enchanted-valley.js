@@ -40,23 +40,19 @@ export default {
     },
     {
       "label": "",
-      "abc": "(d2{ed}c2) B2B2 | (A2G2 {AG}F2).D2 | (GABc) (d2{ed}c>A) | G2G2 G2z |"
+      "abc": "(d2{ed}c2) B2B2 | (A2G2 {AG}F2).D2 | (GABc) (d2{ed}c>A) | G2G2 G2z G |"
     },
     {
       "label": "B",
-      "abc": "G | B2c2 (dcAB) | G2G2 G3G | B2d2 (gfdc) |"
+      "abc": "B2c2 (dcAB) | G2G2 G3G | B2d2 (gfdc) | d2g2 (g3ga) |"
     },
     {
       "label": "",
-      "abc": "d2g2 (g3ga) | (bagf) (gd)d>c | (B2AG) F-D.D2 | (GABc) d2d2 |"
+      "abc": "(bagf) (gd)d>c | (B2AG) F-D.D2 | (GABc) d2d2 | (bgfd) cA.F2 |"
     },
     {
       "label": "",
-      "abc": "(bgfd) cA.F2 | G2A2 (B2{cB}AG) | A3-G F2-D2 | (GABc) (d2{ed}c>A) |"
-    },
-    {
-      "label": "",
-      "abc": "G2G2 G2z2 |"
+      "abc": "G2A2 (B2{cB}AG) | A3-G F2-D2 | (GABc) (d2{ed}c>A) | G2G2 G2z2 |"
     }
   ]
 };

@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "EGFE D2 | A,2 | D2DG (FE)DF | (AB)AF Acdc |"
+      "abc": "EGFE D2 A,2 | D2DG (FE)DF | (AB)AF Acdc | ((3B/c/B/A)Bc dBAF |"
     },
     {
       "label": "",
-      "abc": "((3B/c/B/A)Bc dBAF | (EG)FD ((3E/F/E/D)B,E | D2DG (FE)DF | (AB)AF Acdc |"
+      "abc": "(EG)FD ((3E/F/E/D)B,E | D2DG (FE)DF | (AB)AF Acdc | (Bd)ce (dB)AF |"
     },
     {
       "label": "B",
-      "abc": "(Bd)ce (dB)AF | EGFE D2 | (eg) | fddf afdf |"
+      "abc": "EGFE D2 (eg) | fddf afdf | edcd efge | fddf afdf |"
     },
     {
       "label": "",
-      "abc": "edcd efge | fddf afdf | edef d2(3(ABc) | defg afdf |"
+      "abc": "edef d2(3(ABc) | defg afdf | edcd efge | (3(fga) (ec) dBAF |"
     },
     {
       "label": "",
-      "abc": "edcd efge | (3(fga) (ec) dBAF | G2(FD) EDB,E | (eg) |"
+      "abc": "G2(FD) EDB,E | (eg) | fddf afdf | edcd efge |"
     },
     {
       "label": "",
-      "abc": "fddf afdf | edcd efge | fddf afdf | edef d2(3(ABc) |"
+      "abc": "fddf afdf | edef d2(3(ABc) | defg afdf | edcd efge |"
     },
     {
       "label": "",
-      "abc": "defg afdf | edcd efge | (3(fga) (ec) dBAF | G2(FD) EDB,E |"
+      "abc": "(3(fga) (ec) dBAF | G2(FD) EDB,E |"
     }
   ]
 };

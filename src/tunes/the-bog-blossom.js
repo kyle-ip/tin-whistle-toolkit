@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "BGAF G3 | G | GBAG FDDE | FGAB c2AF |"
+      "abc": "BGAF G3 G | GBAG FDDE | FGAB c2AF | GBAG FEFG |"
     },
     {
       "label": "",
-      "abc": "GBAG FEFG | ABcA d3(c/A/) | GBAG FDDE | FGAB c3(B/c/) |"
+      "abc": "ABcA d3(c/A/) | GBAG FDDE | FGAB c3(B/c/) | dBcA BGHc>c |"
     },
     {
       "label": "",
-      "abc": "dBcA BGHc>c | BGAF G3 |"
+      "abc": "BGAF G3 G |"
     }
   ]
 };

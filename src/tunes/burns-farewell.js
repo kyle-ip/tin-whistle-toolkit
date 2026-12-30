@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "c2A2 A2 | ed | c2A2 A2GE | c2e2 d2^cd |"
+      "abc": "c2A2 A2 ed | c2A2 A2GE | c2e2 d2^cd | e2e2 d2^cd |"
     },
     {
       "label": "",
-      "abc": "e2e2 d2^cd | e2G2 G2ed | c2A2 A2GE | c2e2 d2^cd |"
+      "abc": "e2G2 G2ed | c2A2 A2GE | c2e2 d2^cd | e2a2 gede |"
     },
     {
       "label": "B",
-      "abc": "e2a2 gede | c2A2 A2 | e^f | g2a2 g2^fg |"
+      "abc": "c2A2 A2 e^f | g2a2 g2^fg | a2g2 g2ag | =f2e2 d2^cd |"
     },
     {
       "label": "",
-      "abc": "a2g2 g2ag | =f2e2 d2^cd | e2G2 G2ed | c2A2 A2GE |"
+      "abc": "e2G2 G2ed | c2A2 A2GE | c2e2 d2^cd | e2a2 gede |"
     },
     {
       "label": "",
-      "abc": "c2e2 d2^cd | e2a2 gede | c2A2 A2 | e^f |"
+      "abc": "c2A2 A2 e^f | g2a2 g2^fg | a2g2 g2ag | =f2e2 d2^cd |"
     },
     {
       "label": "",
-      "abc": "g2a2 g2^fg | a2g2 g2ag | =f2e2 d2^cd | e2G2 G2ed |"
+      "abc": "e2G2 G2ed | c2A2 A2GE | c2e2 d2^cd | e2a2 gede |"
     },
     {
       "label": "",
-      "abc": "c2A2 A2GE | c2e2 d2^cd | e2a2 gede | c2A2 A2 |"
+      "abc": "c2A2 A2GE |"
     }
   ]
 };

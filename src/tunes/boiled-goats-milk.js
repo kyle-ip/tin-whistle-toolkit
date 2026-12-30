@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "AGG G2 | d/c/ | BGA B2d | cAG A2B |"
+      "abc": "AGG G2 d/c/ | BGA B2d | cAG A2B | cAF G2B |"
     },
     {
       "label": "",
-      "abc": "cAF G2B | def gdc | BGA B2d | cAG A2c |"
+      "abc": "def gdc | BGA B2d | cAG A2c | (B/c/d)B cAF |"
     },
     {
       "label": "B",
-      "abc": "(B/c/d)B cAF | AGG G2 | d | (g/f/e)g fdc |"
+      "abc": "AGG G2 d | (g/f/e)g fdc | BAB dBG | gag fdc |"
     },
     {
       "label": "",
-      "abc": "BAB dBG | gag fdc | BAB def | (g/f/e)g fdc |"
+      "abc": "BAB def | (g/f/e)g fdc | BAB dBG | (B/c/d)B cAF |"
     },
     {
       "label": "",
-      "abc": "BAB dBG | (B/c/d)B cAF | AGG G2 | d |"
+      "abc": "AGG G2 d | (g/f/e)g fdc | BAB dBG | gag fdc |"
     },
     {
       "label": "",
-      "abc": "(g/f/e)g fdc | BAB dBG | gag fdc | BAB def |"
+      "abc": "BAB def | (g/f/e)g fdc | BAB dBG | (B/c/d)B cAF |"
     },
     {
       "label": "",
-      "abc": "(g/f/e)g fdc | BAB dBG | (B/c/d)B cAF | AGG G2 |"
+      "abc": "AGG G2 d |"
     }
   ]
 };

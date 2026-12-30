@@ -40,35 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | (3A/B/c/ | dAF FAF | FAF F2d |"
+      "abc": "A3 A2 (3A/B/c/ | dAF FAF | FAF F2d | AFE EFE |"
     },
     {
       "label": "",
-      "abc": "AFE EFE | EFE EFA | dAF FEF | DFA d2e |"
+      "abc": "EFE EFA | dAF FEF | DFA d2e | fed cdB |"
     },
     {
       "label": "",
-      "abc": "fed cdB | A3 A2 | d | cAe cAe |"
+      "abc": "A3 A2 d | cAe cAe | cAe edc | dBf dBf |"
     },
     {
       "label": "",
-      "abc": "cAe edc | dBf dBf | dBf fed | cAe cAe |"
+      "abc": "dBf fed | cAe cAe | cAe e2a | fed cdB |"
     },
     {
       "label": "",
-      "abc": "cAe e2a | fed cdB | A3 A2 | d |"
+      "abc": "A3 A2 d | cAe cAe | cAe edc | dBf dBf |"
     },
     {
       "label": "",
-      "abc": "cAe cAe | cAe edc | dBf dBf | dBf fed |"
-    },
-    {
-      "label": "",
-      "abc": "cAe cAe | cAe e2a | fed cdB | A3 A2 |"
+      "abc": "dBf fed | cAe cAe | cAe e2a | fed cdB |"
     },
     {
       "label": "B",
-      "abc": "d | cBA BAF | dAF D2d | cBA BAF |"
+      "abc": "A3 A2 d | cBA BAF | dAF D2d | cBA BAF |"
     },
     {
       "label": "",
@@ -76,31 +72,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "A3 A2 | d | cBA BAF | dAF D2d |"
+      "abc": "A3 A2 d | cBA BAF | dAF D2d | cBA BAF |"
     },
     {
       "label": "",
-      "abc": "cBA BAF | AFE E2d | cBA BAF | DFA d2e |"
+      "abc": "AFE E2d | cBA BAF | DFA d2e | fed cdB |"
     },
     {
       "label": "",
-      "abc": "fed cdB | A3 A2 | d | cAA eAA |"
+      "abc": "A3 A2 d | cAA eAA | (f/g/a)f edc | dBB fBB |"
     },
     {
       "label": "",
-      "abc": "(f/g/a)f edc | dBB fBB | (f/g/a)f fed | cAA eAA |"
+      "abc": "(f/g/a)f fed | cAA eAA | fAA cea | fed cdB |"
     },
     {
       "label": "",
-      "abc": "fAA cea | fed cdB | A3 A2 | d |"
+      "abc": "A3 A2 d | cAA eAA | (f/g/a)f edc | dBB fBB |"
     },
     {
       "label": "",
-      "abc": "cAA eAA | (f/g/a)f edc | dBB fBB | (f/g/a)f fed |"
+      "abc": "(f/g/a)f fed | cAA eAA | fAA cea | fed cdB |"
     },
     {
       "label": "",
-      "abc": "cAA eAA | fAA cea | fed cdB | A3 A2 |"
+      "abc": "A3 A2 d |"
     }
   ]
 };

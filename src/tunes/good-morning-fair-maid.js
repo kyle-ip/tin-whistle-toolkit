@@ -52,27 +52,27 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G2 | G/2A/2 | B A G | E G E |"
+      "abc": "G2 G/2A/2 | B A G | E G E | D B, D |"
     },
     {
       "label": "",
-      "abc": "D B, D | E G G | G2 D | G A B |"
+      "abc": "E G G | G2 D | G A B | c2 d/2c/2 |"
     },
     {
       "label": "",
-      "abc": "c2 d/2c/2 | B A G | B d B | A2 D |"
+      "abc": "B A G | B d B | A2 D | G A B |"
     },
     {
       "label": "",
-      "abc": "G A B | c2 d/2c/2 | B A G | B d B |"
+      "abc": "c2 d/2c/2 | B A G | B d B | A2 G/2A/2 |"
     },
     {
       "label": "",
-      "abc": "A2 G/2A/2 | B A G | E G E | D B, D |"
+      "abc": "B A G | E G E | D B, D | E G G |"
     },
     {
       "label": "",
-      "abc": "E G G | G2 |"
+      "abc": "G2 D |"
     }
   ]
 };

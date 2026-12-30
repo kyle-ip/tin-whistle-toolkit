@@ -40,31 +40,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "((3B/c/B/A)A A2 | E | EAA ABc | BAG c2A |"
+      "abc": "((3B/c/B/A)A A2 E | EAA ABc | BAG c2A | BGE EFE |"
     },
     {
       "label": "",
-      "abc": "BGE EFE | GED DED | EAA ABc | BAB GBd |"
+      "abc": "GED DED | EAA ABc | BAB GBd | ede gdB |"
     },
     {
       "label": "B",
-      "abc": "ede gdB | ((3B/c/B/A)A A2 | d | e^fg abc' |"
+      "abc": "((3B/c/B/A)A A2 d | e^fg abc' | bag a2g | ede g2a |"
     },
     {
       "label": "",
-      "abc": "bag a2g | ede g2a | (g<b)a ged | e^fg abc' |"
+      "abc": "(g<b)a ged | e^fg abc' | bag a2g | ede gdB |"
     },
     {
       "label": "",
-      "abc": "bag a2g | ede gdB | ((3B/c/B/A)A A2 | d |"
+      "abc": "((3B/c/B/A)A A2 d | e^fg abc' | bag a2g | ede g2a |"
     },
     {
       "label": "",
-      "abc": "e^fg abc' | bag a2g | ede g2a | (g<b)a ged |"
+      "abc": "(g<b)a ged | e^fg abc' | bag a2g | ede gdB |"
     },
     {
       "label": "",
-      "abc": "e^fg abc' | bag a2g | ede gdB | ((3B/c/B/A)A A2 |"
+      "abc": "((3B/c/B/A)A A2 d |"
     }
   ]
 };

@@ -40,15 +40,15 @@ export default {
     },
     {
       "label": "B",
-      "abc": "d4 | (d>e) | f2 (e>d ^ce) | d=c A2 (d>e) |"
+      "abc": "d4 (d>e) | f2 (e>d ^ce) | d=c A2 (d>e) | f2 (e>d ^ce) |"
     },
     {
       "label": "",
-      "abc": "f2 (e>d ^ce) | d4 (d>e) | f2 (e>d ^ce) | d=c A2 ^FG |"
+      "abc": "d4 (d>e) | f2 (e>d ^ce) | d=c A2 ^FG | A2 G=F (E>F) |"
     },
     {
       "label": "",
-      "abc": "A2 G=F (E>F) | D4 |"
+      "abc": "D4 |"
     }
   ]
 };

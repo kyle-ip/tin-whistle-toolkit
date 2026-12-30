@@ -40,23 +40,23 @@ export default {
     },
     {
       "label": "",
-      "abc": "A2 G z | (D>E) | =F2 (F>A) (G>^F) | E2 E2 (D>E) |"
+      "abc": "A2 G z (D>E) | =F2 (F>A) (G>^F) | E2 E2 (D>E) | G2 (G>AB>G) |"
     },
     {
       "label": "B",
-      "abc": "G2 (G>AB>G) | (E2 D) z (~B>c) | d z d2 e>d | c z c2 (d>c) |"
+      "abc": "(E2 D) z (~B>c) | d z d2 e>d | c z c2 (d>c) | B2 G>A B>G |"
     },
     {
       "label": "",
-      "abc": "B2 G>A B>G | A2 G z | (D>E) | =F2 (F>A) (G>^F) |"
+      "abc": "A2 G z (D>E) | =F2 (F>A) (G>^F) | E2 E2 (D>E) | G2 (G>AB>G) |"
     },
     {
       "label": "",
-      "abc": "E2 E2 (D>E) | G2 (G>AB>G) | (E2 D) z (~B>c) | d z d2 (e>d) |"
+      "abc": "(E2 D) z (~B>c) | d z d2 (e>d) | c z {DFA}c2 d>c | B2 (G>A) (B>G) |"
     },
     {
       "label": "",
-      "abc": "c z {DFA}c2 d>c | B2 (G>A) (B>G) | (A2 G) z |"
+      "abc": "(A2 G) z |"
     }
   ]
 };

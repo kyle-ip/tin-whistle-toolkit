@@ -40,31 +40,27 @@ export default {
     },
     {
       "label": "",
-      "abc": "E2F G2 | D | GAG GBd | gfe dBG |"
-    },
-    {
-      "label": "",
-      "abc": "AGA BGD | EFE E2D | GAG GBd | gfe dBG |"
-    },
-    {
-      "label": "B",
-      "abc": "AGA BGD | E2F G2 | B | def gag |"
-    },
-    {
-      "label": "",
-      "abc": "fed edB | def gag | fed e2B | def gag |"
-    },
-    {
-      "label": "",
-      "abc": "fed gfe | dBG GBd | gfe dBG | AGA BGD |"
+      "abc": "E2F G2 D | GAG GBd | gfe dBG | AGA BGD |"
     },
     {
       "label": "",
       "abc": "EFE E2D | GAG GBd | gfe dBG | AGA BGD |"
     },
     {
+      "label": "B",
+      "abc": "E2F G2 B | def gag | fed edB | def gag |"
+    },
+    {
       "label": "",
-      "abc": "E2F G2 |"
+      "abc": "fed e2B | def gag | fed gfe | dBG GBd |"
+    },
+    {
+      "label": "",
+      "abc": "gfe dBG | AGA BGD | EFE E2D | GAG GBd |"
+    },
+    {
+      "label": "",
+      "abc": "gfe dBG | AGA BGD | E2F G2 B |"
     }
   ]
 };

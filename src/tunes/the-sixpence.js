@@ -36,7 +36,7 @@ export default {
     },
     {
       "label": "B",
-      "abc": "G4-G2Hx | (GA) | B3d g2(fg) | (ag)fg e2dc |"
+      "abc": "G4-G2 z2 | (GA) | B3d g2(fg) | (ag)fg e2dc |"
     },
     {
       "label": "",

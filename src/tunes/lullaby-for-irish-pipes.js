@@ -48,31 +48,31 @@ export default {
     },
     {
       "label": "",
-      "abc": "G4 | G/2F/2G/2A/2 | B4 AG | A3 G A2 |"
+      "abc": "G4 G/2F/2G/2A/2 | B4 AG | A3 G A2 | D4 E2 |"
     },
     {
       "label": "B",
-      "abc": "D4 E2 | F4 GA | B4 AG | A4 (3dcA |"
+      "abc": "F4 GA | B4 AG | A4 (3dcA | G2 G2 (3AGF |"
     },
     {
       "label": "",
-      "abc": "G2 G2 (3AGF | G4 G/2F/2G/2A/2 | B4 AG | A4 (3dcA |"
+      "abc": "G4 G/2F/2G/2A/2 | B4 AG | A4 (3dcA | G2 G2 (3AGF |"
     },
     {
       "label": "",
-      "abc": "G2 G2 (3AGF | G4 fg | a3 g fa | g3 f de |"
+      "abc": "G4 fg | a3 g fa | g3 f de | f3 d (3dcA |"
     },
     {
       "label": "",
-      "abc": "f3 d (3dcA | c4 fg | a3 g fa | g3 f de |"
+      "abc": "c4 fg | a3 g fa | g3 f de | f3 d d/2c/2A/2G/2 |"
     },
     {
       "label": "",
-      "abc": "f3 d d/2c/2A/2G/2 | F4 GA | B4 AG | A4 (dcA |"
+      "abc": "F4 GA | B4 AG | A4 (dcA | G2 G2 (3AGF |"
     },
     {
       "label": "",
-      "abc": "G2 G2 (3AGF | G4 |"
+      "abc": "G4 fg |"
     }
   ]
 };
